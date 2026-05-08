@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Ndị Otu & Ndị Mmekọrịta",
+    "description1": "Ndị otu anyị na mmekọrịta anyị gụnyere ndị ọkachamara teknụzụ blockchain nwere ahụmịhe na ndị isi ụlọ ọrụ, bụ ndị tinyere onwe ha n’ịkwalite mmepe ọhụrụ na inye uru pụrụ iche nye ndị ọrụ anyị.",
+    "description2": "E guzobere mmekọrịta dị mkpa na ndị isi ụlọ ọrụ n’akụkụ ego, ala na ụlọ, na njikwa ụdọ ịnye ngwaahịa, iji hụ na MST Blockchain na-edozi nsogbu nke ezi ụwa nke ọma ma nwee ike ito ma zaa mkpa ụlọ ọrụ dị iche iche."
+  },
+
+  "founder": {
+    "name": "Ndị Guzobere:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Onye Guzobere & CEO",
+      "description": "Dị ka onye ọchụnta ego nwere ihe karịrị afọ 20 nke ahụmịhe n’ọrụ owuwu, teknụzụ, na blockchain, etinyela m onwe m n’ịkwalite uto na mmepe ọhụrụ n’ụdị ụlọ ọrụ dị iche iche. Site n’ịguzobe Shiv Chidambar Construction ruo n’ịguzobe MST Blockchain (Next Generation Gaming) na ndị ọzọ, ebumnuche m bụ inye ngwọta na-edozi ihe isi ike nke ezi ụwa site na mmepe ọhụrụ."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Onye Guzobere Mmekọrịta na Onye Nduzi",
+      "description": "Site n’afọ 24 nke ahụmịhe n’ịzụlite ahịa, ịzụ ahịa aghụghọ, na nduzi, edugharị m uto n’akụkụ dị ka owuwu, teknụzụ, bankị mmekọrịta, na egwuregwu blockchain. Site n’inye ndụmọdụ n’usoro ahịa ruo n’ịdu otu ma guzobe ụlọ ọrụ egwuregwu blockchain, m na-elekwasị anya n’ịgbanwe ụlọ ọrụ site na nduzi na ngwọta ọhụrụ."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Amamihe Ndị Otu",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Onye Guzobere, India Blockchain Alliance\nOnye isi, Global Alliance for Artificial Intelligence",
+        "description": "Raj bụ otu n’ime ndị ndụmọdụ blockchain a kacha asọpụrụ n’ụwa. Raj bụ onye okwu TEDx ugboro anọ. Ọ bụkwa Onye Isi Ndụmọdụ Board maka Nappbooks Ltd ebe ọ na-eduga mmejuputa ọrụ E-Notary nke Gọọmenti India. Raj na-ede akwụkwọ mgbe niile maka Economic Times, Moneycontrol, Mint, NDTV Business Standard, na ọtụtụ ụlọ mgbasa ozi a ma ama."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Onye ama ama Blockchain na India,\nOnye okwu TEDx, Onye Nduzi na Apiary.",
+        "description": "Kamlesh bụ onye a ma ama nke ukwuu n’ụwa blockchain na India ma bụrụkwa onye nduzi. Ọ bụ akụkụ nke ọtụtụ mmemme blockchain nke Gọọmenti India. Kamlesh bụ Co-Chair Hyperledger na India. Ọzọkwa, okwu TEDx ya gbasara blockchain bụ ndị a ma ama nke ukwuu n’ụlọ ọrụ blockchain."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Onye Mmụta PhD na SP Jain, Mumbai & CEO Brickschain",
+        "description": "Anil nwere ngwakọta magburu onwe ya nke ihe ọmụma teknụzụ na nghọta azụmahịa. Ọ ghọtara faaji blockchain nke ọma ma nwee ahụmịhe n’itinye blockchain n’ụdị ụlọ ọrụ dị iche iche. Anil nwekwara arịrịọ patent e tinyere maka azụmahịa ala na ụlọ dabere na blockchain na India."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Ndị Ndụmọdụ Iwu:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Onye Guzobere – Fathom Legal, Onye Ọka Iwu Ụlọ Ọrụ, NLU, Mahadum Harvard",
+      "description": "Ishita bụ onye ọka iwu na onye ọchụnta ego nwere agụụ maka mmepe ọhụrụ na echiche uto. Ụlọ ọrụ iwu ya Fathom Legal Advocates & Corporate Consultants bụ onye ndu na ọtụtụ ngalaba ndụmọdụ ụlọ ọrụ na nrubeisi iwu..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Ndị Na-enye Ngwọta Bankị:",
+    "technologyPartnersTitle": "Ndị Mmekọrịta Teknụzụ:"
+  }
+}

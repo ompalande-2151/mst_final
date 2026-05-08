@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Kết nối. Xây dựng. Cùng nhau phát triển.",
+    "description": "Cộng đồng MST quy tụ các nhà phát triển, doanh nhân, nhà nghiên cứu và người dùng phổ thông cùng chung niềm tin vào việc xây dựng một blockchain phi tập trung, sẵn sàng cho ứng dụng thực tế. Dù bạn đến để thử nghiệm, triển khai hay đơn giản là học hỏi — bạn đều có chỗ đứng tại đây."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Vì sao nên trở thành",
+    "titleLine2": "một phần của MST?",
+    "cards": [
+      {
+        "title": "Xây dựng kết nối ý nghĩa",
+        "description": "Hợp tác với những con người đang định hình làn sóng tiếp theo của các ngành công nghiệp ứng dụng blockchain."
+      },
+      {
+        "title": "Phát triển thông qua đóng góp",
+        "description": "Tích lũy kinh nghiệm, nâng cao kỹ năng và tiếp cận những cơ hội xứng đáng với nỗ lực của bạn."
+      },
+      {
+        "title": "Trở thành người tạo ra thay đổi",
+        "description": "Mỗi bước bạn đi đều góp phần mở rộng MST Blockchain sang tài chính, bán lẻ, gaming và nhiều lĩnh vực khác."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Những cách bạn có thể",
+    "titleLine2": "tham gia",
+    "cards": [
+      {
+        "title": "Tham gia thảo luận",
+        "description": "Góp mặt trong các cuộc trao đổi trực tuyến trên các kênh cộng đồng — đặt câu hỏi, chia sẻ ý tưởng và luôn cập nhật thông tin mới."
+      },
+      {
+        "title": "Đóng góp kỹ năng của bạn",
+        "description": "Dù bạn là nhà phát triển, người viết nội dung hay nhà thiết kế — đóng góp của bạn đều giúp củng cố hệ sinh thái mã nguồn mở của MST."
+      },
+      {
+        "title": "Tham gia sự kiện",
+        "description": "Tham dự hackathon, webinar và meetup để kết nối với những người cùng chí hướng và giới thiệu dự án của bạn."
+      },
+      {
+        "title": "Tiếp cận hỗ trợ cho builder",
+        "description": "Đăng ký Chương trình Grant dành cho Builder để nhận tài trợ, cố vấn và hướng dẫn kỹ thuật nhằm hiện thực hóa ý tưởng."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Cơ hội",
+    "headingLine2": "tại MST",
+    "intro": "Việc đóng góp không chỉ giới hạn trong lập trình. Bạn có thể tạo giá trị thông qua tài liệu, thiết kế, dịch thuật, kiểm thử, gắn kết cộng đồng và xây dựng DApp. MST ghi nhận và hỗ trợ các đóng góp trên nhiều lĩnh vực khác nhau.",
+    "items": [
+      {
+        "title": "Thử nghiệm trên Testnet",
+        "description": "Sử dụng coin Testnet của MST, triển khai hợp đồng và khám phá mà không lo rủi ro."
+      },
+      {
+        "title": "Ra mắt coin của riêng bạn",
+        "description": "Tạo coin MEP-20 và khởi động dự án ngay lập tức."
+      },
+      {
+        "title": "Khám phá các ứng dụng MST",
+        "description": "Trải nghiệm hệ sinh thái ngày càng mở rộng của các dApp và giải pháp xây dựng trên MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Một cộng đồng",
+    "titleLine2": "cùng nhau xây dựng",
+    "cards": [
+      {
+        "title": "Ưu tiên hỗ trợ lẫn nhau",
+        "description": "Hệ sinh thái của chúng tôi phát triển nhờ sự hợp tác. Nhận hỗ trợ, chia sẻ kiến thức và đồng hành cùng nhau qua các diễn đàn và nhóm chat."
+      },
+      {
+        "title": "Cùng định hình Hub",
+        "description": "Hub này phát triển nhờ đóng góp của bạn — thêm hướng dẫn, cải thiện tài nguyên hoặc bản địa hóa nội dung để tiếp cận toàn cầu."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Bạn sẽ tìm thấy",
+    "cards": [
+      {
+        "title": "Học hỏi",
+        "description": "Hướng dẫn, tutorial và kiến thức blockchain."
+      },
+      {
+        "title": "Phát triển",
+        "description": "Công cụ, tài liệu, Testnet và các chương trình grant."
+      },
+      {
+        "title": "Kết nối",
+        "description": "Sự kiện, hackathon, bản địa hóa và các hoạt động cộng đồng."
+      }
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "heroSection": {
+    "titleLine1": "Transparency You Can",
+    "titleLine2": "Verify — Live on MST Chain",
+    "description": "Every coin, every wallet, every burn — verifiable on-chain in real time."
+  },
+
+   "coinSupplySection": {
+    "tag": "Coin Supply Overview",
+    "titleLine1": "Building Trust Through",
+    "titleLine2": "Transparent Coin",
+    "titleLine3": "Supply",
+    "liveStats": "Live Stats (Animated Counters):",
+    "desc1": "The MST Blockchain provides a detailed breakdown of coin distribution across rewards, operations, and reserves.",
+    "desc2": "All data is verifiable on the MST Chain Explorer.",
+    "card1Title": "Total Supply after latest burn",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Most Recent Burn",
+    "card2Value": "41,996,612,502 MSTC (Dec 31, 2024)",
+    "card3Title": "Burn Address",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(inaccessible address)",
+
+    "button": "View on MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Official Wallets",
+    "titleLine1": "Every Major Wallet –",
+    "titleLine2": "Public & Trackable",
+    "masterWalletTitle": "Master Wallet",
+    "masterAddressLabel": "Master Address",
+    "otherWalletsTitle": "Other Wallets:",
+    "rewardWalletLabel": "Reward Wallet Address",
+    "operationalAdminLabel": "Operational Admin Wallet"
+   
+  },
+
+   "validatorSection": {
+    "tag": "Validator Node Transparency",
+    "titleLine1": "Validator Node",
+    "titleLine2": "Transparency",
+    "descLine1": "Each Validator Node has its own contract address that receives daily validation rewards.",
+    "descLine2": "Fractional owners can withdraw their share by connecting their wallet at mstvalidator.com.",
+    "liveNodeTableTitle": "Live Node Status Table:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Address",
+      "status": "Status",
+      "maintainedBy": "Maintained By",
+      "explorer": "View on Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Active",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "View"
+      }
+    ]
+  },
+
+    "burnEventsSection": {
+    "tag": "Burn Events",
+    "titleLine1": "Documented Coin",
+    "titleLine2": "Burns",
+    "desc1": "MST Chain permanently removes coins from circulation via burn events to maintain a healthy economy.",
+    "desc2Part1": "The most recent burn on",
+    "desc2Date": "Dec 31, 2024",
+    "desc2Part2": "removed",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Burn Address:"
+    
+  },
+
+  "complianceSection": {
+    "tag": "Compliance & Audits",
+    "titleLine1": "Chain Audit by",
+    "desc1": "MST Chain has undergone independent audits for contract security and network stability.",
+    "desc2": "KYC and operational policies are openly published.",
+    "buttonDownload": "Download Audit Report",
+    "buttonKyc": "View KYC Policy"
+  },
+
+  "verifySection": {
+    "tag": "Live Data & Scanner Link",
+    "titleLine1": "Verify Everything",
+    "titleLine2": "Yourself",
+    "desc1": "We encourage every community member to independently verify coin supply, wallet balances, and transactions.",
+    "button": "Open MST Chain Explorer"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Transparent Node Pricing",
+    "titleLine1": "Validator Node Pricing",
+    "titleLine2": "Transparency",
+
+    "descriptionLine1": "MST Blockchain follows a transparent, predefined validator node pricing model.",
+    "descriptionLine2": "Each validator node consists of 70,000 fractions, and the node price increases incrementally as fractions are consumed.",
+
+    "features": [
+      "Fixed and predictable node pricing structure",
+      "Price increases automatically based on fraction consumption",
+      "No manual price manipulation",
+      "Fully auditable and transparent mechanism"
+    ],
+
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Start Price",
+        "endPrice": "End Price"
+      }
+    }
+  }
+}

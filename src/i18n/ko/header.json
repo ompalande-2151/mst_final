@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "학습",
+    "build": "빌드",
+    "community": "커뮤니티",
+    "portal": "포털"
+  },
+
+  "learnMenu": {
+    "title1": "블록체인",
+    "title2": "솔루션",
+
+    "links1": {
+      "blockValidation": "블록 검증 프로세스",
+      "dao": "DAO & MST 체인",
+      "fractionalNode": "노코드 프랙셔널 검증자",
+      "solidity": "솔리디티 : EVM 프로그래밍 언어",
+      "transparency": "투명성"
+    },
+
+    "links2": {
+      "retail": "리테일, 커머스 & 공급망",
+      "nft": "NFT, 예술 & 문화",
+      "defi": "탈중앙화 금융(DeFi)",
+      "enterprise": "엔터프라이즈 소비자 앱",
+      "institution": "기관 및 자본 시장"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "개발자 리소스",
+    "title2": "지원 & 프로그램",
+
+    "links1": {
+      "docs": "문서",
+      "faucet": "테스트넷 & 파셋",
+      "explorer": "MST 익스플로러"
+    },
+
+    "links2": {
+      "grant": "그랜트 프로그램",
+      "forum": "개발자 지원 포럼",
+      "personalSupport": "맞춤형 개발자 지원"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "커뮤니티 & 참여",
+    "title2": "뉴스 & 기회",
+
+    "links1": {
+      "hub": "커뮤니티 허브",
+      "ambassador": "앰배서더 프로그램",
+      "teamPartners": "팀 & 파트너"
+    },
+
+    "links2": {
+      "about": "회사 소개",
+      "research": "리서치 프로그램",
+      "blogs": "블로그"
+    }
+  },
+
+  "highlights": {
+    "heading": "하이라이트",
+    "latestTweet": "최신 트윗"
+  },
+
+  "language": {
+    "label": "언어",
+    "en": "영어",
+    "hi": "힌디어"
+  }
+}

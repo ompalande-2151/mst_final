@@ -1,0 +1,247 @@
+{
+  "data": [
+    {
+      "year": 1,
+      "perBlock": 200,
+      "min": 4000,
+      "hour": 240000,
+      "day": 5760000,
+      "years": 2102400000,
+      "totalMiningCoin": 2102400000,
+      "activeNode": 14,
+      "totalSellNode": 82.28571429,
+      "dailyRewardCoin": 5.87755102
+    },
+    {
+      "year": 2,
+      "perBlock": 200,
+      "min": 4000,
+      "hour": 240000,
+      "day": 5760000,
+      "years": 2102400000,
+      "totalMiningCoin": 4204800000,
+      "activeNode": 35,
+      "totalSellNode": 82.28571429,
+      "dailyRewardCoin": 2.351020408
+    },
+    {
+      "year": 3,
+      "perBlock": 100,
+      "min": 2000,
+      "hour": 120000,
+      "day": 2880000,
+      "years": 1051200000,
+      "totalMiningCoin": 5256000000,
+      "activeNode": 35,
+      "totalSellNode": 41.14285714,
+      "dailyRewardCoin": 1.175510204
+    },
+    {
+      "year": 4,
+      "perBlock": 100,
+      "min": 2000,
+      "hour": 120000,
+      "day": 2880000,
+      "years": 1051200000,
+      "totalMiningCoin": 6307200000,
+      "activeNode": 35,
+      "totalSellNode": 41.14285714,
+      "dailyRewardCoin": 1.175510204
+    },
+    {
+      "year": 5,
+      "perBlock": 50,
+      "min": 1000,
+      "hour": 60000,
+      "day": 1440000,
+      "years": 525600000,
+      "totalMiningCoin":6832800000,
+      "activeNode": 35,
+      "totalSellNode": 20.57142857,
+      "dailyRewardCoin": 0.587755102
+    },
+    {
+      "year": 6,
+      "perBlock": 50,
+      "min": 1000,
+      "hour": 60000,
+      "day": 1440000,
+      "years": 525600000,
+      "totalMiningCoin": 7358400000,
+      "activeNode": 35,
+      "totalSellNode": 20.57142857,
+      "dailyRewardCoin": 0.587755102
+    },
+    {
+      "year": 7,
+      "perBlock": 25,
+      "min": 500,
+      "hour": 30000,
+      "day": 720000,
+      "years": 262800000,
+      "totalMiningCoin": 7621200000,
+      "activeNode": 35,
+      "totalSellNode": 10.28571429,
+      "dailyRewardCoin": 0.293877551
+    },
+    {
+      "year": 8,
+      "perBlock": 25,
+      "min": 500,
+      "hour": 30000,
+      "day": 720000,
+      "years": 262800000,
+      "totalMiningCoin": 7884000000,
+      "activeNode": 35,
+      "totalSellNode": 10.28571429,
+      "dailyRewardCoin": 0.293877551
+    },
+    {
+      "year": 9,
+      "perBlock": 12.5,
+      "min": 250,
+      "hour": 15000,
+      "day": 360000,
+      "years": 131400000,
+      "totalMiningCoin": 8015400000,
+      "activeNode": 35,
+      "totalSellNode": 5.142857143,
+      "dailyRewardCoin": 0.1469387755
+    },
+    {
+      "year": 10,
+      "perBlock": 12.5,
+      "min": 250,
+      "hour": 15000,
+      "day": 360000,
+      "years": 131400000,
+      "totalMiningCoin": 8146800000,
+      "activeNode": 35,
+      "totalSellNode": 5.142857143,
+      "dailyRewardCoin": 0.1469387755
+    },
+    {
+      "year": 11,
+      "perBlock": 6.25,
+      "min": 125,
+      "hour": 7500,
+      "day":180000 ,
+      "years": 65700000,
+      "totalMiningCoin": 8212500000,
+      "activeNode": 35,
+      "totalSellNode": 2.571428571,
+      "dailyRewardCoin": 0.07346938776
+    },
+    {
+      "year": 12,
+      "perBlock": 6.25,
+      "min": 125,
+      "hour": 7500,
+      "day": 180000,
+      "years": 65700000,
+      "totalMiningCoin": 8278200000,
+      "activeNode": 35,
+      "totalSellNode": 2.571428571,
+      "dailyRewardCoin": 0.07346938776
+    },
+    {
+      "year": 13,
+      "perBlock": 3.125,
+      "min": 62.5,
+      "hour": 3750,
+      "day": 90000,
+      "years": 32850000,
+      "totalMiningCoin": 8311050000,
+      "activeNode": 35,
+      "totalSellNode": 1.285714286,
+      "dailyRewardCoin": 0.03673469388
+    },
+    {
+      "year": 14,
+      "perBlock": 3.125,
+      "min": 62.5,
+      "hour": 3750,
+      "day": 90000,
+      "years": 32850000,
+      "totalMiningCoin": 8343900000,
+      "activeNode": 35,
+      "totalSellNode": 1.285714286,
+      "dailyRewardCoin": 0.03673469388
+    },
+    {
+      "year": 15,
+      "perBlock": 1.5625,
+      "min": 31.25,
+      "hour": 1875,
+      "day": 45000,
+      "years": 16425000,
+      "totalMiningCoin": 8360325000,
+      "activeNode": 35,
+      "totalSellNode": 0.6428571429,
+      "dailyRewardCoin": 0.01836734694
+    },
+    {
+      "year": 16,
+      "perBlock": 1.5625,
+      "min": 31.25,
+      "hour": 1875,
+      "day": 45000,
+      "years": 16425000,
+      "totalMiningCoin": 8376750000,
+      "activeNode": 35,
+      "totalSellNode": 0.6428571429,
+      "dailyRewardCoin": 0.01836734694
+    },
+    {
+      "year": 17,
+      "perBlock": 0.78125,
+      "min": 15.625,
+      "hour": 937.5,
+      "day": 22500,
+      "years": 8212500,
+      "totalMiningCoin": 8384962500,
+      "activeNode": 35,
+      "totalSellNode": 0.3214285714,
+      "dailyRewardCoin": 0.009183673469
+    },
+    {
+      "year": 18,
+      "perBlock":0.78125 ,
+      "min": 15.625,
+      "hour": 937.5,
+      "day": 22500,
+      "years": 8212500,
+      "totalMiningCoin": 8393175000,
+      "activeNode": 35,
+      "totalSellNode": 0.3214285714,
+      "dailyRewardCoin": 0.009183673469
+    },
+    {
+      "year": 19,
+      "perBlock": 0.390625,
+      "min": 7.8125,
+      "hour": 468.75,
+      "day": 11250,
+      "years": 4106250,
+      "totalMiningCoin": 8397281250,
+      "activeNode": 35,
+      "totalSellNode": 0.1607142857,
+      "dailyRewardCoin": 0.004591836735
+    },
+    {
+      "year": 20,
+      "perBlock": 0.390625,
+      "min": 7.8125,
+      "hour": 468.75,
+      "day": 11250,
+      "years": 4106250,
+      "totalMiningCoin": 8401387500,
+      "activeNode": 35,
+      "totalSellNode": 0.1607142857,
+      "dailyRewardCoin": 0.004591836735
+    }
+
+  ]
+}
+								
+								

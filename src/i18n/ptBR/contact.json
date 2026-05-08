@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Informações de Contato",
+
+    "descriptionLine1": "Tem dúvidas ou precisa de ajuda? Estamos aqui para ajudar! Entre em contato com nossa",
+    "descriptionLine2": "equipe de suporte dedicada para soluções personalizadas. Seu feedback é importante e",
+    "descriptionLine3": "estamos a apenas uma mensagem de distância — fale conosco hoje mesmo!",
+
+    "formTitle": "Fale Conosco",
+
+    "fields": {
+      "fullName": "Nome Completo",
+      "email": "E-mail",
+      "contact": "Contato",
+      "message": "Mensagem",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Escreva sua mensagem..."
+    },
+
+    "errors": {
+      "fullNameRequired": "O nome completo é obrigatório",
+      "emailRequired": "O e-mail é obrigatório",
+      "emailInvalid": "Digite um e-mail válido",
+      "contactRequired": "O número de contato é obrigatório",
+      "contactInvalid": "Digite um número de contato válido",
+      "messageRequired": "A mensagem não pode estar vazia"
+    },
+
+    "button": {
+      "sending": "Enviando...",
+      "submit": "Deixe-nos uma Mensagem"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST Blockchain",
+        "description": "Perguntas frequentes sobre a MST Blockchain — segurança, carteiras, tokens e suporte."
+      },
+      "headingBadge": "FAQ",
+      "headingTitle": "Tem Perguntas? Nós Temos as Respostas.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "O que é a MST Blockchain?",
+          "answer": "A MST Blockchain é a primeira blockchain Layer-1 da Índia, uma plataforma segura e descentralizada projetada para facilitar transações digitais rápidas, transparentes e confiáveis, tornando a tecnologia blockchain acessível para indivíduos e empresas."
+        },
+        {
+          "id": "q2",
+          "question": "A MST Blockchain é segura?",
+          "answer": "Sim. A MST Blockchain é construída com algoritmos criptográficos avançados e validação descentralizada, garantindo que todas as transações sejam seguras, à prova de adulteração e resistentes a ataques."
+        },
+        {
+          "id": "q3",
+          "question": "Como faço para criar uma carteira?",
+          "answer": "Para usar a MST, você precisa de uma carteira cripto compatível. Você pode conectar uma carteira existente, como MetaMask ou Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Posso transferir tokens MST para outra carteira?",
+          "answer": "Sim, os tokens MST podem ser transferidos para qualquer endereço de carteira compatível. Certifique-se de copiar o endereço correto para evitar perda da transação."
+        },
+        {
+          "id": "q5",
+          "question": "Como a MST Blockchain garante conformidade?",
+          "answer": "A MST integra diretrizes de KYC/AML e monitoramento transparente de transações para atender aos padrões regulatórios, mantendo a privacidade do usuário."
+        },
+        {
+          "id": "q6",
+          "question": "O que torna a MST diferente de outras blockchains?",
+          "answer": "A MST foca em velocidade, baixas taxas de transação, escalabilidade e mecanismos de consenso ecológicos, tornando-a mais eficiente e prática para casos de uso do mundo real."
+        },
+        {
+          "id": "q7",
+          "question": "Onde posso obter suporte se tiver problemas?",
+          "answer": "Você pode entrar em contato com nossa equipe de suporte pela página Fale Conosco, pelo Suporte ao Cliente ou enviando um e-mail para support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

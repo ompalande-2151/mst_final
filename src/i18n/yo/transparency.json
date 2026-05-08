@@ -1,0 +1,145 @@
+{
+  "heroSection": {
+    "titleLine1": "Ìfarahàn Tí O Lè",
+    "titleLine2": "Ṣàyẹ̀wò — Lákòókò Gidi lórí MST Chain",
+    "description": "Gbogbo owó, gbogbo apamọwọ, gbogbo sisun — a lè ṣàyẹ̀wò wọn lórí chain ní àkókò gidi."
+  },
+
+  "coinSupplySection": {
+    "tag": "Akopọ Ipese Owó",
+    "titleLine1": "Kíkó Ìgbàgbọ́ Sílẹ̀ Nípasẹ̀",
+    "titleLine2": "Owó Tí Ó",
+    "titleLine3": "Ṣíṣí",
+    "liveStats": "Àwọn Ìṣirò Lákòókò Gidi (Animated Counters):",
+    "desc1": "MST Blockchain n pese ìtúpalẹ̀ kíkún ti bí a ṣe pín owó sí ẹ̀san, iṣiṣẹ́, àti ìpamọ́.",
+    "desc2": "Gbogbo data lè jẹ́ ìmúdájú lórí MST Chain Explorer.",
+    "card1Title": "Lapapọ Ipese lẹ́yìn sisun tuntun",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Sisun Tó Ṣẹ́ṣẹ̀ Jù",
+    "card2Value": "41,996,612,502 MSTC (Ọjọ́ 31 Oṣù Kejìlá, 2024)",
+    "card3Title": "Àdírẹ́sì Sisun",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(àdírẹ́sì tí kò sí ìwọlé)",
+    "button": "Wo lórí MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Àwọn Apamọwọ Òfíṣialì",
+    "titleLine1": "Gbogbo Apamọwọ Pataki –",
+    "titleLine2": "Gbangba & Ṣeé Tọ́pa",
+    "masterWalletTitle": "Apamọwọ Àgbà",
+    "masterAddressLabel": "Àdírẹ́sì Àgbà",
+    "otherWalletsTitle": "Àwọn Apamọwọ Míì:",
+    "rewardWalletLabel": "Àdírẹ́sì Apamọwọ Ẹ̀san",
+    "operationalAdminLabel": "Apamọwọ Alábòójútó Iṣiṣẹ́"
+  },
+
+  "validatorSection": {
+    "tag": "Ìfarahàn Validator Node",
+    "titleLine1": "Validator Node",
+    "titleLine2": "Ìfarahàn",
+    "descLine1": "Validator Node kọọkan ní àdírẹ́sì adehun tirẹ̀ tí ń gba ẹ̀san ìmúdájú lojoojúmọ́.",
+    "descLine2": "Àwọn onípin kékèké lè yọ ipin wọn jáde nípasẹ̀ sisopọ apamọwọ wọn sí mstvalidator.com.",
+    "liveNodeTableTitle": "Tábìlì Ipo Node Lákòókò Gidi:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Àdírẹ́sì",
+      "status": "Ipo",
+      "maintainedBy": "Ẹni Tó ń Tọ́jú",
+      "explorer": "Wo lórí Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Nṣiṣẹ́",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Wo"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Àwọn Ìṣẹ̀lẹ̀ Sisun",
+    "titleLine1": "Sisun Owó",
+    "titleLine2": "Tí a Kọ Sílẹ̀",
+    "desc1": "MST Chain ń yọ owó kúrò ní àkànṣe lailai nípasẹ̀ sisun láti jẹ́ kí eto-ọrọ̀ ilera.",
+    "desc2Part1": "Sisun to ṣẹ́ṣẹ̀ lórí ọjọ́",
+    "desc2Date": "Ọjọ́ 31 Oṣù Kejìlá, 2024",
+    "desc2Part2": "yọ",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Àdírẹ́sì Sisun:"
+  },
+
+  "complianceSection": {
+    "tag": "Ibámu & Àyẹ̀wò",
+    "titleLine1": "Àyẹ̀wò Chain Láti Ọdọ̀",
+    "desc1": "MST Chain ti kọjá àyẹ̀wò olóminira fún ààbò adehun àti ìdúróṣinṣin nẹ́tíwọ́ọ̀kì.",
+    "desc2": "Àwọn ìlànà KYC àti ilana iṣiṣẹ́ ni a tẹ̀ jáde ní gbangba.",
+    "buttonDownload": "Gba Ìròyìn Àyẹ̀wò",
+    "buttonKyc": "Wo Ilana KYC"
+  },
+
+  "verifySection": {
+    "tag": "Data Lákòókò Gidi & Ọ̀nà Scanner",
+    "titleLine1": "Ṣàyẹ̀wò Gbogbo Nkan",
+    "titleLine2": "Ní Ti Ara Rẹ",
+    "desc1": "A ń gba gbogbo ọmọ ẹgbẹ́ láti ṣàyẹ̀wò ipese owó, iwọntunwọnsi apamọwọ, àti ìṣòwò lọ́tọ̀ọ̀tọ̀.",
+    "button": "Ṣí MST Chain Explorer"
+  },
+  "validatorPricingSection": {
+    "tag": "Ìdíyelé Node Kedere",
+    "titleLine1": "Ìdíyelé Node Validator",
+    "titleLine2": "Ìfarahàn",
+    "descriptionLine1": "MST Blockchain nlo awoṣe ìdíyelé kedere ati tito tẹlẹ.",
+    "descriptionLine2": "Node kọọkan ni apakan 70,000, iye naa n pọ si bi a ṣe n lo.",
+    "features": [
+      "Ìdíyelé to duro ṣinṣin",
+      "Ìtẹ̀síwájú iye laifọwọyi",
+      "Ko si iṣakoso ọwọ",
+      "Eto ti a le ṣayẹwo"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Iye Ibẹrẹ",
+        "endPrice": "Iye Ikẹhin"
+      }
+    }
+  }
+}

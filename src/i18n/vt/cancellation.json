@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Chính sách Hủy bỏ và Hoàn tiền",
+    "lastUpdated": "Cập nhật lần cuối: 28 tháng 4, 2024",
+
+    "intro": "Tại MST Blockchain, chúng tôi ưu tiên tính minh bạch, bảo mật và công bằng trong tất cả các giao dịch được thực hiện thông qua blockchain cũng như nền tảng bán node của chúng tôi. Vui lòng xem kỹ Chính sách Hủy bỏ và Hoàn tiền dưới đây, áp dụng cho mọi giao dịch và mua bán được thực hiện trên nền tảng của chúng tôi.",
+
+    "section1": {
+      "title": "1. Tài sản số, giao dịch NFT và mua Node phân đoạn",
+      "description": "Do đặc thù của công nghệ blockchain, các giao dịch liên quan đến tài sản số (như NFT, token hoặc các tài sản kỹ thuật số khác) thường không thể đảo ngược sau khi đã được xác nhận trên blockchain. Khi một giao dịch mua hoặc chuyển nhượng hoàn tất, giao dịch đó sẽ trở thành bản ghi vĩnh viễn trên blockchain và không thể chỉnh sửa hoặc hủy bỏ. Các validator chỉ được sở hữu phần thưởng kể từ thời điểm họ tham gia vào hạ tầng mạng lưới.",
+      "subTitle": "Không hoàn tiền đối với Tài sản số",
+      "subDescription": "Mọi giao dịch mua bán tài sản số, NFT hoặc token đều là giao dịch cuối cùng. Chúng tôi không cung cấp hoàn tiền, đổi trả hoặc trao đổi cho các giao dịch này trong bất kỳ trường hợp nào. Vui lòng đảm bảo bạn đã hiểu rõ sản phẩm hoặc tài sản trước khi xác nhận giao dịch."
+    },
+
+    "section2": {
+      "title": "2. Giao dịch Smart Contract",
+      "description": "Khi tương tác với các smart contract trên nền tảng của chúng tôi, các điều khoản và điều kiện được mã hóa trong hợp đồng sẽ tự động được thực thi. Do đó:",
+      "points": [
+        "Mọi dịch vụ hoặc sản phẩm gắn liền với smart contract đều được xem là hoàn tất khi hợp đồng được kích hoạt.",
+        "Chúng tôi không thể can thiệp hoặc đảo ngược các hoạt động của smart contract sau khi giao dịch đã được xác nhận."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Hủy đơn hàng",
+      "digitalTitle": "Hủy giao dịch tài sản số",
+      "digitalDescription": "Các giao dịch mua tài sản số và node blockchain không thể bị hủy sau khi đã được gửi và xác nhận trên blockchain. Nếu bạn gặp sự cố với giao dịch của mình, chúng tôi khuyến nghị bạn liên hệ trực tiếp với người bán hoặc nhà phát hành để được hỗ trợ, tuy nhiên họ không có nghĩa vụ phải hoàn tiền. Sau khi giao dịch hoàn tất, sẽ không có bất kỳ khoản hoàn tiền nào được phát hành.",
+      "physicalTitle": "Hủy đơn hàng hàng hóa vật lý",
+      "physicalDescription": "Đối với các đơn hàng liên quan đến hàng hóa vật lý hoặc node blockchain (toàn phần hoặc phân đoạn), mọi giao dịch đều là giao dịch cuối cùng. Chúng tôi không cung cấp hoàn tiền, đổi trả hoặc trao đổi trong bất kỳ trường hợp nào."
+    },
+
+    "section4": {
+      "title": "4. Phí giao dịch",
+      "description": "Xin lưu ý rằng các khoản phí mạng blockchain (phí gas) là không thể hoàn lại và bắt buộc để xử lý bất kỳ giao dịch nào trên blockchain. Trong trường hợp có hoàn tiền (nếu áp dụng), mọi khoản phí gas hoặc phí giao dịch phát sinh trong quá trình mua ban đầu sẽ không được hoàn trả."
+    },
+
+    "section5": {
+      "title": "5. Giải quyết tranh chấp",
+      "description": "Trong trường hợp hiếm hoi phát sinh tranh chấp liên quan đến giao dịch mua của bạn:",
+      "points": [
+        "Vui lòng liên hệ trực tiếp với người bán hoặc nhà cung cấp dịch vụ để tìm cách giải quyết.",
+        "Đối với các giao dịch trên blockchain, nền tảng của chúng tôi không có khả năng đảo ngược giao dịch, tuy nhiên chúng tôi cam kết hỗ trợ trung gian giữa các bên để giải quyết các vấn đề phát sinh."
+      ]
+    }
+  }
+}

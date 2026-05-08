@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Ozi Nkwukọrịta",
+
+    "descriptionLine1": "Ị nwere ajụjụ ma ọ bụ ịchọrọ enyemaka? Anyị nọ ebe a iji nyere gị aka! Kpọtụrụ",
+    "descriptionLine2": "ndị otu nkwado anyị pụrụ iche maka ngwọta ahaziri gị. Nzaghachi gị dị mkpa, ma",
+    "descriptionLine3": "anyị nọ naanị otu ozi—kpọtụrụ anyị taa!",
+
+    "formTitle": "Kpọtụrụ Anyị",
+
+    "fields": {
+      "fullName": "Aha Zuru Oke",
+      "email": "Email",
+      "contact": "Nkwukọrịta",
+      "message": "Ozi",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Dee ozi gị..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Aha zuru oke dị mkpa",
+      "emailRequired": "Email dị mkpa",
+      "emailInvalid": "Tinye email ziri ezi",
+      "contactRequired": "Nọmba nkwukọrịta dị mkpa",
+      "contactInvalid": "Tinye nọmba nkwukọrịta ziri ezi",
+      "messageRequired": "Ozi apụghị ịbụ efu"
+    },
+
+    "button": {
+      "sending": "Na-eziga...",
+      "submit": "Zitere Anyị Ozi"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "Ajụjụ | MST Blockchain",
+        "description": "Ajụjụ a na-ajụkarị gbasara MST Blockchain — nchedo, wallets, tokens, na nkwado."
+      },
+      "headingBadge": "Ajụjụ",
+      "headingTitle": "Ị Nwere Ajụjụ? Anyị Nwere Azịza.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Gịnị bụ MST Blockchain?",
+          "answer": "MST Blockchain bụ blockchain Layer-1 mbụ nke India, ikpo okwu dị nchebe na nke a kesaara ekesa e mere iji kwado azụmahịa dijitalụ ngwa ngwa, doro anya, na a pụrụ ịdabere na ya."
+        },
+        {
+          "id": "q2",
+          "question": "MST Blockchain ọ dị nchebe?",
+          "answer": "Ee. E wuru MST Blockchain site na algorithms cryptography dị elu na nkwenye ekesa, na-eme ka azụmahịa niile dị nchebe ma ghara imebi emebi."
+        },
+        {
+          "id": "q3",
+          "question": "Kedu ka m ga-esi mepụta wallet?",
+          "answer": "Iji MST, ị ga-achọ wallet crypto kwekọrọ. Ị nwere ike ijikọ wallet dị ka MetaMask ma ọ bụ Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Enwere m ike izipu MST tokens na wallet ọzọ?",
+          "answer": "Ee, a pụkwara izipu MST tokens na adirẹsi wallet ọ bụla akwadoro. Jide n'aka na i depụtaghachi adirẹsi ziri ezi."
+        },
+        {
+          "id": "q5",
+          "question": "Kedu ka MST Blockchain si eme ka e soro iwu?",
+          "answer": "MST na-etinye nduzi KYC/AML na nlekota azụmahịa doro anya iji zute ụkpụrụ iwu ebe ọ na-echekwa nzuzo ndị ọrụ."
+        },
+        {
+          "id": "q6",
+          "question": "Gịnị na-eme MST dị iche na blockchains ndị ọzọ?",
+          "answer": "MST na-elekwasị anya na ọsọ, obere ụgwọ azụmahịa, scalability, na usoro nkwenye na-echekwa gburugburu ebe obibi."
+        },
+        {
+          "id": "q7",
+          "question": "Ebee ka m nwere ike inweta nkwado ma ọ bụrụ na m nwee nsogbu?",
+          "answer": "Ị nwere ike ịkpọtụrụ otu nkwado anyị site na ibe Kpọtụrụ Anyị, Nkwado Ndị Ahịa, ma ọ bụ email support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

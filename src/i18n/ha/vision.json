@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Mu Sake Fassara",
+    "title2": "Makoma",
+    "description": "Yanayin duniyar dijital a halin yanzu yana cike da tsarin da ba a bayyane ba da kuma ƙarancin iko, wanda sau da yawa ke sanya ƙarfi a hannun kaɗan. MST Blockchain na da manufa ta ƙirƙirar tsarin da ya fi adalci, inda masu amfani da dandamali za su bunƙasa tare ta hanyar tsaron sirri na zamani da mallakar bayanai na gaskiya.",
+
+    "timeline": {
+      "title": "Tsarin Lokaci",
+      "subtitle": "Taswirar Hanya",
+      "description": "Taswirar hanyarmu daga tunani zuwa ƙaddamarwa tana jagorantar ku ta kowane mataki don tafiya mai sauƙi, ingantacciya, kuma mai nasara ta gina gidan yanar gizo.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Kwata na 1",
+          "description": "Ƙirƙira Tunani & Tsarawa"
+        },
+        {
+          "id": "q2",
+          "quarter": "Kwata na 2",
+          "description": "Kafa Kamfani & Fara Ci Gaba"
+        }
+      ]
+    }
+  }
+}

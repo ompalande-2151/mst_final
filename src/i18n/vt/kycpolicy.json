@@ -1,0 +1,104 @@
+{
+  "pageTitle": "CHÍNH SÁCH NHẬN DIỆN KHÁCH HÀNG (KYC)",
+  "subtitle": "Theo thông tư ngày 06 tháng 11 năm 2024 (Sửa đổi) của Ngân hàng Dự trữ Ấn Độ.",
+
+  "section1": {
+    "title": "1. Giới thiệu",
+    "text": "Chính sách KYC này được MST xây dựng để trình bày các thủ tục và nguyên tắc quản lý việc nhận diện và xác minh khách hàng, phù hợp với các yêu cầu pháp lý được quy định bởi Ngân hàng Dự trữ Ấn Độ (RBI), Ủy ban Chứng khoán và Giao dịch Ấn Độ (SEBI), và các cơ quan liên quan khác. Mục tiêu chính của chính sách này là giảm thiểu rủi ro liên quan đến rửa tiền, tài trợ khủng bố và các hoạt động bất hợp pháp khác."
+  },
+
+  "section2": {
+    "title": "2. Quy trình nhận diện khách hàng",
+    "cdd": "2.1. Thẩm định khách hàng (CDD): Việc nhận diện khách hàng sẽ được thực hiện nghiêm ngặt, bao gồm xác minh thông tin cá nhân, địa chỉ cư trú và các thông tin liên quan. Đối với cá nhân, các giấy tờ được chấp nhận có thể bao gồm thẻ Aadhar, thẻ PAN, hộ chiếu, thẻ cử tri hoặc các giấy tờ nhận dạng do chính phủ cấp khác. Khách hàng không phải cá nhân sẽ cung cấp các giấy tờ thành lập, hợp đồng hợp tác hoặc các tài liệu liên quan đến doanh nghiệp.",
+    "edd": "2.2. Thẩm định nâng cao (EDD): Các quy trình EDD sẽ được áp dụng cho khách hàng, giao dịch hoặc quan hệ kinh doanh có rủi ro cao, có thể yêu cầu thông tin bổ sung và giám sát liên tục. MST có thể định kỳ quyết định theo hướng dẫn của chính phủ ai sẽ được phân loại là “Khách hàng rủi ro cao”. Thẩm định nâng cao có thể được yêu cầu đối với Khách hàng rủi ro cao hoặc bất kỳ loại khách hàng nào mà MST thấy phù hợp.",
+    "monitoring": "2.3. Giám sát liên tục: Việc theo dõi liên tục các giao dịch của khách hàng sẽ được thực hiện để phát hiện hoạt động đáng ngờ, xác minh tính chính xác của dữ liệu và định kỳ đánh giá lại hồ sơ rủi ro của khách hàng."
+  },
+
+  "section3": {
+    "title": "3. Thẩm định khách hàng ở mức UCIC",
+    "p1": "Tổ chức sẽ áp dụng quy trình Thẩm định Khách hàng (CDD) ở mức Mã định danh khách hàng duy nhất (UCIC), đảm bảo mỗi khách hàng được gán một mã định danh duy nhất trong hồ sơ của tổ chức. Nếu một khách hàng đã tuân thủ KYC muốn mở thêm tài khoản hoặc sử dụng sản phẩm/dịch vụ mới, sẽ không cần thực hiện lại quy trình CDD miễn là hồ sơ KYC của khách hàng được cập nhật và tuân thủ các yêu cầu pháp lý.",
+    "p2": "Bất chấp những điều trên, tổ chức sẽ tiến hành đánh giá rủi ro khi khách hàng tham gia mở tài khoản hoặc dịch vụ mới. Nếu có bất kỳ thay đổi đáng kể nào về hồ sơ, hành vi tài chính hoặc phân loại rủi ro của khách hàng, tổ chức có thể yêu cầu thêm giấy tờ KYC hoặc thực hiện quy trình thẩm định nâng cao (EDD) khi cần thiết. Tổ chức sẽ đảm bảo rằng tất cả hồ sơ khách hàng liên kết với UCIC được cập nhật và đánh giá định kỳ theo hướng dẫn pháp lý để đảm bảo tính chính xác và tuân thủ.",
+    "p3": "Trong trường hợp hồ sơ KYC của khách hàng hiện tại chưa đầy đủ, lỗi thời hoặc bị đánh dấu để xem xét, tổ chức sẽ yêu cầu khách hàng cập nhật thông tin trước khi mở tài khoản mới hoặc sử dụng dịch vụ bổ sung.",
+    "p4": "Tổ chức sẽ triển khai các biện pháp kiểm soát nội bộ và công nghệ để theo dõi và thực thi quy trình KYC dựa trên UCIC, đảm bảo không thực hiện trùng lặp các quy trình CDD cho cùng một khách hàng, nâng cao hiệu quả và tuân thủ pháp lý."
+  },
+
+  "section4": {
+    "title": "4. Báo cáo và lưu trữ hồ sơ",
+    "point1": "4.1. Báo cáo giao dịch đáng ngờ: MST cam kết kịp thời báo cáo các giao dịch đáng ngờ cho cơ quan có thẩm quyền theo quy định của Đơn vị Thông tin Tài chính (FIU-IND).",
+    "point2": "4.2. Lưu trữ hồ sơ: Công ty sẽ lưu trữ hồ sơ nhận diện khách hàng và dữ liệu giao dịch ít nhất năm năm sau khi kết thúc mối quan hệ với khách hàng."
+  },
+
+  "section5": {
+    "title": "5. Duy trì hồ sơ KYC & tuân thủ CKYCR",
+    "intro": "MST sẽ đảm bảo tất cả hồ sơ KYC được duy trì chính xác và cập nhật theo yêu cầu pháp lý. Theo hướng dẫn đã quy định:",
+    "point1": "5.1. MST sẽ đảm bảo dữ liệu KYC của tất cả khách hàng cá nhân và pháp nhân (LE) được tải lên hoặc cập nhật dần dần trong Trung tâm đăng ký KYC (CKYCR) theo chỉ thị pháp lý.",
+    "point2": "5.2. Trong quá trình cập nhật KYC định kỳ, MST sẽ cập nhật thông tin KYC cho các tài khoản mở trước thời hạn quy định, theo chu kỳ kiểm tra KYC định kỳ (theo Paragraph 38 của Master Direction) hoặc sớm hơn nếu nhận được thông tin KYC cập nhật từ khách hàng.",
+    "point3": "5.3. MST sẽ tuân thủ tất cả các yêu cầu về thời hạn và định dạng dữ liệu để đảm bảo tích hợp liền mạch với CKYCR và tránh rủi ro vi phạm.",
+    "point4": "5.4. Khách hàng sẽ được thông báo về nhu cầu cập nhật KYC định kỳ, và MST sẽ hỗ trợ thu thập giấy tờ cập nhật khi cần thiết."
+  },
+
+  "section6": {
+    "title": "6. Đào tạo và nâng cao nhận thức",
+    "point1": "6.1. Đào tạo nhân viên: Chúng tôi đảm bảo nhân viên được đào tạo toàn diện về chính sách và thủ tục KYC để đảm bảo thực thi hiệu quả.",
+    "point2": "6.2. Nâng cao nhận thức khách hàng: Khách hàng sẽ được hướng dẫn về chính sách KYC, tầm quan trọng của nó và vai trò của họ trong việc duy trì tuân thủ."
+  },
+
+  "section7": {
+    "title": "7. Công nghệ và tự động hóa",
+    "description": "MST sử dụng công nghệ và tự động hóa để nâng cao quy trình nhận diện và xác minh khách hàng, hỗ trợ đánh giá rủi ro và tự động giám sát giao dịch."
+  },
+
+  "section8": {
+    "title": "8. Vi phạm và hình phạt",
+    "description": "Việc không tuân thủ chính sách KYC và các quy định liên quan có thể dẫn đến phạt tiền, hành động pháp lý và chấm dứt quan hệ kinh doanh theo quy định pháp luật hiện hành."
+  },
+
+  "section9": {
+    "title": "9. Yêu cầu KYC cho người nước ngoài",
+    "description": "Theo luật pháp và quy định của Ấn Độ, thông tin KYC do khách hàng cung cấp phải tuân thủ các yêu cầu pháp lý tại Ấn Độ. Nền tảng hiện chỉ mở cho công dân Ấn Độ. Do đó, tất cả các yêu cầu pháp lý sẽ được tuân thủ và người dùng cần hợp tác. Người nước ngoài cư trú tại Ấn Độ phải tuân theo quy trình KYC riêng, có thể yêu cầu bằng chứng cư trú, bằng chứng bảo hiểm và các giấy tờ bổ sung cần thiết. Ngoài ra, có thể yêu cầu bằng chứng thu nhập để đáp ứng yêu cầu KYC. Điều này nhằm đảm bảo tuân thủ quy định và duy trì tính toàn vẹn của quy trình KYC. Người dùng được yêu cầu cung cấp đầy đủ tài liệu cần thiết."
+  },
+
+  "section10": {
+    "title": "10. Hạn chế đối với các quốc gia bị liệt vào danh sách đen",
+    "description": "Cư dân nước ngoài, dù cư trú tại Ấn Độ hay bên ngoài, bị cấm mở tài khoản nếu quốc gia của họ nằm trong danh sách đen của Lực lượng Hành động Tài chính (FATF). Danh sách này dựa trên thông tin mới nhất từ FATF và có thể thay đổi. Những cá nhân từ các quốc gia trong danh sách đen FATF sẽ không đủ điều kiện đăng ký tài khoản cho đến khi quốc gia đó được xóa khỏi danh sách. MST có quyền thực thi hạn chế này theo chính sách và quy định pháp lý. Thông tin mới nhất về danh sách đen và xám của FATF, xem tại fatf-gafi.org/en/countries/black-and-grey-lists.html."
+  },
+
+  "section11": {
+    "title": "11. Phân loại rủi ro khách hàng",
+    "para1": "MST sẽ phân loại khách hàng theo mức rủi ro để đảm bảo giám sát hiệu quả và thẩm định. Khách hàng sẽ được xếp loại thấp, trung bình hoặc cao dựa trên lịch sử giao dịch, vị trí địa lý, hoạt động kinh doanh và nguồn vốn.",
+    "para2": "Khách hàng rủi ro cao bao gồm cá nhân hoặc tổ chức với cấu trúc sở hữu phức tạp; khách hàng thực hiện giao dịch quốc tế lớn hoặc thường xuyên; người có chức vụ chính trị (PEPs) và người liên quan; khách hàng từ các khu vực được cơ quan quản lý xác định là rủi ro cao.",
+    "para3": "Việc phân loại tài khoản rủi ro cao sẽ tuân theo thẩm định nâng cao (EDD) và giám sát thường xuyên để phát hiện giao dịch đáng ngờ. Ngoài ra, hồ sơ khách hàng sẽ được đánh giá lại định kỳ dựa trên thay đổi hành vi tài chính, hoạt động kinh doanh hoặc hướng dẫn pháp lý.",
+    "para4": "MST sẽ đảm bảo quá trình phân loại luôn linh hoạt, và mọi yếu tố rủi ro mới từ cơ quan quản lý sẽ được cập nhật kịp thời."
+  },
+
+  "section12": {
+    "title": "12. Tuân thủ đối với người có chức vụ chính trị (PEP)",
+    "description": "Khách hàng được xác định là người có chức vụ chính trị sẽ chịu thẩm định nâng cao để ngăn chặn việc lạm dụng hệ thống tài chính. PEP bao gồm cá nhân giữ hoặc từng giữ chức vụ cao trong cơ quan công quyền tại Ấn Độ hoặc nước ngoài, ví dụ: nguyên thủ quốc gia, quan chức chính phủ, thành viên tòa án, sĩ quan quân đội, và lãnh đạo doanh nghiệp nhà nước. Khi onboard PEP, cần sự phê duyệt từ ban quản lý cấp cao và áp dụng kiểm tra bổ sung về giao dịch và nguồn vốn. Mối quan hệ với PEP sẽ được giám sát liên tục, và MST có quyền từ chối hoặc chấm dứt nếu rủi ro quá cao."
+  },
+
+  "section13": {
+    "title": "13. Xác minh bên thứ ba và KYC số",
+    "description": "MST sẽ sử dụng các giải pháp xác minh danh tính số, bao gồm xác thực sinh trắc học, KYC qua video, và kiểm tra tài liệu, để đảm bảo quy trình KYC liền mạch và an toàn. Để nâng cao tuân thủ và giảm rủi ro gian lận, việc xác minh danh tính khách hàng có thể được thực hiện thông qua các nhà cung cấp dịch vụ bên thứ ba được cơ quan quản lý phê duyệt. Khách hàng có thể được yêu cầu thực hiện xác thực eKYC dựa trên Aadhaar, OTP số điện thoại và các kiểm tra bổ sung để xác nhận danh tính và địa chỉ. Tất cả phương pháp xác minh số phải tuân thủ luật bảo vệ dữ liệu và hướng dẫn pháp lý để bảo mật và giữ bí mật thông tin khách hàng."
+  },
+
+  "section14": {
+    "title": "14. Xác định người sở hữu lợi ích thực sự",
+    "description": "Đối với tổ chức, công ty hợp danh và khách hàng không phải cá nhân, MST sẽ xác định và xác minh các chủ sở hữu lợi ích thực sự, những người kiểm soát hoặc sở hữu phần lớn quyền lợi trong tổ chức. Chủ sở hữu lợi ích là cá nhân nắm giữ trực tiếp hoặc gián tiếp từ 25% cổ phần trở lên, hoặc cá nhân kiểm soát hiệu quả doanh nghiệp. Khách hàng phải cung cấp các giấy tờ hỗ trợ, bao gồm tuyên bố chủ sở hữu lợi ích, thông tin KYC của các bên liên quan chính, và cơ cấu tổ chức. Hồ sơ này sẽ được duy trì và cập nhật định kỳ theo yêu cầu pháp lý."
+  },
+
+  "section15": {
+    "title": "15. Giám sát giao dịch và chỉ báo đỏ",
+    "description": "Tất cả giao dịch khách hàng sẽ được giám sát thời gian thực và định kỳ để phát hiện hoạt động đáng ngờ. MST sẽ triển khai hệ thống giám sát giao dịch tự động phân tích hành vi khách hàng, nhận diện các mẫu bất thường và đánh dấu các giao dịch lệch khỏi chuẩn. Các giao dịch chuyển tiền giá trị cao, thường xuyên quốc tế, cấu trúc để né báo cáo, hoặc liên quan khu vực rủi ro cao sẽ được kiểm tra bổ sung. Mọi giao dịch đáng ngờ sẽ được báo cáo lên đội tuân thủ và nếu cần, báo cáo FIU-IND theo luật định."
+  },
+
+  "section16": {
+    "title": "16. Xem xét chính sách & Cập nhật KYC định kỳ",
+    "para1": "Chính sách KYC này sẽ được xem xét và cập nhật định kỳ để đảm bảo tuân thủ các tiêu chuẩn pháp lý, yếu tố rủi ro và yêu cầu vận hành. MST sẽ đảm bảo hồ sơ KYC được cập nhật định kỳ, bao gồm: vòng cập nhật định kỳ dựa trên phân loại rủi ro; xác thực KYC bắt buộc theo thời hạn đối với khách hàng rủi ro cao; mọi thông tin KYC mới sẽ được ghi nhận ngay trong hệ thống nội bộ và CKYCR; áp dụng các chỉ thị mới từ cơ quan quản lý về thẩm định khách hàng, yêu cầu tài liệu và giám sát rủi ro.",
+    "para2": "Mọi sửa đổi chính sách, bao gồm yêu cầu cập nhật KYC định kỳ, sẽ được thông báo cho nhân viên và khách hàng để đảm bảo minh bạch và tuân thủ."
+  },
+
+  "section17": {
+    "title": "17. Kết luận",
+    "description": "MST cam kết triển khai quy trình KYC chặt chẽ để đảm bảo tính toàn vẹn trong hoạt động kinh doanh và tuân thủ luật pháp Ấn Độ. Chính sách này là nền tảng để duy trì tiêu chuẩn cao nhất về minh bạch và bảo mật trong mọi tương tác với khách hàng."
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity ile Güçlenen Akıllı Sözleşmeler",
+      "titleLine2": "MST Chain Üzerinde",
+      "descriptionLine1": "Merkeziyetsiz uygulamalara hayat veren",
+      "descriptionLine2": "programlama dili."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Akıllı Sözleşmelerin",
+      "titleLine2": "Dili",
+
+      "card1": {
+        "text": "Solidity, MST Chain dahil olmak üzere Ethereum uyumlu blok zincirlerinde akıllı sözleşmeler oluşturmak için en yaygın kullanılan programlama dilidir.",
+        "highlight": "akıllı sözleşmeler",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "JavaScript, Python ve C++’tan ilham alan, üst seviye ve nesne yönelimli bir dildir.",
+        "highlight": "üst seviye, nesne yönelimli dil",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Solidity kodu, blok zinciri üzerinde çalışan EVM bytecode’una derlenir.",
+        "highlight": "EVM bytecode’u",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Tanıdık, Uyumlu ve",
+      "titleLine2": "Geliştirici Dostu",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM Uyumlu",
+          "description": "Ethereum için yazılan sözleşmeler, değişiklik yapmadan MST Chain üzerinde çalışır."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Geniş Geliştirici Topluluğu",
+          "description": "Destek, araçlar ve açık kaynak kodlara erişim daha kolaydır."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Güvenli ve Kanıtlanmış",
+          "description": "Ethereum, BNB Chain ve Polygon gibi önde gelen blok zincirleri tarafından kullanılır."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Zengin Kütüphaneler",
+          "description": "Güvenli sözleşme şablonları için OpenZeppelin gibi framework’lere erişin."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Gelin Yeniden Tanımlayalım",
+    "titleLine2": "Geleceği",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Merkeziyetsiz Finans",
+        "title2": "(DeFi) platformları",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Token standartları (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO yönetişim sistemleri",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT pazar yerleri",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Oyun ve metaverse",
+        "title2": "uygulamaları",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Akıllı Sözleşme Yolculuğunuza Başlayın",
+    "para": "İster yeni başlayan ister deneyimli bir geliştirici olun, bu kaynaklar Solidity’de ustalaşmanıza yardımcı olacaktır.",
+
+    "cards": {
+      "card1": {
+        "title": "Resmi Solidity Dokümantasyonu",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Örneklerle Solidity",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum Geliştirici Dokümanları",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Akıllı Sözleşme En İyi Uygulamaları",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "İlk Akıllı",
+    "titleLine2": "Sözleşmeni Yayınla",
+
+    "descriptionLine1": "MST Chain, Solidity’yi tamamen destekler. Sözleşmeleri doğrudan",
+    "descriptionLine2Prefix": "şu araçları kullanarak",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "veya",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— hepsi",
+    "descriptionLine4": "MST’nin RPC uç noktasına bağlıdır.",
+
+    "ctaButton": "MST Chain Üzerinde Geliştirmeye Başla"
+  }
+}

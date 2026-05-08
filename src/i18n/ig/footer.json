@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Obodo",
+      "items": [
+        "Ogige Obodo",
+        "Nghọta Doro Anya",
+        "Ndị Otu & Ndị Mmekọrịta",
+        "Banyere Anyị",
+        "Atụmatụ KYC",
+        "Atụmatụ AML",
+        "Mmemme Nnyocha",
+        "Blọọgụ",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Ngwọta",
+      "items": [
+        "Ahịa, Azụmahịa & Supply Chain",
+        "NFTs, Nkà & Omenala",
+        "Ego A Kewapụtara (DeFi)",
+        "Ngwa Ndị Ahịa Maka Ụlọ Ọrụ",
+        "Ụlọ Ọrụ & Ahịa Isi Obodo"
+      ]
+    },
+    "build": {
+      "title": "Wuo",
+      "items": [
+        "Kpọtụrụ Anyị",
+        "Testnet & Faucet",
+        "Akwụkwọ Ntuziaka",
+        "MST Explorer",
+        "Mmemme Grant",
+        "Forum Nkwado Developers",
+        "Nkwado Developers Nkeonwe",
+        "Ndị Mmekọrịta"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Debanye aha iji nata akwụkwọ ozi MST Blockchain ma nweta akụkọ ọhụrụ, mmelite, na nghọta",
+    "placeholder": "Adireshin Email",
+    "checkbox": "Ekwenyere m ịnata ozi mgbasa ozi sitere na MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Atụmatụ Nzuzo",
+    "terms": "Usoro & Ọnọdụ",
+    "cancellation": "Nkagbu & Nloghachi Ego"
+  }
+}

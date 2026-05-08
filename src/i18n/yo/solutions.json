@@ -1,0 +1,155 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Àwọn Olùdàgbàsókè MST",
+    "mstDeveloperAdvantages2": "Ànfààní",
+    "keyApplicationsPlugAndPlay": "Àwọn Ìlò Pataki & Ojútùú Plug-and-Play",
+    "next": "Tẹ̀síwájú",
+    "previous": "Ṣáájú"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Ìtajà, Ọjà & Ẹ̀rọ Pq Ipese",
+        "description": "MST Blockchain ń yí ìtajà, ọjà, àti pq ipese padà nípa pípa ìmúlòlùfẹ́, ìgbọ́kànlé, àti ìṣe kánkán sílẹ̀. Láti ìtẹ̀lé ìkó ránṣẹ́ dé ìṣàkóso ìsanwó àti ètò ẹ̀bùn, àwọn ilé-iṣẹ́ lè tún ìṣiṣẹ́ wọn ṣe kí wọ́n sì mú ayọ̀ àwọn oníbàárà pọ̀ si."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL fún ìṣàkóso kọ́kọ́rọ̀ ààbò ní ṣọ́ọ̀bù, ilé ìkó, àti ìsanwó."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify fún ìṣiṣẹ́ data níta pq—ìmúdájú ipò ọja lẹ́sẹ̀kẹsẹ̀ àti ìjẹ́risi ìsanwó."
+        },
+        {
+          "text": "Àwọn ojútùú plug-and-play fún ìdapọ̀ ìtẹ̀lé pq ipese, ìmúdájú ìbéèrè, àti ìṣàkóso ìbánisọ̀rọ̀."
+        }
+      ],
+      "features": [
+        { "text": "Ojútùú Ìsanwó: Kánkán, Ṣíṣe Ayẹwo, àti Rọrùn." },
+        {
+          "text": "Ìṣàkóso Ìwé: Ìwé ìsanwó, ìkó ránṣẹ́, àti ìjẹ́risi ni a pa mọ́ láì ṣe àtúnṣe."
+        },
+        { "text": "Ìbẹ̀rẹ̀ Ọjà: Ìmúdájú orísun àti ìtẹ̀lé ìgbésí-ayé ọjà." },
+        {
+          "text": "Ètò Ìfẹ́ra & Ẹ̀bùn: Ẹ̀bùn alágbára blockchain fún àwọn oníbàárà."
+        }
+      ]
+    },
+
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, Ọnà & Àṣà",
+        "description": "MST ń fún àwọn aṣáájú-ọnà àti àwọn ajọ́ṣepọ̀ àṣà láàyè láti tokenization, jẹ́risi, àti rí owó láti inú àwọn ohun-ini dijítàlì nígbà tí wọ́n ń dá àtọ́runwá àti ìtẹ́lọ́run dúró."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Àwọn àdéhùn NFT plug-and-play ń yara ìdásílẹ̀ ọjà àti gallery."
+        },
+        {
+          "text": "Ìdapọ̀ rọrùn fún ìdíje, ìkójọpọ̀, àti gallery dijítàlì pẹ̀lú ìṣètò díẹ̀."
+        },
+        {
+          "text": "Ilana rọrùn ń jẹ́ kí ìṣiṣẹ́ off-chain àti on-chain ṣiṣẹ́ pọ̀ láìsí ìṣòro."
+        }
+      ],
+      "features": [
+        { "text": "Minting, ìtajà, àti ìní NFT pẹ̀lú ìpin." },
+        { "text": "Tikẹ́ẹ̀tì ìṣẹ̀lẹ̀ àti ìkójọpọ̀ ohun-ini àṣà." },
+        { "text": "Ile ọnọ́ ọnà dijítàlì àti gallery pẹ̀lú ìmúdájú orísun." },
+        { "text": "Ìbáṣepọ̀ ìrìn-ín-ṣeré láàárín àwọn aṣáájú-ọnà àti olùgbọ́." }
+      ]
+    },
+
+    "decentralized-finance": {
+      "hero": {
+        "title": "Owó Aìlókànṣoṣo (DeFi)",
+        "description": "MST ń jẹ́ kí àwọn olùdàgbàsókè kọ́ àwọn ohun elo owó tí ó rọrùn, ṣíṣe hàn gbangba, àti ààbò—láti ìyálẹ́nu owó, yíyá owó, tokenization, sí paṣípààrọ̀ owó aìlókànṣoṣo."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Àwọn àdéhùn owó tí a ti ṣètò ṣáájú dín àkókò ìdàgbàsókè kù."
+        },
+        {
+          "text": "Ilana modular fún ìdásílẹ̀ ìyálẹ́nu owó, staking, tàbí paṣípààrọ̀ token."
+        },
+        { "text": "A ti mú un dára síi fún ìṣe, ìgbòòrò, àti ìbánisọ̀rọ̀ ààbò." },
+        { "text": "Àwọn apamọwọ àtọkànwá fún ìtìlẹ́yìn DeFi." }
+      ],
+      "features": [
+        { "text": "Pẹpẹ ìyálẹ́nu owó àti yíyá owó." },
+        { "text": "Tokenization ohun-ini àti ìní pẹ̀lú ìpin." },
+        { "text": "Paṣípààrọ̀ owó aìlókànṣoṣo (DEX) àti pẹpẹ stablecoin." },
+        { "text": "Ẹnubodè ìsanwó àti ojútùú microfinance." }
+      ]
+    },
+
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Àwọn Ohun Èlò Ilé-iṣẹ́ & Oníbàárà",
+        "description": "MST Blockchain ń jẹ́ kí àwọn ilé-iṣẹ́ kọ́ àwọn ohun elo tí ó dájú, tí ó lè gbooro, àti rọrùn láti lo fún ìbáṣepọ̀ oníbàárà, ìṣàkóso ìwé, àti ojútùú ìdánimọ̀ dijítàlì."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Àwọn móòdùlù tí a ti ṣètò fún ìdánimọ̀, ìṣàkóso ìwé, àti ètò ìfẹ́ra."
+        },
+        { "text": "Ilana modular tí ó gbooro fún àìní ilé-iṣẹ́ àti oníbàárà." },
+        { "text": "Àwọn olùdàgbàsókè lè dojukọ ìdásílẹ̀ dípò amáyédẹrùn." }
+      ],
+      "features": [
+        { "text": "Àwọn ohun elo ìfiranṣẹ́ ààbò àti ìṣepọ̀." },
+        { "text": "Ìjẹ́risi ìwé àti notarization." },
+        { "text": "Ìdánimọ̀ dijítàlì àti ojútùú KYC." },
+        { "text": "Ètò ìfẹ́ra oníbàárà tí a ṣepọ̀ pẹ̀lú ìsanwó blockchain." }
+      ]
+    },
+
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Àwọn Ilé-iṣẹ́ Owó & Ọjà Olu",
+        "description": "MST Blockchain ń tún àwọn ilé-iṣẹ́ owó ṣe nípa fífi irinṣẹ́ hàn fún ìtajà, ìpinnu, àti ìṣàkóso ohun-ini pẹ̀lú ìmúlòlùfẹ́, ààbò, àti ìṣe to gaju."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Àwọn àdéhùn plug-and-play ń yara ìdàgbàsókè ìtajà, ìròyìn, àti ìpinnu."
+        },
+        { "text": "Ilana modular tí ó gbooro fún àìní ilé-iṣẹ́." },
+        { "text": "Ilana ààbò tí ó gbooro fún iṣẹ́ ìpele ilé-iṣẹ́." }
+      ],
+      "features": [
+        { "text": "Àwọn ìwé ààbò tokenized àti ohun-ini dijítàlì." },
+        { "text": "Ìsanwó àgbègbè àti ètò ìpinnu." },
+        { "text": "Ìbámu òfin, ìròyìn, àti ìṣàkóso ìwé." },
+        { "text": "Ìní pẹ̀lú ìpin àti pẹpẹ ìdókòwò." }
+      ]
+    }
+  },
+
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain fún Ìtajà & Pq Ipese | Ojútùú MST Blockchain",
+      "description": "Yí ìtajà àti pq ipese padà pẹ̀lú MST Blockchain—ìtẹ̀lé gbangba, ìmúdájú ọjà, àti ìṣàkóso ìkó ránṣẹ́ lórí Layer 1.",
+      "keywords": "blockchain ìtajà, ìṣàkóso pq ipese, MST Blockchain, ìmúdájú ọjà, ìṣàkóso ìkó ránṣẹ́, Layer 1"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFTs, Ọnà & Àṣà | Ojútùú MST Blockchain",
+      "description": "Fún àwọn aṣáájú-ọnà àti akojọpọ̀ ní agbára pẹ̀lú minting NFT ààbò, orísun, àti ìpamọ́ àṣà lórí Layer 1 MST Blockchain.",
+      "keywords": "NFTs, ọnà blockchain, àṣà, MST Blockchain, minting NFT, orísun, ohun-ini dijítàlì, Layer 1"
+    },
+    "decentralized-finance": {
+      "title": "Owó Aìlókànṣoṣo (DeFi) | Ojútùú MST Blockchain",
+      "description": "Ṣí DeFi sílẹ̀ pẹ̀lú MST Blockchain: kánkán, ààbò, àti ṣíṣe hàn gbangba Layer 1 fún owó àti ìṣàkóso ohun-ini.",
+      "keywords": "DeFi, MST Blockchain, owó aìlókànṣoṣo, Layer 1, ìyálẹ́nu owó, ìṣàkóso ohun-ini"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Ohun Èlò Ilé-iṣẹ́ & Oníbàárà | Ojútùú MST Blockchain",
+      "description": "Kọ́ àwọn ohun elo ilé-iṣẹ́ tí ó dájú àti tí ó gbooro pẹ̀lú MST Blockchain lórí imọ-ẹrọ Layer 1.",
+      "keywords": "blockchain ilé-iṣẹ́, ohun elo oníbàárà, MST Blockchain, Layer 1 India, ọjà ààbò"
+    },
+    "institution-and-capital-markets": {
+      "title": "Àwọn Ilé-iṣẹ́ Owó & Ọjà Olu | Ojútùú MST Blockchain",
+      "description": "Tún ọjà olu àti ìṣàn ohun-ini ilé-iṣẹ́ ṣe pẹ̀lú MST Blockchain Layer 1 fún ìpinnu kánkán àti ìbámu òfin.",
+      "keywords": "blockchain ọjà olu, ilé-iṣẹ́ blockchain, MST Blockchain, ìṣàn ohun-ini, ìbámu òfin, Layer 1"
+    }
+  }
+}

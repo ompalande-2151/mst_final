@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Let's Redefine",
+    "title2": "The Future",
+    "description": "The current landscape of the digital world is marred by opaque systems and limited control, often placing power in the hands of a few. MST Blockchain is on a mission to create a more equitable ecosystem, where users and platforms thrive together with advanced cryptographic security and true data ownership.",
+
+    "timeline": {
+      "title": "Timeline",
+      "subtitle": "Road Map",
+      "description": "Our roadmap, from concept to launch, we guide you through every phase for a seamless, efficient, and successful website development journey.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Quarter 1",
+          "description": "Conceptualization & Ideation"
+        },
+        {
+          "id": "q2",
+          "quarter": "Quarter 2",
+          "description": "Company Establishment & Dev Kickstart"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Hãy Định Nghĩa Lại",
+    "title2": "Tương Lai",
+    "description": "Bối cảnh hiện tại của thế giới kỹ thuật số bị che phủ bởi các hệ thống không minh bạch và quyền kiểm soát hạn chế, thường đặt quyền lực vào tay một số ít. MST Blockchain đang trên sứ mệnh tạo ra một hệ sinh thái công bằng hơn, nơi người dùng và nền tảng cùng phát triển với bảo mật mật mã tiên tiến và quyền sở hữu dữ liệu thực sự.",
+
+    "timeline": {
+      "title": "Mốc Thời Gian",
+      "subtitle": "Lộ Trình",
+      "description": "Từ ý tưởng đến triển khai, lộ trình của chúng tôi hướng dẫn bạn qua từng giai đoạn để đảm bảo một hành trình phát triển website liền mạch, hiệu quả và thành công.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Quý 1",
+          "description": "Khái Niệm & Lên Ý Tưởng"
+        },
+        {
+          "id": "q2",
+          "quarter": "Quý 2",
+          "description": "Thành Lập Công Ty & Khởi Động Phát Triển"
+        }
+      ]
+    }
+  }
+}

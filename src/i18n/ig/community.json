@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Jikọọ. Wuo. Too Uto Otu.",
+    "description": "Obodo MST na-ejikọta developers, ndị ọchụnta ego, ndị nyocha, na ndị ọrụ kwa ụbọchị kwenyere n’iwulite blockchain a kesaara ekesa nke dị njikere maka ụwa n’eziokwu. Ma ị bịara ịnwale, ibido, ma ọ bụ mụta ihe—ị ga-achọta ebe gị ebe a."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Gịnị Mere I Ji Ghọ",
+    "titleLine2": "Akụkụ nke MST?",
+    "cards": [
+      {
+        "title": "Wuo Njikọ Bara Uru",
+        "description": "Soro ndị mmadụ na-akpụ akpụ ebili mmiri na-esote nke ụlọ ọrụ na-eji blockchain."
+      },
+      {
+        "title": "Too Site na Ntinye Aka",
+        "description": "Nweta ahụmịhe, meziwanye nka gị, ma nweta ohere na-akwụghachi mbọ gị."
+      },
+      {
+        "title": "Ghọọ Onye Na-eweta Mgbanwe",
+        "description": "Nzọụkwụ ọ bụla i mere na-enyere MST Blockchain ito n’akụkụ ego, ire ere, gaming, na ihe karịrị ya."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Ụzọ Ị Pụrụ",
+    "titleLine2": "Isi Sonye",
+    "cards": [
+      {
+        "title": "Sonye na Mkparịta Ụka",
+        "description": "Bụrụ akụkụ nke mkparịta ụka n’ịntanetị n’ime ikanni obodo anyị—jụọ ajụjụ, kesaa echiche, ma nọrọ na mmelite."
+      },
+      {
+        "title": "Tinye Nkà Gị",
+        "description": "Ma ị bụ developer, onye odee, ma ọ bụ designer—ntinye gị na-eme ka ilolupo open-source MST sie ike."
+      },
+      {
+        "title": "Kụọ Aka na Mmemme",
+        "description": "Soro na hackathons, webinars, na meetups iji jikọọ na ndị nwere echiche yiri nke gị ma gosipụta ọrụ gị."
+      },
+      {
+        "title": "Nweta Nkwado Builders",
+        "description": "Tinye akwụkwọ na Mmemme Grant Builders maka ego, mentorship, na nduzi teknụzụ iji mee ka echiche gị dị ndụ."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Ohere",
+    "headingLine2": "N’ime MST",
+    "intro": "Ntinye aka adịghị oke naanị na koodu. Ị nwere ike itinye uru site na documentation, design, ntụgharị asụsụ, testing, itinye aka n’obodo, na ime DApp. MST na-amata ma na-akwado ntinye aka n’ọtụtụ ngalaba.",
+    "items": [
+      {
+        "title": "Nwale na Testnet",
+        "description": "Jiri ego MST Testnet, deploy contracts, ma nyochaa na-enweghị ihe ize ndụ"
+      },
+      {
+        "title": "Malite Ego Gị",
+        "description": "Mepụta ego MEP-20 ma bido oru ngo ozugbo."
+      },
+      {
+        "title": "Chọpụta Ngwa MST",
+        "description": "Nyochaa ilolupo dApps na ngwọta na-eto eto wuru na MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Obodo Nke Na",
+    "titleLine2": "Ewu Otu",
+    "cards": [
+      {
+        "title": "Nkwado Ndị Ọgbọ Mbụ",
+        "description": "Ilolupo anyị na-eto site na mmekorita. Nweta enyemaka, kesaa ihe ọmụma, ma kwado ndị ọzọ."
+      },
+      {
+        "title": "Kpụzie Hub",
+        "description": "Hub a na-eto site na ntinye gị—tinye tutorials, melite resources, ma ọ bụ tụgharịa ọdịnaya ka ụwa niile wee nweta ya."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Ihe Ị Ga-ahụ",
+    "cards": [
+      {
+        "title": "Mụta",
+        "description": "Nduzi, tutorials, na nghọta blockchain."
+      },
+      {
+        "title": "Mepụta",
+        "description": "Ngwaọrụ, documentation, Testnet, na mmemme grants."
+      },
+      {
+        "title": "Sonye",
+        "description": "Mmeme, hackathons, localization, na ọrụ obodo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "pageTitle": "MÜŞTERİNİ TANI (KYC) POLİTİKASI",
+  "subtitle": "Hindistan Merkez Bankası tarafından 06 Kasım 2024 tarihli genelge (Değişiklik) doğrultusunda.",
+
+  "section1": {
+    "title": "1. Giriş",
+    "text": "Bu KYC Politikası, MST tarafından; Hindistan Merkez Bankası (RBI), Hindistan Menkul Kıymetler ve Borsa Kurulu (SEBI) ve diğer ilgili otoriteler tarafından belirlenen düzenleyici gerekliliklere uygun olarak müşteri kimlik tespiti ve doğrulamasını yöneten prosedür ve ilkeleri açıklamak amacıyla hazırlanmıştır. Bu politikanın temel amacı, kara para aklama, terörün finansmanı ve diğer yasa dışı faaliyetlerle ilişkili riskleri azaltmaktır."
+  },
+
+  "section2": {
+    "title": "2. Müşteri Kimlik Tespit Süreci",
+    "cdd": "2.1. Müşteri Durum Tespiti (CDD): Müşteri kimlik tespiti; kişisel bilgiler, ikamet adresi ve ilgili detayların doğrulanmasını içerecek şekilde titizlikle gerçekleştirilecektir. Bireyler için kabul edilen belgeler arasında Aadhaar kartı, PAN kartı, pasaport, seçmen kimliği veya devlet tarafından verilen diğer kimlik belgeleri yer alabilir. Bireysel olmayan müşteriler ise kuruluş belgeleri, ortaklık sözleşmeleri veya işletmeye ilişkin dokümantasyon sunmalıdır.",
+    "edd": "2.2. Gelişmiş Durum Tespiti (EDD): Yüksek riskli müşteriler, işlemler veya iş ilişkileri için EDD protokolleri uygulanacaktır ve bu süreç ek bilgi talebi ile sürekli izleme gerektirebilir. MST, devlet tavsiyelerine uygun olarak hangi müşterilerin “Yüksek Riskli Müşteri” olarak sınıflandırılacağına zaman zaman karar verebilir. Yüksek riskli müşteriler veya MST’nin uygun gördüğü diğer müşteri kategorileri için gelişmiş müşteri durum tespiti talep edilebilir.",
+    "monitoring": "2.3. Sürekli İzleme: Şüpheli faaliyetleri tespit etmek, veri doğruluğunu doğrulamak ve müşteri risk profillerini periyodik olarak yeniden değerlendirmek amacıyla müşteri işlemleri sürekli olarak izlenecektir."
+  },
+
+  "section3": {
+    "title": "3. UCIC Seviyesinde Müşteri Durum Tespiti",
+    "p1": "Kurum, Müşteri Durum Tespiti prosedürünü Benzersiz Müşteri Kimlik Kodu (UCIC) seviyesinde uygulayacak ve her müşteriye kurum kayıtlarında benzersiz bir tanımlayıcı atanmasını sağlayacaktır. KYC uyumlu mevcut bir müşteri, ek bir hesap açmak veya yeni bir ürün ya da hizmetten yararlanmak isterse, müşterinin KYC kayıtları güncel ve düzenleyici gerekliliklere uygun olduğu sürece yeniden CDD süreci gerekmeyecektir.",
+    "p2": "Yukarıdakilere rağmen, kurum yeni bir hesap veya hizmet için müşterinin sisteme alınması sırasında bir risk değerlendirmesi yapacaktır. Müşteri profilinde, finansal davranışlarında veya risk sınıflandırmasında önemli bir değişiklik olması halinde, kurum ek KYC belgeleri talep edebilir veya gerekli gördüğü durumlarda gelişmiş durum tespiti (EDD) uygulayabilir. Kurum, UCIC ile bağlantılı tüm müşteri kayıtlarının güncel tutulmasını ve düzenleyici kılavuzlara uygun olarak periyodik incelemelerin yapılmasını sağlayacaktır.",
+    "p3": "Mevcut bir müşterinin KYC kayıtlarının eksik, güncel olmayan veya inceleme için işaretlenmiş olması durumunda, kurum müşteriden yeni bir hesap açmasına veya ek hizmetlerden yararlanmasına izin vermeden önce bilgilerini güncellemesini talep edecektir.",
+    "p4": "Kurum, UCIC tabanlı KYC uyum sürecini takip etmek ve uygulamak için dahili kontroller ve teknolojik önlemler alacak; böylece aynı müşteri için yinelenen veya gereksiz CDD işlemlerinin yapılmasını önleyerek verimlilik ve düzenleyici uyumu artıracaktır."
+  },
+
+  "section4": {
+    "title": "4. Raporlama ve Kayıt Tutma",
+    "point1": "4.1. Şüpheli İşlem Bildirimi: MST, Finansal İstihbarat Birimi (FIU-IND) tarafından belirlenen hükümler doğrultusunda şüpheli işlemleri ilgili makamlara zamanında bildirmeye kararlıdır.",
+    "point2": "4.2. Kayıt Tutma: Şirket, müşteri kimlik tespiti ve işlem verilerine ilişkin kayıtları, müşteri ilişkisinin sona ermesinden sonra en az beş yıl süreyle saklayacaktır."
+  },
+
+  "section5": {
+    "title": "5. KYC Kayıtlarının Tutulması ve CKYCR Uyumu",
+    "intro": "MST, tüm KYC kayıtlarının düzenleyici gerekliliklere uygun şekilde doğru olarak tutulmasını ve güncellenmesini sağlayacaktır. Belirlenen kılavuzlar doğrultusunda:",
+    "point1": "5.1. MST, tüm bireysel ve tüzel kişi (LE) müşterilere ait KYC verilerinin, düzenleyici talimatlara uygun olarak Merkezi KYC Sicili’ne (CKYCR) kademeli olarak yüklenmesini veya güncellenmesini sağlayacaktır.",
+    "point2": "5.2. Periyodik KYC güncelleme sürecinin bir parçası olarak, MST; düzenleyici tarihlerden önce açılmış hesaplara ait KYC bilgilerini, periyodik KYC incelemesi sırasında (Ana Yönerge’nin 38. paragrafına göre) veya müşteriden güncel bilgi alındığında daha erken bir tarihte güncelleyecektir.",
+    "point3": "5.3. MST, CKYCR ile sorunsuz entegrasyonu sağlamak ve uyumsuzluk risklerini önlemek için tüm zorunlu veri gönderim sürelerine ve format gerekliliklerine uyacaktır.",
+    "point4": "5.4. Müşteriler, periyodik KYC güncellemelerinin gerekliliği konusunda bilgilendirilecek ve gerekli durumlarda güncel belgelerin toplanması MST tarafından kolaylaştırılacaktır."
+  },
+
+  "section6": {
+    "title": "6. Eğitim ve Farkındalık",
+    "point1": "6.1. Çalışan Eğitimi: Çalışanların KYC politika ve prosedürleri konusunda kapsamlı eğitim almaları sağlanarak etkin uygulama garanti altına alınacaktır.",
+    "point2": "6.2. Müşteri Farkındalığı: Müşteriler, KYC politikaları, bunların önemi ve bu politikalara uyumdaki rolleri hakkında bilgilendirilecektir."
+  },
+
+  "section7": {
+    "title": "7. Teknoloji ve Otomasyon",
+    "description": "MST, müşteri kimlik tespiti ve doğrulama süreçlerini geliştirmek, risk değerlendirmesini kolaylaştırmak ve işlem izlemeyi otomatikleştirmek için teknoloji ve otomasyondan yararlanmaktadır."
+  },
+
+  "section8": {
+    "title": "8. Uyumsuzluk ve Cezalar",
+    "description": "Bu KYC Politikası ve ilgili düzenlemelere uyulmaması; yürürlükteki yasa ve düzenlemelere uygun olarak cezalar, hukuki işlemler ve iş ilişkilerinin sona erdirilmesiyle sonuçlanabilir."
+  },
+
+  "section9": {
+    "title": "9. Yabancı Uyruklu KYC Gereklilikleri",
+    "description": "Hindistan yasa ve düzenlemelerine uygun olarak, müşteriler tarafından sağlanan Müşterini Tanı (KYC) bilgilerinin Hindistan yargı alanında geçerli yasal gerekliliklere uygun olması beklenir. Platform şu anda yalnızca Hindistan vatandaşlarına açıktır. Bu nedenle, kanun kapsamında gerekli tüm uyumluluklar uygulanacak ve kullanıcılar buna uygun şekilde iş birliği yapacaktır. Hindistan’da ikamet eden yabancı uyruklular özel bir KYC sürecine tabidir. Bu süreç kapsamında ikamet kanıtı, tazminat belgesi ve gerekli görülen ek dokümanlar talep edilebilir. Ayrıca KYC gerekliliklerini karşılamak için gelir belgesi istenebilir. Bu uygulama, ilgili düzenlemelere uyumu sağlamak ve KYC süreçlerinin bütünlüğünü korumak amacıyla yapılmaktadır. Kullanıcıların eksiksiz ve doğru bir KYC süreci için gerekli belgeleri sunmaları rica olunur."
+  },
+
+  "section10": {
+    "title": "10. Kara Listeye Alınmış Ülkeler Kısıtlaması",
+    "description": "Hindistan’da veya yurtdışında ikamet eden yabancı kişiler, ikamet ettikleri ülke Mali Eylem Görev Gücü (FATF) kara listesinde yer alıyorsa hesap açamazlar. Kara listeye alınmış ülkelerin listesi, FATF tarafından sağlanan en güncel bilgilere dayanır ve değişebilir. FATF kara listesinde yer alan ülkelerin vatandaşları, ülkenin durumu güncellenip listeden çıkarılana kadar hesap kaydı yapamaz. Bu kısıtlamayı politikalarımız ve düzenleyici gereklilikler doğrultusunda uygulama hakkımız saklıdır. FATF kara ve gri listelerine ilişkin en güncel bilgiler için fatf-gafi.org/en/countries/black-and-grey-lists.html adresine başvurulabilir."
+  },
+
+  "section11": {
+    "title": "11. Müşterilerin Risk Kategorilendirmesi",
+    "para1": "MST, etkin izleme ve durum tespiti sağlamak amacıyla müşterileri risk seviyelerine göre sınıflandıracaktır. Müşteriler; işlem geçmişleri, coğrafi konumları, iş faaliyetleri ve fon kaynaklarına göre düşük, orta veya yüksek riskli olarak kategorize edilecektir.",
+    "para2": "Yüksek riskli müşteriler; karmaşık sahiplik yapısına sahip birey veya kuruluşları, büyük veya sık uluslararası işlemler yapan müşterileri, siyasi nüfuz sahibi kişiler (PEP’ler) ve ilişkili kişileri ile düzenleyici otoriteler tarafından yüksek riskli olarak tanımlanan yargı bölgelerinden gelen müşterileri kapsar.",
+    "para3": "Yüksek riskli hesaplar, şüpheli işlemleri tespit etmek amacıyla gelişmiş durum tespiti (EDD) ve daha sık izlemeye tabi tutulacaktır. Ayrıca, finansal davranışlar, iş faaliyetleri veya düzenleyici yönergelerdeki değişiklikler dikkate alınarak müşteri profilleri periyodik olarak yeniden değerlendirilecek ve güncellenecektir.",
+    "para4": "MST, düzenleyiciler tarafından getirilen yeni risk parametrelerinin izleme çerçevesine hızlı bir şekilde entegre edilmesini sağlayarak kategorilendirme sürecinin dinamik kalmasını temin edecektir."
+  },
+
+  "section12": {
+    "title": "12. Siyasi Nüfuz Sahibi Kişiler (PEP) Uyumu",
+    "description": "Siyasi nüfuz sahibi kişi olarak tanımlanan müşteriler, finansal sistemlerin kötüye kullanımını önlemek amacıyla gelişmiş durum tespitine tabi tutulacaktır. PEP’ler; Hindistan’da veya yabancı yargı alanlarında devlet başkanları, hükümet yetkilileri, yargı mensupları, askeri yetkililer ve kamuya ait işletmelerin yöneticileri gibi üst düzey kamu görevlerinde bulunan veya bulunmuş kişileri kapsar. Bir PEP’in sisteme dahil edilmesi sırasında üst yönetim onayı gereklidir ve işlemleri ile fon kaynakları daha sıkı şekilde incelenecektir. PEP ile olan iş ilişkisi, olağandışı faaliyetler açısından sürekli izlenecek ve riskin aşırı olduğu değerlendirildiği durumlarda MST, iş ilişkisini reddetme veya sonlandırma hakkını saklı tutar."
+  },
+
+  "section13": {
+    "title": "13. Üçüncü Taraf Doğrulama ve Dijital KYC",
+    "description": "MST, sorunsuz ve güvenli bir KYC süreci sağlamak amacıyla biyometrik kimlik doğrulama, video KYC ve belge doğrulama dahil olmak üzere dijital kimlik doğrulama çözümlerinden yararlanacaktır. Uyumu artırmak ve dolandırıcılık risklerini azaltmak için müşteri kimlik doğrulaması, düzenleyici otoriteler tarafından onaylanmış yetkili üçüncü taraf hizmet sağlayıcılar aracılığıyla gerçekleştirilebilir. Müşterilerden Aadhaar tabanlı eKYC doğrulaması, cep telefonu OTP doğrulaması ve kimlik ile adresin teyidi için ek kontrolleri tamamlamaları istenebilir. Tüm dijital doğrulama yöntemleri, müşteri bilgilerinin güvenliğini ve gizliliğini korumak amacıyla veri koruma yasaları ve düzenleyici yönergelerle uyumlu olacaktır."
+  },
+
+  "section14": {
+    "title": "14. Nihai Hak Sahipliğinin Belirlenmesi",
+    "description": "Kurumsal yapılar, ortaklıklar ve bireysel olmayan diğer müşteriler için MST, nihai kontrolü elinde bulunduran veya önemli paya sahip olan faydalanıcı hak sahiplerini belirleyecek ve doğrulayacaktır. Nihai hak sahibi; doğrudan veya dolaylı olarak %25 veya daha fazla paya sahip olan ya da işletme üzerinde fiili kontrol uygulayan herhangi bir kişidir. Müşterilerden; nihai hak sahipliği beyanları, kilit paydaşların KYC bilgileri ve organizasyon yapısına ilişkin belgeler dahil olmak üzere destekleyici dokümanlar sunmaları istenecektir. Nihai hak sahipliği kayıtları, düzenleyici gerekliliklere uygun olarak tutulacak ve doğruluk ile uyumun sağlanması için periyodik olarak güncellenecektir."
+  },
+
+  "section15": {
+    "title": "15. İşlem İzleme ve Kırmızı Bayrak Göstergeleri",
+    "description": "Tüm müşteri işlemleri, şüpheli faaliyetlerin tespiti amacıyla gerçek zamanlı ve periyodik izlemeye tabi tutulacaktır. MST, müşteri davranışlarını analiz eden, olağandışı kalıpları belirleyen ve beklenen finansal faaliyetlerden sapma gösteren işlemleri işaretleyen otomatik işlem izleme sistemleri uygulayacaktır. Yüksek tutarlı fon transferleri, sık uluslararası havaleler, raporlama gerekliliklerinden kaçınmaya yönelik yapılandırmalar veya yüksek riskli yargı bölgeleriyle bağlantılı işlemler ek incelemeye tabi tutulacaktır. Şüphe uyandıran herhangi bir işlem, daha ileri inceleme için uyum ekibine iletilecek ve gerekli görülmesi halinde yürürlükteki yasa ve düzenlemelere uygun olarak Finansal İstihbarat Birimi’ne (FIU-IND) bildirilecektir."
+  },
+
+  "section16": {
+    "title": "16. Politika İncelemesi ve Periyodik KYC Güncellemesi",
+    "para1": "Bu KYC Politikası; değişen düzenleyici standartlara, gelişen risk faktörlerine ve operasyonel gerekliliklere uyum sağlamak amacıyla periyodik olarak gözden geçirilecek ve güncellenecektir. Bu süreç kapsamında MST; risk sınıflandırmasına göre müşteri KYC bilgilerinin rutin güncelleme döngülerine uygun olarak periyodik güncellenmesini; yüksek riskli müşteriler için belirlenen aralıklarda zorunlu KYC yeniden doğrulamasını; güncellenen KYC bilgilerinin dahili sistemlere ve Merkezi KYC Sicili’ne (CKYCR) zamanında kaydedilmesini; müşteri durum tespiti, belge gereklilikleri ve risk izleme ile ilgili düzenleyicilerden gelen yeni talimatların sürece dahil edilmesini sağlayacaktır.",
+    "para2": "Bu politikada yapılacak her türlü değişiklik, periyodik KYC güncelleme gereklilikleri dahil olmak üzere, şeffaflık ve uyumun sürdürülmesi amacıyla çalışanlara ve müşterilere bildirilecektir."
+  },
+
+  "section17": {
+    "title": "17. Sonuç",
+    "description": "MST, iş faaliyetlerinin bütünlüğünü sağlamak ve Hindistan yasa ve düzenlemelerine tam uyum göstermek amacıyla güçlü KYC prosedürlerini uygulama konusunda kararlıdır. Bu politika, değerli müşterilerimizle yapılan tüm etkileşimlerde en yüksek şeffaflık ve güvenlik standartlarını korumanın temel dayanağını oluşturmaktadır."
+  }
+}

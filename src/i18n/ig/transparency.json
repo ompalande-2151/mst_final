@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "Ndozi Eziokwu Ị Pụrụ",
+    "titleLine2": "Nyochaa — N’oge dị adị na MST Chain",
+    "description": "Ego ọ bụla, wallet ọ bụla, mgbanyụ ọ bụla — a pụrụ ịlele ha na chain n’oge dị adị."
+  },
+
+  "coinSupplySection": {
+    "tag": "Nchịkọta Nnyefe Ego",
+    "titleLine1": "Iwulite Ntụkwasị Obi Site na",
+    "titleLine2": "Ego Doro",
+    "titleLine3": "Anya",
+    "liveStats": "Nchịkọta Dị Ndụ (Animated Counters):",
+    "desc1": "MST Blockchain na-enye nkọwa zuru ezu gbasara nkesa ego n’etiti ụgwọ ọrụ, ọrụ, na nchekwa.",
+    "desc2": "A na-enyocha data niile na MST Chain Explorer.",
+    "card1Title": "Ngụkọta Ego Mgbe mgbanyụ kacha nso gasịrị",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Mgbanyụ Kacha Nso",
+    "card2Value": "41,996,612,502 MSTC (31 Disemba, 2024)",
+    "card3Title": "Adreesị Mgbanyụ",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(adreesị na-enweghị nnweta)",
+    "button": "Lelee na MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Wallet Ndị Gọọmentị",
+    "titleLine1": "Wallet Ndị Kasị Elu Niile –",
+    "titleLine2": "N’Ọha & A Na-eso Ha",
+    "masterWalletTitle": "Wallet Isi",
+    "masterAddressLabel": "Adreesị Isi",
+    "otherWalletsTitle": "Wallet Ndị Ọzọ:",
+    "rewardWalletLabel": "Adreesị Wallet Ụgwọ Ọrụ",
+    "operationalAdminLabel": "Wallet Njikwa Ọrụ"
+  },
+
+  "validatorSection": {
+    "tag": "Ndozi Validator Node",
+    "titleLine1": "Validator Node",
+    "titleLine2": "Ndozi",
+    "descLine1": "Validator Node ọ bụla nwere adreesị nkwekọrịta nke ya na-enweta ụgwọ nkwenye kwa ụbọchị.",
+    "descLine2": "Ndị nwe akụkụ pere mpe nwere ike iwepụ òkè ha site n’ijikọ wallet ha na mstvalidator.com.",
+    "liveNodeTableTitle": "Tebụl Ọnọdụ Node Dị Ndụ:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Adreesị",
+      "status": "Ọnọdụ",
+      "maintainedBy": "Onye Na-elekọta",
+      "explorer": "Lelee na Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Na-arụ Ọrụ",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lelee"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Ihe Merenụ Mgbanyụ",
+    "titleLine1": "Mgbanyụ Ego",
+    "titleLine2": "E Degharịrị",
+    "desc1": "MST Chain na-ewepụ ego kpamkpam n’ime mgbasa site na mgbanyụ iji debe akụnụba dị mma.",
+    "desc2Part1": "Mgbanyụ kacha nso n’ụbọchị",
+    "desc2Date": "31 Disemba, 2024",
+    "desc2Part2": "wepụrụ",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Adreesị Mgbanyụ:"
+  },
+
+  "complianceSection": {
+    "tag": "Irube Isi & Nyocha",
+    "titleLine1": "Nyocha Chain Site n’aka",
+    "desc1": "MST Chain agafela nyocha onwe onye maka nchekwa nkwekọrịta na nkwụsi ike netwọk.",
+    "desc2": "A bipụtara iwu KYC na usoro ọrụ n’ọha.",
+    "buttonDownload": "Budata Akụkọ Nyocha",
+    "buttonKyc": "Lelee Iwu KYC"
+  },
+
+  "verifySection": {
+    "tag": "Data Dị Ndụ & Njikọ Scanner",
+    "titleLine1": "Nyochaa Ihe Niile",
+    "titleLine2": "N’Onwe Gị",
+    "desc1": "Anyị na-akwalite ka onye ọ bụla n’obodo nyochaa nnyefe ego, wallet, na azụmahịa n’onwe ya.",
+    "button": "Mepee MST Chain Explorer"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Ịtụ Ọnụ Node Doro Anya",
+    "titleLine1": "Ọnụ Node Validator",
+    "titleLine2": "Nkọwapụta",
+    "descriptionLine1": "MST Blockchain na-eji usoro ọnụ doro anya na nke a tụrụ tupu oge eruo.",
+    "descriptionLine2": "Node ọ bụla nwere akụkụ 70,000, ọnụ na-abawanye ka eji ya.",
+    "features": [
+      "Usoro ọnụ kwụsie ike",
+      "Ịba ụba akpaka",
+      "Enweghị mmegharị aka",
+      "Usoro a pụrụ ịlele"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Ọnụ Mbido",
+        "endPrice": "Ọnụ Ikpeazụ"
+      }
+    }
+  }
+}

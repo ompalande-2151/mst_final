@@ -1,0 +1,119 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "เป็นเจ้าของส่วนหนึ่งของ MST Blockchain",
+      "descriptionLines1": "เริ่มรับรางวัลจากผู้ตรวจสอบด้วยการเป็นเจ้าของ",
+      "descriptionLines2": "สัดส่วนของโหนด — ไม่ต้องใช้ฮาร์ดแวร์ ไม่ต้องเขียนโค้ด",
+      "cta": "ซื้อเลย"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "จากการสมัครสู่",
+      "titleLines2": "การรับรางวัลในไม่กี่นาที",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "สร้างบัญชี",
+          "description": "สมัครบนพอร์ทัลของเราและดำเนินการยืนยันตัวตน KYC ให้เสร็จสิ้น",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "ชำระเงิน",
+          "description": "ชำระเงินอย่างปลอดภัยในสกุลเงินที่คุณต้องการ",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "เป็นเจ้าของสัดส่วนของคุณ",
+          "description": "หลังจากยืนยันแล้ว คุณจะได้รับความเป็นเจ้าของบนเชนและรางวัลจากผู้ตรวจสอบ",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ทำไมต้องเป็น",
+      "titleLines2": "ผู้ตรวจสอบแบบแบ่งสัดส่วน?",
+
+      "features": [
+        {
+          "text": "ไม่ต้องใช้ฮาร์ดแวร์ราคาแพงหรือเปิดระบบตลอด 24 ชั่วโมง",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "เริ่มต้นได้เล็กน้อย — ซื้อได้ตั้งแต่ 1 สัดส่วน",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ความเป็นเจ้าของบนเชนอย่างสมบูรณ์ พร้อมการกระจายรางวัลอย่างโปร่งใส",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "รับส่วนแบ่งจากรางวัลบล็อก 200 MST ต่อบล็อกที่ผ่านการตรวจสอบ",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "ความเป็นเจ้าของบนเชนอย่างสมบูรณ์ พร้อมการกระจายรางวัลอย่างโปร่งใส",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "เริ่มต้นได้เล็กน้อย — ซื้อได้ตั้งแต่ 1 สัดส่วน",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ความเป็นเจ้าของบนเชนอย่างสมบูรณ์ พร้อมการกระจายรางวัลอย่างโปร่งใส",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "รับส่วนแบ่งจากรางวัลบล็อก 200 MST ต่อบล็อกที่ผ่านการตรวจสอบ",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "รางวัลจากบล็อกเชน",
+      "titleLine2": "โดยไม่มีอุปสรรคทางเทคนิค",
+
+      "point1": {
+        "text": "ไม่ต้องใช้คำสั่งบรรทัดคำสั่ง และไม่ต้องตั้งค่าซอฟต์แวร์ที่ซับซ้อน"
+      },
+      "point2": {
+        "text": "จัดการสัดส่วนและรางวัลของคุณผ่าน",
+        "highlight": "แดชบอร์ดเว็บที่ใช้งานง่าย"
+      },
+      "point3": {
+        "text": "ติดตามประสิทธิภาพผู้ตรวจสอบ รางวัล และประวัติการจ่ายเงินได้ทันที"
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "ยืนยันความเป็นเจ้าของสัดส่วนของคุณ",
+      "titleLine2": "วันนี้",
+      "descriptionLine1": "สัดส่วนโหนดผู้ตรวจสอบมีจำนวนจำกัด เมื่อจำหน่ายหมด",
+      "descriptionLine2": "รางวัลจะถูกแจกจ่ายให้ผู้ถือและบันทึกถาวรบนเชน",
+      "buttonText": "ซื้อเลย"
+    }
+  }
+}

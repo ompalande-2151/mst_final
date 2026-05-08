@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Topluluk",
+      "items": [
+        "Topluluk Merkezi",
+        "Şeffaflık",
+        "Ekip ve Ortaklar",
+        "Hakkımızda",
+        "KYC Politikaları",
+        "AML Politikaları",
+        "Araştırma Programı",
+        "Bloglar",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Çözümler",
+      "items": [
+        "Perakende, Ticaret ve Tedarik Zinciri",
+        "NFT’ler, Sanat ve Kültür",
+        "Merkeziyetsiz Finans (DeFi)",
+        "Kurumsal Tüketici Uygulamaları",
+        "Kurumlar ve Sermaye Piyasaları"
+      ]
+    },
+    "build": {
+      "title": "Geliştir",
+      "items": [
+        "Bize Ulaşın",
+        "Testnet ve Faucet",
+        "Dokümantasyon",
+        "MST Explorer",
+        "Hibe Programı",
+        "Geliştirici Destek Forumu",
+        "Kişiselleştirilmiş Geliştirici Desteği",
+        "Ortaklar"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "MST Blockchain bültenine abone olarak en son haberleri, güncellemeleri ve içgörüleri alın",
+    "placeholder": "E-posta Adresi",
+    "checkbox": "MST Blockchain’den pazarlama iletişimleri almayı kabul ediyorum"
+  },
+
+  "footerLinks": {
+    "privacy": "Gizlilik Politikası",
+    "terms": "Şartlar ve Koşullar",
+    "cancellation": "İptal ve İade"
+  }
+}

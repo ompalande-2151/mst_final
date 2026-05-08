@@ -1,0 +1,104 @@
+{
+  "pageTitle": "ILANA MỌ ONÍBÀÁRÀ (KYC)",
+  "subtitle": "Ni ibamu pẹlu ìkìlọ̀ tí a ṣe ní ọjọ́ 06 Oṣù kọkànlá, 2024 (Àtúnṣe) láti ọdọ Banki Aarin India.",
+
+  "section1": {
+    "title": "1. Ifágbékalẹ̀",
+    "text": "Ilana KYC yii ti MST ni a ṣe lati ṣàlàyé àwọn ilana ati ìlànà fun ìmúdájú ati ìfọwọ́sí ìdánimọ̀ oníbàárà gẹ́gẹ́ bí ìbéèrè òfin lati ọdọ Banki Aarin India (RBI), Igbimọ̀ Aabo Ọjà India (SEBI), ati àwọn alákóso tó yẹ. Ète pàtàkì rẹ̀ ni lati dín ewu ìfọ́wẹ̀ owó, ìtìlẹ́yìn ìpaniláyà, ati àwọn ìṣe arufin míì kù."
+  },
+
+  "section2": {
+    "title": "2. Ilana Ìmúdájú Oníbàárà",
+    "cdd": "2.1. Itọju Oníbàárà (CDD): A ó ṣe ìmúdájú ìdánimọ̀ oníbàárà pẹ̀lú ìtójú gíga, pẹ̀lú ìfọwọ́sí alaye ara ẹni, adirẹsi ibùgbé, ati alaye pàtàkì míì. Fun ẹni kọọkan, àwọn iwe-ẹ̀rí tí a gba ni kaadi Aadhar, kaadi PAN, irinna, kaadi ìdìbò, tàbí awọn iwe-ẹ̀rí ijọba míì. Awọn oníbàárà tí kì í ṣe ẹni kọọkan gbọ́dọ̀ fi iwe ìforúkọsílẹ̀, adehun ìṣọ̀kan, tàbí iwe ile-iṣẹ hàn.",
+    "edd": "2.2. Itọju Pataki (EDD): A ó lo EDD fun awọn oníbàárà tàbí ìbáṣepọ̀ iṣowo tí o ni ewu gíga, tí ó lè nilo alaye àfikún ati abojuto tẹ̀síwájú. MST lè pinnu ẹni tí yóò jẹ́ “Oníbàárà Ewu Gíga” gẹ́gẹ́ bí ìtọnisọna ijọba.",
+    "monitoring": "2.3. Abojuto Tẹ̀síwájú: A ó maa ṣọ́ra lori awọn ìṣúná oníbàárà lati rí ìṣe ifura, rii daju ibamu alaye, ati tun ṣe ayẹwo ipo ewu lọ́pọ̀lọpọ̀."
+  },
+
+  "section3": {
+    "title": "3. Itọju Oníbàárà Nípele UCIC",
+    "p1": "Ile-iṣẹ yoo lo ilana CDD ní ipele Nọ́mbà Idanimọ̀ Oníbàárà Aláyọtọ (UCIC), ki gbogbo oníbàárà ní nọmba alailẹgbẹ. Nígbà tí oníbàárà tí o ti ni KYC bá ṣí àkàǹṣe tuntun tàbí iṣẹ tuntun, a kò ní tún ṣe CDD tuntun bí alaye KYC bá ṣi wulo ati ba ofin mu.",
+    "p2": "Síbẹ̀, ile-iṣẹ yoo ṣe ayẹwo ewu nígbà ṣiṣi àkàǹṣe tuntun tàbí iṣẹ tuntun. Bí ayipada pàtàkì bá wà ninu alaye oníbàárà tàbí ihuwasi ìṣúná, a lè beere fun KYC tàbí EDD àfikún.",
+    "p3": "Tí alaye KYC oníbàárà bá ti dàgbà, kò pé, tàbí tí ayẹwo bá jẹ́ dandan, oníbàárà gbọ́dọ̀ ṣe imudojuiwọn ṣáájú gbigba iṣẹ míì.",
+    "p4": "Ile-iṣẹ yoo lo awọn iṣakoso inu ati imọ-ẹrọ lati rii daju ibamu KYC lori UCIC, ki o yago fun ìtunṣe CDD leralera."
+  },
+
+  "section4": {
+    "title": "4. Ìjábọ̀ àti Ipamọ́ Alaye",
+    "point1": "4.1. Ìjábọ̀ Ìṣúná Ifura: MST ni ìpinnu pipe lati fi ìjábọ̀ ìṣúná ifura ranṣẹ si awọn alaṣẹ to yẹ gẹ́gẹ́ bí FIU-IND ṣe paṣẹ.",
+    "point2": "4.2. Ipamọ́ Alaye: Ile-iṣẹ yoo pa gbogbo alaye ìmúdájú oníbàárà ati ìṣúná mọ́ fun o kere ju ọdún márùn-ún lẹ́yìn opin ìbáṣepọ̀ iṣowo."
+  },
+
+  "section5": {
+    "title": "5. Ipamọ́ KYC & Ibamu CKYCR",
+    "intro": "MST yoo rii daju pe a pa gbogbo alaye KYC mọ́ dáadáa ati pe a n ṣe imudojuiwọn rẹ gẹ́gẹ́ bí ofin.",
+    "point1": "5.1. MST yoo gbe tabi ṣe imudojuiwọn alaye KYC lori Central KYC Registry (CKYCR) gẹ́gẹ́ bí ilana.",
+    "point2": "5.2. A ó ṣe imudojuiwọn KYC fun awọn àkàǹṣe atijọ́ nígbà ayẹwo deede tàbí ní kete tí alaye tuntun bá wà.",
+    "point3": "5.3. MST yoo tẹle gbogbo àkókò ìfiranṣẹ ati ilana gẹ́gẹ́ bí ofin ṣe sọ.",
+    "point4": "5.4. A ó sọ fun awọn oníbàárà nípa dandan imudojuiwọn KYC lọ́pọ̀lọpọ̀."
+  },
+
+  "section6": {
+    "title": "6. Ikẹ́kọ̀ọ́ àti Imọ̀lára",
+    "point1": "6.1. Ikẹ́kọ̀ọ́ Oṣiṣẹ́: Gbogbo oṣiṣẹ́ yoo gba ikẹ́kọ̀ọ́ tó pé lori ilana KYC.",
+    "point2": "6.2. Imọ̀lára Oníbàárà: A ó jẹ́ kí awọn oníbàárà mọ́ pataki KYC."
+  },
+
+  "section7": {
+    "title": "7. Imọ-ẹrọ àti Adaṣe",
+    "description": "MST n lo imọ-ẹrọ ati adaṣe lati mu ìmúdájú oníbàárà ati abojuto ìṣúná dara si."
+  },
+
+  "section8": {
+    "title": "8. Aini Ibamu àti Ìjìyà",
+    "description": "Aini ibamu pẹlu ilana KYC yii le fa ìjìyà, ìgbésẹ̀ òfin, tàbí ìparí ìbáṣepọ̀ iṣowo."
+  },
+
+  "section9": {
+    "title": "9. Awọn Ilana KYC Fun Ara Ilẹ̀ Òkèèrè",
+    "description": "Pẹpẹ yii jẹ́ fún ara India nikan lọ́wọ́lọ́wọ́. Awọn ara òkèèrè tí ń gbé ni India yoo tẹle ilana KYC pataki."
+  },
+
+  "section10": {
+    "title": "10. Awọn Ilẹ̀ tí a Ti Fi Ofin Dé",
+    "description": "A kò gba awọn ẹni tí ń gbé ni awọn orilẹ-ede tí FATF ti fi sínú àtòjọ dudu laaye lati ṣí àkàǹṣe."
+  },
+
+  "section11": {
+    "title": "11. Pínpin Oníbàárà Gẹ́gẹ́ Bí Ewu",
+    "para1": "MST yoo pín awọn oníbàárà sí ewu kéré, alabọde, tàbí gíga.",
+    "para2": "Awọn oníbàárà ewu gíga pẹlu PEP ati awọn ẹni tí ń ṣe ìṣúná owó ńlá.",
+    "para3": "A ó lo EDD ati abojuto pọ̀ si fun awọn àkàǹṣe ewu gíga.",
+    "para4": "Ilana pínpin yii yoo jẹ́ tuntun ni gbogbo igba."
+  },
+
+  "section12": {
+    "title": "12. Ibamu PEP",
+    "description": "Awọn oníbàárà PEP yoo gba itọju pataki ati abojuto to muna."
+  },
+
+  "section13": {
+    "title": "13. Ìmúdájú Ẹnikẹta & KYC Dijítàlì",
+    "description": "MST le lo eKYC, video KYC, ati awọn ilana dijítàlì míì lati rii daju aabo."
+  },
+
+  "section14": {
+    "title": "14. Ìmúdájú Olùníní Anfàní",
+    "description": "A ó ṣe ìmúdájú awọn ẹni tí o ni 25% tàbí ju bẹ́ẹ̀ lọ ninu ile-iṣẹ tabi ajo."
+  },
+
+  "section15": {
+    "title": "15. Abojuto Ìṣúná àti Àmi Ikilọ",
+    "description": "A ó maa ṣọ́ra lori ìṣúná lẹ́sẹ̀kẹsẹ ati lododun lati rí ìṣe ifura."
+  },
+
+  "section16": {
+    "title": "16. Atunwo Ilana",
+    "para1": "A ó tun ilana yii wo lọ́pọ̀lọpọ̀ da lori ayipada ofin ati ewu.",
+    "para2": "Gbogbo atunṣe yoo jẹ́ kede fun oṣiṣẹ́ ati awọn oníbàárà."
+  },
+
+  "section17": {
+    "title": "17. Ìpinnu",
+    "description": "MST dúró ṣinṣin lori ibamu KYC lati rii daju ìmọ̀lára, aabo, ati ìdájọ́ ododo."
+  }
+}

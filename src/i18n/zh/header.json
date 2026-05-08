@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "学习",
+    "build": "构建",
+    "community": "社区",
+    "portal": "门户"
+  },
+
+  "learnMenu": {
+    "title1": "区块链",
+    "title2": "解决方案",
+
+    "links1": {
+      "blockValidation": "区块验证流程",
+      "dao": "DAO 与 MST 链",
+      "fractionalNode": "无代码分片验证者",
+      "solidity": "Solidity：EVM 编程语言",
+      "transparency": "透明度"
+    },
+
+    "links2": {
+      "retail": "零售、商业与供应链",
+      "nft": "NFT、艺术与文化",
+      "defi": "去中心化金融（DeFi）",
+      "enterprise": "企业级消费者应用",
+      "institution": "机构与资本市场"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "开发者资源",
+    "title2": "支持与计划",
+
+    "links1": {
+      "docs": "文档",
+      "faucet": "测试网与水龙头",
+      "explorer": "MST 浏览器"
+    },
+
+    "links2": {
+      "grant": "资助计划",
+      "forum": "开发者支持论坛",
+      "personalSupport": "个性化开发者支持"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "社区与互动",
+    "title2": "新闻与机会",
+
+    "links1": {
+      "hub": "社区中心",
+      "ambassador": "大使计划",
+      "teamPartners": "团队与合作伙伴"
+    },
+
+    "links2": {
+      "about": "关于我们",
+      "research": "研究计划",
+      "blogs": "博客"
+    }
+  },
+
+  "highlights": {
+    "heading": "亮点",
+    "latestTweet": "最新推文"
+  },
+
+  "language": {
+    "label": "语言",
+    "en": "英语",
+    "hi": "印地语"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "heroSection": {
+    "titleLine1": "Jadilah Suara MST di",
+    "titleLine2": "Dunia Anda",
+    "paragraph": "Komunitas MST mempertemukan para pengembang, wirausahawan, peneliti, dan pengguna sehari-hari yang percaya dalam membangun blockchain terdesentralisasi yang siap digunakan di dunia nyata. Baik Anda datang untuk bereksperimen, meluncurkan sesuatu, atau sekadar belajar—Anda akan menemukan tempat Anda di sini."
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "Duta Kota",
+        "subtitle": "Pimpin kota Anda menuju masa depan blockchain.",
+        "description": "Selenggarakan meetup, workshop, dan acara yang memperkenalkan MST kepada pengembang lokal, bisnis, dan para penggemar.",
+        "highlightTitle": "Yang Akan Anda Dapatkan: ",
+        "highlightText": "Pengakuan sebagai Duta Kota, dukungan acara, jaringan dengan pemimpin global, dan akses awal ke pembaruan MST.",
+        "buttonText": "Daftar sebagai Duta Kota",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "Duta Kampus",
+        "subtitle": "Bawa MST ke universitas Anda.",
+        "description": "Bentuk klub mahasiswa, selenggarakan hackathon, dan ajarkan rekan Anda cara membangun di MST Testnet.",
+        "highlightTitle": "Yang Akan Anda Dapatkan: ",
+        "highlightText": "Sertifikat resmi, peluang mentoring, akses ke hibah, dan sesi pembelajaran eksklusif.",
+        "buttonText": "Daftar sebagai Duta Kampus",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "Duta Industri",
+        "subtitle": "Bawa MST ke industri Anda.",
+        "description": "Bangun komunitas, selenggarakan hackathon, dan edukasi rekan industri tentang cara membangun di MST Testnet.",
+        "highlightTitle": "Yang Akan Anda Dapatkan: ",
+        "highlightText": "Sertifikat resmi, peluang mentoring, akses ke hibah, dan sesi pembelajaran eksklusif.",
+        "buttonText": "Daftar sebagai Duta Industri",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "Mengapa Bergabung",
+    "cards": {
+      "card1": {
+        "text": "Menjadi pemimpin yang diakui di komunitas Anda.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "Mendapatkan akses ke hibah, sumber daya, dan mentoring.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "Terhubung dengan jaringan global para pembangun dan inovator.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "Membentuk masa depan adopsi blockchain di dunia nyata.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "Cara Kerjanya",
+    "steps": {
+      "step1": {
+        "title": "Kirimkan aplikasi Anda melalui MST Community Hub."
+      },
+      "step2": {
+        "title": "Pilih jalur Anda: Kota, Kampus, atau Industri."
+      },
+      "step3": {
+        "title": "Ikuti proses onboarding dengan pelatihan dan sumber daya eksklusif."
+      },
+      "step4": {
+        "title": "Mulai memimpin, membangun, dan menciptakan dampak."
+      }
+    }
+  }
+}

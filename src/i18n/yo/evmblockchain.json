@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity Tí ń Ṣe Agbara fún Smart Contracts",
+      "titleLine2": "lórí MST Chain",
+      "descriptionLine1": "Èdè ìṣètò tí ń mú àwọn ohun elo",
+      "descriptionLine2": "tí a pín kaakiri wá sí ìyè."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Èdè àwọn",
+      "titleLine2": "Smart Contracts",
+
+      "card1": {
+        "text": "Solidity ni èdè ìṣètò tí a lo jùlọ fún ṣiṣẹda smart contracts lórí àwọn blockchains tí ó bá Ethereum mu — pẹ̀lú MST Chain.",
+        "highlight": "smart contracts lórí",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Ó jẹ́ èdè ipele-gíga, object-oriented tí a gbà láti JavaScript, Python, àti C++.",
+        "highlight": "èdè ipele-gíga, object-oriented",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "A ń ṣàtúnṣe kóòdù Solidity sí EVM bytecode, tí ń ṣiṣẹ́ lórí blockchain.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Tí a Mọ̀, Tí Ó Bá Mu, Ati",
+      "titleLine2": "Ore-ọrẹ fún Developers",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-Compatible",
+          "description": "Contracts tí a kọ fún Ethereum ṣiṣẹ́ lórí MST Chain láìsí ayipada."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Àwùjọ Developers Tó Tóbi",
+          "description": "Rọrun láti rí àtìlẹ́yìn, irinṣẹ́, àti kóòdù open-source."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Aabo & Ti a Fìdí Múlẹ̀",
+          "description": "Àwọn blockchain tó ga bí Ethereum, BNB Chain, àti Polygon lo o."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Libraries Tó Kún",
+          "description": "Wọle sí frameworks bí OpenZeppelin fún àpẹrẹ contract tó dájú."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Ẹ Jẹ́ Ká Tun Ṣàlàyé",
+    "titleLine2": "Ọjọ́ Ọla",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Awọn pẹpẹ Owo Tí a Pín Kaakiri",
+        "title2": "(DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Àwọn boṣewa Token (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Eto ìṣàkóso DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Ọjà NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Ere & Metaverse",
+        "title2": "awọn ohun elo",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Bẹrẹ Irin-ajo Smart Contract Rẹ",
+    "para": "Bóyá o jẹ alakobere tàbí developer amọ̀ja, àwọn orísun wọ̀nyí yóò ran ọ lọwọ láti kọ́ Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Ìwé Àkọsílẹ̀ Solidity Osise",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity Nípa Àpẹẹrẹ",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ìwé Developers Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Àwọn Ilana Tó Dáa Jùlọ fún Smart Contract",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Deploy Smart Contract",
+    "titleLine2": "Àkọ́kọ́ Rẹ",
+
+    "descriptionLine1": "MST Chain ń ṣe atilẹyin Solidity ní kikun. O lè deploy contracts taara",
+    "descriptionLine2Prefix": "nípasẹ̀ awọn irinṣẹ́ bí",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "tàbí",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— gbogbo wọn so mọ́",
+    "descriptionLine4": "RPC endpoint ti MST.",
+
+    "ctaButton": "Bẹrẹ Kíkó lórí MST Chain"
+  }
+}

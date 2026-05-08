@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Eto Ifagile ati Atun-Pada Owo",
+    "lastUpdated": "Atunṣe ikẹhin: 28 Oṣù Kẹrin, 2024",
+
+    "intro": "Ni MST Blockchain, a ṣe pataki fun ìmúlòlùfẹ́, ààbò, ati ododo ninu gbogbo awọn ìṣúná tí a nṣe nipasẹ blockchain wa ati pẹpẹ tita node. Jọwọ ka Eto Ifagile ati Atun-Pada Owo yi, eyi ti o kan gbogbo awọn rira ati ìṣúná lori pẹpẹ wa.",
+
+    "section1": {
+      "title": "1. Ohun-ini Dijítàlì, Rira NFT ati Rira Fractional Nodes",
+      "description": "Nítorí àyíká imọ-ẹrọ blockchain, ọpọlọpọ awọn ìṣúná tí o kan ohun-ini dijítàlì (gẹ́gẹ́ bi NFTs, tokens, tabi awọn nkan dijítàlì miiran) kii ṣe atunkọ lẹ́yìn tí a ti fọwọsi wọn lori blockchain. Ní kete tí rira tabi gbigbe ba pari, o di ìkọ̀kọ̀ ayeraye lori blockchain, a ko si le yí i padà tabi fagile rẹ. Awọn validators yoo ni ẹ̀san lati igba ti wọn ba bẹrẹ ikopa ninu amayederun.",
+      "subTitle": "Ko Si Atun-Pada Owo fun Ohun-ini Dijítàlì",
+      "subDescription": "Gbogbo tita ohun-ini dijítàlì, NFTs, tabi tokens jẹ ipari. A ko pese atun-pada owo, ipadabọ, tabi paṣipaarọ labẹ ayidayida kankan. Jọwọ rii daju pe o ye ọja tabi ohun-ini ti o n ra ṣaaju ki o to fọwọsi ìṣúná."
+    },
+
+    "section2": {
+      "title": "2. Awọn Ìṣúná Smart Contract",
+      "description": "Nigbati o ba n ba smart contracts ṣiṣẹ lori pẹpẹ wa, awọn ofin ati ipo ti a fi sinu contract naa yoo ṣiṣẹ laifọwọyi gẹgẹ bi a ti kọ ọ. Nítorí náà:",
+      "points": [
+        "Eyikeyi iṣẹ tabi ọja ti o sopọ mọ smart contract di ipari ni kete ti contract ba ṣiṣẹ.",
+        "A ko le dawọ tabi yi awọn iṣe smart contract pada lẹ́yìn ìmúdájú ìṣúná."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Ifagile Aṣẹ",
+      "digitalTitle": "Ifagile Ohun-ini Dijítàlì",
+      "digitalDescription": "Awọn rira ohun-ini dijítàlì ati blockchain nodes ko le fagile lẹ́yìn tí a ti fi wọn ranṣẹ ati fọwọsi lori blockchain. Ti o ba pade iṣoro pẹlu rira rẹ, a ṣeduro ki o kan si olutaja tabi olupilẹṣẹ fun iranlọwọ, botilẹjẹpe wọn ko ni dandan lati funni ni atun-pada owo. Ní kete tí ìṣúná ba pari, ko si atun-pada owo kankan.",
+      "physicalTitle": "Ifagile Awọn Ẹru Ara",
+      "physicalDescription": "Fun awọn aṣẹ ti o kan awọn ẹru ara tabi blockchain nodes (kikun tabi fractional), gbogbo awọn tita jẹ ipari. A ko pese atun-pada owo, ipadabọ, tabi paṣipaarọ labẹ ayidayida kankan."
+    },
+
+    "section4": {
+      "title": "4. Awọn Owo Ìṣúná",
+      "description": "Jọwọ ṣe akiyesi pe awọn owo nẹ́tíwọ́ọ̀kì blockchain (gas fees) kii ṣe atun-pada owo ati pe o jẹ dandan lati ṣiṣẹ eyikeyi ìṣúná lori blockchain. Ni eyikeyi ayidayida ti atun-pada, eyikeyi gas fees tabi owo ìṣúná ti o waye lakoko rira akọkọ kii yoo san pada."
+    },
+
+    "section5": {
+      "title": "5. Ipinnu Ariyanjiyan",
+      "description": "Ni iṣẹlẹ to ṣọwọn ti ariyanjiyan nipa rira rẹ:",
+      "points": [
+        "Jọwọ kan si olutaja tabi olupese iṣẹ taara lati gbiyanju lati yanju ọrọ naa.",
+        "Fun awọn ìṣúná ti o da lori blockchain, pẹpẹ wa ko le yi ìṣúná pada, ṣugbọn a ti pinnu lati ṣe alabapin bi alarina lati yanju awọn iṣoro to ba waye."
+      ]
+    }
+  }
+}

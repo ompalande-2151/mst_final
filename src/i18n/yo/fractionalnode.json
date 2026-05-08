@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Ní Apakan Kan MST Blockchain",
+      "descriptionLines1": "Bẹrẹ gbigba ẹ̀san validator nipa nini ipin kan ti",
+      "descriptionLines2": "node — ko si hardware, ko si kóòdù.",
+      "cta": "Ra Ní Bayi"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Láti Forúkọsílẹ̀ Dé",
+      "titleLines2": "Ẹ̀san Ní Àwọn Ìṣéjú",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Ṣẹ̀dá Àkántì",
+          "description": "Forúkọsílẹ̀ lórí portal wa kí o sì parí ìmúdájú KYC.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Ṣe Ìsanwó",
+          "description": "Sanwó lọ́nà ààbò pẹ̀lú owó tí o fẹ́.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Ní Ipín Rẹ",
+          "description": "Lẹ́yìn ìmúdájú, gba ìní on-chain àti ẹ̀san validator.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Kí Ló Dé Tí A Fi Yan Fractional",
+      "titleLines2": "Validators?",
+
+      "features": [
+        {
+          "text": "Ko si hardware gbowó tabi ibeere iṣẹ́ 24/7.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Bẹ̀rẹ̀ pẹ̀lú kékeré — ra kódà fraction kan.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Gba apakan nínú ẹ̀san block MST 200 fún block kọọkan.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Bẹ̀rẹ̀ pẹ̀lú kékeré — ra kódà fraction kan.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Gba apakan nínú ẹ̀san block MST 200 fún block kọọkan.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Ẹ̀san Blockchain",
+      "titleLine2": "Láìsí Ìdìpọ̀ Imọ̀-ẹ̀rọ",
+      "point1": {
+        "text": "Ko si command line, ko si ìṣètò software to nira."
+      },
+      "point2": {
+        "text": "Ṣàkóso ipín àti ẹ̀san rẹ nípasẹ̀",
+        "highlight": "dashboard wẹẹbu tó rọrùn."
+      },
+      "point3": {
+        "text": "Ṣọ́ra iṣẹ́ validator, ẹ̀san, àti ìtàn ìsanwó lẹ́sẹ̀kẹsẹ̀."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Dáàbò Bo Ipín Rẹ",
+      "titleLine2": "Lónìí",
+      "descriptionLine1": "Àwọn ipín node validator ní ìdíwọ̀n. Nígbà tí wọ́n bá tán, ẹ̀san",
+      "descriptionLine2": "a pín fún àwọn oníni — tí a kọ sínú chain lailai.",
+      "buttonText": "Ra Ní Bayi"
+    }
+  }
+}

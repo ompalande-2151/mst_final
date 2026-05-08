@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Àwùjọ",
+      "items": [
+        "Hub Àwùjọ",
+        "Ìmúlòlùfẹ́",
+        "Ẹgbẹ́ & Àwọn Alábàáṣiṣẹ́",
+        "Nípa Wa",
+        "Àwọn Ilànà KYC",
+        "Àwọn Ilànà AML",
+        "Ètò Ìwádìí",
+        "Àwọn Bulọọgi",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Àwọn Ojútùú",
+      "items": [
+        "Títà, Ìṣòwò & Pq Ipese",
+        "NFTs, Ọnà & Àṣà",
+        "Ináwó Tí a Pín Kaakiri (DeFi)",
+        "Àwọn App Ilé-iṣẹ́ fún Oníbàárà",
+        "Àwọn Ilé-iṣẹ́ & Ọjà Olú-ìlú"
+      ]
+    },
+    "build": {
+      "title": "Kọ́",
+      "items": [
+        "Kan Si Wa",
+        "Testnet & Faucet",
+        "Documentation",
+        "MST Explorer",
+        "Ètò Grant",
+        "Forum Atilẹ́yìn Developers",
+        "Atilẹ́yìn Developers Ti Ara ẹni",
+        "Àwọn Alábàṣepọ̀"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Forúkọsílẹ̀ láti gba iwe iroyin MST Blockchain ati lati gba awọn iroyin tuntun, awọn imudojuiwọn, ati awọn oye",
+    "placeholder": "Adireshin Imeeli",
+    "checkbox": "Mo gba lati gba awọn ifiranṣẹ tita lati MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Ilana Aṣiri",
+    "terms": "Àwọn Ofin & Àwọn Ipinnu",
+    "cancellation": "Ifagile & Atun-pada Owo"
+  }
+}

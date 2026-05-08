@@ -1,0 +1,104 @@
+{
+  "pageTitle": "MANUFAR SANIN KWASTOMA (KYC)",
+  "subtitle": "Daidai da sanarwar da aka fitar ranar 06 Nuwamba, 2024 (Gyara) daga Babban Bankin Indiya.",
+
+  "section1": {
+    "title": "1. Gabatarwa",
+    "text": "An tsara wannan Manufar KYC ta MST domin bayyana hanyoyi da ƙa’idojin tantancewa da tabbatar da shaidar kwastomomi bisa buƙatun doka kamar yadda Babban Bankin Indiya (RBI), Hukumar Kula da Kasuwar Hannun Jari ta Indiya (SEBI), da sauran hukumomi masu dacewa suka tanada. Babban manufar wannan manufa ita ce rage haɗarin wanke kuɗi, tallafawa ta’addanci, da sauran ayyukan haramtattu."
+  },
+
+  "section2": {
+    "title": "2. Tsarin Tantance Kwastoma",
+    "cdd": "2.1. Kulawar Kwastoma (CDD): Za a gudanar da tantance shaidar kwastoma cikin tsanaki, gami da tabbatar da bayanan sirri, adireshin zama, da sauran muhimman bayanai. Ga mutane, takardun da ake karɓa sun haɗa da katin Aadhar, katin PAN, fasfo, katin zaɓe, ko wasu takardun shaidar gwamnati. Kwastomomin da ba mutane ba dole su gabatar da takardun rajista, yarjejeniyar haɗin gwiwa, ko takardun kasuwanci.",
+    "edd": "2.2. Kulawa Ta Musamman (EDD): Za a aiwatar da EDD ga kwastomomi masu haɗari, mu’amaloli, ko alaƙar kasuwanci, wanda zai iya buƙatar ƙarin bayani da sa ido na ci gaba. MST na iya yanke shawarar wanene za a rarraba a matsayin “Kwastomomi Masu Haɗari” bisa shawarwarin gwamnati.",
+    "monitoring": "2.3. Sa Ido Na Ci Gaba: Za a rika sa ido kan mu’amalolin kwastomomi domin gano ayyuka masu shakku, tabbatar da daidaiton bayanai, da sake tantance matsayin haɗari lokaci-lokaci."
+  },
+
+  "section3": {
+    "title": "3. Kulawar Kwastoma a Matakin UCIC",
+    "p1": "Cibiyar za ta aiwatar da tsarin CDD a matakin Lambar Tantance Kwastoma Ta Musamman (UCIC), tare da tabbatar da cewa kowane kwastoma yana da lamba ta musamman. Idan kwastoma mai bin KYC yana buɗe sabon asusu ko sabuwar sabis, ba za a buƙaci sabon CDD ba muddin bayanan KYC suna sabo kuma sun dace da doka.",
+    "p2": "Duk da haka, cibiyar za ta gudanar da tantance haɗari yayin buɗe sabon asusu ko sabis. Idan akwai canji mai muhimmanci a bayanan kwastoma ko halayen kuɗi, za a iya buƙatar ƙarin takardun KYC ko EDD.",
+    "p3": "Idan bayanan KYC na kwastoma sun tsufa, basu cika ba, ko aka nuna buƙatar dubawa, dole ne kwastoma ya sabunta bayanansa kafin samun ƙarin sabis.",
+    "p4": "Cibiyar za ta aiwatar da matakan ciki da na fasaha don bin tsarin KYC bisa UCIC, tare da guje wa maimaita CDD ga kwastoma ɗaya."
+  },
+
+  "section4": {
+    "title": "4. Rahoto da Ajiye Bayanai",
+    "point1": "4.1. Rahoton Mu’amala Mai Shakku: MST tana da cikakken ƙuduri wajen kai rahoton mu’amaloli masu shakku ga hukumomi masu dacewa kamar yadda FIU-IND ta tanada.",
+    "point2": "4.2. Ajiye Bayanai: Kamfani zai ajiye bayanan tantance kwastoma da mu’amaloli na akalla shekaru biyar bayan kammala alaƙar kasuwanci."
+  },
+
+  "section5": {
+    "title": "5. Ajiye Bayanai na KYC & Bin CKYCR",
+    "intro": "MST za ta tabbatar da cewa ana ajiye bayanan KYC cikin tsari kuma ana sabunta su bisa doka.",
+    "point1": "5.1. MST za ta loda ko sabunta bayanan KYC a Rijistar KYC ta Ƙasa (CKYCR) bisa ka’idoji.",
+    "point2": "5.2. Za a sabunta bayanan KYC na tsofaffin asusu yayin dubawar KYC ko da zarar an sami sabbin bayanai.",
+    "point3": "5.3. MST za ta bi lokutan miƙa bayanai da tsari kamar yadda doka ta tanada.",
+    "point4": "5.4. Za a sanar da kwastomomi game da buƙatar sabunta KYC lokaci-lokaci."
+  },
+
+  "section6": {
+    "title": "6. Horaswa da Wayar da Kai",
+    "point1": "6.1. Horas da Ma’aikata: Za a horas da ma’aikata sosai kan manufofin KYC.",
+    "point2": "6.2. Wayar da Kai ga Kwastomomi: Za a wayar da kan kwastomomi kan muhimmancin KYC."
+  },
+
+  "section7": {
+    "title": "7. Fasaha da Sarrafa Kai Tsaye",
+    "description": "MST tana amfani da fasaha da sarrafa kai tsaye don inganta tantance shaidar kwastoma da sa ido kan mu’amaloli."
+  },
+
+  "section8": {
+    "title": "8. Rashin Bin Doka da Hukunci",
+    "description": "Rashin bin wannan Manufar KYC na iya haifar da hukunci, matakan shari’a, ko katse alaƙar kasuwanci."
+  },
+
+  "section9": {
+    "title": "9. Bukatun KYC na ‘Yan Kasashen Waje",
+    "description": "Dandamalin a halin yanzu na ‘yan Indiya ne kawai. ‘Yan kasashen waje da ke zaune a Indiya za su bi tsarin KYC na musamman."
+  },
+
+  "section10": {
+    "title": "10. Takunkumin Kasashen Da Aka Hana",
+    "description": "Ba a yarda mutanen da ke zaune a kasashen da FATF ta sanya a jerin ba su buɗe asusu ba."
+  },
+
+  "section11": {
+    "title": "11. Rarrabe Kwastomomi Bisa Haɗari",
+    "para1": "MST za ta rarraba kwastomomi zuwa ƙananan, matsakaici, ko manyan haɗari.",
+    "para2": "Kwastomomi masu haɗari sun haɗa da PEPs da masu mu’amala da manyan kuɗaɗe.",
+    "para3": "Za a aiwatar da EDD da sa ido mai yawa ga asusun masu haɗari.",
+    "para4": "Tsarin rarrabawa zai kasance mai sabuntawa."
+  },
+
+  "section12": {
+    "title": "12. Bin Ka’idojin PEP",
+    "description": "Kwastomomin PEP za su fuskanci tsauraran matakan kulawa da sa ido."
+  },
+
+  "section13": {
+    "title": "13. Tantancewa Ta Bangare Na Uku da Digital KYC",
+    "description": "MST za ta yi amfani da eKYC, video KYC, da hanyoyin dijital don tabbatar da tsaro."
+  },
+
+  "section14": {
+    "title": "14. Tantance Mallakar Amfani",
+    "description": "Za a tantance masu mallakar kaso 25% ko fiye a kamfanoni da ƙungiyoyi."
+  },
+
+  "section15": {
+    "title": "15. Sa Ido Kan Mu’amaloli da Alamomin Gargadi",
+    "description": "Za a sa ido kan mu’amaloli kai tsaye da na lokaci-lokaci don gano ayyukan shakku."
+  },
+
+  "section16": {
+    "title": "16. Dubawa da Sabunta Manufa",
+    "para1": "Za a duba wannan manufa lokaci-lokaci bisa canjin doka da haɗari.",
+    "para2": "Duk wani gyara za a sanar da ma’aikata da kwastomomi."
+  },
+
+  "section17": {
+    "title": "17. Kammalawa",
+    "description": "MST ta kuduri aniyar bin tsauraran ka’idojin KYC domin tabbatar da gaskiya da tsaro."
+  }
+}

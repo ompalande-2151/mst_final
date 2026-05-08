@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "MST Developer",
+    "mstDeveloperAdvantages2": "Mga Bentahe",
+    "keyApplicationsPlugAndPlay": "Mga Pangunahing Aplikasyon at Plug-and-Play na Solusyon",
+    "next": "Susunod",
+    "previous": "Nakaraan"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Retail, Komersyo at Supply Chain",
+        "description": "Binabago ng MST Blockchain ang retail, komersyo, at mga supply chain sa pamamagitan ng pagbibigay ng transparency, tiwala, at bilis. Mula sa pagsubaybay ng mga shipment hanggang sa pag-automate ng mga bayad at loyalty program, maaaring gawing moderno ng mga negosyo ang kanilang operasyon at mapabuti ang karanasan ng mga customer."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL para sa ligtas na pamamahala ng key sa mga tindahan, bodega, at pagbabayad."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify para sa off-chain at on-device na pagproseso—real-time na pag-update ng imbentaryo at beripikasyon ng bayad."
+        },
+        {
+          "text": "Mga plug-and-play na protocol para sa pagsasama ng supply chain tracking, beripikasyon ng order, at mga sistema ng transaksyon."
+        }
+      ],
+      "features": [
+        {
+          "text": "Mga Solusyon sa Pagbabayad: Agaran, Nasusuri, at Mababang-Gastos na mga Transaksyon."
+        },
+        {
+          "text": "Pamamahala ng Dokumento: Mga Invoice, Rekord ng Shipment, at mga Sertipiko na nakaimbak nang hindi nababago."
+        },
+        {
+          "text": "Pinagmulan ng Produkto: Patunayan ang pinanggalingan at subaybayan ang lifecycle."
+        },
+        {
+          "text": "Mga Loyalty at Reward Program: Mga gantimpalang pinapagana ng blockchain para sa mga mamimili."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFT, Sining at Kultura",
+        "description": "Pinapalakas ng MST ang mga creator at organisasyong pangkultura upang i-tokenize, i-authenticate, at i-monetize ang mga digital asset habang pinananatili ang provenance at pagiging tunay."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Mga plug-and-play na NFT protocol na nagpapabilis sa paglikha ng marketplace at gallery."
+        },
+        {
+          "text": "Madaling pagsasama ng mga auction, collectible, at digital gallery na may kaunting setup."
+        },
+        {
+          "text": "Flexible na arkitektura na nagpapahintulot sa off-chain at on-chain na operasyon na magtrabaho nang maayos."
+        }
+      ],
+      "features": [
+        {
+          "text": "Pag-mint, pag-trade, at fractional ownership ng mga NFT."
+        },
+        {
+          "text": "Ticketing ng mga event at collectible."
+        },
+        {
+          "text": "Mga digital museum at art gallery na may ligtas na provenance."
+        },
+        {
+          "text": "Gamified na pakikipag-ugnayan sa pagitan ng mga creator at audience."
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Desentralisadong Pananalapi (DeFi)",
+        "description": "Binibigyang-daan ng MST ang mga developer na bumuo ng flexible, transparent, at ligtas na mga financial application—mula sa lending at borrowing hanggang sa tokenized assets at decentralized exchanges."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Mga pre-configured na financial protocol na nagpapabawas sa oras ng development."
+        },
+        {
+          "text": "Mga modular na sistema na nagbibigay-daan sa custom na lending, staking, o token swap na solusyon."
+        },
+        {
+          "text": "In-optimize para sa performance, scalability, at ligtas na mga transaksyon."
+        },
+        {
+          "text": "Eksklusibong wallet para suportahan ang mga DeFi operation."
+        }
+      ],
+      "features": [
+        {
+          "text": "Mga platform para sa lending at borrowing."
+        },
+        {
+          "text": "Tokenization ng asset at fractional ownership."
+        },
+        {
+          "text": "Mga decentralized exchange (DEX) at stablecoin platform."
+        },
+        {
+          "text": "Mga payment gateway at microfinance na solusyon."
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Enterprise at Consumer Apps",
+        "description": "Binibigyang-daan ng MST Blockchain ang mga enterprise na lumikha ng ligtas, scalable, at user-friendly na mga app para sa customer engagement, pamamahala ng dokumento, at mga solusyon sa digital identity."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Mga ready-to-use na module para sa beripikasyon ng identity, workflow ng dokumento, at mga loyalty program."
+        },
+        {
+          "text": "Modular at scalable na arkitektura na sumusuporta sa parehong enterprise at consumer na pangangailangan."
+        },
+        {
+          "text": "Maaaring magpokus ang mga developer sa inobasyon sa halip na imprastraktura."
+        }
+      ],
+      "features": [
+        {
+          "text": "Ligtas na messaging at mga collaboration app."
+        },
+        {
+          "text": "Beripikasyon ng dokumento at notarization."
+        },
+        {
+          "text": "Digital identity at mga solusyon sa KYC."
+        },
+        {
+          "text": "Mga loyalty program ng customer na naka-integrate sa blockchain payments."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Mga Institusyon at Capital Markets",
+        "description": "Ginagawang moderno ng MST Blockchain ang mga institusyong pinansyal sa pamamagitan ng pagbibigay ng mga tool para sa transparent, ligtas, at episyenteng trading, settlement, at pamamahala ng asset."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Mga plug-and-play na protocol na nagpapabilis sa development ng trading, reporting, at settlement na solusyon."
+        },
+        {
+          "text": "Modular at scalable na arkitektura na sumusuporta sa parehong enterprise at consumer na pangangailangan."
+        },
+        {
+          "text": "Ligtas at scalable na arkitektura para sa institutional-grade na operasyon."
+        }
+      ],
+      "features": [
+        {
+          "text": "Mga tokenized na securities at digital asset."
+        },
+        {
+          "text": "Cross-border na pagbabayad at mga settlement system."
+        },
+        {
+          "text": "Compliance, reporting, at pamamahala ng dokumento."
+        },
+        {
+          "text": "Fractional ownership at mga investment platform."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain para sa Retail Commerce at Supply Chain | Mga Solusyon ng MST Blockchain",
+      "description": "Baguhin ang operasyon ng retail at supply chain gamit ang MST Blockchain—tinitiyak ang transparent na pagsubaybay, tunay na beripikasyon ng produkto, at automation ng logistics sa Layer 1.",
+      "keywords": "retail blockchain, pamamahala ng supply chain, MST Blockchain, pagiging tunay ng produkto, automation ng logistics, Layer 1 platform"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFT, Sining at Kultura | Mga Solusyon ng MST Blockchain",
+      "description": "Bigyang-kapangyarihan ang mga artist at kolektor sa ligtas na NFT minting, provenance, at pangangalaga ng kultura gamit ang Layer 1 infrastructure ng MST Blockchain.",
+      "keywords": "NFT, sining sa blockchain, kultura, MST Blockchain, NFT minting, provenance, digital asset, Layer 1 platform"
+    },
+    "decentralized-finance": {
+      "title": "Desentralisadong Pananalapi (DeFi) | Mga Solusyon ng MST Blockchain",
+      "description": "Gamitin ang inobasyon ng DeFi kasama ang MST Blockchain: mabilis, ligtas, at transparent na Layer 1 ecosystem para sa pananalapi, lending, at pamamahala ng asset.",
+      "keywords": "DeFi, MST Blockchain, desentralisadong pananalapi, Layer 1 platform, lending, pamamahala ng asset, ligtas na blockchain"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Enterprise at Consumer Apps | Mga Solusyon ng MST Blockchain",
+      "description": "Paganahin ang ligtas at scalable na enterprise consumer apps at marketplace gamit ang MST Blockchain sa Layer 1 na teknolohiya.",
+      "keywords": "enterprise blockchain, consumer apps, MST Blockchain, Layer 1 India, ligtas na marketplace, business apps"
+    },
+    "institution-and-capital-markets": {
+      "title": "Mga Institusyon at Capital Markets | Mga Solusyon ng MST Blockchain",
+      "description": "Gawing moderno ang capital markets at institutional-grade asset flows gamit ang ligtas at transparent na Layer 1 platform ng MST Blockchain para sa mabilis na settlement at compliance.",
+      "keywords": "capital markets blockchain, institutional blockchain, MST Blockchain, asset flows, compliance, mabilis na settlement, Layer 1"
+    }
+  }
+}

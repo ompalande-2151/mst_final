@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Desenvolvedor MST",
+    "mstDeveloperAdvantages2": "Vantagens",
+    "keyApplicationsPlugAndPlay": "Principais Aplicações e Soluções Plug-and-Play",
+    "next": "Próximo",
+    "previous": "Anterior"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Varejo, Comércio e Cadeia de Suprimentos",
+        "description": "A MST Blockchain transforma o varejo, o comércio e as cadeias de suprimentos ao permitir transparência, confiança e velocidade. Do rastreamento de remessas à automação de pagamentos e programas de fidelidade, as empresas podem modernizar operações e encantar clientes."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL para gerenciamento seguro de chaves em lojas, armazéns e pagamentos."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify para processamento off-chain e no dispositivo — atualizações de inventário em tempo real e verificação de pagamentos."
+        },
+        {
+          "text": "Protocolos plug-and-play para integrar rastreamento da cadeia de suprimentos, verificação de pedidos e sistemas de transações."
+        }
+      ],
+      "features": [
+        {
+          "text": "Soluções de Pagamento: Transações instantâneas, auditáveis e de baixo custo."
+        },
+        {
+          "text": "Gestão de Documentos: Faturas, registros de remessa e certificados armazenados de forma imutável."
+        },
+        {
+          "text": "Proveniência de Produtos: Autentique a origem e acompanhe o ciclo de vida."
+        },
+        {
+          "text": "Programas de Fidelidade e Recompensas: Recompensas baseadas em blockchain para consumidores."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, Artes e Cultura",
+        "description": "A MST capacita criadores e organizações culturais a tokenizar, autenticar e monetizar ativos digitais, preservando proveniência e autenticidade."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protocolos NFT plug-and-play aceleram a criação de marketplaces e galerias."
+        },
+        {
+          "text": "Integre facilmente leilões, colecionáveis e galerias digitais com configuração mínima."
+        },
+        {
+          "text": "Arquitetura flexível permite que operações off-chain e on-chain funcionem de forma integrada."
+        }
+      ],
+      "features": [
+        {
+          "text": "Mintagem, negociação e propriedade fracionada de NFTs."
+        },
+        {
+          "text": "Ingressos para eventos e colecionáveis."
+        },
+        {
+          "text": "Museus digitais e galerias de arte com proveniência segura."
+        },
+        {
+          "text": "Interações gamificadas entre criadores e públicos."
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Finanças Descentralizadas (DeFi)",
+        "description": "A MST permite que desenvolvedores criem aplicações financeiras flexíveis, transparentes e seguras — abrangendo empréstimos, financiamentos, ativos tokenizados e exchanges descentralizadas."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protocolos financeiros pré-configurados reduzem o tempo de desenvolvimento."
+        },
+        {
+          "text": "Sistemas modulares permitem soluções personalizadas de empréstimo, staking ou troca de tokens."
+        },
+        {
+          "text": "Otimizado para desempenho, escalabilidade e transações seguras."
+        },
+        {
+          "text": "Carteira exclusiva para suportar operações DeFi."
+        }
+      ],
+      "features": [
+        {
+          "text": "Plataformas de empréstimo e financiamento."
+        },
+        {
+          "text": "Tokenização de ativos e propriedade fracionada."
+        },
+        {
+          "text": "Exchanges descentralizadas (DEX) e plataformas de stablecoins."
+        },
+        {
+          "text": "Gateways de pagamento e soluções de microfinanças."
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Aplicações Corporativas e de Consumo",
+        "description": "A MST Blockchain permite que empresas criem aplicativos seguros, escaláveis e fáceis de usar para engajamento do cliente, gestão de documentos e soluções de identidade digital."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Módulos prontos para uso para verificação de identidade, fluxos de documentos e programas de fidelidade."
+        },
+        {
+          "text": "Arquitetura modular e escalável atende às necessidades corporativas e de consumo."
+        },
+        {
+          "text": "Desenvolvedores podem focar na inovação em vez da infraestrutura."
+        }
+      ],
+      "features": [
+        {
+          "text": "Aplicativos de mensagens seguras e colaboração."
+        },
+        {
+          "text": "Verificação e notarização de documentos."
+        },
+        {
+          "text": "Identidade digital e soluções KYC."
+        },
+        {
+          "text": "Programas de fidelidade integrados a pagamentos em blockchain."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Instituições e Mercados de Capitais",
+        "description": "A MST Blockchain moderniza instituições financeiras ao fornecer ferramentas para negociação, liquidação e gestão de ativos de forma transparente, segura e eficiente."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protocolos plug-and-play aceleram o desenvolvimento de soluções de negociação, relatórios e liquidação."
+        },
+        {
+          "text": "Arquitetura modular e escalável atende às necessidades corporativas e de consumo."
+        },
+        {
+          "text": "Arquitetura segura e escalável suporta operações de nível institucional."
+        }
+      ],
+      "features": [
+        {
+          "text": "Títulos tokenizados e ativos digitais."
+        },
+        {
+          "text": "Pagamentos internacionais e sistemas de liquidação."
+        },
+        {
+          "text": "Conformidade, relatórios e gestão de documentos."
+        },
+        {
+          "text": "Plataformas de investimento e propriedade fracionada."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain para Varejo, Comércio e Cadeia de Suprimentos | Soluções MST Blockchain",
+      "description": "Transforme operações de varejo e cadeia de suprimentos com a MST Blockchain — garantindo rastreamento transparente, verificação de autenticidade e automação logística em Layer 1.",
+      "keywords": "blockchain no varejo, gestão da cadeia de suprimentos, MST Blockchain, autenticidade de produtos, automação logística, plataforma Layer 1"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFTs, Arte e Cultura | Soluções MST Blockchain",
+      "description": "Capacite artistas e colecionadores com mintagem segura de NFTs, proveniência e preservação cultural usando a infraestrutura Layer 1 da MST Blockchain.",
+      "keywords": "NFTs, arte em blockchain, cultura, MST Blockchain, mintagem de NFT, proveniência, ativos digitais, plataforma Layer 1"
+    },
+    "decentralized-finance": {
+      "title": "Finanças Descentralizadas (DeFi) | Soluções MST Blockchain",
+      "description": "Impulsione a inovação DeFi com a MST Blockchain: ecossistema Layer 1 rápido, seguro e transparente para finanças, empréstimos e gestão de ativos.",
+      "keywords": "DeFi, MST Blockchain, finanças descentralizadas, plataforma Layer 1, empréstimos, gestão de ativos, blockchain segura"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Aplicações Corporativas e de Consumo | Soluções MST Blockchain",
+      "description": "Habilite aplicativos corporativos e de consumo seguros e escaláveis com a MST Blockchain baseada em tecnologia Layer 1.",
+      "keywords": "blockchain corporativa, aplicativos de consumo, MST Blockchain, Layer 1 Índia, marketplaces seguros, aplicativos empresariais"
+    },
+    "institution-and-capital-markets": {
+      "title": "Instituições e Mercados de Capitais | Soluções MST Blockchain",
+      "description": "Modernize mercados de capitais e fluxos de ativos institucionais usando a plataforma Layer 1 segura e transparente da MST Blockchain para liquidação rápida e conformidade.",
+      "keywords": "blockchain para mercados de capitais, blockchain institucional, MST Blockchain, fluxos de ativos, conformidade, liquidação rápida, Layer 1"
+    }
+  }
+}

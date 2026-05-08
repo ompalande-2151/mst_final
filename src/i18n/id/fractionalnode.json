@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Nwee Akụkụ nke MST Blockchain",
+      "descriptionLines1": "Malite inweta nrite validator site n’inwe obere akụkụ nke",
+      "descriptionLines2": "node — enweghị hardware, enweghị koodu.",
+      "cta": "Zụta Ugbu a"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Site na Idebanye Aha ruo",
+      "titleLines2": "Nrite n’ime Nkeji Ole na Ole",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Mepụta Akaụntụ",
+          "description": "Debanye aha na portal anyị ma mezue nkwenye KYC.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Kwụọ Ụgwọ",
+          "description": "Kwụọ n’ụzọ dị nchebe na ego ị họrọ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Nwee Nkewa Gị",
+          "description": "Mgbe nkwenye gasịrị, nweta inwe on-chain na nrite validator.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Gịnị Mere Fractional",
+      "titleLines2": "Validators?",
+
+      "features": [
+        {
+          "text": "Enweghị hardware dị oke ọnụ ma ọ bụ ọrụ 24/7.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Malite obere — zụta ọbụna fraction 1.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Inwe on-chain zuru oke na nkesa nrite doro anya.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Nata oke n’ime nrite block MST 200 kwa block akwadoro.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Inwe on-chain zuru oke na nkesa nrite doro anya.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Malite obere — zụta ọbụna fraction 1.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Inwe on-chain zuru oke na nkesa nrite doro anya.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Nata oke n’ime nrite block MST 200 kwa block akwadoro.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Nrite Blockchain",
+      "titleLine2": "Enweghị Mgbochi Teknụzụ",
+      "point1": {
+        "text": "Enweghị command line, enweghị nhazi software dị mgbagwoju anya."
+      },
+      "point2": {
+        "text": "Jikwaa nkewa na nrite gị site na",
+        "highlight": "dashboard web dị mfe."
+      },
+      "point3": {
+        "text": "Lelee arụmọrụ validator, nrite, na akụkọ ịkwụ ụgwọ ozugbo."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Chekwaa Nkewa Gị",
+      "titleLine2": "Taa",
+      "descriptionLine1": "Nkewa node validator dị oke. Ozugbo erechara ha, a na-ekesa nrite",
+      "descriptionLine2": "nye ndị nwe — a na-edekọ ya na chain ruo mgbe ebighị ebi.",
+      "buttonText": "Zụta Ugbu a"
+    }
+  }
+}

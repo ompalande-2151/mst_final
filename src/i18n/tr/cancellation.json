@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "İptal ve İade Politikası",
+    "lastUpdated": "Son güncelleme: 28 Nisan 2024",
+
+    "intro": "MST Blockchain olarak, hem blok zincirimiz hem de node satış platformlarımız üzerinden gerçekleştirilen tüm işlemlerde şeffaflık, güvenlik ve adaleti ön planda tutuyoruz. Lütfen platformumuzda yapılan tüm satın alma ve işlemler için geçerli olan aşağıdaki İptal ve İade politikasını dikkatlice inceleyiniz.",
+
+    "section1": {
+      "title": "1. Dijital Varlıklar, NFT Satın Alımları ve Parçalı Node Satın Alımları",
+      "description": "Blok zinciri teknolojisinin doğası gereği, dijital varlıkları (NFT’ler, token’lar veya diğer dijital öğeler gibi) içeren işlemler, blok zinciri üzerinde onaylandıktan sonra genellikle geri döndürülemez. Bir satın alma veya transfer tamamlandığında, blok zinciri üzerinde kalıcı bir kayıt haline gelir ve değiştirilemez veya geri alınamaz. Doğrulayıcılar, yalnızca altyapıya katıldıkları andan itibaren ödüllere sahip olur.",
+      "subTitle": "Dijital Varlıklarda İade Yoktur",
+      "subDescription": "Tüm dijital varlık, NFT veya token satışları kesindir. Hiçbir koşul altında iade, geri ödeme veya değişim yapılmamaktadır. Lütfen işlemi onaylamadan önce satın aldığınız ürün veya varlığı tam olarak anladığınızdan emin olunuz."
+    },
+
+    "section2": {
+      "title": "2. Akıllı Sözleşme İşlemleri",
+      "description": "Platformumuzdaki akıllı sözleşmelerle etkileşime geçtiğinizde, sözleşme içinde kodlanmış olan şartlar ve koşullar otomatik olarak yürütülür. Bu nedenle:",
+      "points": [
+        "Bir akıllı sözleşmeye bağlı herhangi bir hizmet veya ürün, sözleşme tetiklendiği anda kesinleşir.",
+        "İşlem blok zinciri üzerinde onaylandıktan sonra akıllı sözleşme işlemlerine müdahale edemeyiz veya bunları geri alamayız."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Sipariş İptali",
+      "digitalTitle": "Dijital Varlık İptalleri",
+      "digitalDescription": "Dijital varlıklar ve blok zinciri node’larının satın alımları, blok zinciri üzerinde gönderilip onaylandıktan sonra iptal edilemez. Satın alma işleminizle ilgili bir sorun yaşarsanız, satıcı veya oluşturucu ile iletişime geçmenizi öneririz; ancak iade yapma zorunlulukları bulunmamaktadır. İşlem tamamlandıktan sonra hiçbir koşulda geri ödeme yapılmaz.",
+      "physicalTitle": "Fiziksel Ürün İptalleri",
+      "physicalDescription": "Fiziksel ürünleri veya blok zinciri node’larını (tam veya parçalı) içeren siparişlerde tüm satışlar kesindir. Hiçbir koşul altında iade, geri ödeme veya değişim yapılmamaktadır."
+    },
+
+    "section4": {
+      "title": "4. İşlem Ücretleri",
+      "description": "Blok zinciri ağ ücretlerinin (gas ücretleri) iade edilemez olduğunu ve herhangi bir işlemin gerçekleştirilmesi için zorunlu olduğunu lütfen unutmayın. İade durumlarında, ilk satın alma sırasında oluşan gas ücretleri veya işlem ücretleri geri ödenmez."
+    },
+
+    "section5": {
+      "title": "5. Uyuşmazlık Çözümü",
+      "description": "Satın alımınızla ilgili nadir durumlarda bir uyuşmazlık yaşanması halinde:",
+      "points": [
+        "Çözüm için lütfen doğrudan satıcı veya hizmet sağlayıcı ile iletişime geçiniz.",
+        "Blok zinciri tabanlı işlemlerde, platformumuz işlemleri geri alma yeteneğine sahip değildir; ancak ortaya çıkan sorunların çözümü için taraflar arasında arabuluculuk yapmayı taahhüt ederiz."
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Bagaimana Blok Divalidasi di",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "Dari transaksi hingga blok final – aman, cepat, dan transparan."
+    },
+    "backboneSection": {
+      "titleTop": "Tulang Punggung",
+      "titleBottom": "MST Blockchain",
+      "pointOne": "Setiap transaksi harus diperiksa sebelum bergabung ke blockchain.",
+      "pointTwo": "Validator adalah node tepercaya yang melakukan verifikasi ini.",
+      "pointThree": "Setelah disetujui, transaksi dikelompokkan ke dalam satu blok dan disegel selamanya."
+    },
+    "posaSection": {
+      "title": "Proof Of Staked Authority",
+      "subtitle": "Kecepatan Bertemu Keamanan",
+      "pointOne": "Menggabungkan staking (Proof of Stake) + verifikasi identitas (Proof of Authority).",
+      "pointTwo": "Hanya validator terpilih yang membuat blok.",
+      "pointThree": "Pemilihan berdasarkan stake, kinerja, dan reputasi.",
+      "pointFour": "Menjamin waktu blok 3 detik dan biaya rendah."
+    },
+    "stepsSection": {
+      "titleTop": "Langkah demi Langkah:",
+      "titleBottom": "Bagaimana Sebuah Blok Terbentuk",
+      "items": [
+        {
+          "id": 1,
+          "title": "Pengiriman Transaksi",
+          "description": "Pengguna mengirim transaksi → masuk ke daftar tertunda (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Pemilihan Validator",
+          "description": "Sistem memilih validator untuk blok ini.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Verifikasi Transaksi",
+          "description": "Validator memeriksa saldo, tanda tangan, dan hasil smart contract.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Pembuatan Blok",
+          "description": "Transaksi yang valid digabungkan ke dalam blok baru.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Penyiaran Blok",
+          "description": "Blok dibagikan ke semua validator untuk konfirmasi.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Finalisasi",
+          "description": "Blok ditambahkan ke blockchain dan tidak dapat diubah.",
+          "align": "left"
+        }
+      ]
+    },
+    "participateSection": {
+      "titleTop": "Mengapa Validator",
+      "titleBottom": "Berpartisipasi",
+      "blockRewardTitle": "Hadiah Blok",
+      "blockRewardDescription": "200 koin native per blok sebelum halving pertama.",
+      "transactionFeesTitle": "Biaya Transaksi",
+      "transactionFeesDescription": "Menerima biaya dari transaksi yang disertakan.",
+      "reputationTitle": "Reputasi",
+      "reputationDescription": "Menjaga posisi tepercaya di dalam jaringan."
+    },
+    "trustSection": {
+      "titleTop": "Kepercayaan Terbangun di Dalam",
+      "titleBottom": "Setiap Blok",
+      "cardOneText": "Pengeluaran ganda dicegah oleh aturan konsensus.",
+      "cardTwoText": "Validator yang berperilaku buruk dapat dihapus atau dikenai sanksi (slashing).",
+      "cardThreeText": "Desentralisasi memastikan tidak ada satu titik kegagalan."
+    }
+  }
+}

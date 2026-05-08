@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Developer MST",
+    "mstDeveloperAdvantages2": "Keunggulan",
+    "keyApplicationsPlugAndPlay": "Aplikasi Utama & Solusi Plug-and-Play",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Ritel, Perdagangan & Rantai Pasok",
+        "description": "MST Blockchain mentransformasi ritel, perdagangan, dan rantai pasok dengan menghadirkan transparansi, kepercayaan, dan kecepatan. Mulai dari pelacakan pengiriman hingga otomatisasi pembayaran dan program loyalitas, bisnis dapat memodernisasi operasi dan meningkatkan pengalaman pelanggan."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL untuk manajemen kunci yang aman di seluruh toko, gudang, dan pembayaran."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify untuk pemrosesan off-chain dan on-device—pembaruan inventaris real-time dan verifikasi pembayaran."
+        },
+        {
+          "text": "Protokol plug-and-play untuk mengintegrasikan pelacakan rantai pasok, verifikasi pesanan, dan sistem transaksi."
+        }
+      ],
+      "features": [
+        {
+          "text": "Solusi Pembayaran: Transaksi instan, dapat diaudit, dan berbiaya rendah."
+        },
+        {
+          "text": "Manajemen Dokumen: Faktur, catatan pengiriman, dan sertifikat disimpan secara immutable."
+        },
+        {
+          "text": "Asal Produk: Autentikasi asal dan pelacakan siklus hidup."
+        },
+        {
+          "text": "Program Loyalitas & Reward: Reward berbasis blockchain untuk konsumen."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFT, Seni & Budaya",
+        "description": "MST memberdayakan kreator dan organisasi budaya untuk melakukan tokenisasi, autentikasi, dan monetisasi aset digital sambil menjaga asal-usul dan keaslian."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protokol NFT plug-and-play mempercepat pembuatan marketplace dan galeri."
+        },
+        {
+          "text": "Integrasi lelang, koleksi, dan galeri digital dengan pengaturan minimal."
+        },
+        {
+          "text": "Arsitektur fleksibel memungkinkan operasi off-chain dan on-chain berjalan mulus."
+        }
+      ],
+      "features": [
+        {
+          "text": "Pencetakan (minting), perdagangan, dan kepemilikan fraksional NFT."
+        },
+        {
+          "text": "Tiket acara dan koleksi."
+        },
+        {
+          "text": "Museum digital dan galeri seni dengan asal-usul yang aman."
+        },
+        {
+          "text": "Interaksi tergamifikasi antara kreator dan audiens."
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Keuangan Terdesentralisasi (DeFi)",
+        "description": "MST memungkinkan developer membangun aplikasi keuangan yang fleksibel, transparan, dan aman—mencakup pinjam-meminjam, aset tertokenisasi, dan bursa terdesentralisasi."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protokol keuangan yang telah dikonfigurasi sebelumnya mengurangi waktu pengembangan."
+        },
+        {
+          "text": "Sistem modular memungkinkan solusi pinjaman, staking, atau pertukaran token yang kustom."
+        },
+        {
+          "text": "Dioptimalkan untuk performa, skalabilitas, dan transaksi yang aman."
+        },
+        {
+          "text": "Dompet eksklusif untuk mendukung operasi DeFi."
+        }
+      ],
+      "features": [
+        {
+          "text": "Platform pinjam-meminjam."
+        },
+        {
+          "text": "Tokenisasi aset dan kepemilikan fraksional."
+        },
+        {
+          "text": "Bursa terdesentralisasi (DEX) dan platform stablecoin."
+        },
+        {
+          "text": "Gateway pembayaran dan solusi mikrofinans."
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Aplikasi Konsumen Perusahaan",
+        "description": "MST Blockchain memungkinkan perusahaan menciptakan aplikasi yang aman, skalabel, dan ramah pengguna untuk keterlibatan pelanggan, manajemen dokumen, dan solusi identitas digital."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Modul siap pakai untuk verifikasi identitas, alur kerja dokumen, dan program loyalitas."
+        },
+        {
+          "text": "Arsitektur modular dan skalabel mendukung kebutuhan perusahaan dan konsumen."
+        },
+        {
+          "text": "Developer dapat fokus pada inovasi, bukan infrastruktur."
+        }
+      ],
+      "features": [
+        {
+          "text": "Aplikasi pesan dan kolaborasi yang aman."
+        },
+        {
+          "text": "Verifikasi dan notarisasi dokumen."
+        },
+        {
+          "text": "Identitas digital dan solusi KYC."
+        },
+        {
+          "text": "Program loyalitas pelanggan terintegrasi dengan pembayaran blockchain."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Institusi & Pasar Modal",
+        "description": "MST Blockchain memodernisasi institusi keuangan dengan menyediakan alat untuk perdagangan, penyelesaian, dan manajemen aset yang transparan, aman, dan efisien."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Protokol plug-and-play mempercepat pengembangan solusi perdagangan, pelaporan, dan penyelesaian."
+        },
+        {
+          "text": "Arsitektur modular dan skalabel mendukung kebutuhan perusahaan dan konsumen."
+        },
+        {
+          "text": "Arsitektur yang aman dan skalabel untuk operasi kelas institusional."
+        }
+      ],
+      "features": [
+        {
+          "text": "Sekuritas tertokenisasi dan aset digital."
+        },
+        {
+          "text": "Pembayaran lintas negara dan sistem penyelesaian."
+        },
+        {
+          "text": "Kepatuhan, pelaporan, dan manajemen dokumen."
+        },
+        {
+          "text": "Platform kepemilikan fraksional dan investasi."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain untuk Ritel, Perdagangan & Rantai Pasok | Solusi MST Blockchain",
+      "description": "Transformasikan operasi ritel dan rantai pasok dengan MST Blockchain—memastikan pelacakan transparan, verifikasi keaslian produk, dan otomatisasi logistik di Layer 1.",
+      "keywords": "blockchain ritel, manajemen rantai pasok, MST Blockchain, keaslian produk, otomatisasi logistik, platform Layer 1"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFT, Seni & Budaya | Solusi MST Blockchain",
+      "description": "Berdayakan seniman dan kolektor dengan pencetakan NFT yang aman, asal-usul, dan pelestarian budaya menggunakan infrastruktur Layer 1 MST Blockchain.",
+      "keywords": "NFT, seni blockchain, budaya, MST Blockchain, pencetakan NFT, asal-usul, aset digital, platform Layer 1"
+    },
+    "decentralized-finance": {
+      "title": "Keuangan Terdesentralisasi (DeFi) | Solusi MST Blockchain",
+      "description": "Manfaatkan inovasi DeFi dengan MST Blockchain: ekosistem Layer 1 yang cepat, aman, dan transparan untuk keuangan, pinjam-meminjam, dan manajemen aset.",
+      "keywords": "DeFi, MST Blockchain, keuangan terdesentralisasi, platform Layer 1, pinjam-meminjam, manajemen aset, blockchain aman"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Aplikasi Perusahaan & Konsumen | Solusi MST Blockchain",
+      "description": "Wujudkan aplikasi konsumen perusahaan dan marketplace yang aman dan skalabel dengan MST Blockchain pada teknologi Layer 1.",
+      "keywords": "blockchain perusahaan, aplikasi konsumen, MST Blockchain, Layer 1 India, marketplace aman, aplikasi bisnis"
+    },
+    "institution-and-capital-markets": {
+      "title": "Institusi & Pasar Modal | Solusi MST Blockchain",
+      "description": "Modernisasi pasar modal dan aliran aset kelas institusional menggunakan platform Layer 1 MST Blockchain yang aman dan transparan untuk penyelesaian cepat dan kepatuhan.",
+      "keywords": "blockchain pasar modal, blockchain institusional, MST Blockchain, aliran aset, kepatuhan, penyelesaian cepat, Layer 1"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Ịkwalite Blockchain Site na",
+    "titleLine2": "Amamihe & Mmepe Ọhụrụ",
+    "description": "Mmemme Nnyocha MST e kere iji jikọta ndị nnyocha, ndị ọkà mmụta, na ndị na-emepụta ihe ọhụrụ chọrọ ịchọpụta oke ọhụrụ nke teknụzụ blockchain. Site n’ịkwalite mmekorita n’etiti mahadum, ebe nnyocha, na ndị ọkachamara ụlọ ọrụ, anyị bu n’obi ịgbasa oke sistemụ nkewa ma mepụta ngwọta maka iji ya mee ihe n’ezi ụwa."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Ihe Anyị",
+    "titleLine2": "Na-elekwasị Anya",
+    "items": [
+      {
+        "title": "Nnyocha Isi Blockchain",
+        "description": "Nkwekọrịta, mgbasawanye, njikọta, na mmezi nchekwa."
+      },
+      {
+        "title": "Nnyocha A Na-eji Arụ Ọrụ",
+        "description": "Iji ya mee ihe n’ezi ụwa na ego, supply chain, egwuregwu, ahia, na akụrụngwa ọha."
+      },
+      {
+        "title": "Nnyocha Gafee Ụdị Mmụta",
+        "description": "Ịmụ blockchain tinyere AI, IoT, nchebe cyber, na usoro ọchịchị."
+      },
+      {
+        "title": "Atụmatụ & Ọchịchị",
+        "description": "Nnyocha usoro na-eme ka nkewa kwekọọ na nrubeisi iwu."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Onye Nwere Ike Isonye",
+    "cards": [
+      {
+        "title": "Mahadum & Kọleji",
+        "description": "Ndị nkuzi na ụmụakwụkwọ chọrọ ịmụ ma nyochaa echiche na ojiji blockchain."
+      },
+      {
+        "title": "Ndị Nnyocha N’onwe Ha",
+        "description": "Ndị mmadụ nwere agụụ ime ka echiche na omume blockchain too."
+      },
+      {
+        "title": "Ndị Ọkachamara Ụlọ Ọrụ",
+        "description": "Ndị ọkachamara na-eweta ihe isi ike bara uru na nghọta ụlọ ọrụ maka nnyocha eji eme ihe."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Uru Mmemme",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Nkwado Ego & Nnyocha",
+        "description": "Nkwado maka oru ngo akwadoro na nnyocha agụmakwụkwọ."
+      },
+      {
+        "number": 2,
+        "title": "Ohere Mmekọrịta",
+        "description": "Mmekọrịta na MST Foundation, ndị isi ụlọ ọrụ, na ndị nnyocha zuru ụwa ọnụ."
+      },
+      {
+        "number": 3,
+        "title": "Nkwado Mbipụta",
+        "description": "Gosipụta nnyocha gị na akwụkwọ, akụkọ, na ogbako mba ụwa nke MST."
+      },
+      {
+        "number": 4,
+        "title": "Nnweta Mbụ",
+        "description": "Rụọ ọrụ na MST Testnet, ngwá ọrụ mmepe, na nkwekọrịta na-apụta."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Otu O Si Arụ Ọrụ",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Zipu aro nnyocha gị site na MST Community Hub."
+      },
+      {
+        "number": 2,
+        "title": "Ndị a họpụtara ga-enweta nduzi, akụrụngwa, na nnweta akụrụngwa MST."
+      },
+      {
+        "number": 3,
+        "title": "Mee nnyocha ma soro ndị ọkachamara ndị ọzọ rụọ ọrụ."
+      },
+      {
+        "number": 4,
+        "title": "Bipụta nsonaazụ ma tinye aka na uto MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Gịnị Mere I Ji Soro?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Tinye aka n’ịduzi teknụzụ blockchain nke ọgbọ na-abịa."
+      },
+      {
+        "number": "/02",
+        "text": "Jikọọ ihe ọmụma na iji ya mee ihe n’ezi ụwa."
+      },
+      {
+        "number": "/03",
+        "text": "Wulite aha dị ka onye ndu echiche n’ime usoro MST."
+      },
+      {
+        "number": "/04",
+        "text": "Bụrụ akụkụ nke netwọk zuru ụwa ọnụ na-akwalite mmepe nkewa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Haɗu. Gina. Girma Tare.",
+    "description": "Al’ummar MST tana haɗa masu haɓakawa, ’yan kasuwa, masu bincike, da masu amfani na yau da kullum waɗanda suka yi imani da gina blockchain mai rarrabawa kuma mai shirye don amfani a rayuwa ta gaske. Ko kana nan don gwaji, ƙaddamarwa, ko kawai koyo—za ka sami matsayinka a nan."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Me Ya Sa Ka Zama Sashe Na",
+    "titleLine2": "MST?",
+    "cards": [
+      {
+        "title": "Gina Alaƙa Masu Ma’ana",
+        "description": "Yi aiki tare da mutane da ke tsara sabon zamani na masana’antu masu amfani da blockchain."
+      },
+      {
+        "title": "Girma Ta Hanyar Gudummawa",
+        "description": "Sami gogewa, ka ƙarfafa ƙwarewarka, kuma ka sami damar da ke saka maka lada bisa ƙoƙarinka."
+      },
+      {
+        "title": "Zama Mai Sauya Al’amura",
+        "description": "Kowane mataki da ka ɗauka yana taimaka wa MST Blockchain faɗaɗa zuwa harkokin kuɗi, kasuwanci, wasanni, da ƙari."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Hanyoyin Da Za Ka Iya",
+    "titleLine2": "Shiga",
+    "cards": [
+      {
+        "title": "Shiga Tattaunawa",
+        "description": "Kasance cikin tattaunawar kan layi a tashoshin al’ummarmu—tambayi tambayoyi, raba ra’ayoyi, kuma ka kasance da sabbin labarai."
+      },
+      {
+        "title": "Ba da Gudummawar Ƙwarewarka",
+        "description": "Ko kai mai haɓakawa ne, marubuci, ko mai zanen hoto—gudummawarka tana ƙarfafa tsarin buɗaɗɗen tushe na MST."
+      },
+      {
+        "title": "Halarta Abubuwan Taro",
+        "description": "Halarta hackathon, webinars, da tarurruka don haɗuwa da masu tunani iri ɗaya da nuna ayyukanka."
+      },
+      {
+        "title": "Samun Tallafin Masu Gina",
+        "description": "Nemi shiga Shirin Tallafin Masu Gina don kuɗi, jagoranci, da shawarwarin fasaha don kawo ra’ayoyinka zuwa rayuwa."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Damar",
+    "headingLine2": "A MST",
+    "intro": "Gudummawa ba ta taƙaita ga rubuta lamba kawai ba. Za ka iya ƙara ƙima ta hanyar takardu, zane-zane, fassara, gwaji, hulɗar al’umma, da ƙirƙirar DApp. MST tana gane kuma tana tallafawa gudummawa a fannoni daban-daban.",
+    "items": [
+      {
+        "title": "Yi Gwaji a Testnet",
+        "description": "Yi amfani da tsabar MST Testnet, tura contracts, kuma ka bincika ba tare da haɗari ba"
+      },
+      {
+        "title": "Ƙaddamar da Tsabar Kuɗinka",
+        "description": "Ƙirƙiri tsabar MEP-20 kuma fara ayyuka nan take."
+      },
+      {
+        "title": "Gano Aikace-aikacen MST",
+        "description": "Bincika tsarin dApps da mafita masu girma da aka gina akan MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Al’umma Wadda Ke",
+    "titleLine2": "Gina Tare",
+    "cards": [
+      {
+        "title": "Tallafin Juna Na Farko",
+        "description": "Tsarinmu yana bunƙasa ta hanyar haɗin gwiwa. Sami taimako, raba ilimi, kuma ka tallafa wa wasu a dandalin tattaunawa da rukunin hira."
+      },
+      {
+        "title": "Tsara Hub ɗin",
+        "description": "Wannan hub yana girma tare da gudummawarka—ƙara darussa, inganta albarkatu, ko fassara abun ciki don samun damar duniya."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Abin Da Za Ka Samu",
+    "cards": [
+      {
+        "title": "Koyo",
+        "description": "Jagorori, darussa, da bayanan blockchain."
+      },
+      {
+        "title": "Haɓakawa",
+        "description": "Kayan aiki, takardu, Testnet, da shirye-shiryen tallafi."
+      },
+      {
+        "title": "Hulɗa",
+        "description": "Abubuwan taro, hackathons, fassara, da ayyukan al’umma."
+      }
+    ]
+  }
+}

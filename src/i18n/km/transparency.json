@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "តម្លាភាពដែលអ្នកអាច",
+    "titleLine2": "ផ្ទៀងផ្ទាត់បាន — ផ្ទាល់លើ MST Chain",
+    "description": "គ្រប់កាក់ គ្រប់កាបូប និងគ្រប់ការដុត — អាចផ្ទៀងផ្ទាត់លើប្លុកចេនបានក្នុងពេលពិត។"
+  },
+
+  "coinSupplySection": {
+    "tag": "ទិដ្ឋភាពទូទៅនៃការផ្គត់ផ្គង់កាក់",
+    "titleLine1": "បង្កើតទំនុកចិត្តតាមរយៈ",
+    "titleLine2": "តម្លាភាពនៃ",
+    "titleLine3": "ការផ្គត់ផ្គង់កាក់",
+    "liveStats": "ស្ថិតិបន្តផ្ទាល់ (តារាងចលនា):",
+    "desc1": "MST Blockchain ផ្តល់ការបំបែកលម្អិតអំពីការចែកចាយកាក់តាមរយៈរង្វាន់ ប្រតិបត្តិការ និងទុនបម្រុង។",
+    "desc2": "ទិន្នន័យទាំងអស់អាចផ្ទៀងផ្ទាត់បានលើ MST Chain Explorer។",
+    "card1Title": "ការផ្គត់ផ្គង់សរុបបន្ទាប់ពីការដុតចុងក្រោយ",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "ការដុតថ្មីបំផុត",
+    "card2Value": "41,996,612,502 MSTC (៣១ ធ្នូ ២០២៤)",
+    "card3Title": "អាសយដ្ឋានដុត",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(អាសយដ្ឋានមិនអាចចូលប្រើបាន)",
+    "button": "មើលលើ MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "កាបូបផ្លូវការ",
+    "titleLine1": "គ្រប់កាបូបសំខាន់ —",
+    "titleLine2": "សាធារណៈ និងអាចតាមដានបាន",
+    "masterWalletTitle": "កាបូបមេ",
+    "masterAddressLabel": "អាសយដ្ឋានមេ",
+    "otherWalletsTitle": "កាបូបផ្សេងទៀត៖",
+    "rewardWalletLabel": "អាសយដ្ឋានកាបូបរង្វាន់",
+    "operationalAdminLabel": "កាបូបអ្នកគ្រប់គ្រងប្រតិបត្តិការ"
+  },
+
+  "validatorSection": {
+    "tag": "តម្លាភាព Node អ្នកផ្ទៀងផ្ទាត់",
+    "titleLine1": "Node អ្នកផ្ទៀងផ្ទាត់",
+    "titleLine2": "តម្លាភាព",
+    "descLine1": "Node អ្នកផ្ទៀងផ្ទាត់នីមួយៗមានអាសយដ្ឋានកុងត្រាផ្ទាល់ខ្លួន ដែលទទួលរង្វាន់ផ្ទៀងផ្ទាត់ប្រចាំថ្ងៃ។",
+    "descLine2": "ម្ចាស់ភាគរយអាចដកចំណែករបស់ខ្លួនបាន ដោយភ្ជាប់កាបូបនៅ mstvalidator.com។",
+    "liveNodeTableTitle": "តារាងស្ថានភាព Node បន្តផ្ទាល់៖",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "អាសយដ្ឋាន",
+      "status": "ស្ថានភាព",
+      "maintainedBy": "ថែទាំដោយ",
+      "explorer": "មើលលើ Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      },
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      },
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      },
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      },
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      },
+      {
+        "node": "Node អ្នកផ្ទៀងផ្ទាត់ 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "សកម្ម",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "មើល"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "ព្រឹត្តិការណ៍ដុត",
+    "titleLine1": "ការដុតកាក់",
+    "titleLine2": "ដែលបានកត់ត្រា",
+    "desc1": "MST Chain ដកកាក់ចេញពីចរាចរណ៍ជាអចិន្ត្រៃយ៍តាមរយៈព្រឹត្តិការណ៍ដុត ដើម្បីរក្សាសេដ្ឋកិច្ចឱ្យមានសុខភាពល្អ។",
+    "desc2Part1": "ការដុតថ្មីបំផុតនៅថ្ងៃទី",
+    "desc2Date": "៣១ ធ្នូ ២០២៤",
+    "desc2Part2": "បានដកចេញ",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "អាសយដ្ឋានដុត៖"
+  },
+
+  "complianceSection": {
+    "tag": "ការអនុលោមតាម និងសវនកម្ម",
+    "titleLine1": "សវនកម្មខ្សែសង្វាក់ដោយ",
+    "desc1": "MST Chain បានឆ្លងកាត់សវនកម្មឯករាជ្យសម្រាប់សុវត្ថិភាពកុងត្រា និងស្ថិរភាពបណ្តាញ។",
+    "desc2": "គោលនយោបាយ KYC និងប្រតិបត្តិការ ត្រូវបានបោះពុម្ពផ្សាយជាសាធារណៈ។",
+    "buttonDownload": "ទាញយករបាយការណ៍សវនកម្ម",
+    "buttonKyc": "មើលគោលនយោបាយ KYC"
+  },
+
+  "verifySection": {
+    "tag": "ទិន្នន័យបន្តផ្ទាល់ & តំណស្កេនណឺរ",
+    "titleLine1": "ផ្ទៀងផ្ទាត់អ្វីៗទាំងអស់",
+    "titleLine2": "ដោយខ្លួនឯង",
+    "desc1": "យើងលើកទឹកចិត្តសមាជិកសហគមន៍ទាំងអស់ ឱ្យផ្ទៀងផ្ទាត់ដោយឯករាជ្យ ការផ្គត់ផ្គង់កាក់ សមតុល្យកាបូប និងប្រតិបត្តិការ។",
+    "button": "បើក MST Chain Explorer"
+  },
+  
+  "validatorPricingSection": {
+    "tag": "ការកំណត់តម្លៃ Node ដោយភាពថ្លៃថ្នូរ",
+    "titleLine1": "តម្លៃ Validator Node",
+    "titleLine2": "ភាពថ្លៃថ្នូរ",
+    "descriptionLine1": "MST Blockchain អនុវត្តតាមម៉ូដែលកំណត់តម្លៃ Validator Node ដែលមានភាពថ្លៃថ្នូរ និងបានកំណត់ជាមុន។",
+    "descriptionLine2": "Validator Node មួយៗមាន 70,000 ភាគហ៊ុន ហើយតម្លៃនឹងកើនឡើងបន្តិចម្តងៗតាមការប្រើប្រាស់។",
+    "features": [
+      "រចនាសម្ព័ន្ធតម្លៃថេរ និងអាចទាយទុកជាមុនបាន",
+      "តម្លៃកើនឡើងដោយស្វ័យប្រវត្តិផ្អែកលើការប្រើប្រាស់",
+      "គ្មានការគ្រប់គ្រងតម្លៃដោយដៃ",
+      "ប្រព័ន្ធដែលអាចត្រួតពិនិត្យ និងមានភាពថ្លៃថ្នូរ"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "តម្លៃចាប់ផ្តើម",
+        "endPrice": "តម្លៃបញ្ចប់"
+      }
+    }
+  }
+}

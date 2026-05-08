@@ -1,0 +1,116 @@
+{
+  "title": "Atụmatụ Nzuzo",
+  "effectiveDate": "Ụbọchị Mmalite: 1 Ọktoba 2024",
+
+  "intro": "Na {{company}} (\"anyị,\" \"nke anyị,\" ma ọ bụ \"anyị\"), nzuzo gị na nchekwa ozi onwe gị dị oke mkpa. Atụmatụ Nzuzo a na-akọwa otu anyị si anakọta, jiri, chekwaa, ma kesaa ozi gị, yana ikike gị n'okpuru iwu nchebe data dị mkpa, gụnyere General Data Protection Regulation (GDPR). Site n'iji weebụsaịtị anyị ({{website}}) na iji ọrụ anyị, ị kwenyere na omume ndị akọwara n'Atụmatụ Nzuzo a.",
+
+  "section1": {
+    "title": "1. Ozi Anyị Na-anakọta",
+
+    "sub1": {
+      "title": "1.1 Ozi Ị Na-enye Ozugbo",
+      "content": "Anyị na-anakọta ozi mgbe ị gara weebụsaịtị anyị ma ọ bụ jiri ọrụ anyị rụọ ọrụ, gụnyere ozi kọntaktị dị ka aha gị, adreesị email, na ozi ọ bụla ị nyere iji nata mmelite ma ọ bụ jụọ ajụjụ gbasara Ọrụ anyị. Anyị nwekwara ike ịnakọta ozi ịkwụ ụgwọ, adreesị akpa ego, na ozi azụmahịa achọrọ iji mee ka ịzụta gị dị mfe ma dekọọ ya."
+    },
+
+    "sub2": {
+      "title": "1.2 Ozi A Na-anakọta Na-akpaghị Aka",
+      "intro": "Mgbe ị na-emekọrịta na weebụsaịtị anyị, anyị na-anakọta ozi teknụzụ na-akpaghị aka:",
+      "device": "Ngwaọrụ na Ozi Ojiji — Anyị na-anakọta ozi gbasara ngwaọrụ gị, ụdị nchọgharị ị na-eji, adreesị IP, na usoro ojiji gị na weebụsaịtị anyị. Ozi a na-enyere anyị aka ịtụle okporo ụzọ na ime ka ahụmịhe nchọgharị gị ka mma.",
+      "cookies": "Cookies na Teknụzụ Nnyocha — Weebụsaịtị anyị na-eji cookies cheta ihe masịrị gị, melite arụmọrụ, ma nyochaa arụmọrụ saịtị. Ị nwere ike ijikwa cookies site na ntọala nchọgharị gị. Maka ozi zuru ezu gbasara ojiji cookies, biko lee Atụmatụ Cookies anyị."
+    },
+
+    "sub3": {
+      "title": "1.3 Ozi Site n’aka Ndị Nke Atọ",
+      "content": "Iji mezuo ihe iwu chọrọ, anyị nwere ike nweta ozi mgbakwunye site n’aka ndị na-enye ọrụ nke atọ maka ebumnuche KYC (Mata Onye Ahịa Gị) na AML (Mgbochi Ịsa Ego), ma ọ bụrụ na o kwesị."
+    }
+  },
+
+  "section2": {
+    "title": "2. Ebumnuche na Ndabere Iwu Maka Ịrụ Ozi",
+    "intro": "Anyị na-arụ ozi onwe gị dabere na ndabere iwu ndị GDPR kwadoro:",
+    "points": [
+      "Ịrụ ozi dị mkpa iji mezuo nkwekọrịta anyị mgbe ị zụtara Nodes ma ọ bụ jiri ọrụ anyị.",
+      "Anyị nwere ike ịrụ ozi gị iji soro iwu na ụkpụrụ, gụnyere AML na KYC.",
+      "Anyị nwere ike iji ozi gị melite arụmọrụ weebụsaịtị anyị, nyochaa agwa ndị ọrụ, ma welie nchekwa. Mmasị iwu anyị gụnyere ichekwa nchekwa ọrụ anyị na imeziwanye onyinye anyị.",
+      "Maka nkwukọrịta ahịa nke họọrọ, anyị na-adabere na nkwenye gị ozugbo. Ị nwere ike iwepu nkwenye a n'oge ọ bụla site na ịkpọtụrụ anyị ma ọ bụ iji nhọrọ ịpụ na ozi anyị."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Otu Anyị Si Eji Ozi Gị",
+    "intro": "Anyị na-eji ozi anyị na-anakọta maka:",
+    "points": [
+      "Ime ka ịzụta na njikwa Nodes dị mfe na inye ohere ịbanye na netwọk MST Blockchain.",
+      "Imeziwanye weebụsaịtị anyị, ịkwalite ahụmịhe onye ọrụ, na nyochaa arụmọrụ saịtị.",
+      "Ịhụ na a na-agbaso iwu na ụkpụrụ (dịka AML/KYC).",
+      "Ịza ajụjụ, inye nkwado ndị ahịa, na ime ka ị mara gbasara mmelite ọrụ.",
+      "Iziga nkwukọrịta ahịa ma ọ bụrụ na ị kwadoro ya. Ị nwere ike ịpụ n'oge ọ bụla."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Ikekọrịta na Ikpughe Ozi Gị",
+    "intro": "Anyị kwere nkwa ichekwa nzuzo gị ma ghara ire ma ọ bụ gbanwee ozi onwe gị. Agbanyeghị, anyị nwere ike ikekọrịta ozi n’ọnọdụ ndị a:",
+    "points": [
+      "Ndị mmekọ nke atọ na-enyere aka na nhazi ịkwụ ụgwọ na nrubeisi iwu.",
+      "Ikpughe ozi nye ndị ọchịchị iwu ma ọ bụ ụlọikpe dị ka iwu si chọọ.",
+      "Ịnyefe ozi ma ọ bụrụ na e nwee njikọta, ịzụta, ma ọ bụ ire ihe onwunwe."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Usoro Nchekwa Ozi",
+    "content": "Anyị na-etinye usoro nchekwa a nabatara n’ọkwa ụlọ ọrụ iji chekwaa ozi gị, gụnyere encryption, sava echekwara, na njikwa ohere. Azụmahịa blockchain bụ nke ọha ma enweghị ike gbanwee. Ndị ọrụ ga-echekwa igodo nzuzo ha n’onwe ha, n’ihi na ida ha nwere ike ibute ida ohere Node."
+  },
+
+  "section6": {
+    "title": "6. Ịnyefe Ozi Gafee Mba",
+    "content": "Ozi gị nwere ike ịchekwa ma ọ bụ rụọ ọrụ n’èzí mba obibi gị. Anyị na-ahụ na e nwere usoro nchedo kwekọrọ na GDPR maka nnyefe dị otu a."
+  },
+
+  "section7": {
+    "title": "7. Idobe Ozi",
+    "content": "Anyị na-edobe ozi onwe gị naanị maka oge ọ dị mkpa, ma mesịa hichapụ ma ọ bụ mee ka ọ ghara ịmata onye ọ bụla mgbe a naghị achọ ya ọzọ."
+  },
+
+  "section8": {
+    "title": "8. Ikike Gị N'okpuru GDPR",
+    "intro": "N'okpuru GDPR, ndị ọrụ nwere ikike ndị a:",
+    "points": [
+      "Ịrịọ ohere ịnweta ozi onwe gị",
+      "Ịhazigharị ozi na-ezighi ezi ma ọ bụ na-adịghị ezu",
+      "Ịrịọ ka ehichapụ ozi gị",
+      "Ịkpa oke n’ịrụ ozi n’ọnọdụ ụfọdụ",
+      "Ịnyefe ozi",
+      "Ịkatọ ịrụ ozi dabere na mmasị iwu",
+      "Iwepu nkwenye n’oge ọ bụla"
+    ],
+    "contactBefore": "Iji jiri ikike ndị a, biko kpọtụrụ anyị na",
+    "contactAfter": ". Anyị ga-aza arịrịọ niile dịka oge GDPR si chọọ."
+  },
+
+  "section9": {
+    "title": "9. Nrubeisi Ụwa Nile",
+    "para1": "E debere Atụmatụ Nzuzo a dabere na iwu na ụkpụrụ dị irè na India. Anyị kwadoro idobe ọkwa kachasị elu nke nchebe data na nzuzo maka ndị ọrụ niile.",
+    "para2": "Maka ndị bi na European Union (EU), ọrụ anyị na-agbaso GDPR. Maka ndị bi na United States (USA), anyị na-agbaso CCPA na iwu ndị ọzọ dị mkpa. Maka ndị bi na UAE, anyị na-agbaso Iwu Nchebe Data UAE na iwu nzuzo metụtara ya.",
+    "para3": "Site n’iji ọrụ anyị, ndị ọrụ si mpaghara dị iche iche kwenyere na ọnọdụ Atụmatụ Nzuzo a. Anyị na-aga n’ihu na-enyocha ma na-emelite omume anyị iji soro ụkpụrụ nzuzo zuru ụwa ọnụ."
+  },
+
+  "section10": {
+    "title": "10. Cookies na Teknụzụ Nnyocha",
+    "para1": "Weebụsaịtị anyị na-eji cookies na teknụzụ yiri ya iji melite ahụmịhe onye ọrụ, hazie ọdịnaya, ma nyochaa arụmọrụ saịtị. Ị nwere ike gbanyụọ cookies na ntọala nchọgharị gị, mana nke a nwere ike imetụta ụfọdụ njirimara.",
+    "para2": "Maka nkọwa zuru ezu, biko lee Atụmatụ Cookies anyị."
+  },
+
+  "section11": {
+    "title": "11. Mmelite na Atụmatụ Nzuzo a",
+    "para": "Anyị nwere ike imelite Atụmatụ Nzuzo a site n’oge ruo n’oge. A ga-ebipụta mmelite ọ bụla yana ụbọchị mmalite ọhụrụ. Anyị na-adụ gị ọdụ ka ị na-enyocha atụmatụ a ugboro ugboro."
+  },
+
+  "section12": {
+    "title": "12. Kpọtụrụ Anyị",
+    "intro": "Ọ bụrụ na ị nwere ajụjụ ọ bụla ma ọ bụ chọọ iji ikike gị, biko kpọtụrụ anyị:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\n4th floor Old Pune - Mumbai highway,\nOpposite Ranka Jewellers,\nPimpri, Pune, India\nPIN: 411018"
+  }
+}

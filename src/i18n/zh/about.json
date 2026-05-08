@@ -1,0 +1,102 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "构建信任",
+      "descriptionLines": [
+        "MST 区块链由一支具有远见的开发者和创新者团队打造，",
+        "他们共同坚信去中心化所蕴含的变革力量。秉持着对透明性与安全性的坚定承诺，",
+        "我们与全球的验证者、开发者以及网络公民协作，共同重塑数字化格局。",
+        "我们的去中心化协议向所有人开放参与，提供一个简单（SARAL）且安全的平台入口，",
+        "用于创造现实世界的价值，并推动一个以协作与信任为驱动力的未来。"
+      ],
+      "footerLine1": "加入我们，一同引领迈向更加公平的数字化",
+      "footerLine2": "未来。"
+    },
+    "foundersSection": {
+      "title": "MST 区块链创始人",
+      "subtitle": "“掌舵未来的远见者 —— 与我们的创始人建立联系”",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "创始人兼首席执行官"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "联合创始人兼董事"
+        }
+      ]
+    },
+    "beliefsSection": {
+      "title": "我们的信念",
+      "cards": [
+        {
+          "title": "赋能公平的未来",
+          "description": "我们相信每个人都应享有公平、去中心化的数字生态系统。借助区块链，个人能够在全球范围内获得价值创造与所有权的机会。"
+        },
+        {
+          "title": "社区是我们的核心",
+          "description": "我们的使命在于培育不断成长的生态系统，通过支持开发者、合作伙伴和用户，共同推动区块链创新。"
+        },
+        {
+          "title": "通过区块链改变世界",
+          "description": "我们致力于加速区块链技术的普及，提供切实可行的价值与去中心化网络解决方案。"
+        },
+        {
+          "title": "推进安全性与去中心化",
+          "description": "我们构建的协议持续提升安全性与去中心化程度，在确保高效运行的同时，赋能全球参与者社区。"
+        }
+      ]
+    },
+    "knowledgeHubSection": {
+      "title": "知识中心",
+      "subtitle": "欢迎来到 MST 区块链知识中心，在这里，创新与洞见相遇。",
+      "description": "访问精选视频、系统化教程以及独家问答，深入了解 MST 区块链背后的愿景。",
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST 区块链：重要公告",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST 区块链：添加 MSTC 网络并连接钱包",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST 区块链注册与 KYC 流程",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "2025 商业蓝图：增长与创新战略",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST 区块链 - 连接钱包的流程",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST 区块链 - 购买 MST 分额的流程",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST 区块链 - KYC 验证流程",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "MASTERSTROKE TECHNOSOFT 启动仪式活动",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+    "communityEngagementSection": {
+      "title": "社区互动",
+      "subtitle": "通过专属的 WhatsApp 群组与频道，保持与我们蓬勃发展的社区紧密联系并积极参与。"
+    }
+  }
+}

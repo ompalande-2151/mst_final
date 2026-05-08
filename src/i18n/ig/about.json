@@ -1,0 +1,105 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Iwulite Ntụkwasị Obi",
+      "descriptionLines": [
+        "MST Blockchain bụ ọrụ otu ndị mmepe na ndị ọhụụ nwere echiche miri emi",
+        "ndị kesara nkwenkwe siri ike n’ike mgbanwe nke decentralization.",
+        "Site n’ịkwado eziokwu na nchedo, anyị na-arụkọ ọrụ na obodo zuru ụwa ọnụ",
+        "nke validators, developers, na netizens iji gbanwee ala dijitalụ.",
+        "Usoro decentralised anyị na-akpọ onye ọ bụla ka o sonyere, na-enye nnweta SARAL na ikpo okwu dị nchebe",
+        "maka ịmepụta uru n’ezi ụwa na iwulite ọdịnihu dabere na mmekorita na ntụkwasị obi."
+      ],
+      "footerLine1": "Soro anyị ka anyị na-eduga ụzọ gaa n’ụwa dijitalụ",
+      "footerLine2": "ziri ezi."
+    },
+
+    "foundersSection": {
+      "title": "Ndị Guzobere MST Blockchain",
+      "subtitle": "\"Ndị nwere ọhụụ n’isi — Zute Ndị Guzobere Anyị\"",
+      "founders": [
+        { "name": "Mahendra Dhomase", "role": "Onye Guzobere & CEO" },
+        {
+          "name": "Pramod Borate",
+          "role": "Onye Guzobere Na Mmekọrịta & Director"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "Nkwenkwe Anyị",
+      "cards": [
+        {
+          "title": "Ikwado Ọdịnihu Ziri Ezi",
+          "description": "Anyị kwenyere na onye ọ bụla kwesị inweta ohere n’ime usoro dijitalụ ziri ezi na decentralised."
+        },
+        {
+          "title": "Obodo Dị Ka Obi Anyị",
+          "description": "Ebumnuche anyị bụ iwulite usoro na-eto eto site n’ịkwado developers, partners, na users."
+        },
+        {
+          "title": "Ịgbanwe Ụwa Site na Blockchain",
+          "description": "Anyị raara onwe anyị nye ime ka blockchain nabata ngwa ngwa ma mee ka uru ya pụta ìhè."
+        },
+        {
+          "title": "Ịkwalite Nchedo na Decentralization",
+          "description": "Anyị na-ewulite protocols na-eme ka nchedo na decentralization sie ike maka obodo zuru ụwa ọnụ."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Ebe Amamihe",
+      "subtitle": "Nabata na Ebe Amamihe MST Blockchain, ebe mmepe ọhụrụ na nghọta na-ezukọ.",
+      "description": "Nweta vidio ahọpụtara, nkuzi zuru ezu, na ajụjụ & azịza pụrụ iche.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Ọkwa Dị Mkpa",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Tinye MSTC Network & Jikọọ Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "Ndebanye Aha MST Blockchain & Usoro KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Blueprint Azụmahịa 2025: Atụmatụ Maka Mmụba na Mmepe Ọhụụ",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST Blockchain – Usoro Isi Jikọọ Wallet Gị",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST Blockchain – Usoro Isi Zụta MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain – Usoro Nyocha KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Emume Mmeghe Maka MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Mmekọrịta Obodo",
+      "subtitle": "Nọgide na-ejikọtara na obodo anyị na-arụsi ọrụ ike site na WhatsApp group na channel."
+    }
+  }
+}

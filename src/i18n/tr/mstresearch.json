@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Bilgi ve İnovasyonla",
+    "titleLine2": "Blockchain’i İleri Taşıyoruz",
+    "description": "MST Araştırma Programı, blok zinciri teknolojisinin bir sonraki sınırlarını keşfetmek isteyen araştırmacıları, akademisyenleri ve yenilikçileri bir araya getirmek için tasarlanmıştır. Üniversiteler, araştırma laboratuvarları ve sektör uzmanları arasındaki iş birliğini teşvik ederek, merkeziyetsiz sistemlerin sınırlarını zorlamayı ve gerçek dünya kullanımına yönelik çözümler üretmeyi hedefliyoruz."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Odaklandığımız",
+    "titleLine2": "Alanlar",
+    "items": [
+      {
+        "title": "Temel Blockchain Araştırmaları",
+        "description": "Mutabakat, ölçeklenebilirlik, birlikte çalışabilirlik ve güvenlik iyileştirmeleri."
+      },
+      {
+        "title": "Uygulamalı Araştırmalar",
+        "description": "Finans, tedarik zinciri, oyun, perakende ve kamu altyapısında gerçek dünya kullanımı."
+      },
+      {
+        "title": "Disiplinlerarası Çalışmalar",
+        "description": "Blockchain’i yapay zeka, IoT, siber güvenlik ve yönetişim modelleriyle birlikte incelemek."
+      },
+      {
+        "title": "Politika ve Yönetişim",
+        "description": "Merkeziyetsizliği uyum ve düzenlemelerle dengeleyen çerçevelerin araştırılması."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Kimler Katılabilir",
+    "cards": [
+      {
+        "title": "Üniversiteler ve Kolejler",
+        "description": "Blockchain kavramları ve uygulamaları üzerine araştırma yapmak isteyen akademisyenler ve öğrenciler."
+      },
+      {
+        "title": "Bağımsız Araştırmacılar",
+        "description": "Blockchain teori ve pratiğini ileri taşımaya tutkulu bireyler."
+      },
+      {
+        "title": "Sektör Uzmanları",
+        "description": "Uygulamalı araştırmalar için pratik zorluklar ve sektör içgörüleri sunan profesyoneller."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Programın Avantajları",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Araştırma Hibeleri ve Finansman",
+        "description": "Onaylanan projeler ve akademik çalışmalar için destek."
+      },
+      {
+        "number": 2,
+        "title": "İş Birliği Fırsatları",
+        "description": "MST Vakfı, sektör liderleri ve küresel araştırmacılarla ortaklık kurma imkânı."
+      },
+      {
+        "number": 3,
+        "title": "Yayın Desteği",
+        "description": "Araştırmalarınızı MST dergilerinde, raporlarında ve küresel konferanslarda sergileyin."
+      },
+      {
+        "number": 4,
+        "title": "Erken Erişim",
+        "description": "MST Testnet, geliştirici araçları ve yeni ortaya çıkan protokollerle çalışma fırsatı."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Nasıl Çalışır",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Araştırma teklifinizi MST Community Hub üzerinden gönderin."
+      },
+      {
+        "number": 2,
+        "title": "Seçilen başvuru sahipleri mentorluk, kaynaklar ve MST altyapısına erişim elde eder."
+      },
+      {
+        "number": 3,
+        "title": "Araştırmanızı yürütün ve diğer uzmanlarla iş birliği yapın."
+      },
+      {
+        "number": 4,
+        "title": "Bulgularınızı yayımlayın ve MST Blockchain’in büyümesine katkıda bulunun."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Neden Katılmalısınız?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Yeni nesil blockchain teknolojisinin yönünü etkileme fırsatı."
+      },
+      {
+        "number": "/02",
+        "text": "Teori ile gerçek dünya kullanımı arasındaki boşluğu kapatma."
+      },
+      {
+        "number": "/03",
+        "text": "MST ekosisteminde bir düşünce lideri olarak güvenilirlik kazanma."
+      },
+      {
+        "number": "/04",
+        "text": "Merkeziyetsiz inovasyonu yönlendiren küresel bir ağın parçası olma."
+      }
+    ]
+  }
+}

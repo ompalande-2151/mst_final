@@ -1,0 +1,190 @@
+{
+  "pageTitle": "POLÍTICA DE COMBATE À LAVAGEM DE DINHEIRO",
+
+  "intro1": "Esta política foi elaborada à luz das normas de Prevenção à Lavagem de Dinheiro (AML) e Combate ao Financiamento do Terrorismo (CFT), conforme alteradas — obrigações dos Intermediários sob a Lei de Prevenção à Lavagem de Dinheiro de 2002 (“Lei”) e as regras nela estabelecidas, após a realização das alterações necessárias na Política de Prevenção à Lavagem de Dinheiro existente da Empresa.",
+
+  "intro2": "A política da Empresa é proibir e prevenir ativamente a lavagem de dinheiro e qualquer atividade que facilite a lavagem de dinheiro ou o financiamento do terrorismo. A Lavagem de Dinheiro (LD) é geralmente entendida como a prática de atos destinados a ocultar ou disfarçar a verdadeira origem de recursos ou ativos provenientes de atividades criminosas, de modo que aparentem ter origem legítima ou constituam ativos legítimos.",
+
+  "section1": {
+    "title": "1. Iniciativas da MST",
+    "description": "O objetivo básico da Política AML é estabelecer um sistema para que a MST participe dos esforços internacionais contra a Lavagem de Dinheiro (LD) e cumpra devidamente as diretrizes detalhadas nos diversos requisitos legais vigentes, conforme alterados periodicamente, bem como outras disposições legais, garantindo que a MST não seja utilizada como veículo para LD. A estrutura AML da MST atenderá aos requisitos regulatórios atuais."
+  },
+
+  "section2": {
+    "title": "2. Escopo:",
+    "description": "Esta Política AML estabelece os padrões de conformidade AML e é aplicável a todas as atividades da MST."
+  },
+
+  "section3": {
+    "title": "3. Objetivos da Política:",
+    "points": [
+      "Estabelecer uma estrutura para adoção de procedimentos e controles AML adequados nas operações/processos de negócios da MST.",
+      "Implementar controles apropriados para detecção e comunicação de atividades suspeitas de acordo com as leis aplicáveis e procedimentos estabelecidos.",
+      "Cumprir as leis aplicáveis e diretrizes regulatórias.",
+      "Tomar as medidas necessárias para garantir que os funcionários envolvidos sejam devidamente treinados em procedimentos KYC/AML.",
+      "Auxiliar as agências de aplicação da lei em seus esforços para investigar e rastrear lavadores de dinheiro."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Diretor Responsável – Designação e Deveres:",
+    "description": "O Diretor de Conformidade atuará como ponto central de referência para facilitar o reporte de transações suspeitas, desempenhando papel ativo na identificação e avaliação de transações potencialmente suspeitas. As responsabilidades incluem monitorar a conformidade da empresa com as obrigações AML, supervisionar a manutenção de registros AML, comunicação e treinamento dos funcionários. O Diretor Responsável garantirá o envio dos relatórios necessários à Unidade de Inteligência Financeira (FIU-IND)."
+  },
+
+  "section5": {
+    "title": "5. Due Diligence do Cliente:",
+    "para1": "No momento da abertura da conta, a empresa verificará os registros de identidade e endereço atual, incluindo endereço permanente, a natureza do negócio do cliente e sua situação financeira, seguindo rigorosamente as normas KYC.",
+    "para2": "As normas KYC serão conduzidas de acordo com as políticas estabelecidas, incluindo Due Diligence Reforçada para clientes considerados de ‘Alto Risco’.",
+    "para3": "A abertura da conta ocorrerá somente após a conclusão e verificação de toda a documentação exigida, com conferência dos documentos originais.",
+    "additionalTitle": "Adicionalmente, as seguintes normas deverão ser observadas:",
+    "norms": [
+      "Nenhuma conta será aberta com nome fictício, benami ou anônimo.",
+      "Classificação de clientes em baixo, médio e alto risco.",
+      "Coleta de documentação conforme exigências da Lei de Prevenção à Lavagem de Dinheiro de 2002.",
+      "Consulta às autoridades competentes em casos de operações suspeitas.",
+      "Pagamentos somente por meios bancários rastreáveis; transações em dinheiro não são permitidas.",
+      "Verificação razoável de antecedentes do cliente.",
+      "Em caso de falha na verificação de identidade, a conta não será aberta.",
+      "Nenhuma conta será aberta sem cópia do PAN Card.",
+      "Manutenção de registros por dez anos após o encerramento da conta."
+    ],
+    "cscList": [
+      "Clientes não residentes",
+      "Clientes de alto patrimônio líquido",
+      "ONGs, fundações e instituições de caridade",
+      "Pessoas Politicamente Expostas (PEP)",
+      "Empresas com participação familiar significativa",
+      "Clientes em países de alto risco",
+      "Clientes não presenciais",
+      "Clientes com reputação duvidosa"
+    ],
+    "conclusion": "A lista acima é apenas ilustrativa, e a empresa exercerá julgamento independente conforme exigido pelas normas KYC vigentes."
+  },
+
+  "section6": {
+    "title": "6. Monitoramento e Comunicação de Transações",
+    "intro": "A MST implementará ferramentas de análise blockchain para identificar transações suspeitas, incluindo:",
+    "list": [
+      "Transações com carteiras vinculadas à dark web.",
+      "Transações frequentes ou de alto valor de jurisdições de alto risco.",
+      "Uso de mixers, tumblers ou tecnologias de privacidade."
+    ],
+    "note": "As transações suspeitas identificadas serão reportadas imediatamente à FIU-IND."
+  },
+
+  "section7": {
+    "title": "7. Proibição de Transações com Provedores de Serviços de Ativos Virtuais Não Regulamentados",
+    "content": "A MST não realizará transações com provedores de serviços de ativos virtuais não regulamentados ou plataformas sem mecanismos de conformidade AML/KYC."
+  },
+
+  "section8": {
+    "title": "8. Restrições a Clientes de Alto Risco",
+    "intro": "A MST reserva-se o direito de recusar ou restringir transações nos seguintes casos:",
+    "list": [
+      "Clientes listados em sanções globais.",
+      "Uso de moedas de privacidade ou carteiras anônimas.",
+      "Origem dos fundos não verificável.",
+      "Clientes previamente reportados em STRs."
+    ]
+  },
+
+  "section9": {
+    "title": "9. Restrições a Transações em Dinheiro e Pagamentos de Terceiros",
+    "content": "A MST proíbe estritamente pagamentos em dinheiro. Todas as transações devem ocorrer por canais bancários rastreáveis."
+  },
+
+  "section10": {
+    "title": "10. Obrigações de Manutenção de Registros",
+    "intro": "A MST manterá registros de transações por no mínimo dez (10) anos.",
+    "list": [
+      "Endereços de carteiras do remetente e destinatário.",
+      "Hash da transação.",
+      "Registros de IP.",
+      "Comunicações relacionadas ao KYC."
+    ],
+    "note": "Os registros serão fornecidos às autoridades competentes quando solicitado."
+  },
+
+  "section11": {
+    "title": "11. Conformidade com Sanções e Jurisdições Proibidas",
+    "description": "A MST cumprirá sanções impostas pelo Conselho de Segurança da ONU, FATF, RBI e Ministério das Finanças.",
+    "list": [
+      "Países listados pela FATF.",
+      "Países sob sanções econômicas.",
+      "Jurisdições que não cumpram normas AML/KYC."
+    ]
+  },
+
+  "section12": {
+    "title": "12. Obrigações de Reporte à FIU-IND",
+    "intro": "A MST apresentará os seguintes relatórios:",
+    "list": [
+      "Transações suspeitas.",
+      "Transações em dinheiro acima de INR 10 lakhs.",
+      "Pagamentos internacionais acima de INR 5 lakhs."
+    ],
+    "note": "Casos de financiamento ao terrorismo serão comunicados imediatamente."
+  },
+
+  "section13": {
+    "title": "13. Não Conformidade e Penalidades",
+    "description": "Qualquer violação desta política resultará em rescisão imediata e possível comunicação às autoridades."
+  },
+
+  "section14": {
+    "title": "14. Manutenção de Registros:",
+    "intro": "O Diretor Responsável garantirá a manutenção dos seguintes registros:",
+    "records": [
+      "Todas as transações em dinheiro conforme regulamentos.",
+      "Transações conectadas realizadas dentro de um mês.",
+      "Transações suspeitas."
+    ],
+    "finalNote": "Os registros estarão disponíveis às autoridades investigativas sempre que solicitado."
+  },
+
+  "section15": {
+    "title": "15. Retenção de Registros:",
+    "description": "Os registros de clientes serão mantidos por cinco (5) anos após o encerramento das transações."
+  },
+
+  "section16": {
+    "title": "16. Monitoramento de Contas para Atividades Suspeitas:",
+    "intro": "As seguintes atividades serão tratadas como sinais de alerta:",
+    "list": [
+      "Dificuldade na verificação de identidade.",
+      "Origem dos fundos pouco clara.",
+      "Transações incomuns ou sem justificativa econômica."
+    ]
+  },
+
+  "section17": {
+    "title": "17. Auditoria Interna:",
+    "description": "A Auditoria Interna garantirá a conformidade com políticas e controles AML."
+  },
+
+  "section18": {
+    "title": "18. Contratação, Treinamento de Funcionários e Educação do Investidor:",
+    "para1": "O treinamento poderá incluir materiais educativos, vídeos e palestras.",
+    "para2": "Os clientes serão conscientizados sobre os requisitos AML."
+  },
+
+  "section19": {
+    "title": "19. Monitoramento da Conduta dos Funcionários:",
+    "description": "As contas dos funcionários estão sujeitas aos mesmos procedimentos AML."
+  },
+
+  "section20": {
+    "title": "20. Comunicação Confidencial de Não Conformidade AML:",
+    "description": "As denúncias são confidenciais e não resultam em retaliação."
+  },
+
+  "section21": {
+    "title": "21. Revisão",
+    "description": "A política será revisada periodicamente."
+  },
+
+  "section22": {
+    "title": "22. Comunicação",
+    "description": "Esta política será comunicada a todos os funcionários e partes relevantes."
+  }
+}

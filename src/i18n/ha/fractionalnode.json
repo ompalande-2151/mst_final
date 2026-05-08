@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Mallaki Sashe na MST Blockchain",
+      "descriptionLines1": "Fara karɓar ladan validator ta hanyar mallakar wani kaso na",
+      "descriptionLines2": "node — babu buƙatar kayan aiki, babu buƙatar rubuta lamba.",
+      "cta": "Saya Yanzu"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Daga Rajista zuwa",
+      "titleLines2": "Lada a cikin Mintuna",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Ƙirƙiri Asusu",
+          "description": "Yi rajista a tasharmu kuma kammala tantancewar KYC.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Yi Biyan Kuɗi",
+          "description": "Biyaa cikin tsaro da kuɗin da ka fi so.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Mallaki Rabonka",
+          "description": "Bayan tabbatarwa, ka sami mallaka akan-chain da ladan validator.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Me Ya Sa Fractional",
+      "titleLines2": "Validators?",
+
+      "features": [
+        {
+          "text": "Babu buƙatar kayan aiki masu tsada ko aiki na awa 24/7.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Fara da kaɗan — saya koda fraction 1.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Mallaka cikakke akan-chain tare da rarraba lada a bayyane.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Karɓi kaso daga ladan block 200 MST a kowane block da aka tantance.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Mallaka cikakke akan-chain tare da rarraba lada a bayyane.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Fara da kaɗan — saya koda fraction 1.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Mallaka cikakke akan-chain tare da rarraba lada a bayyane.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Karɓi kaso daga ladan block 200 MST a kowane block da aka tantance.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Ladan Blockchain",
+      "titleLine2": "Ba tare da Shingayen Fasaha ba",
+      "point1": {
+        "text": "Babu command line, babu wahalar shigar da software."
+      },
+      "point2": {
+        "text": "Sarrafa rabonka da ladanka ta hanyar",
+        "highlight": "dashboard na yanar gizo mai sauƙi."
+      },
+      "point3": {
+        "text": "Sa ido kan aikin validator, lada, da tarihin biya nan take."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Kare Rabonka",
+      "titleLine2": "Yau",
+      "descriptionLine1": "Rabukan node na validator suna da iyaka. Da zarar sun ƙare, lada",
+      "descriptionLine2": "ana rarraba su ga masu riƙe — ana rubuta su har abada akan-chain.",
+      "buttonText": "Saya Yanzu"
+    }
+  }
+}

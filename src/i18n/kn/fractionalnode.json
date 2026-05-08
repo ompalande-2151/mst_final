@@ -1,0 +1,115 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST Blockchain ನ ಒಂದು ಭಾಗವನ್ನು ಹೊಂದಿರಿ",
+      "descriptionLines1": "ಒಂದು ನೋಡ್‌ನ ಒಂದು ಭಾಗವನ್ನು ಹೊಂದುವ ಮೂಲಕ ಪರಿಶೀಲಕ ಬಹುಮಾನಗಳನ್ನು ಪಡೆಯಲು ಪ್ರಾರಂಭಿಸಿ",
+      "descriptionLines2": "— ಯಾವುದೇ ಹಾರ್ಡ್‌ವೇರ್ ಬೇಡ, ಕೋಡಿಂಗ್ ಅಗತ್ಯವಿಲ್ಲ.",
+      "cta": "ಈಗ ಖರೀದಿಸಿ"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "ಸೈನ್-ಅಪ್‌ನಿಂದ",
+      "titleLines2": "ನಿಮಿಷಗಳಲ್ಲಿ ಬಹುಮಾನಗಳಿಗೆ",
+      "steps": [
+        {
+          "id": "1",
+          "title": "ಖಾತೆ ರಚಿಸಿ",
+          "description": "ನಮ್ಮ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸೈನ್ ಅಪ್ ಮಾಡಿ ಮತ್ತು KYC ಪರಿಶೀಲನೆ ಪೂರ್ಣಗೊಳಿಸಿ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "ಪಾವತಿ ಮಾಡಿ",
+          "description": "ನಿಮ್ಮ ಇಷ್ಟದ ಕರೆನ್ಸಿಯಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಪಾವತಿ ಮಾಡಿ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "ನಿಮ್ಮ ಫ್ರಾಕ್ಷನ್ ಅನ್ನು ಹೊಂದಿರಿ",
+          "description": "ದೃಢೀಕರಣದ ನಂತರ, ಆನ್-ಚೈನ್ ಮಾಲೀಕತ್ವ ಮತ್ತು ಪರಿಶೀಲಕ ಬಹುಮಾನಗಳನ್ನು ಪಡೆಯಿರಿ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ಏಕೆ ಫ್ರಾಕ್ಷನಲ್",
+      "titleLines2": "ಪರಿಶೀಲಕರು?",
+      "features": [
+        {
+          "text": "ಖರ್ಚುಬರುವ ಹಾರ್ಡ್‌ವೇರ್ ಅಥವಾ 24/7 ಅಪ್‌ಟೈಮ್ ಅಗತ್ಯವಿಲ್ಲ.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ಸಣ್ಣದಾಗಿ ಪ್ರಾರಂಭಿಸಿ — ಕೇವಲ 1 ಫ್ರಾಕ್ಷನ್ ಖರೀದಿಸಿ.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ಪಾರದರ್ಶಕ ಬಹುಮಾನ ವಿತರಣೆಯೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಆನ್-ಚೈನ್ ಮಾಲೀಕತ್ವ.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ಪ್ರತಿ ಮಾನ್ಯಗೊಳಿಸಿದ ಬ್ಲಾಕ್‌ಗೆ 200 MST ಬ್ಲಾಕ್ ಬಹುಮಾನಗಳಲ್ಲಿ ಒಂದು ಪಾಲು ಪಡೆಯಿರಿ.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "ಪಾರದರ್ಶಕ ಬಹುಮಾನ ವಿತರಣೆಯೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಆನ್-ಚೈನ್ ಮಾಲೀಕತ್ವ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ಸಣ್ಣದಾಗಿ ಪ್ರಾರಂಭಿಸಿ — ಕೇವಲ 1 ಫ್ರಾಕ್ಷನ್ ಖರೀದಿಸಿ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ಪಾರದರ್ಶಕ ಬಹುಮಾನ ವಿತರಣೆಯೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಆನ್-ಚೈನ್ ಮಾಲೀಕತ್ವ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ಪ್ರತಿ ಮಾನ್ಯಗೊಳಿಸಿದ ಬ್ಲಾಕ್‌ಗೆ 200 MST ಬ್ಲಾಕ್ ಬಹುಮಾನಗಳಲ್ಲಿ ಒಂದು ಪಾಲು ಪಡೆಯಿರಿ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "ಬ್ಲಾಕ್‌ಚೇನ್ ಬಹುಮಾನಗಳು",
+      "titleLine2": "ತಾಂತ್ರಿಕ ಅಡೆತಡೆಗಳಿಲ್ಲದೆ",
+      "point1": {
+        "text": "ಕಮಾಂಡ್ ಲೈನ್ ಇಲ್ಲ, ಸಂಕೀರ್ಣ ಸಾಫ್ಟ್‌ವೇರ್ ಸೆಟಪ್ ಇಲ್ಲ."
+      },
+      "point2": {
+        "text": "ನಿಮ್ಮ ಫ್ರಾಕ್ಷನ್‌ಗಳು ಮತ್ತು ಬಹುಮಾನಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+        "highlight": "ಸರಳ ವೆಬ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಮೂಲಕ."
+      },
+      "point3": {
+        "text": "ಪರಿಶೀಲಕ ಕಾರ್ಯಕ್ಷಮತೆ, ಬಹುಮಾನಗಳು ಮತ್ತು ಪಾವತಿ ಇತಿಹಾಸವನ್ನು ತಕ್ಷಣವೇ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "ನಿಮ್ಮ ಫ್ರಾಕ್ಷನ್ ಅನ್ನು ಸುರಕ್ಷಿತಗೊಳಿಸಿ",
+      "titleLine2": "ಇಂದು",
+      "descriptionLine1": "ಪರಿಶೀಲಕ ನೋಡ್ ಫ್ರಾಕ್ಷನ್‌ಗಳು ಸೀಮಿತವಾಗಿವೆ. ಮಾರಾಟವಾದ ನಂತರ, ಬಹುಮಾನಗಳು",
+      "descriptionLine2": "ಹೊಂದಿದವರಿಗೆ ಹಂಚಲಾಗುತ್ತವೆ — ಶಾಶ್ವತವಾಗಿ ಆನ್-ಚೈನ್‌ನಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ.",
+      "buttonText": "ಈಗ ಖರೀದಿಸಿ"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Mari Mendefinisikan Ulang",
+    "title2": "Masa Depan",
+    "description": "Lanskap dunia digital saat ini masih dipenuhi oleh sistem yang tidak transparan dan kontrol yang terbatas, yang sering kali menempatkan kekuasaan di tangan segelintir pihak. MST Blockchain memiliki misi untuk menciptakan ekosistem yang lebih adil, di mana pengguna dan platform dapat berkembang bersama dengan keamanan kriptografi tingkat lanjut dan kepemilikan data yang sesungguhnya.",
+
+    "timeline": {
+      "title": "Linimasa",
+      "subtitle": "Peta Jalan",
+      "description": "Peta jalan kami, dari konsep hingga peluncuran, memandu Anda melalui setiap fase untuk perjalanan pengembangan yang mulus, efisien, dan sukses.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Kuartal 1",
+          "description": "Konseptualisasi & Ideasi"
+        },
+        {
+          "id": "q2",
+          "quarter": "Kuartal 2",
+          "description": "Pendirian Perusahaan & Kickstart Pengembangan"
+        }
+      ]
+    }
+  }
+}

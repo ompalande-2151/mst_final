@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Kọ́",
+    "build": "Kọ́",
+    "community": "Àwùjọ",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Àwọn Ojútùú",
+
+    "links1": {
+      "blockValidation": "Ilana Ìmúdájú Block",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Fractional Validator Láìsí Kóòdù",
+      "solidity": "Solidity : Èdè Ìṣètò EVM",
+      "transparency": "Ìmúlòlùfẹ́"
+    },
+
+    "links2": {
+      "retail": "Títà, Ìṣòwò & Pq Ipese",
+      "nft": "NFT, Ọnà & Àṣà",
+      "defi": "Ináwó Tí a Pín Kaakiri (DeFi)",
+      "enterprise": "Àwọn App Ilé-iṣẹ́ Fún Oníbàárà",
+      "institution": "Àwọn Ilé-iṣẹ́ & Ọjà Olú-ìlú"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Àwọn Orísun Developers",
+    "title2": "Atilẹ́yìn & Àwọn Ètò",
+
+    "links1": {
+      "docs": "Documentation",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Ètò Grant",
+      "forum": "Forum Atilẹ́yìn Developers",
+      "personalSupport": "Atilẹ́yìn Developers Ti Ara ẹni"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Àwùjọ & Ìfarapa",
+    "title2": "Ìròyìn & Àǹfààní",
+
+    "links1": {
+      "hub": "Hub Àwùjọ",
+      "ambassador": "Ètò Aṣojú",
+      "teamPartners": "Ẹgbẹ́ & Àwọn Alábàáṣiṣẹ́"
+    },
+
+    "links2": {
+      "about": "Nípa",
+      "research": "Ètò Ìwádìí",
+      "blogs": "Àwọn Bulọọgi"
+    }
+  },
+
+  "highlights": {
+    "heading": "Àwọn Àfihàn",
+    "latestTweet": "Tweet Tuntun"
+  },
+
+  "language": {
+    "label": "Èdè",
+    "en": "Gẹ̀ẹ́sì",
+    "hi": "Hindi"
+  }
+}

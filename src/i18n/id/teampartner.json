@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Tim & Mitra",
+    "description1": "Tim dan kemitraan kami terdiri dari para ahli teknologi blockchain berpengalaman dan veteran industri yang berdedikasi untuk mendorong inovasi serta memberikan nilai luar biasa kepada para pengguna kami.",
+    "description2": "Kemitraan strategis telah terjalin dengan para pemimpin di sektor keuangan, real estat, dan manajemen rantai pasok, memastikan MST Blockchain mampu menjawab permasalahan dunia nyata secara efektif dan berkembang untuk memenuhi kebutuhan berbagai industri."
+  },
+
+  "founder": {
+    "name": "Anggota Pendiri:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Pendiri & CEO",
+      "description": "Sebagai pengusaha berpengalaman dengan lebih dari 20 tahun di bidang konstruksi, teknologi, dan blockchain, saya berdedikasi untuk mendorong pertumbuhan dan inovasi lintas industri. Mulai dari mendirikan Shiv Chidambar Construction hingga ikut mendirikan MST Blockchain (Next Generation Gaming), fokus saya adalah menghadirkan solusi inovatif untuk menjawab tantangan dunia nyata."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Co-Founder dan Direktur",
+      "description": "Dengan 24 tahun pengalaman dalam pengembangan pasar, pemasaran strategis, dan kepemimpinan, saya telah mendorong pertumbuhan di berbagai sektor seperti konstruksi, teknologi, perbankan koperasi, dan gim blockchain. Dari memberikan arahan strategi pemasaran hingga memimpin koperasi dan ikut mendirikan perusahaan gim berbasis blockchain, saya berfokus pada transformasi industri melalui kepemimpinan dan solusi inovatif."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Keahlian Tim",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Pendiri, India Blockchain Alliance\nKetua, Global Alliance for Artificial Intelligence",
+        "description": "Raj merupakan salah satu penasihat blockchain paling dihormati di dunia. Ia adalah pembicara TEDx sebanyak 4 kali. Raj juga menjabat sebagai Chief Board Advisor untuk Nappbooks Ltd, memimpin implementasi layanan E-Notary untuk Pemerintah India. Raj secara rutin berkontribusi di Economic Times, Moneycontrol, Mint, NDTV, Business Standard, dan berbagai media terkemuka lainnya."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Tokoh Blockchain Terkemuka di India,\nPembicara TEDx, Mentor di Apiary.",
+        "description": "Kamlesh dikenal luas sebagai tokoh dan mentor blockchain di India. Ia terlibat dalam berbagai inisiatif blockchain Pemerintah India. Kamlesh adalah Co-Chair Hyperledger India. Selain itu, sesi TEDx-nya tentang blockchain sangat populer di industri blockchain."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Mahasiswa PhD di SP Jain, Mumbai & CEO Brickschain",
+        "description": "Anil memiliki perpaduan kuat antara pengetahuan teknis dan kecakapan bisnis. Ia sangat memahami arsitektur blockchain dan berpengalaman dalam implementasi blockchain di berbagai sektor. Anil juga memiliki pengajuan paten untuk transaksi real estat berbasis blockchain di India."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Penasihat Hukum:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Pendiri - Fathom Legal, Pengacara Korporasi, NLU, Harvard University",
+      "description": "Ishita adalah pengusaha di bidang hukum dengan semangat inovasi dan pola pikir yang berfokus pada pertumbuhan. Firma hukumnya, Fathom Legal Advocates & Corporate Consultants, merupakan pelopor di berbagai bidang penasihat korporasi dan kepatuhan..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Penyedia Solusi Perbankan:",
+    "technologyPartnersTitle": "Mitra Teknologi:"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity Powering Smart Contracts",
+      "titleLine2": "on MST Chain",
+      "descriptionLine1": "The programming language that brings decentralized",
+      "descriptionLine2": "applications to life."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "The Language of Smart",
+      "titleLine2": "Contracts",
+
+      "card1": {
+        "text": "Solidity is the most widely used programming language for creating smart contracts on Ethereum-compatible blockchains — including MST Chain.",
+        "highlight": "smart contracts on",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "It’s a high-level, object-oriented language inspired by JavaScript, Python, and C++.",
+        "highlight": "high-level, object-oriented language",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Solidity code is compiled into EVM bytecode, which runs on the blockchain.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Familiar, Compatible, and",
+      "titleLine2": "Developer-Friendly",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-Compatible",
+          "description": "Contracts written for Ethereum work on MST Chain without changes."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Large Developer Community",
+          "description": "Easier to find support, tools, and open-source code."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Secure & Proven",
+          "description": "Used by top blockchains like Ethereum, BNB Chain, and Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Rich Libraries",
+          "description": "Access to frameworks like OpenZeppelin for secure contract templates."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Let’s Redefine",
+    "titleLine2": "The Future",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Decentralized Finance",
+        "title2": "(DeFi) platforms",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Token standards (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO governance systems",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT marketplaces",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Gaming & metaverse",
+        "title2": "applications",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Start Your Smart Contract Journey",
+    "para": "Whether you're a beginner or an experienced developer, these resources will help you master Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Official Solidity Docs",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum Dev Docs",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Smart Contract Best Practices",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Deploy Your First Smart",
+    "titleLine2": "Contract",
+
+    "descriptionLine1": "MST Chain fully supports Solidity. You can deploy contracts directly",
+    "descriptionLine2Prefix": "using tools like",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "or",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— all connected to",
+    "descriptionLine4": "MST’s RPC endpoint.",
+
+    "ctaButton": "Start Building on MST Chain"
+  }
+}

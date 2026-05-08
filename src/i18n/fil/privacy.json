@@ -1,0 +1,116 @@
+{
+  "title": "Patakaran sa Privacy",
+  "effectiveDate": "Petsa ng Pagkakabisa: ika-1 ng Oktubre 2024",
+
+  "intro": "Sa {{company}} (\"kami,\" \"amin,\" o \"natin\"), ang iyong privacy at ang seguridad ng iyong personal na impormasyon ay may pinakamataas na kahalagahan. Ipinapaliwanag ng Patakaran sa Privacy na ito kung paano namin kinokolekta, ginagamit, pinoprotektahan, at ibinubunyag ang iyong impormasyon, pati na rin ang iyong mga karapatan sa ilalim ng mga naaangkop na batas sa proteksyon ng datos, kabilang ang General Data Protection Regulation (GDPR). Sa paggamit ng aming website ({{website}}) at pakikipag-ugnayan sa aming mga serbisyo, sumasang-ayon ka sa mga kasanayang nakasaad sa Patakaran sa Privacy na ito.",
+
+  "section1": {
+    "title": "1. Impormasyong Kinokolekta Namin",
+
+    "sub1": {
+      "title": "1.1 Impormasyong Direktang Ibinibigay Mo",
+      "content": "Kinokolekta namin ang impormasyon kapag binibisita mo ang aming website o ginagamit ang aming mga serbisyo, kabilang ang mga detalye sa pakikipag-ugnayan tulad ng iyong pangalan, email address, at iba pang impormasyong ibinibigay mo upang makatanggap ng mga update o magtanong tungkol sa aming Proyekto. Kinokolekta rin namin ang impormasyon sa pagbabayad, mga address ng wallet, at mga detalye ng transaksyon na kinakailangan upang maisagawa at maitala ang iyong pagbili."
+    },
+
+    "sub2": {
+      "title": "1.2 Awtomatikong Kinokolektang Impormasyon",
+      "intro": "Kapag nakikipag-ugnayan ka sa aming website, awtomatiko kaming nangangalap ng teknikal na impormasyon:",
+      "device": "Impormasyon sa Device at Paggamit — Kinokolekta namin ang impormasyon tungkol sa iyong device, uri ng browser, IP address, at mga pattern ng paggamit sa aming website. Nakakatulong ang datos na ito upang suriin ang trapiko at mapabuti ang iyong karanasan sa pagba-browse.",
+      "cookies": "Cookies at Mga Teknolohiyang Pang-tracking — Gumagamit ang aming website ng cookies upang maalala ang iyong mga kagustuhan, mapahusay ang functionality, at masuri ang performance ng website. Maaari mong pamahalaan ang cookies sa mga setting ng iyong browser. Para sa higit pang detalye, pakitingnan ang aming patakaran sa cookies."
+    },
+
+    "sub3": {
+      "title": "1.3 Impormasyon mula sa Ikatlong Partido",
+      "content": "Upang sumunod sa mga kinakailangang regulasyon, maaari kaming kumuha ng karagdagang datos mula sa mga third-party provider para sa mga layunin ng KYC (Know Your Customer) at AML (Anti-Money Laundering), kung naaangkop."
+    }
+  },
+
+  "section2": {
+    "title": "2. Layunin at Legal na Batayan ng Pagproseso ng Datos",
+    "intro": "Pinoproseso namin ang personal na datos batay sa ilang legal na batayan na itinakda ng GDPR:",
+    "points": [
+      "Kinakailangan ang pagproseso upang matupad ang aming mga obligasyon kapag bumibili ka ng Nodes o gumagamit ng aming mga serbisyo.",
+      "Maaari naming iproseso ang iyong datos upang sumunod sa mga legal at regulasyong kinakailangan, kabilang ang mga regulasyon sa AML at KYC.",
+      "Ginagamit namin ang iyong datos upang mapabuti ang functionality ng website, suriin ang mga uso ng gumagamit, at mapahusay ang seguridad. Kabilang sa aming lehitimong interes ang pagprotekta sa seguridad ng aming mga serbisyo at pagpapabuti ng aming mga alok.",
+      "Para sa opsyonal na komunikasyong pang-marketing, umaasa kami sa iyong malinaw na pahintulot. Maaari mong bawiin ang pahintulot anumang oras sa pamamagitan ng pakikipag-ugnayan sa amin o paggamit ng opsyong unsubscribe."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Paano Namin Ginagamit ang Iyong Impormasyon",
+    "intro": "Ginagamit namin ang impormasyong kinokolekta upang:",
+    "points": [
+      "Maisagawa ang pagbili at pamamahala ng Nodes at ang pag-access sa MST Blockchain network.",
+      "Mapahusay ang aming website, i-optimize ang karanasan ng gumagamit, at suriin ang performance ng site.",
+      "Matugunan ang mga legal at regulasyong obligasyon (hal. AML/KYC compliance).",
+      "Tumugon sa mga katanungan, magbigay ng customer support, at ipaalam sa iyo ang mga update ng proyekto.",
+      "Magpadala ng komunikasyong pang-marketing kung ikaw ay pumayag. Maaari kang mag-opt out anumang oras."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Pagbabahagi at Pagbubunyag ng Iyong Impormasyon",
+    "intro": "Kami ay nakatuon sa pagprotekta ng iyong privacy at hindi nagbebenta o nakikipagpalitan ng iyong personal na impormasyon. Gayunpaman, maaari kaming magbahagi ng datos sa mga sumusunod na sitwasyon:",
+    "points": [
+      "Mga third-party partner na tumutulong sa pagproseso ng bayad at pagsunod sa regulasyon.",
+      "Pagbubunyag sa mga awtoridad o legal na entidad kung kinakailangan ng batas.",
+      "Paglipat ng datos sakaling magkaroon ng pagsasanib, pagkuha, o pagbebenta ng mga asset."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Mga Hakbang sa Seguridad ng Datos",
+    "content": "Nagpapatupad kami ng mga pamantayang hakbang sa industriya upang maprotektahan ang iyong datos, kabilang ang encryption, mga secure server, at kontroladong access. Ang mga transaksyon sa blockchain ay pampubliko at hindi nababago. Responsibilidad ng mga gumagamit na protektahan ang kanilang mga private key, dahil ang pagkawala nito ay maaaring magresulta sa pagkawala ng access sa Node."
+  },
+
+  "section6": {
+    "title": "6. Pandaigdigang Paglipat ng Datos",
+    "content": "Ang iyong impormasyon ay maaaring maimbak o maproseso sa labas ng iyong bansang tinitirhan. Tinitiyak namin ang mga safeguard na sumusunod sa GDPR para sa mga internasyonal na paglilipat."
+  },
+
+  "section7": {
+    "title": "7. Pagpapanatili ng Datos",
+    "content": "Pinapanatili lamang namin ang personal na datos hangga’t kinakailangan at ligtas na binubura o ginagawang anonymous ang datos kapag hindi na kailangan."
+  },
+
+  "section8": {
+    "title": "8. Iyong mga Karapatan sa Ilalim ng GDPR",
+    "intro": "Sa ilalim ng GDPR, may mga sumusunod na karapatan ang mga gumagamit:",
+    "points": [
+      "Humiling ng access sa iyong personal na datos",
+      "Itama ang maling impormasyon",
+      "Humiling ng pagbura ng iyong datos",
+      "Limitahan ang pagproseso sa ilang kundisyon",
+      "Data portability",
+      "Tumanggi sa pagproseso batay sa lehitimong interes",
+      "Bawiin ang pahintulot anumang oras"
+    ],
+    "contactBefore": "Upang gamitin ang mga karapatang ito, mangyaring makipag-ugnayan sa amin sa",
+    "contactAfter": ". Tumutugon kami sa lahat ng kahilingan alinsunod sa mga itinakdang oras ng GDPR."
+  },
+
+  "section9": {
+    "title": "9. Pagsunod sa Pandaigdigang Pamantayan",
+    "para1": "Ang Patakaran sa Privacy na ito ay binuo alinsunod sa umiiral na mga batas at regulasyon ng India. Kami ay nakatuon sa pagpapanatili ng pinakamataas na pamantayan ng proteksyon ng datos at privacy para sa aming mga gumagamit.",
+    "para2": "Para sa mga residente ng European Union (EU), ang aming mga kasanayan ay naaayon sa General Data Protection Regulation (GDPR). Para sa mga residente ng United States of America (USA), sinusunod namin ang California Consumer Privacy Act (CCPA) at iba pang kaugnay na regulasyon. Para sa mga residente ng UAE, sinusunod namin ang mga naaangkop na batas at regulasyon sa privacy ng datos sa rehiyon.",
+    "para3": "Sa paggamit ng aming mga serbisyo, ang mga gumagamit mula sa iba’t ibang rehiyon ay kusang sumasang-ayon sa mga tuntuning nakasaad sa Patakaran sa Privacy na ito. Patuloy naming sinusubaybayan at ina-update ang aming mga kasanayan upang matiyak ang patuloy na pagsunod sa mga pandaigdigang pamantayan sa privacy."
+  },
+
+  "section10": {
+    "title": "10. Cookies at Mga Teknolohiyang Pang-tracking",
+    "para1": "Gumagamit ang aming website ng cookies at mga katulad na teknolohiya upang mapahusay ang karanasan ng gumagamit, i-personalize ang nilalaman, at suriin ang performance ng site. Maaari mong i-disable ang cookies sa mga setting ng iyong browser, ngunit maaaring maapektuhan nito ang ilang feature ng website.",
+    "para2": "Para sa detalyadong impormasyon tungkol sa paggamit ng cookies, pakitingnan ang aming Patakaran sa Cookies."
+  },
+
+  "section11": {
+    "title": "11. Mga Update sa Patakaran sa Privacy na Ito",
+    "para": "Maaari naming i-update ang Patakaran sa Privacy na ito paminsan-minsan upang ipakita ang mga pagbabago sa aming mga kasanayan o legal na kinakailangan. Ang anumang update ay ipo-post sa aming website kasama ang binagong petsa ng pagkakabisa. Inirerekomenda naming regular mong suriin ang patakarang ito."
+  },
+
+  "section12": {
+    "title": "12. Makipag-ugnayan sa Amin",
+    "intro": "Kung mayroon kang mga tanong, alalahanin, o nais gamitin ang iyong mga karapatan, mangyaring makipag-ugnayan sa amin:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\nIka-4 na Palapag Old Pune - Mumbai highway,\nTapat ng Ranka Jewellers,\nPimpri, Pune, India\nPIN: 411018"
+  }
+}

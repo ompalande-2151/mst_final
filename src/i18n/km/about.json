@@ -1,0 +1,108 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "កសាងភាពទុកចិត្ត",
+      "descriptionLines": [
+        "MST Blockchain ត្រូវបានបង្កើតឡើងដោយក្រុមអ្នកអភិវឌ្ឍ និងអ្នកច្នៃប្រឌិតដែលមានចក្ខុវិស័យ",
+        "ដែលមានជំនឿយ៉ាងមុតមាំលើអំណាចបម្លែងរបស់ការកាត់បន្ថយអំណាចកណ្តាល។ រួមគ្នាដោយ",
+        "ការប្តេជ្ញាចិត្តចំពោះភាពថ្លៃថ្នូរ និងសុវត្ថិភាព យើងសហការជាមួយសហគមន៍សកល",
+        "នៃអ្នកផ្ទៀងផ្ទាត់ អ្នកអភិវឌ្ឍ និង Netizens ដើម្បីបំលែងទិដ្ឋភាពឌីជីថល។",
+        "ព្រូតូកុលកាត់បន្ថយអំណាចកណ្តាលរបស់យើងអញ្ជើញឱ្យមនុស្សគ្រប់គ្នាចូលរួម ដោយផ្តល់នូវការចូលប្រើវេទិកា SARAL និងមានសុវត្ថិភាព",
+        "សម្រាប់ការបង្កើតតម្លៃជាក់ស្តែង និងការបង្កើតអនាគតដែលដឹកនាំដោយការសហការនិងភាពទុកចិត្ត។"
+      ],
+      "footerLine1": "ចូលរួមជាមួយយើង ខណៈពេលដែលយើងដឹកនាំទៅរកឌីជីថលដែលមានភាពយុត្តិធម៌ជាងមុន",
+      "footerLine2": "អនាគត។"
+    },
+
+    "foundersSection": {
+      "title": "ស្ថាបនិកនៃ MST Blockchain",
+      "subtitle": "\"អ្នកមានចក្ខុវិស័យនៅកំពូល — ភ្ជាប់ទំនាក់ទំនងជាមួយស្ថាបនិករបស់យើង\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Founder & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Co-founder & Director"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "ជំនឿរបស់យើង",
+      "cards": [
+        {
+          "title": "អំណាចសម្រាប់អនាគតយុត្តិធម៌",
+          "description": "យើងជឿថាមនុស្សគ្រប់គ្នាគួរតែមានសិទ្ធិចូលប្រើប្រព័ន្ធឌីជីថលដែលមានភាពយុត្តិធម៌ និងកាត់បន្ថយអំណាចកណ្តាល។ ប្លុកឆេនផ្តល់ឱកាសសម្រាប់ការបង្កើតតម្លៃ និងកម្មសិទ្ធិជាសកល។"
+        },
+        {
+          "title": "សហគមន៍ជាស្នូលរបស់យើង",
+          "description": "ការប្តេជ្ញារបស់យើងគឺការបង្កើតប្រព័ន្ធអេកូកំពុងរីកចម្រើន ដោយគាំទ្រអ្នកអភិវឌ្ឍ ដៃគូ និងអ្នកប្រើប្រាស់ក្នុងការជំរុញនវានុវត្តន៍ប្លុកឆេន។"
+        },
+        {
+          "title": "បំលែងពិភពលោកតាមរយៈប្លុកឆេន",
+          "description": "យើងប្តេជ្ញាចិត្តក្នុងការបង្កើនការទទួលយកបច្ចេកវិទ្យាប្លុកឆេន ដោយផ្តល់អត្ថប្រយោជន៍ជាក់ស្តែង និងដំណោះស្រាយបណ្តាញកាត់បន្ថយអំណាចកណ្តាល។"
+        },
+        {
+          "title": "លើកកម្ពស់សុវត្ថិភាព និងការកាត់បន្ថយអំណាចកណ្តាល",
+          "description": "យើងបង្កើតព្រូតូកុលដែលបង្កើនសុវត្ថិភាព និងការកាត់បន្ថយអំណាចកណ្តាល ធានាប្រសិទ្ធភាព និងអំណាចសម្រាប់សហគមន៍សកល។"
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "មជ្ឈមណ្ឌលចំណេះដឹង",
+      "subtitle": "សូមស្វាគមន៍មកកាន់មជ្ឈមណ្ឌលចំណេះដឹង MST Blockchain ដែលនវានុវត្តន៍ជួបជាមួយការយល់ដឹង។",
+      "description": "ចូលប្រើវីដេអូដែលបានជ្រើសរើស មេរៀនពេញលេញ និង Q&A ផ្តាច់មុខ ដែលបង្ហាញពីចក្ខុវិស័យនៅពីក្រោយ MST Blockchain។",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Important Announcement",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Add MSTC Network & Connect Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST Blockchain Registration & KYC Process",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "2025 Business Blueprint: Strategies for Growth and Innovation",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Process to Connect your wallet",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - Process to Buy MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - KYC Verification Process",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Curtain Raiser Event for MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "ការចូលរួមសហគមន៍",
+      "subtitle": "រក្សាការតភ្ជាប់ និងការចូលរួមជាមួយសហគមន៍ដ៏សកម្មរបស់យើង តាមរយៈក្រុម និងឆានែល WhatsApp ដែលបានបង្កើតឡើង។"
+    }
+  }
+}

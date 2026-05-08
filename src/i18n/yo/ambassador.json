@@ -1,0 +1,77 @@
+{
+  "heroSection": {
+    "titleLine1": "Di Ohùn MST Ní",
+    "titleLine2": "Agbègbè Rẹ",
+
+    "paragraph": "Àwùjọ MST ń kó àwọn olùdàgbàsókè, oníṣòwò, aṣàwárí, àti àwọn olùlò ojoojúmọ́ jọ tí wọ́n gbagbọ́ nínú kíkọ blockchain tí ó pin kaakiri tí ó sì ṣetan fún ayé gidi. Boya o wà nibi láti ṣe ìdánwò, dá iṣẹ́ sílẹ̀, tàbí kọ́ ẹ̀kọ́—ìwọ yóò rí ipò rẹ níbí."
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "Àwọn Aṣojú Ìlú",
+        "subtitle": "Darí ìlú rẹ lọ sí ọjọ́ iwájú blockchain.",
+        "description": "Ṣètò ìpàdé, ìdánilẹ́kọ̀ọ́, àti ìṣẹ̀lẹ̀ tí yóò ṣàfihàn MST sí developers, businesses, àti enthusiasts.",
+        "highlightTitle": "Ohun Tí Iwọ Yóò Gba: ",
+        "highlightText": "Ìmúyẹ gẹ́gẹ́ bí Aṣojú Ìlú, àtìlẹ́yìn ìṣẹ̀lẹ̀, ìbáṣepọ̀ pẹ̀lú àwọn olórí àgbáyé, àti ìraye sí ìmúdájú MST kíákíá.",
+        "buttonText": "Forúkọsílẹ̀ gẹ́gẹ́ bí Aṣojú Ìlú",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "Àwọn Aṣojú Kámùpùsì",
+        "subtitle": "Mu MST wá sí yunifásítì rẹ.",
+        "description": "Bẹrẹ́ ẹgbẹ́ akẹ́kọ̀ọ́, gbàgbé hackathon, kí o sì kọ́ àwọn ẹlẹ́gbẹ́ rẹ bí a ṣe ń kọ́ lori MST Testnet.",
+        "highlightTitle": "Ohun Tí Iwọ Yóò Gba: ",
+        "highlightText": "Ìwé-ẹ̀rí òfíṣialì, àǹfààní ìtọ́sọ́nà, ìraye sí grants, àti ìpàdé ẹ̀kọ́ aláyọkà.",
+        "buttonText": "Forúkọsílẹ̀ gẹ́gẹ́ bí Aṣojú Kámùpùsì",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "Àwọn Aṣojú Ilé-iṣẹ́",
+        "subtitle": "Mu MST wá sí ilé-iṣẹ́ rẹ.",
+        "description": "Bẹrẹ́ ẹgbẹ́, gbàgbé hackathon, kí o sì kọ́ àwọn akẹ́gbẹ́ rẹ bí a ṣe ń kọ́ lori MST Testnet.",
+        "highlightTitle": "Ohun Tí Iwọ Yóò Gba: ",
+        "highlightText": "Ìwé-ẹ̀rí òfíṣialì, àǹfààní ìtọ́sọ́nà, ìraye sí grants, àti ìpàdé ẹ̀kọ́ aláyọkà.",
+        "buttonText": "Forúkọsílẹ̀ gẹ́gẹ́ bí Aṣojú Ilé-iṣẹ́",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "Kí Ló Dé Tí O Fi Darapọ̀",
+    "cards": {
+      "card1": {
+        "text": "Di adarí tí a mọ̀ nínú àwùjọ rẹ.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "Ní ìraye sí grants, resources, àti mentorship.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "Sopọ̀ mọ́ nẹ́tíwọ́ọ̀kì àgbáyé ti builders àti innovators.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "Ṣe àkóso ọjọ́ iwájú ìgbàgbọ́ blockchain ayé gidi.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "Bí Ó Ṣe Nṣiṣẹ́",
+    "steps": {
+      "step1": { "title": "Firanṣẹ́ ìforúkọsílẹ̀ rẹ nípasẹ̀ MST Community Hub." },
+      "step2": { "title": "Yan ipa rẹ: Ìlú, Kámùpùsì, tàbí Ilé-iṣẹ́." },
+      "step3": { "title": "Gba ikẹ́kọ̀ọ́ àti resources aláyọkà." },
+      "step4": { "title": "Bẹrẹ́ sí í darí, kọ́, kí o sì dá ipa sílẹ̀." }
+    }
+  }
+}

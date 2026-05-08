@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Impulsionado por IA",
+    "title2": "Onde a Blockchain Encontra",
+    "title3": "O Futuro."
+  },
+
+  "ecosystemPartner": {
+    "title": "Parceiro do Ecossistema MST",
+    "heading1": "Fortalecendo Decisões",
+    "heading2": "Descentralizadas com",
+    "heading3": "Validadores",
+    "description": "Os validadores na MST Blockchain desempenham um papel fundamental ao validar transações e proteger a rede. Por meio da participação no consenso, eles aumentam a descentralização e evitam a censura, garantindo operações contínuas. Os validadores recebem recompensas por meio de programas de recompensa por nós, validação de blocos e incentivos de staking, reforçando o desempenho e a confiabilidade da rede.",
+    "cta": "Explorar Benefícios"
+  },
+
+  "netizensSection": {
+    "badge": "Um Futuro Construído com Confiança e Benefícios Mútuos",
+    "title1": "Netizens",
+    "title2": "Redefinindo",
+    "title3": "Sua Jornada.",
+    "description": "Entre em um cenário digital onde a propriedade e o controle sobre seus ativos são prioridades. Com a MST Blockchain, os netizens podem aproveitar o poder da segurança criptográfica para garantir que seus ativos digitais não apenas estejam protegidos, mas também facilmente acessíveis por meio do nosso inovador protocolo SARAL. Esse ambiente prioriza a justiça e a transparência, colocando os usuários no centro de cada transação. Tenha tranquilidade ao saber que suas interações são seguras e que você pode se envolver plenamente com o mundo digital nos seus próprios termos."
+  },
+
+  "platformsSection": {
+    "badge": "Potencialize Suas Plataformas com a MST Blockchain",
+    "title1": "Plataformas Digitais",
+    "title2": "Vá Mais Longe,",
+    "title3": "Mais Rápido e Mais Inteligente",
+    "description": "A MST Blockchain está revolucionando as plataformas digitais ao oferecer uma infraestrutura segura e descentralizada que aumenta a transparência e a eficiência em diversos setores. Da gestão da cadeia de suprimentos ao mercado imobiliário, saúde e tokenização do mundo real, a MST possibilita transações verificáveis. Seu livro-razão imutável garante a integridade dos dados, eliminando a necessidade de auditorias de terceiros e reduzindo riscos operacionais. Ao integrar a MST, as plataformas digitais podem otimizar seus ecossistemas para escalabilidade, confiança e acesso equitativo, criando uma base sólida para a inovação no cenário digital.",
+    "cta": "Saiba Mais"
+  },
+
+  "pathSection": {
+    "title1": "Seu Caminho para",
+    "title2": "Um Futuro Descentralizado",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Aprenda a Construir",
+        "description": "Acesse documentação, templates iniciais e tutoriais desenvolvidos para fazer você programar rapidamente."
+      },
+      {
+        "id": "s2",
+        "title": "Obtenha Moedas da Testnet",
+        "description": "Use nossa Faucet para receber moedas MST da testnet — suficientes para implantar, iterar e simular condições do mundo real."
+      },
+      {
+        "id": "s3",
+        "title": "Implante na Testnet",
+        "description": "Envie seus contratos inteligentes e a lógica do dApp para a MST Testnet. Valide a lógica, o desempenho e as interações com nós ativos."
+      },
+      {
+        "id": "s4",
+        "title": "Implante na Mainnet",
+        "description": "Após os testes, você estará pronto para entrar em produção. Implante de forma simples na MST Mainnet e disponibilize seu trabalho para o mundo."
+      }
+    ]
+  }
+}

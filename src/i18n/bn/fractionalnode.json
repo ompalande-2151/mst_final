@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST ব্লকচেইনের একটি অংশের মালিক হন",
+      "descriptionLines1": "একটি নোডের অংশের মালিক হয়ে ভ্যালিডেটর রিওয়ার্ড পেতে শুরু করুন",
+      "descriptionLines2": "— কোনো হার্ডওয়্যার নয়, কোনো কোডিংয়ের প্রয়োজন নেই।",
+      "cta": "এখনই কিনুন"
+    },
+  
+    "rewardsSection": {
+      "titleLines1": "সাইন-আপ থেকে",
+      "titleLines2": "মিনিটে রিওয়ার্ড",
+      
+      "steps": [
+        {
+          "id": "1",
+          "title": "অ্যাকাউন্ট তৈরি করুন",
+          "description": "আমাদের পোর্টালে সাইন আপ করুন এবং KYC যাচাইকরণ সম্পন্ন করুন।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "পেমেন্ট করুন",
+          "description": "আপনার পছন্দের মুদ্রায় নিরাপদে পেমেন্ট করুন।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "আপনার ফ্র্যাকশন মালিকানায় নিন",
+          "description": "নিশ্চিতকরণের পর অন-চেইন মালিকানা এবং ভ্যালিডেটর রিওয়ার্ড পান।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "কেন ফ্র্যাকশনাল",
+      "titleLines2": "ভ্যালিডেটর?",
+     
+      "features": [
+        {
+          "text": "দামী হার্ডওয়্যার বা ২৪/৭ আপটাইমের প্রয়োজন নেই।",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ছোট থেকে শুরু করুন — মাত্র ১ ফ্র্যাকশন কিনুন।",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "স্বচ্ছ রিওয়ার্ড বিতরণসহ সম্পূর্ণ অন-চেইন মালিকানা।",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "প্রতি যাচাইকৃত ব্লকে ২০০ MST ব্লক রিওয়ার্ডের অংশ পান।",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "স্বচ্ছ রিওয়ার্ড বিতরণসহ সম্পূর্ণ অন-চেইন মালিকানা।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ছোট থেকে শুরু করুন — মাত্র ১ ফ্র্যাকশন কিনুন।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "স্বচ্ছ রিওয়ার্ড বিতরণসহ সম্পূর্ণ অন-চেইন মালিকানা।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "প্রতি যাচাইকৃত ব্লকে ২০০ MST ব্লক রিওয়ার্ডের অংশ পান।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "ব্লকচেইন রিওয়ার্ড",
+      "titleLine2": "প্রযুক্তিগত বাধা ছাড়াই",
+      "point1": {
+        "text": "কমান্ড লাইন বা জটিল সফটওয়্যার সেটআপের প্রয়োজন নেই।"
+      },
+      "point2": {
+        "text": "একটি",
+        "highlight": "সহজ ওয়েব ড্যাশবোর্ডের মাধ্যমে"
+      },
+      "point3": {
+        "text": "ভ্যালিডেটরের পারফরম্যান্স, রিওয়ার্ড এবং পেআউট ইতিহাস তাৎক্ষণিকভাবে দেখুন।"
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "আজই আপনার ফ্র্যাকশন",
+      "titleLine2": "নিরাপদ করুন",
+      "descriptionLine1": "ভ্যালিডেটর নোড ফ্র্যাকশন সীমিত। একবার বিক্রি শেষ হয়ে গেলে, রিওয়ার্ড",
+      "descriptionLine2": "হোল্ডারদের মধ্যে বিতরণ হয় — স্থায়ীভাবে অন-চেইনে রেকর্ড করা হয়।",
+      "buttonText": "এখনই কিনুন"
+    }
+  }
+}

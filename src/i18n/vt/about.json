@@ -1,0 +1,103 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Xây Dựng Niềm Tin",
+      "descriptionLines": [
+        "MST Blockchain được xây dựng bởi một đội ngũ các nhà phát triển và nhà đổi mới đầy tầm nhìn,",
+        "những người có niềm tin mãnh liệt vào sức mạnh chuyển đổi của phi tập trung hóa. Được gắn kết bởi",
+        "cam kết về tính minh bạch và bảo mật, chúng tôi hợp tác với một cộng đồng toàn cầu gồm",
+        "các trình xác thực, nhà phát triển và cư dân mạng để tái định hình bối cảnh kỹ thuật số.",
+        "Giao thức phi tập trung của chúng tôi mời gọi sự tham gia từ bất kỳ ai, cung cấp quyền truy cập nền tảng SARAL an toàn",
+        "nhằm tạo ra giá trị thực tế và thúc đẩy một tương lai được dẫn dắt bởi sự hợp tác và niềm tin."
+      ],
+      "footerLine1": "Hãy cùng chúng tôi dẫn đầu hành trình hướng tới một nền kinh tế số",
+      "footerLine2": "công bằng hơn trong tương lai."
+    },
+    "foundersSection": {
+      "title": "Những Nhà Sáng Lập MST Blockchain",
+      "subtitle": "\"Những Nhà Lãnh Đạo Tầm Nhìn — Kết Nối Với Các Nhà Sáng Lập Của Chúng Tôi\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Nhà Sáng Lập & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Đồng Sáng Lập & Giám Đốc"
+        }
+      ]
+    },
+    "beliefsSection": {
+      "title": "Niềm Tin Của Chúng Tôi",
+      "cards": [
+        {
+          "title": "Trao Quyền Cho Một Tương Lai Công Bằng",
+          "description": "Chúng tôi tin rằng mọi người đều xứng đáng được tiếp cận một hệ sinh thái kỹ thuật số phi tập trung và công bằng. Với blockchain, cá nhân có thêm cơ hội tạo ra giá trị và quyền sở hữu trên toàn cầu."
+        },
+        {
+          "title": "Cộng Đồng Là Cốt Lõi",
+          "description": "Cam kết của chúng tôi nằm ở việc nuôi dưỡng một hệ sinh thái ngày càng phát triển bằng cách hỗ trợ các nhà phát triển, đối tác và người dùng cùng nhau thúc đẩy đổi mới blockchain."
+        },
+        {
+          "title": "Thay Đổi Thế Giới Thông Qua Blockchain",
+          "description": "Chúng tôi tận tâm thúc đẩy việc áp dụng công nghệ blockchain, mang lại lợi ích thiết thực và các giải pháp mạng phi tập trung."
+        },
+        {
+          "title": "Nâng Cao Bảo Mật và Phi Tập Trung",
+          "description": "Chúng tôi xây dựng các giao thức giúp tăng cường bảo mật và tính phi tập trung, đảm bảo hiệu quả và trao quyền cho cộng đồng toàn cầu."
+        }
+      ]
+    },
+    "knowledgeHubSection": {
+      "title": "Trung Tâm Tri Thức",
+      "subtitle": "Chào mừng bạn đến với Trung Tâm Tri Thức MST Blockchain, nơi đổi mới gặp gỡ tri thức.",
+      "description": "Truy cập các video được tuyển chọn, hướng dẫn toàn diện và phần Hỏi & Đáp độc quyền làm sáng tỏ tầm nhìn đằng sau MST Blockchain.",
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Thông Báo Quan Trọng",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Thêm Mạng MSTC & Kết Nối Ví",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST Blockchain: Quy Trình Đăng Ký & KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Lộ Trình Kinh Doanh 2025: Chiến Lược Tăng Trưởng và Đổi Mới",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Quy Trình Kết Nối Ví Của Bạn",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - Quy Trình Mua MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - Quy Trình Xác Minh KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Sự Kiện Khởi Động Cho MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+    "communityEngagementSection": {
+      "title": "Gắn Kết Cộng Đồng",
+      "subtitle": "Luôn kết nối và tương tác với cộng đồng năng động của chúng tôi thông qua nhóm và kênh WhatsApp chuyên biệt."
+    }
+  }
+}

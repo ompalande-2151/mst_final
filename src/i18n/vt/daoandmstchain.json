@@ -1,0 +1,100 @@
+{
+  "heroSection": {
+    "title": "Quản Trị DAO trên Chuỗi MST",
+    "subtitle": "Chương Trình Tài Trợ MST Blockchain Dành Cho Kỹ Sư Web3"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Tổ Chức",
+    "titleBottom": "Tự Trị Phi Tập Trung",
+
+    "cardOneText": "DAO là một tổ chức do cộng đồng dẫn dắt, không có cơ quan trung ương.",
+    "cardTwoText": "Các quyết định được đưa ra bởi những người nắm giữ token thông qua bỏ phiếu trên chuỗi.",
+    "cardThreeText": "Các quy tắc được viết dưới dạng hợp đồng thông minh.",
+    "cardFourText": "Các quyết định được đưa ra bởi những người nắm giữ token thông qua bỏ phiếu trên chuỗi."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Quản Trị Được Xây Dựng",
+    "centerTitleLine2": "Trực Tiếp Trên Blockchain",
+
+    "topText": "DAO của MST Chain cho phép cộng đồng định hình tương lai của mạng lưới.",
+    "bottomText": "Mọi quyết định — từ nâng cấp kỹ thuật đến thay đổi phần thưởng — đều được bỏ phiếu.",
+    "leftText": "Tất cả các phiếu bầu đều được ghi lại trên chuỗi để đảm bảo tính minh bạch.",
+    "rightText": "Validator, nhà phát triển và người nắm giữ token có thể gửi đề xuất."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "DAO Hoạt Động Như Thế Nào",
+    "titleBottom": "Trên MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Tạo Đề Xuất",
+        "description": "Một thành viên gửi ý tưởng thay đổi."
+      },
+      {
+        "number": 2,
+        "title": "Đánh Giá Cộng Đồng",
+        "description": "Đề xuất được thảo luận công khai."
+      },
+      {
+        "number": 3,
+        "title": "Thời Gian Bỏ Phiếu",
+        "description": "Người nắm giữ token bỏ phiếu theo tỷ lệ stake của họ."
+      },
+      {
+        "number": 4,
+        "title": "Kết Quả & Thực Thi",
+        "description": "Nếu được thông qua, hợp đồng thông minh sẽ tự động thực hiện thay đổi."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Phi Tập Trung",
+    "titleBottom": "Là Quan Trọng",
+
+    "cardOneTitle": "Minh Bạch",
+    "cardOneDescription": "Mọi quyết định đều được công khai.",
+
+    "cardTwoTitle": "Công Bằng",
+    "cardTwoDescription": "Không có một thực thể nào kiểm soát mạng lưới.",
+
+    "cardThreeTitle": "Tiếng Nói Cộng Đồng",
+    "cardThreeDescription": "Người nắm giữ token quyết định tương lai.",
+
+    "cardFourTitle": "Khả Năng Thích Ứng",
+    "cardFourDescription": "MST Chain phát triển cùng với cộng đồng."
+  },
+
+  "decidedSection": {
+    "titleTop": "Những Gì Có Thể Được Quyết Định",
+    "titleBottom": "Thông Qua MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Điều chỉnh phần thưởng khối." },
+      { "num": "02", "text": "Thay đổi yêu cầu đối với validator." },
+      {
+        "num": "03",
+        "text": "Phê duyệt dApp mới để nhận tài trợ hệ sinh thái."
+      },
+      { "num": "04", "text": "Quyết định cấu trúc phí." },
+      { "num": "05", "text": "Đề xuất nâng cấp giao thức." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Lá Phiếu Của Bạn,",
+    "titleBottom": "Tiếng Nói Của Bạn",
+
+    "steps": [
+      "Nắm giữ token MST.",
+      "Kết nối ví của bạn với cổng DAO.",
+      "Xem các đề xuất đang hoạt động.",
+      "Bỏ phiếu."
+    ],
+
+    "buttonText": "Tham Gia MST DAO"
+  }
+}

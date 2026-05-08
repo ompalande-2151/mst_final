@@ -1,0 +1,97 @@
+{
+  "heroSection": {
+    "title": "DAO Governance on MST Chain",
+    "subtitle": "The MST Blockchain Grant Program for Web3 Engineers"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Decentralized Autonomous",
+    "titleBottom": "Organization",
+
+    "cardOneText": "A DAO is a community-led organization without a central authority.",
+    "cardTwoText": "Decisions are made by token holders through on-chain voting.",
+    "cardThreeText": "Rules are written in smart contracts.",
+    "cardFourText": "Decisions are made by token holders through on-chain voting."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Governance Built Into",
+    "centerTitleLine2": "The Blockchain",
+
+    "topText": "MST Chain's DAO lets the community shape the future of the network.",
+    "bottomText": "Every decision — from technical upgrades to reward changes — is voted on.",
+    "leftText": "All votes are recorded on-chain for full transparency.",
+    "rightText": "Validators, developers, and token holders can submit proposals."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "How DAO Works on",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Proposal Creation",
+        "description": "A member submits a change idea."
+      },
+      {
+        "number": 2,
+        "title": "Community Review",
+        "description": "Proposal is discussed openly."
+      },
+      {
+        "number": 3,
+        "title": "Voting Period",
+        "description": "Token holders cast votes proportional to their stake."
+      },
+      {
+        "number": 4,
+        "title": "Result & Execution",
+        "description": "If approved, smart contracts execute changes automatically."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Decentralization",
+    "titleBottom": "Matters",
+
+    "cardOneTitle": "Transparency",
+    "cardOneDescription": "Every decision is public.",
+
+    "cardTwoTitle": "Fairness",
+    "cardTwoDescription": "No single entity controls the network.",
+
+    "cardThreeTitle": "Community Voice",
+    "cardThreeDescription": "Token holders decide the future.",
+
+    "cardFourTitle": "Adaptability",
+    "cardFourDescription": "MST Chain evolves together with the community."
+  },
+
+  "decidedSection": {
+    "titleTop": "What Can Be Decided",
+    "titleBottom": "Through MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Adjusting block rewards." },
+      { "num": "02", "text": "Changing validator requirements." },
+      { "num": "03", "text": "Approving new dApps for ecosystem funding." },
+      { "num": "04", "text": "Deciding on fee structures." },
+      { "num": "05", "text": "Proposing protocol upgrades." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Your Vote,",
+    "titleBottom": "Your Voice",
+
+    "steps": [
+      "Hold MST tokens.",
+      "Connect your wallet to the DAO portal.",
+      "View active proposals.",
+      "Cast your vote."
+    ],
+
+    "buttonText": "Join MST DAO"
+  }
+}

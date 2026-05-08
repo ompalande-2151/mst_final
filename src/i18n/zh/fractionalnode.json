@@ -1,0 +1,120 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "拥有 MST 区块链的一部分",
+      "descriptionLines1": "通过拥有一个节点的部分份额，",
+      "descriptionLines2": "开始获得验证者奖励——无需硬件，也无需编程。",
+      "cta": "立即购买"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "从注册到",
+      "titleLines2": "几分钟内获得奖励",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "创建账户",
+          "description": "在我们的平台注册并完成 KYC 验证。",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "完成支付",
+          "description": "使用你偏好的货币进行安全支付。",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "拥有你的份额",
+          "description": "确认后即可获得链上所有权和验证者奖励。",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "为什么选择分片",
+      "titleLines2": "验证者？",
+
+      "features": [
+        {
+          "text": "无需昂贵的硬件，也无需 24/7 全天候运行。",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "从小开始——最低只需购买 1 个份额。",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "完全链上所有权，奖励分配透明。",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "每个已验证区块可获得 200 MST 区块奖励的份额。",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "完全链上所有权，奖励分配透明。",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "从小开始——最低只需购买 1 个份额。",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "完全链上所有权，奖励分配透明。",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "每个已验证区块可获得 200 MST 区块奖励的份额。",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "区块链奖励",
+      "titleLine2": "零技术门槛",
+
+      "point1": {
+        "text": "无需命令行，也无需复杂的软件配置。"
+      },
+      "point2": {
+        "text": "通过",
+        "highlight": "简洁的网页仪表盘",
+        "extra": "管理你的份额和奖励。"
+      },
+      "point3": {
+        "text": "即时监控验证者性能、奖励和支付历史。"
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "立即锁定",
+      "titleLine2": "你的份额",
+      "descriptionLine1": "验证节点份额数量有限。一旦售罄，奖励将",
+      "descriptionLine2": "分配给持有者——并永久记录在链上。",
+      "buttonText": "立即购买"
+    }
+  }
+}

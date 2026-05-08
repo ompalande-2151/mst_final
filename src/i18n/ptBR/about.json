@@ -1,0 +1,103 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Construindo a Confiança",
+      "descriptionLines": [
+        "A MST Blockchain é construída por uma equipe de desenvolvedores visionários e inovadores que",
+        "compartilham uma crença incansável no poder transformador da descentralização. Unidos por",
+        "um compromisso com transparência e segurança, colaboramos com uma comunidade global",
+        "de validadores, desenvolvedores e cidadãos digitais para remodelar o cenário digital.",
+        "Nosso protocolo descentralizado convida qualquer pessoa a participar, oferecendo acesso SARAL e seguro à plataforma",
+        "para criar valor no mundo real e promover um futuro impulsionado pela colaboração e pela confiança."
+      ],
+      "footerLine1": "Junte-se a nós enquanto lideramos o caminho rumo a um",
+      "footerLine2": "futuro digital mais justo."
+    },
+    "foundersSection": {
+      "title": "Fundadores da MST Blockchain",
+      "subtitle": "\"Visionários no Comando — Conecte-se com Nossos Fundadores\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Fundador & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Cofundador & Diretor"
+        }
+      ]
+    },
+    "beliefsSection": {
+      "title": "Nossas Crenças",
+      "cards": [
+        {
+          "title": "Capacitando um Futuro Justo",
+          "description": "Acreditamos que todos merecem acesso a um ecossistema digital justo e descentralizado. Com o blockchain, indivíduos ganham oportunidades de criação de valor e propriedade em todo o mundo."
+        },
+        {
+          "title": "Comunidade como Nosso Núcleo",
+          "description": "Nosso compromisso está em fomentar um ecossistema em crescimento, apoiando desenvolvedores, parceiros e usuários enquanto impulsionam coletivamente a inovação em blockchain."
+        },
+        {
+          "title": "Transformando o Mundo por Meio do Blockchain",
+          "description": "Somos dedicados a acelerar a adoção da tecnologia blockchain, entregando benefícios tangíveis e soluções descentralizadas em rede."
+        },
+        {
+          "title": "Avançando em Segurança e Descentralização",
+          "description": "Construímos protocolos que aprimoram a segurança e a descentralização, garantindo eficiência e capacitando uma comunidade global de participantes."
+        }
+      ]
+    },
+    "knowledgeHubSection": {
+      "title": "Central de Conhecimento",
+      "subtitle": "Bem-vindo à Central de Conhecimento da MST Blockchain, onde a inovação encontra o conhecimento.",
+      "description": "Acesse vídeos selecionados, tutoriais abrangentes e sessões exclusivas de perguntas e respostas que esclarecem a visão por trás da MST Blockchain.",
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Anúncio Importante",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Adicionar Rede MSTC e Conectar Carteira",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "Registro na MST Blockchain e Processo de KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Plano de Negócios 2025: Estratégias para Crescimento e Inovação",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Processo para Conectar sua Carteira",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - Processo para Comprar Fração MST",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - Processo de Verificação KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Evento de Lançamento da MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+    "communityEngagementSection": {
+      "title": "Engajamento da Comunidade",
+      "subtitle": "Mantenha-se conectado e engajado com nossa comunidade próspera por meio de grupos e canais dedicados no WhatsApp."
+    }
+  }
+}

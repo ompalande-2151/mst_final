@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity 驱动智能合约",
+      "titleLine2": "运行于 MST 链上",
+      "descriptionLine1": "这是一种让去中心化应用",
+      "descriptionLine2": "焕发生命力的编程语言。"
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "智能合约的",
+      "titleLine2": "核心语言",
+
+      "card1": {
+        "text": "Solidity 是在以太坊兼容区块链上创建智能合约最广泛使用的编程语言——包括 MST 链。",
+        "highlight": "创建智能合约",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "它是一种受 JavaScript、Python 和 C++ 启发的高级、面向对象编程语言。",
+        "highlight": "高级、面向对象编程语言",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Solidity 代码会被编译为 EVM 字节码，并在区块链上运行。",
+        "highlight": "EVM 字节码",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "熟悉、兼容且",
+      "titleLine2": "对开发者友好",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM 兼容",
+          "description": "为以太坊编写的合约无需修改即可在 MST 链上运行。"
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "庞大的开发者社区",
+          "description": "更容易获得支持、工具以及开源代码资源。"
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "安全且久经验证",
+          "description": "已被以太坊、BNB Chain、Polygon 等顶级区块链广泛采用。"
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "丰富的库资源",
+          "description": "可使用 OpenZeppelin 等框架，获得安全的合约模板。"
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "让我们重新定义",
+    "titleLine2": "未来",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "去中心化金融",
+        "title2": "（DeFi）平台",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "代币标准（ERC-20、",
+        "title2": "ERC-721、ERC-1155）",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO 治理系统",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT 市场",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "游戏与元宇宙",
+        "title2": "应用",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "开启你的智能合约之旅",
+    "para": "无论你是初学者还是经验丰富的开发者，这些资源都将帮助你掌握 Solidity。",
+
+    "cards": {
+      "card1": {
+        "title": "Solidity 官方文档",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity 示例教程",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "以太坊开发者文档",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "智能合约最佳实践",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "部署你的第一个",
+    "titleLine2": "智能合约",
+
+    "descriptionLine1": "MST 链完全支持 Solidity。你可以直接部署合约，",
+    "descriptionLine2Prefix": "使用如下工具：",
+    "toolHighlight1": "Remix IDE、Hardhat，",
+    "descriptionLine2Middle": "或",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "—— 所有工具均可连接至",
+    "descriptionLine4": "MST 的 RPC 端点。",
+
+    "ctaButton": "开始在 MST 链上构建"
+  }
+}

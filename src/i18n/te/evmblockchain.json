@@ -1,0 +1,165 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "సోలిడిటీ స్మార్ట్ కాంట్రాక్ట్‌లకు శక్తినిస్తుంది",
+      "titleLine2": "MST చైన్‌పై",
+      "descriptionLine1": "వికేంద్రీకృత అప్లికేషన్‌లకు జీవం పోసే",
+      "descriptionLine2": "ప్రోగ్రామింగ్ భాష."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "స్మార్ట్ కాంట్రాక్ట్‌ల భాష",
+      "titleLine2": "",
+
+      "card1": {
+        "text": "Solidity అనేది Ethereum-అనుకూల బ్లాక్‌చైన్‌లపై — MST చైన్ సహా — స్మార్ట్ కాంట్రాక్ట్‌లను సృష్టించడానికి అత్యంత విస్తృతంగా ఉపయోగించే ప్రోగ్రామింగ్ భాష.",
+        "highlight": "smart contracts on",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "ఇది JavaScript, Python మరియు C++ నుండి ప్రేరణ పొందిన హై-లెవెల్, ఆబ్జెక్ట్-ఓరియెంటెడ్ భాష.",
+        "highlight": "high-level, object-oriented language",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Solidity కోడ్ EVM బైట్‌కోడ్‌గా కంపైల్ చేయబడుతుంది, ఇది బ్లాక్‌చైన్‌పై నడుస్తుంది.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "పరిచితమైనది, అనుకూలమైనది మరియు",
+      "titleLine2": "డెవలపర్-స్నేహపూర్వకమైనది",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-అనుకూలం",
+          "description": "Ethereum కోసం రాసిన కాంట్రాక్ట్‌లు MST చైన్‌పై మార్పులు లేకుండా పనిచేస్తాయి."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "పెద్ద డెవలపర్ కమ్యూనిటీ",
+          "description": "సపోర్ట్, టూల్స్ మరియు ఓపెన్-సోర్స్ కోడ్ సులభంగా లభిస్తుంది."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "భద్రమైనది & నిరూపితమైనది",
+          "description": "Ethereum, BNB చైన్ మరియు Polygon వంటి ప్రముఖ బ్లాక్‌చైన్‌లు ఉపయోగిస్తున్నాయి."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "సమృద్ధమైన లైబ్రరీలు",
+          "description": "సురక్షిత కాంట్రాక్ట్ టెంప్లేట్‌ల కోసం OpenZeppelin వంటి ఫ్రేమ్‌వర్క్‌లకు యాక్సెస్."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "మనము తిరిగి నిర్వచిద్దాం",
+    "titleLine2": "భవిష్యత్తును",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "వికేంద్రీకృత ఫైనాన్స్",
+        "title2": "(DeFi) ప్లాట్‌ఫారమ్‌లు",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "టోకెన్ ప్రమాణాలు (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO పాలనా వ్యవస్థలు",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT మార్కెట్‌ప్లేస్‌లు",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "గేమింగ్ & మెటావర్స్",
+        "title2": "అప్లికేషన్‌లు",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+    "heading": "మీ స్మార్ట్ కాంట్రాక్ట్ ప్రయాణాన్ని ప్రారంభించండి",
+    "para": "మీరు ప్రారంభకులైనా లేదా అనుభవజ్ఞులైన డెవలపరైనా, ఈ వనరులు Solidity నేర్చుకోవడంలో సహాయపడతాయి",
+
+    "cards": {
+      "card1": {
+        "title": "అధికారిక Solidity డాక్స్",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum డెవ్ డాక్స్",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "స్మార్ట్ కాంట్రాక్ట్ ఉత్తమ పద్ధతులు",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "మీ మొదటి స్మార్ట్ కాంట్రాక్ట్‌ను",
+    "titleLine2": "డిప్లాయ్ చేయండి",
+
+    "descriptionLine1": "MST చైన్ పూర్తిగా Solidity కి మద్దతు ఇస్తుంది. మీరు కాంట్రాక్ట్‌లను నేరుగా డిప్లాయ్ చేయవచ్చు",
+    "descriptionLine2Prefix": "టూల్స్ ఉపయోగించి",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "లేదా",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ఇవన్నీ కనెక్ట్ చేయబడినవి",
+    "descriptionLine4": "MST యొక్క RPC ఎండ్‌పాయింట్‌కు.",
+
+    "ctaButton": "MST చైన్‌పై నిర్మాణం ప్రారంభించండి"
+  }
+}

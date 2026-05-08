@@ -1,0 +1,108 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Membangun Kepercayaan",
+      "descriptionLines": [
+        "MST Blockchain dibangun oleh tim pengembang dan inovator visioner yang",
+        "memiliki keyakinan kuat terhadap kekuatan transformatif desentralisasi. Dipersatukan oleh",
+        "komitmen terhadap transparansi dan keamanan, kami berkolaborasi dengan komunitas global",
+        "validator, pengembang, dan Netizen untuk membentuk kembali lanskap digital.",
+        "Protokol terdesentralisasi kami mengundang partisipasi dari siapa saja, menawarkan akses platform yang SARAL dan aman",
+        "untuk menciptakan nilai dunia nyata serta membangun masa depan yang digerakkan oleh kolaborasi dan kepercayaan."
+      ],
+      "footerLine1": "Bergabunglah bersama kami saat kami memimpin langkah menuju dunia digital yang lebih adil",
+      "footerLine2": "di masa depan."
+    },
+
+    "foundersSection": {
+      "title": "Pendiri MST Blockchain",
+      "subtitle": "\"Para Visioner di Garis Depan — Terhubung dengan Para Pendiri Kami\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Pendiri & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Co-founder & Direktur"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "Keyakinan Kami",
+      "cards": [
+        {
+          "title": "Memberdayakan Masa Depan yang Adil",
+          "description": "Kami percaya setiap orang berhak mendapatkan akses ke ekosistem digital yang adil dan terdesentralisasi. Dengan blockchain, individu memperoleh peluang untuk menciptakan nilai dan kepemilikan di seluruh dunia."
+        },
+        {
+          "title": "Komunitas sebagai Inti Kami",
+          "description": "Komitmen kami adalah membangun ekosistem yang terus berkembang dengan mendukung pengembang, mitra, dan pengguna untuk bersama-sama mendorong inovasi blockchain."
+        },
+        {
+          "title": "Mentransformasi Dunia Melalui Blockchain",
+          "description": "Kami berdedikasi untuk mempercepat adopsi teknologi blockchain, menghadirkan manfaat nyata dan solusi jaringan terdesentralisasi."
+        },
+        {
+          "title": "Meningkatkan Keamanan dan Desentralisasi",
+          "description": "Kami membangun protokol yang meningkatkan keamanan dan desentralisasi, memastikan efisiensi serta memberdayakan komunitas global para partisipan."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Pusat Pengetahuan",
+      "subtitle": "Selamat datang di Pusat Pengetahuan MST Blockchain, tempat inovasi bertemu wawasan.",
+      "description": "Akses video pilihan, tutorial komprehensif, dan sesi Tanya Jawab eksklusif yang menjelaskan visi di balik MST Blockchain.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Pengumuman Penting",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Menambahkan Jaringan MSTC & Menghubungkan Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "Registrasi MST Blockchain & Proses KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Cetak Biru Bisnis 2025: Strategi untuk Pertumbuhan dan Inovasi",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Proses Menghubungkan Wallet Anda",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - Proses Membeli Fraksi MST",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - Proses Verifikasi KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Acara Pembukaan MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Keterlibatan Komunitas",
+      "subtitle": "Tetap terhubung dan terlibat dengan komunitas kami yang berkembang melalui grup dan saluran WhatsApp khusus."
+    }
+  }
+}

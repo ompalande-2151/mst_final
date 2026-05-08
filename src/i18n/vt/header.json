@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Học",
+    "build": "Xây dựng",
+    "community": "Cộng đồng",
+    "portal": "Cổng thông tin"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Giải pháp",
+
+    "links1": {
+      "blockValidation": "Quy trình xác thực Block",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Validator phân mảnh không cần code",
+      "solidity": "Solidity: Ngôn ngữ lập trình EVM",
+      "transparency": "Minh bạch"
+    },
+
+    "links2": {
+      "retail": "Bán lẻ, Thương mại & Chuỗi cung ứng",
+      "nft": "NFTs, Nghệ thuật & Văn hóa",
+      "defi": "Tài chính phi tập trung (DeFi)",
+      "enterprise": "Ứng dụng doanh nghiệp cho người tiêu dùng",
+      "institution": "Tổ chức & Thị trường vốn"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Tài nguyên cho nhà phát triển",
+    "title2": "Hỗ trợ & Chương trình",
+
+    "links1": {
+      "docs": "Tài liệu",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Chương trình Grant",
+      "forum": "Diễn đàn Hỗ trợ Nhà phát triển",
+      "personalSupport": "Hỗ trợ Nhà phát triển Cá nhân hóa"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Cộng đồng & Tham gia",
+    "title2": "Tin tức & Cơ hội",
+
+    "links1": {
+      "hub": "Trung tâm Cộng đồng",
+      "ambassador": "Chương trình Đại sứ",
+      "teamPartners": "Đội ngũ & Đối tác"
+    },
+
+    "links2": {
+      "about": "Giới thiệu",
+      "research": "Chương trình Nghiên cứu",
+      "blogs": "Blog"
+    }
+  },
+
+  "highlights": {
+    "heading": "Điểm nổi bật",
+    "latestTweet": "Tweet mới nhất"
+  },
+
+  "language": {
+    "label": "Ngôn ngữ",
+    "en": "Tiếng Anh",
+    "vi": "Tiếng Việt"
+  }
+}

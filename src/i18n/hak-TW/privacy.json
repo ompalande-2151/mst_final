@@ -1,0 +1,116 @@
+{
+  "title": "Privacy Policy",
+  "effectiveDate": "Effective Date: 1st Oct 2024",
+
+  "intro": "At {{company}} (\"we,\" \"us,\" or \"our\"), your privacy and the security of your personal information are of utmost importance. This Privacy Policy outlines the ways we collect, use, protect, and disclose your information, as well as your rights under applicable data protection laws, including the General Data Protection Regulation (GDPR). By using our website ({{website}}) and engaging with our services, you consent to the practices outlined in this Privacy Policy.",
+
+  "section1": {
+    "title": "1. Information We Collect",
+
+    "sub1": {
+      "title": "1.1 Information You Provide Directly",
+      "content": "We collect information when you visit our website or engage with our services, this includes contact details like your name, email address, and any other information you provide to receive updates or inquire about our Project. We collect payment information, wallet addresses, and transaction details necessary to facilitate and record your purchase."
+    },
+
+    "sub2": {
+      "title": "1.2 Automatically Collected Information",
+      "intro": "When you interact with our website, we automatically gather technical information:",
+      "device": "Device and Usage Data — We collect information about your device, browser type, IP address, and usage patterns on our website. This data helps us analyze traffic and enhance your browsing experience.",
+      "cookies": "Cookies and Tracking Technologies — Our website uses cookies to remember your preferences, optimize functionality, and analyze website performance. You can manage cookies in your browser settings. For more on our cookie usage, please see our cookie policy."
+    },
+
+    "sub3": {
+      "title": "1.3 Information from Third Parties",
+      "content": "To comply with regulatory requirements, we may obtain additional data through third-party providers for KYC (Know Your Customer) and AML (Anti-Money Laundering) purposes, where applicable."
+    }
+  },
+
+  "section2": {
+    "title": "2. Purpose and Legal Basis for Data Processing",
+    "intro": "We process personal data under several legal bases outlined by GDPR:",
+    "points": [
+      "Processing is necessary to fulfill our obligations when you purchase Nodes or access our services.",
+      "We may process your data to comply with legal and regulatory requirements, including AML and KYC regulations.",
+      "We may use your data to improve website functionality, analyze user trends, and enhance security. Our legitimate interests include protecting the security of our services and improving our offerings.",
+      "For optional marketing communications, we rely on your explicit consent. You can withdraw consent at any time by contacting us or using the unsubscribe option in our communications."
+    ]
+  },
+
+  "section3": {
+    "title": "3. How We Use Your Information",
+    "intro": "We use the information we collect to:",
+    "points": [
+      "Facilitate the purchase and management of Nodes and access to the MST Blockchain network.",
+      "Enhance our website, optimize user experience, and analyze site performance.",
+      "Ensure compliance with legal and regulatory obligations (e.g., AML/KYC compliance).",
+      "Respond to inquiries, provide customer support, and inform you about project updates.",
+      "Send marketing communications if you have consented to receive them. You may opt out at any time."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Sharing and Disclosure of Your Information",
+    "intro": "We are committed to safeguarding your privacy and do not sell or trade your personal information. However, we may share data in the following cases:",
+    "points": [
+      "Third-party partners assisting with payment processing and regulatory compliance.",
+      "Disclosure to regulatory authorities or legal entities as required by law.",
+      "Transfer of data in the event of a merger, acquisition, or asset sale."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Data Security Measures",
+    "content": "We implement industry-standard measures to protect your data, including encryption, secure servers, and access controls. Blockchain transactions are public and immutable. Users must protect their private keys, as loss may result in loss of Node access."
+  },
+
+  "section6": {
+    "title": "6. International Data Transfers",
+    "content": "Your information may be stored or processed outside of your country of residence. We ensure GDPR-compliant safeguards for international transfers."
+  },
+
+  "section7": {
+    "title": "7. Data Retention",
+    "content": "We retain personal data only as long as necessary and securely delete or anonymize data when no longer required."
+  },
+
+  "section8": {
+    "title": "8. Your Rights Under GDPR",
+    "intro": "Under the GDPR, users have the following rights:",
+    "points": [
+      "Request access to your personal data",
+      "Correct inaccurate information",
+      "Request deletion of your data",
+      "Restrict processing under certain conditions",
+      "Data portability",
+      "Object to processing based on legitimate interests",
+      "Withdraw consent at any time"
+    ],
+    "contactBefore": "To exercise these rights, please contact us at",
+  "contactAfter": ". We respond to all requests in compliance with GDPR timelines."
+  },
+
+  "section9": {
+    "title": "9. Global Standards Adherence",
+    "para1": "This Privacy Policy has been formulated in accordance with the prevailing regulations and laws of the India. We are committed to upholding the highest standards of data protection and privacy for our users. In addition to complying with Indian laws, we recognize the importance of adhering to global privacy standards.",
+    "para2": "For residents of the European Union (EU), our practices align with the General Data Protection Regulation (GDPR), which establishes stringent guidelines for the processing and protection of personal data. For residents of the United States of America (USA), we adhere to the standards set forth by the California Consumer Privacy Act (CCPA) and other relevant regulations applicable to data privacy in the United States. For residents of UAE, we adhere to Constitution of the UAE (Federal Law 1 of 1971), Crimes and Penalties Law (Federal Law 31 of 2021, abrogating Federal Law 3 of 1987), Federal Decree Law No. 34 of 2021 on Combatting Rumors and Cybercrimes and other relevant regulations applicable to data privacy in the region.",
+    "para3": "By utilizing our services, users from different regions implicitly consent to the terms outlined in this Privacy Policy, acknowledging the specific provisions tailored to their respective jurisdictions. We are committed to continually monitoring and updating our practices to ensure ongoing compliance with evolving global privacy standards."
+  },
+
+  "section10": {
+    "title": "10. Cookies and Tracking Technologies",
+    "para1": "Our website uses cookies and similar technologies to enhance user experience, personalize content, and analyze site performance. You may disable cookies in your browser settings, but this may impact your ability to access certain features of our website.",
+    "para2": "For detailed information on how we use cookies, please see our Cookie Policy."
+  },
+
+  "section11": {
+    "title": "11. Updates to This Privacy Policy",
+    "para": "We may periodically update this Privacy Policy to reflect changes in our practices or legal requirements. Any updates will be posted on our website with a revised effective date. We recommend reviewing the policy regularly to stay informed about how we protect your information."
+  },
+
+   "section12": {
+    "title": "12. Contact Us",
+    "intro": "If you have questions, concerns, or wish to exercise your rights, please contact us:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\n4th floor Old Pune - Mumbai highway,\nOpposite Ranka Jewellers,\nPimpri, Pune, India\nPIN: 411018"
+  }
+}

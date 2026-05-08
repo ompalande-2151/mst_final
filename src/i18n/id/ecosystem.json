@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Didukung AI",
+    "title2": "Di Mana Blockchain Bertemu",
+    "title3": "Masa Depan."
+  },
+
+  "ecosystemPartner": {
+    "title": "Mitra Ekosistem MST",
+    "heading1": "Memberdayakan Keputusan ",
+    "heading2": "Terdesentralisasi dengan",
+    "heading3": "Validator",
+    "description": "Validator di MST Blockchain memainkan peran penting dengan memvalidasi transaksi dan mengamankan jaringan. Melalui partisipasi konsensus, mereka meningkatkan desentralisasi dan mencegah sensor, sehingga memastikan operasi berjalan lancar. Validator menerima imbalan melalui program hadiah node untuk validasi blok dan insentif staking, yang memperkuat kinerja serta keandalan jaringan.",
+    "cta": "Jelajahi Manfaat"
+  },
+
+  "netizensSection": {
+    "badge": "Masa Depan yang Dibangun atas Kepercayaan dan Manfaat Bersama",
+    "title1": "Netizen",
+    "title2": "Mendefinisikan Ulang ",
+    "title3": "Perjalanan Anda.",
+    "description": "Masuki lanskap digital di mana kepemilikan dan kendali atas aset Anda menjadi prioritas utama. Dengan MST Blockchain, para netizen dapat memanfaatkan kekuatan keamanan kriptografi untuk memastikan aset digital mereka tidak hanya terlindungi tetapi juga mudah diakses melalui protokol SARAL inovatif kami. Lingkungan ini mengutamakan keadilan dan transparansi, dengan menempatkan pengguna sebagai pusat dari setiap transaksi. Nikmati ketenangan pikiran karena interaksi Anda aman dan Anda dapat sepenuhnya terlibat dalam dunia digital sesuai dengan ketentuan Anda."
+  },
+
+  "platformsSection": {
+    "badge": "Perkuat Platform Anda dengan MST Blockchain",
+    "title1": "Platform Digital",
+    "title2": "Melangkah Lebih Besar,",
+    "title3": "Lebih Cepat & Lebih Cerdas",
+    "description": "MST Blockchain merevolusi platform digital dengan menghadirkan infrastruktur terdesentralisasi yang aman, meningkatkan transparansi dan efisiensi di berbagai industri. Dari manajemen rantai pasok hingga real estat, layanan kesehatan, dan tokenisasi dunia nyata, MST memungkinkan transaksi yang dapat diverifikasi. Buku besar yang tidak dapat diubah menjamin integritas data, menghilangkan kebutuhan audit pihak ketiga dan mengurangi risiko operasional. Dengan mengintegrasikan MST, platform digital dapat mengoptimalkan ekosistem mereka untuk skalabilitas, kepercayaan, dan akses yang adil, sehingga menciptakan fondasi inovasi di seluruh lanskap digital.",
+    "cta": "Pelajari Lebih Lanjut"
+  },
+
+  "pathSection": {
+    "title1": "Jalur Anda Menuju",
+    "title2": "Masa Depan Terdesentralisasi",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Belajar untuk Membangun",
+        "description": "Akses dokumentasi, template pemula, dan tutorial yang dirancang untuk membantu Anda mulai mengoding dengan cepat."
+      },
+      {
+        "id": "s2",
+        "title": "Dapatkan Koin Testnet",
+        "description": "Gunakan Faucet kami untuk menerima koin MST testnet—cukup untuk melakukan deployment, iterasi, dan simulasi kondisi dunia nyata."
+      },
+      {
+        "id": "s3",
+        "title": "Deploy ke Testnet",
+        "description": "Dorong smart contract dan logika dApp Anda ke MST Testnet. Validasi logika, kinerja, dan interaksi dengan node aktif."
+      },
+      {
+        "id": "s4",
+        "title": "Deploy ke Mainnet",
+        "description": "Setelah diuji, Anda siap untuk tayang. Lakukan deployment dengan mulus ke MST Mainnet dan hadirkan karya Anda ke dunia."
+      }
+    ]
+  }
+}

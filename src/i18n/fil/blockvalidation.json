@@ -1,0 +1,83 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Paano Nabe-validate ang mga Block sa",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "Mula sa transaksyon hanggang sa huling block — ligtas, mabilis, at transparent."
+    },
+    "backboneSection": {
+      "titleTop": "Ang Gulugod ng",
+      "titleBottom": "MST Blockchain",
+      "pointOne": "Bawat transaksyon ay kailangang suriin bago ito maisama sa blockchain.",
+      "pointTwo": "Ang mga validator ay mga pinagkakatiwalaang node na nagsasagawa ng beripikasyong ito.",
+      "pointThree": "Kapag naaprubahan, ang mga transaksyon ay pinagsasama sa isang block at tuluyang isinasara."
+    },
+    "posaSection": {
+      "title": "Proof Of Staked Authority",
+      "subtitle": "Pinagsamang Bilis at Seguridad",
+      "pointOne": "Pinagsasama ang staking (Proof of Stake) at beripikasyon ng pagkakakilanlan (Proof of Authority).",
+      "pointTwo": "Tanging mga piling validator lamang ang gumagawa ng mga block.",
+      "pointThree": "Ang pagpili ay nakabatay sa stake, performance, at reputasyon.",
+      "pointFour": "Tinitiyak ang 3-segundong oras ng block at mababang bayarin."
+    },
+    "stepsSection": {
+      "titleTop": "Hakbang-hakbang: Paano",
+      "titleBottom": "Nabubuo ang Isang Block",
+      "items": [
+        {
+          "id": 1,
+          "title": "Pagsusumite ng Transaksyon",
+          "description": "Nagpapadala ang user ng transaksyon → napupunta ito sa pending list (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Pagpili ng Validator",
+          "description": "Pinipili ng sistema ang validator para sa block na ito.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Pagberipika ng Transaksyon",
+          "description": "Sinusuri ng validator ang balanse, mga lagda, at resulta ng smart contract.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Paglikha ng Block",
+          "description": "Ang mga balidong transaksyon ay pinagsasama sa isang bagong block.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Pag-broadcast ng Block",
+          "description": "Ibinabahagi ang block sa lahat ng validator para sa kumpirmasyon.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Pagpinal",
+          "description": "Idinadagdag ang block sa blockchain at hindi na maaaring baguhin.",
+          "align": "left"
+        }
+      ]
+    },
+    "participateSection": {
+      "titleTop": "Bakit Nakikilahok ang mga",
+      "titleBottom": "Validator",
+      "blockRewardTitle": "Gantimpala sa Block",
+      "blockRewardDescription": "200 native coins bawat block bago ang unang halving.",
+      "transactionFeesTitle": "Bayarin sa Transaksyon",
+      "transactionFeesDescription": "Tumatanggap ng mga bayarin mula sa mga kasamang transaksyon.",
+      "reputationTitle": "Reputasyon",
+      "reputationDescription": "Panatilihin ang isang pinagkakatiwalaang posisyon sa network."
+    },
+    "trustSection": {
+      "titleTop": "Ang Tiwala ay Nakapaloob sa",
+      "titleBottom": "Bawat Block",
+      "cardOneText": "Pinipigilan ng mga patakaran ng consensus ang double-spending.",
+      "cardTwoText": "Maaaring alisin o bawasan ang stake ng mga validator na hindi sumusunod.",
+      "cardThreeText": "Tinitiyak ng desentralisasyon na walang iisang punto ng pagkabigo."
+    }
+  }
+}

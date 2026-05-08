@@ -1,0 +1,116 @@
+{
+  "title": "Política de Privacidade",
+  "effectiveDate": "Data de Vigência: 1º de outubro de 2024",
+
+  "intro": "Na {{company}} (\"nós\", \"nos\" ou \"nosso\"), sua privacidade e a segurança de suas informações pessoais são de extrema importância. Esta Política de Privacidade descreve as formas como coletamos, usamos, protegemos e divulgamos suas informações, bem como seus direitos sob as leis de proteção de dados aplicáveis, incluindo o Regulamento Geral de Proteção de Dados (GDPR). Ao utilizar nosso site ({{website}}) e interagir com nossos serviços, você concorda com as práticas descritas nesta Política de Privacidade.",
+
+  "section1": {
+    "title": "1. Informações que Coletamos",
+
+    "sub1": {
+      "title": "1.1 Informações que Você Fornece Diretamente",
+      "content": "Coletamos informações quando você visita nosso site ou interage com nossos serviços, incluindo dados de contato como seu nome, endereço de e-mail e quaisquer outras informações que você forneça para receber atualizações ou fazer perguntas sobre nosso Projeto. Também coletamos informações de pagamento, endereços de carteira e detalhes de transações necessários para viabilizar e registrar sua compra."
+    },
+
+    "sub2": {
+      "title": "1.2 Informações Coletadas Automaticamente",
+      "intro": "Quando você interage com nosso site, coletamos automaticamente informações técnicas:",
+      "device": "Dados do Dispositivo e de Uso — Coletamos informações sobre seu dispositivo, tipo de navegador, endereço IP e padrões de uso em nosso site. Esses dados nos ajudam a analisar o tráfego e melhorar sua experiência de navegação.",
+      "cookies": "Cookies e Tecnologias de Rastreamento — Nosso site utiliza cookies para lembrar suas preferências, otimizar funcionalidades e analisar o desempenho do site. Você pode gerenciar os cookies nas configurações do seu navegador. Para mais informações sobre o uso de cookies, consulte nossa Política de Cookies."
+    },
+
+    "sub3": {
+      "title": "1.3 Informações de Terceiros",
+      "content": "Para cumprir requisitos regulatórios, poderemos obter dados adicionais por meio de fornecedores terceirizados para fins de KYC (Conheça Seu Cliente) e AML (Prevenção à Lavagem de Dinheiro), quando aplicável."
+    }
+  },
+
+  "section2": {
+    "title": "2. Finalidade e Base Legal para o Tratamento de Dados",
+    "intro": "Tratamos dados pessoais com base em diferentes fundamentos legais previstos no GDPR:",
+    "points": [
+      "O tratamento é necessário para cumprir nossas obrigações quando você adquire Nós (Nodes) ou acessa nossos serviços.",
+      "Podemos tratar seus dados para cumprir exigências legais e regulatórias, incluindo normas de AML e KYC.",
+      "Podemos utilizar seus dados para melhorar a funcionalidade do site, analisar tendências de uso e reforçar a segurança. Nossos interesses legítimos incluem a proteção da segurança de nossos serviços e o aprimoramento de nossas ofertas.",
+      "Para comunicações de marketing opcionais, baseamo-nos no seu consentimento explícito. Você pode retirar esse consentimento a qualquer momento entrando em contato conosco ou utilizando a opção de descadastramento em nossas comunicações."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Como Utilizamos Suas Informações",
+    "intro": "Utilizamos as informações coletadas para:",
+    "points": [
+      "Facilitar a compra e a gestão de Nós (Nodes) e o acesso à rede MST Blockchain.",
+      "Aprimorar nosso site, otimizar a experiência do usuário e analisar o desempenho da plataforma.",
+      "Garantir conformidade com obrigações legais e regulatórias (por exemplo, conformidade AML/KYC).",
+      "Responder a consultas, fornecer suporte ao cliente e informar sobre atualizações do projeto.",
+      "Enviar comunicações de marketing caso você tenha consentido em recebê-las. Você pode optar por sair a qualquer momento."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Compartilhamento e Divulgação de Informações",
+    "intro": "Estamos comprometidos com a proteção da sua privacidade e não vendemos nem comercializamos suas informações pessoais. No entanto, poderemos compartilhar dados nas seguintes situações:",
+    "points": [
+      "Parceiros terceirizados que auxiliam no processamento de pagamentos e na conformidade regulatória.",
+      "Divulgação a autoridades regulatórias ou entidades legais quando exigido por lei.",
+      "Transferência de dados em caso de fusão, aquisição ou venda de ativos."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Medidas de Segurança de Dados",
+    "content": "Implementamos medidas padrão do setor para proteger seus dados, incluindo criptografia, servidores seguros e controles de acesso. As transações em blockchain são públicas e imutáveis. Os usuários devem proteger suas chaves privadas, pois a perda pode resultar na perda de acesso aos Nós (Nodes)."
+  },
+
+  "section6": {
+    "title": "6. Transferências Internacionais de Dados",
+    "content": "Suas informações podem ser armazenadas ou processadas fora do seu país de residência. Garantimos salvaguardas em conformidade com o GDPR para transferências internacionais."
+  },
+
+  "section7": {
+    "title": "7. Retenção de Dados",
+    "content": "Mantemos dados pessoais apenas pelo tempo necessário e excluímos ou anonimizamos as informações de forma segura quando não são mais necessárias."
+  },
+
+  "section8": {
+    "title": "8. Seus Direitos sob o GDPR",
+    "intro": "De acordo com o GDPR, os usuários possuem os seguintes direitos:",
+    "points": [
+      "Solicitar acesso aos seus dados pessoais",
+      "Corrigir informações imprecisas",
+      "Solicitar a exclusão de seus dados",
+      "Restringir o tratamento em determinadas condições",
+      "Portabilidade de dados",
+      "Opor-se ao tratamento baseado em interesses legítimos",
+      "Retirar o consentimento a qualquer momento"
+    ],
+    "contactBefore": "Para exercer esses direitos, entre em contato conosco em",
+    "contactAfter": ". Respondemos a todas as solicitações dentro dos prazos estabelecidos pelo GDPR."
+  },
+
+  "section9": {
+    "title": "9. Aderência a Padrões Globais",
+    "para1": "Esta Política de Privacidade foi elaborada de acordo com as leis e regulamentações vigentes da Índia. Estamos comprometidos em manter os mais altos padrões de proteção de dados e privacidade para nossos usuários. Além de cumprir as leis indianas, reconhecemos a importância de aderir a padrões globais de privacidade.",
+    "para2": "Para residentes da União Europeia (UE), nossas práticas estão alinhadas com o Regulamento Geral de Proteção de Dados (GDPR). Para residentes dos Estados Unidos da América (EUA), seguimos os padrões estabelecidos pela California Consumer Privacy Act (CCPA) e outras regulamentações aplicáveis. Para residentes dos Emirados Árabes Unidos (EAU), seguimos a Constituição dos EAU (Lei Federal nº 1 de 1971), a Lei de Crimes e Penalidades (Lei Federal nº 31 de 2021), o Decreto-Lei Federal nº 34 de 2021 sobre Combate a Rumores e Crimes Cibernéticos, e demais normas aplicáveis à proteção de dados na região.",
+    "para3": "Ao utilizar nossos serviços, usuários de diferentes regiões consentem implicitamente com os termos desta Política de Privacidade, reconhecendo as disposições específicas aplicáveis às suas respectivas jurisdições. Estamos comprometidos em monitorar e atualizar continuamente nossas práticas para garantir conformidade contínua com padrões globais de privacidade em evolução."
+  },
+
+  "section10": {
+    "title": "10. Cookies e Tecnologias de Rastreamento",
+    "para1": "Nosso site utiliza cookies e tecnologias semelhantes para melhorar a experiência do usuário, personalizar conteúdos e analisar o desempenho do site. Você pode desativar os cookies nas configurações do seu navegador, porém isso pode afetar o acesso a determinados recursos do site.",
+    "para2": "Para informações detalhadas sobre o uso de cookies, consulte nossa Política de Cookies."
+  },
+
+  "section11": {
+    "title": "11. Atualizações desta Política de Privacidade",
+    "para": "Poderemos atualizar periodicamente esta Política de Privacidade para refletir mudanças em nossas práticas ou exigências legais. Quaisquer atualizações serão publicadas em nosso site com uma data de vigência revisada. Recomendamos a revisão regular desta política para manter-se informado sobre como protegemos suas informações."
+  },
+
+  "section12": {
+    "title": "12. Fale Conosco",
+    "intro": "Se você tiver dúvidas, preocupações ou desejar exercer seus direitos, entre em contato conosco:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unidade nº 403, Torre 3,\n4º andar, Antiga rodovia Pune - Mumbai,\nEm frente à Ranka Jewellers,\nPimpri, Pune, Índia\nCEP: 411018"
+  }
+}

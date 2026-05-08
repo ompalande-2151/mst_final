@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Kebijakan Pembatalan dan Pengembalian Dana",
+    "lastUpdated": "Terakhir diperbarui: 28 April 2024",
+
+    "intro": "Di MST Blockchain, kami mengutamakan transparansi, keamanan, dan keadilan dalam setiap transaksi yang difasilitasi melalui blockchain kami maupun platform penjualan node. Harap tinjau Kebijakan Pembatalan dan Pengembalian Dana berikut, yang berlaku untuk semua pembelian dan transaksi yang dilakukan di platform kami.",
+
+    "section1": {
+      "title": "1. Aset Digital, Pembelian NFT, dan Pembelian Node Fraksional",
+      "description": "Karena sifat teknologi blockchain, transaksi yang melibatkan aset digital (seperti NFT, token, atau item digital lainnya) umumnya tidak dapat dibatalkan setelah dikonfirmasi di blockchain. Setelah pembelian atau transfer selesai, transaksi tersebut menjadi catatan permanen di blockchain dan tidak dapat diubah atau dibatalkan. Validator hanya berhak atas imbalan sejak waktu partisipasi mereka dalam infrastruktur.",
+      "subTitle": "Tidak Ada Pengembalian Dana untuk Aset Digital",
+      "subDescription": "Semua penjualan aset digital, NFT, atau token bersifat final. Kami tidak menawarkan pengembalian dana, pengembalian barang, atau penukaran untuk pembelian ini dalam kondisi apa pun. Pastikan Anda sepenuhnya memahami produk atau aset yang Anda beli sebelum mengonfirmasi transaksi."
+    },
+
+    "section2": {
+      "title": "2. Transaksi Smart Contract",
+      "description": "Saat berinteraksi dengan smart contract di platform kami, syarat dan ketentuan yang tertanam di dalam kontrak akan dieksekusi secara otomatis sesuai kode. Oleh karena itu:",
+      "points": [
+        "Setiap penyediaan layanan atau produk yang terikat pada smart contract bersifat final setelah kontrak dipicu.",
+        "Kami tidak dapat melakukan intervensi atau membalikkan operasi smart contract setelah transaksi dikonfirmasi."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Pembatalan Pesanan",
+      "digitalTitle": "Pembatalan Aset Digital",
+      "digitalDescription": "Pembelian aset digital dan node blockchain tidak dapat dibatalkan setelah diajukan dan dikonfirmasi di blockchain. Jika Anda mengalami masalah dengan pembelian Anda, kami menyarankan untuk menghubungi penjual atau kreator untuk mendapatkan bantuan, meskipun mereka tidak berkewajiban memberikan pengembalian dana. Setelah transaksi selesai, tidak ada pengembalian dana yang akan diberikan.",
+      "physicalTitle": "Pembatalan Barang Fisik",
+      "physicalDescription": "Untuk pesanan yang melibatkan barang fisik atau node blockchain (utuh maupun fraksional), semua penjualan bersifat final. Kami tidak menawarkan pengembalian dana, pengembalian barang, atau penukaran untuk pembelian ini dalam kondisi apa pun."
+    },
+
+    "section4": {
+      "title": "4. Biaya Transaksi",
+      "description": "Harap dicatat bahwa biaya jaringan blockchain (gas fee) tidak dapat dikembalikan dan diperlukan untuk memproses setiap transaksi di blockchain. Dalam hal pengembalian dana, biaya gas atau biaya transaksi apa pun yang timbul selama pembelian awal tidak akan diganti."
+    },
+
+    "section5": {
+      "title": "5. Penyelesaian Sengketa",
+      "description": "Dalam kejadian langka terjadinya sengketa terkait pembelian Anda:",
+      "points": [
+        "Silakan hubungi penjual atau penyedia layanan secara langsung untuk mencoba menyelesaikan masalah.",
+        "Untuk transaksi berbasis blockchain, platform kami tidak memiliki kemampuan untuk membalikkan transaksi, namun kami berkomitmen untuk memediasi antara para pihak guna menyelesaikan masalah yang mungkin timbul."
+      ]
+    }
+  }
+}

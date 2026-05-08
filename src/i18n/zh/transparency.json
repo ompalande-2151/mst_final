@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "你可以验证的",
+    "titleLine2": "透明性——MST 链上实时可查",
+    "description": "每一枚代币、每一个钱包、每一次销毁——均可在链上实时验证。"
+  },
+
+  "coinSupplySection": {
+    "tag": "代币供应概览",
+    "titleLine1": "通过",
+    "titleLine2": "透明的代币",
+    "titleLine3": "供应构建信任",
+    "liveStats": "实时数据（动画计数）：",
+    "desc1": "MST 区块链提供关于奖励、运营与储备的代币分配明细。",
+    "desc2": "所有数据均可在 MST 链浏览器上验证。",
+    "card1Title": "最近一次销毁后的总供应量",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "最近一次销毁",
+    "card2Value": "41,996,612,502 MSTC（2024 年 12 月 31 日）",
+    "card3Title": "销毁地址",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "（不可访问地址）",
+    "button": "在 MST 浏览器中查看"
+  },
+
+  "walletSection": {
+    "tag": "官方钱包",
+    "titleLine1": "所有主要钱包——",
+    "titleLine2": "公开且可追踪",
+    "masterWalletTitle": "主钱包",
+    "masterAddressLabel": "主地址",
+    "otherWalletsTitle": "其他钱包：",
+    "rewardWalletLabel": "奖励钱包地址",
+    "operationalAdminLabel": "运营管理钱包"
+  },
+
+  "validatorSection": {
+    "tag": "验证节点透明度",
+    "titleLine1": "验证节点",
+    "titleLine2": "透明性",
+    "descLine1": "每个验证节点都有独立的合约地址，用于接收每日验证奖励。",
+    "descLine2": "分片持有者可通过在 mstvalidator.com 连接钱包来提取其份额。",
+    "liveNodeTableTitle": "实时节点状态表：",
+    "tableHeaders": {
+      "node": "节点",
+      "address": "地址",
+      "status": "状态",
+      "maintainedBy": "维护方",
+      "explorer": "在浏览器中查看"
+    },
+    "tableData": [
+      {
+        "node": "验证节点 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      },
+      {
+        "node": "验证节点 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      },
+      {
+        "node": "验证节点 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      },
+      {
+        "node": "验证节点 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      },
+      {
+        "node": "验证节点 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      },
+      {
+        "node": "验证节点 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "运行中",
+        "maintainedBy": "MST 区块链",
+        "explorer": "查看"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "销毁事件",
+    "titleLine1": "已记录的代币",
+    "titleLine2": "销毁",
+    "desc1": "MST 链通过销毁事件将代币永久移出流通，以维持健康的经济体系。",
+    "desc2Part1": "最近一次销毁发生于",
+    "desc2Date": "2024 年 12 月 31 日",
+    "desc2Part2": "共销毁",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "销毁地址："
+  },
+
+  "complianceSection": {
+    "tag": "合规与审计",
+    "titleLine1": "链上审计方",
+    "desc1": "MST 链已通过独立审计，涵盖合约安全与网络稳定性。",
+    "desc2": "KYC 与运营政策均已公开发布。",
+    "buttonDownload": "下载审计报告",
+    "buttonKyc": "查看 KYC 政策"
+  },
+
+  "verifySection": {
+    "tag": "实时数据与扫描器链接",
+    "titleLine1": "一切皆可",
+    "titleLine2": "自行验证",
+    "desc1": "我们鼓励每一位社区成员独立验证代币供应、钱包余额和交易。",
+    "button": "打开 MST 链浏览器"
+  },
+  "validatorPricingSection": {
+    "tag": "透明节点定价",
+    "titleLine1": "验证节点价格",
+    "titleLine2": "透明度",
+    "descriptionLine1": "MST 区块链采用透明且预先定义的验证节点定价模型。",
+    "descriptionLine2": "每个验证节点包含 70,000 个份额，随着份额的消耗，节点价格逐步上升。",
+    "features": [
+      "固定且可预测的节点定价结构",
+      "基于份额消耗自动上涨价格",
+      "无人工价格操控",
+      "完全可审计的透明机制"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "节点",
+        "startPrice": "起始价格",
+        "endPrice": "结束价格"
+      }
+    }
+  }
+
+}

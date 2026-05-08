@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Pinapagana ng AI",
+    "title2": "Kung Saan Nagkakatagpo ang Blockchain at",
+    "title3": "ang Hinaharap."
+  },
+
+  "ecosystemPartner": {
+    "title": "Kasosyo ng MSTEcosystem",
+    "heading1": "Pinapalakas ang Desentralisadong",
+    "heading2": "Mga Desisyon gamit ang",
+    "heading3": "Validator",
+    "description": "Ang mga validator sa MST Blockchain ay may mahalagang papel sa pag-validate ng mga transaksyon at pag-secure ng network. Sa pamamagitan ng pakikilahok sa consensus, pinapalakas nila ang desentralisasyon at pinipigilan ang censorship, na tinitiyak ang maayos na operasyon. Ang mga validator ay tumatanggap ng mga gantimpala sa pamamagitan ng mga node reward program para sa block validation at staking incentives, na nagpapatibay sa performance at pagiging mapagkakatiwalaan ng network.",
+    "cta": "Tuklasin ang mga Benepisyo"
+  },
+
+  "netizensSection": {
+    "badge": "Isang Hinaharap na Binubuo sa Tiwala at Mutual na Benepisyo",
+    "title1": "Netizens",
+    "title2": "Muling Hinuhubog",
+    "title3": "ang Iyong Paglalakbay.",
+    "description": "Pumasok sa isang digital na mundo kung saan ang pagmamay-ari at kontrol sa iyong mga asset ay pinakamahalaga. Sa MST Blockchain, maaaring gamitin ng mga netizen ang lakas ng cryptographic security upang matiyak na ang kanilang mga digital asset ay hindi lamang ligtas kundi madali ring ma-access sa pamamagitan ng aming makabagong SARAL protocol. Binibigyang-priyoridad ng kapaligirang ito ang pagiging patas at transparency, at inilalagay ang mga user sa sentro ng bawat transaksyon. Magkaroon ng kapanatagan ng loob dahil ligtas ang iyong mga interaksyon at maaari kang ganap na makilahok sa digital na mundo ayon sa iyong mga termino."
+  },
+
+  "platformsSection": {
+    "badge": "Palakasin ang Iyong mga Platform gamit ang MST Blockchain",
+    "title1": "Mga Digital Platform",
+    "title2": "Mas Malaki,",
+    "title3": "Mas Mabilis at Mas Matalino",
+    "description": "Binabago ng MST Blockchain ang mga digital platform sa pamamagitan ng pagbibigay ng isang ligtas at desentralisadong imprastraktura na nagpapahusay ng transparency at kahusayan sa iba’t ibang industriya. Mula sa pamamahala ng supply chain hanggang sa real estate, healthcare, at real-world tokenization, pinapagana ng MST ang mga nabe-verify na transaksyon. Tinitiyak ng immutable ledger nito ang integridad ng data, inaalis ang pangangailangan sa third-party audit at binabawasan ang mga operational risk. Sa pagsasama ng MST, maaaring i-optimize ng mga digital platform ang kanilang ecosystem para sa scalability, tiwala, at patas na access, na lumilikha ng matibay na pundasyon para sa inobasyon sa digital na mundo.",
+    "cta": "Alamin Pa"
+  },
+
+  "pathSection": {
+    "title1": "Ang Iyong Landas Patungo sa",
+    "title2": "Isang Desentralisadong Hinaharap",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Matutong Bumuo",
+        "description": "I-access ang dokumentasyon, mga starter template, at tutorial na idinisenyo upang makapagsimula kang mag-code nang mabilis."
+      },
+      {
+        "id": "s2",
+        "title": "Kumuha ng Testnet Coins",
+        "description": "Gamitin ang aming Faucet upang makatanggap ng MST testnet coins—sapat para mag-deploy, mag-iterate, at magsimulate ng mga real-world na kondisyon."
+      },
+      {
+        "id": "s3",
+        "title": "Mag-deploy sa Testnet",
+        "description": "I-deploy ang iyong mga smart contract at dApp logic sa MST Testnet. I-validate ang logic, performance, at mga interaksyon sa mga live node."
+      },
+      {
+        "id": "s4",
+        "title": "Mag-deploy sa Mainnet",
+        "description": "Kapag nasubukan na, handa ka nang mag-live. Walang kahirap-hirap na mag-deploy sa MST Mainnet at gawing available ang iyong gawa sa buong mundo."
+      }
+    ]
+  }
+}

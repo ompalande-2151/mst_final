@@ -1,0 +1,165 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Ndị Mmepụta MST",
+    "mstDeveloperAdvantages2": "Uru",
+    "keyApplicationsPlugAndPlay": "Ngwa Isi & Ngwọta Plug-and-Play",
+    "next": "N’ihu",
+    "previous": "Azụ"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Ahịa Ahịa, Ahịa & Ụdọ Ịnye Ngwaahịa",
+        "description": "MST Blockchain na-agbanwe ahia, azụmahịa, na ụdọ ịnye ngwaahịa site n’ịnye nghọta doro anya, ntụkwasị obi, na ọsọ. Site na nlekọta mbupu ruo n’ịchịkwa ịkwụ ụgwọ na mmemme nrite, ụlọ ọrụ nwere ike imezi usoro ha ma mee ka ndị ahịa nwee afọ ojuju."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL maka ijikwa igodo nchebe n’ụlọ ahịa, ebe a na-echekwa ihe, na ịkwụ ụgwọ."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify maka nhazi data n’èzí blockchain—mmelite ngwa ahịa ozugbo na nkwenye ịkwụ ụgwọ."
+        },
+        {
+          "text": "Ngwọta plug-and-play maka ijikọta nlekọta ụdọ ịnye, nkwenye iwu, na njikwa azụmahịa."
+        }
+      ],
+      "features": [
+        { "text": "Ngwọta Ịkwụ Ụgwọ: Ọsọ, A Na-enyocha Ya, Ma Dị Mfe." },
+        {
+          "text": "Njikwa Akwụkwọ: Akwụkwọ ịkwụ ụgwọ, ndekọ mbupu, na asambodo na-echekwa na-enweghị ike gbanwee."
+        },
+        {
+          "text": "Mmalite Ngwaahịa: Nkwenye mmalite na nlekọta ndụ ngwaahịa."
+        },
+        {
+          "text": "Mmemme Ntụkwasị Obi & Nrite: Nrite siri ike dabere na blockchain maka ndị ahịa."
+        }
+      ]
+    },
+
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, Nka & Omenala",
+        "description": "MST na-enye ndị okike na òtù omenala ohere ịme tokenization, nkwenye, na inweta ego site n’akụrụngwa dijitalụ, ka a na-echekwa mmalite na eziokwu."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Ụkpụrụ NFT plug-and-play na-eme ka iwulite ahịa na gallery dị ngwa."
+        },
+        {
+          "text": "Njikọta dị mfe maka asọmpi, nchịkọta, na gallery dijitalụ nwere obere nhazi."
+        },
+        {
+          "text": "Usoro na-agbanwe agbanwe na-enye ka ọrụ off-chain na on-chain rụọ ọrụ ọnụ na-enweghị nsogbu."
+        }
+      ],
+      "features": [
+        { "text": "Minting, ịzụ ahịa, na inwe NFT n’usoro nkewa." },
+        { "text": "Tiketi mmemme na nchịkọta ihe nketa omenala." },
+        {
+          "text": "Ụlọ nka dijitalụ na gallery nwere nkwenye mmalite echekwara."
+        },
+        { "text": "Mmekọrịta na-atọ ụtọ n’etiti ndị okike na ndị na-ekiri." }
+      ]
+    },
+
+    "decentralized-finance": {
+      "hero": {
+        "title": "Ego A Na-ekesa (DeFi)",
+        "description": "MST na-enye ndị mmepe ike iwulite ngwa ego doro anya, na-agbanwe agbanwe, na nchebe—site n’ịgbazinye ego, ịnata ego, tokenization, ruo n’ahịa ego a na-ekesa."
+      },
+      "developerAdvantages": [
+        { "text": "Ụkpụrụ ego edobere tupu oge eruo na-ebelata oge mmepe." },
+        {
+          "text": "Usoro modular na-enye iwulite ịgbazinye ego, staking, ma ọ bụ mgbanwe token omenala."
+        },
+        {
+          "text": "E mepụtara ya maka arụmọrụ, mgbasawanye, na azụmahịa echekwara."
+        },
+        { "text": "Akpa ego pụrụ iche iji kwado ọrụ DeFi." }
+      ],
+      "features": [
+        { "text": "Ụlọ ikpo okwu ịgbazinye ego na ịnata ego." },
+        { "text": "Tokenization akụrụngwa na inwe ya n’usoro nkewa." },
+        { "text": "Ahịa ego a na-ekesa (DEX) na ikpo okwu stablecoin." },
+        { "text": "Ụzọ ịkwụ ụgwọ na ngwọta microfinance." }
+      ]
+    },
+
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Ngwa Ụlọ Ọrụ & Ndị Ọrụ",
+        "description": "MST Blockchain na-enye ụlọ ọrụ ohere iwulite ngwa echekwara, na-agbasawanye, ma dị mfe iji maka mmekorita ndị ahịa, njikwa akwụkwọ, na ngwọta njirimara dijitalụ."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Modul edoziri maka nkwenye njirimara, usoro akwụkwọ, na mmemme ntụkwasị obi."
+        },
+        {
+          "text": "Usoro modular na-agbasawanye na-akwado mkpa ụlọ ọrụ na ndị ọrụ."
+        },
+        {
+          "text": "Ndị mmepe nwere ike ilekwasị anya na imepụta ihe kama akụrụngwa."
+        }
+      ],
+      "features": [
+        { "text": "Ngwa ozi echekwara na mmekorita." },
+        { "text": "Nkwenye akwụkwọ na notarization." },
+        { "text": "Njirimara dijitalụ na ngwọta KYC." },
+        {
+          "text": "Mmemme ntụkwasị obi ndị ahịa jikọtara na ịkwụ ụgwọ blockchain."
+        }
+      ]
+    },
+
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Ụlọ Ọrụ Ego & Ahịa Isi Obodo",
+        "description": "MST Blockchain na-emelite ụlọ ọrụ ego site n’ịnye ngwá ọrụ maka ịzụ ahịa, mmechi, na njikwa akụrụngwa n’ụzọ doro anya, echekwara, ma rụọ ọrụ nke ọma."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Ụkpụrụ plug-and-play na-eme ka mmepe ịzụ ahịa, mkpesa, na mmechi dị ngwa."
+        },
+        { "text": "Usoro modular na-agbasawanye na-akwado mkpa ụlọ ọrụ." },
+        { "text": "Usoro nchebe na-agbasawanye na-akwado ọrụ ọkwa ụlọ ọrụ." }
+      ],
+      "features": [
+        { "text": "Akwụkwọ nchebe tokenized na akụrụngwa dijitalụ." },
+        { "text": "Ịkwụ ụgwọ na mmechi n’ofe ókèala." },
+        { "text": "Nrubeisi iwu, mkpesa, na njikwa akwụkwọ." },
+        { "text": "Inwe akụrụngwa n’usoro nkewa na ikpo okwu itinye ego." }
+      ]
+    }
+  },
+
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain Maka Ahịa & Ụdọ Ịnye Ngwaahịa | Ngwọta MST Blockchain",
+      "description": "Gbanwee ahia na ụdọ ịnye ngwaahịa site na MST Blockchain—nlekọta doro anya, nkwenye mmalite ngwaahịa, na njikwa mbupu na Layer 1.",
+      "keywords": "blockchain ahia, njikwa ụdọ ịnye, MST Blockchain, nkwenye mmalite, njikwa mbupu, Layer 1"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFTs, Nka & Omenala | Ngwọta MST Blockchain",
+      "description": "Kwado ndị nka na ndị na-anakọta ihe site na minting NFT echekwara, mmalite, na nchekwa omenala site na Layer 1 MST Blockchain.",
+      "keywords": "NFTs, nka blockchain, omenala, MST Blockchain, minting NFT, mmalite, akụrụngwa dijitalụ, Layer 1"
+    },
+    "decentralized-finance": {
+      "title": "Ego A Na-ekesa (DeFi) | Ngwọta MST Blockchain",
+      "description": "Mepee DeFi na MST Blockchain: Layer 1 dị ọsọ, echekwara, na doro anya maka ego na njikwa akụrụngwa.",
+      "keywords": "DeFi, MST Blockchain, ego a na-ekesa, Layer 1, ịgbazinye ego, njikwa akụrụngwa"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Ngwa Ụlọ Ọrụ & Ndị Ọrụ | Ngwọta MST Blockchain",
+      "description": "Wulite ngwa ụlọ ọrụ echekwara na na-agbasawanye site na MST Blockchain na teknụzụ Layer 1.",
+      "keywords": "blockchain ụlọ ọrụ, ngwa ndị ọrụ, MST Blockchain, Layer 1 India, ngwa echekwara"
+    },
+    "institution-and-capital-markets": {
+      "title": "Ụlọ Ọrụ Ego & Ahịa Isi Obodo | Ngwọta MST Blockchain",
+      "description": "Melite ahịa isi obodo na usoro akụrụngwa ụlọ ọrụ site na MST Blockchain Layer 1 maka mmechi ngwa ngwa na nrubeisi iwu.",
+      "keywords": "blockchain ahịa isi obodo, blockchain ụlọ ọrụ ego, MST Blockchain, usoro akụrụngwa, nrubeisi iwu, Layer 1"
+    }
+  }
+}

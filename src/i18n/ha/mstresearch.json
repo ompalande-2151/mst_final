@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Cigaban Blockchain Ta Hanyar",
+    "titleLine2": "Ilmi & Ƙirƙira",
+    "description": "Shirin Bincike na MST an tsara shi ne don haɗa masu bincike, masana ilimi, da masu ƙirƙira waɗanda ke son bincika sabon mataki na fasahar blockchain. Ta hanyar ƙarfafa haɗin gwiwa tsakanin jami’o’i, dakunan bincike, da masana’antu, muna nufin faɗaɗa iyakokin tsarin rarrabawa da ƙirƙirar mafita don amfani a zahirin duniya."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Abin da Muke Mai da",
+    "titleLine2": "Hankali Akai",
+    "items": [
+      {
+        "title": "Binciken Asalin Blockchain",
+        "description": "Yarjejeniyar ra’ayi, faɗaɗawa, iya haɗuwa, da inganta tsaro."
+      },
+      {
+        "title": "Bincike Mai Aiki",
+        "description": "Amfani a zahirin duniya a harkokin kuɗi, sarkar kaya, wasanni, kasuwanci, da gine-ginen jama’a."
+      },
+      {
+        "title": "Nazari Tsakanin Fannonin Ilmi",
+        "description": "Binciken blockchain tare da AI, IoT, tsaron intanet, da tsarin mulki."
+      },
+      {
+        "title": "Manufofi & Mulki",
+        "description": "Binciken tsare-tsare da ke daidaita rarrabawa da bin doka da ƙa’idoji."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Wa Zai Iya Shiga",
+    "cards": [
+      {
+        "title": "Jami’o’i & Kwalejoji",
+        "description": "Malaman jami’a da ɗalibai da ke son binciken ra’ayoyi da aikace-aikacen blockchain."
+      },
+      {
+        "title": "Masu Bincike Masu Zaman Kansu",
+        "description": "Mutanen da ke da sha’awar haɓaka ka’idar blockchain da aikace-aikacenta."
+      },
+      {
+        "title": "Masana’antu",
+        "description": "Ƙwararru da ke kawo ƙalubalen aiki da fahimtar bangarori don bincike mai amfani."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Fa’idodin Shirin",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Tallafin Bincike & Kuɗi",
+        "description": "Tallafi ga ayyukan da aka amince da su da binciken ilimi."
+      },
+      {
+        "number": 2,
+        "title": "Damar Haɗin Gwiwa",
+        "description": "Haɗin gwiwa da Gidauniyar MST, shugabannin masana’antu, da masu bincike na duniya."
+      },
+      {
+        "number": 3,
+        "title": "Tallafin Bugawa",
+        "description": "Gabatar da bincikenka a mujallu, rahotanni, da tarurrukan duniya na MST."
+      },
+      {
+        "number": 4,
+        "title": "Samun Dama da Wuri",
+        "description": "Aiki da MST Testnet, kayan aikin masu haɓakawa, da sababbin yarjejeniyoyi."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Yadda Yake Aiki",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Gabatar da shawarwarin bincikenka ta hanyar Cibiyar Al’umma ta MST."
+      },
+      {
+        "number": 2,
+        "title": "Masu neman da aka zaɓa za su sami jagoranci, albarkatu, da damar amfani da tsarin MST."
+      },
+      {
+        "number": 3,
+        "title": "Gudanar da bincike tare da haɗin gwiwa da sauran masana."
+      },
+      {
+        "number": 4,
+        "title": "Buga sakamakon bincike kuma ka ba da gudummawa ga bunƙasar MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Me Ya Sa Za Ka Shiga?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Tasiri kan alkiblar fasahar blockchain ta zamani."
+      },
+      {
+        "number": "/02",
+        "text": "Haɗa gibin da ke tsakanin ka’ida da amfani a zahirin duniya."
+      },
+      {
+        "number": "/03",
+        "text": "Gina sahihanci a matsayin jagoran tunani a tsarin MST."
+      },
+      {
+        "number": "/04",
+        "text": "Kasance ɓangare na cibiyar duniya da ke jagorantar ƙirƙira ta rarrabawa."
+      }
+    ]
+  }
+}

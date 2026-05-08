@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Impormasyon sa Pakikipag-ugnayan",
+
+    "descriptionLine1": "May mga tanong o kailangan ng tulong? Nandito kami para tumulong! Makipag-ugnayan sa aming",
+    "descriptionLine2": "dedikadong support team para sa mga solusyong akma sa iyo. Mahalaga ang iyong feedback, at",
+    "descriptionLine3": "isang mensahe lang ang layo namin—makipag-ugnayan sa amin ngayon!",
+
+    "formTitle": "Makipag-ugnayan sa Amin",
+
+    "fields": {
+      "fullName": "Buong Pangalan",
+      "email": "E-mail",
+      "contact": "Kontak",
+      "message": "Mensahe",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Isulat ang iyong mensahe..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Kinakailangan ang Buong Pangalan",
+      "emailRequired": "Kinakailangan ang Email",
+      "emailInvalid": "Maglagay ng wastong email",
+      "contactRequired": "Kinakailangan ang numero ng kontak",
+      "contactInvalid": "Maglagay ng wastong numero ng kontak",
+      "messageRequired": "Hindi maaaring walang laman ang mensahe"
+    },
+
+    "button": {
+      "sending": "Ipinapadala...",
+      "submit": "Mag-iwan ng Mensahe"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST Blockchain",
+        "description": "Mga madalas itanong tungkol sa MST Blockchain — seguridad, mga wallet, token, at suporta."
+      },
+      "headingBadge": "FAQ",
+      "headingTitle": "May mga Tanong? May mga Sagot Kami.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Ano ang MST Blockchain?",
+          "answer": "Ang MST Blockchain ay ang kauna-unahang Layer-1 blockchain ng India, isang ligtas at desentralisadong plataporma na idinisenyo upang mapadali ang mabilis, transparent, at maaasahang mga digital na transaksyon, na ginagawang mas madaling ma-access ang teknolohiyang blockchain para sa mga indibidwal at negosyo."
+        },
+        {
+          "id": "q2",
+          "question": "Ligtas ba ang MST Blockchain?",
+          "answer": "Oo. Ang MST Blockchain ay binuo gamit ang mga advanced na cryptographic algorithm at desentralisadong validation, na tinitiyak na ang lahat ng transaksyon ay ligtas, hindi nababago, at lumalaban sa mga pag-atake."
+        },
+        {
+          "id": "q3",
+          "question": "Paano ako gagawa ng wallet?",
+          "answer": "Upang magamit ang MST, kailangan mo ng katugmang crypto wallet. Maaari kang kumonekta ng umiiral nang wallet tulad ng MetaMask o Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Maaari ko bang ilipat ang MST tokens sa ibang wallet?",
+          "answer": "Oo, maaaring ilipat ang MST tokens sa anumang suportadong address ng wallet. Tiyaking tama ang address na iyong kinokopya upang maiwasan ang pagkawala ng transaksyon."
+        },
+        {
+          "id": "q5",
+          "question": "Paano tinitiyak ng MST Blockchain ang pagsunod sa regulasyon?",
+          "answer": "Isinasama ng MST ang mga alituntunin ng KYC/AML at transparent na pagsubaybay sa mga transaksyon upang matugunan ang mga pamantayan ng regulasyon habang pinananatili ang privacy ng user."
+        },
+        {
+          "id": "q6",
+          "question": "Ano ang pinagkaiba ng MST sa ibang mga blockchain?",
+          "answer": "Nakatuon ang MST sa bilis, mababang bayarin sa transaksyon, scalability, at eco-friendly na mga mekanismo ng consensus, kaya mas episyente at praktikal ito para sa mga real-world na paggamit."
+        },
+        {
+          "id": "q7",
+          "question": "Saan ako makakakuha ng suporta kung makaranas ako ng problema?",
+          "answer": "Maaari kang makipag-ugnayan sa aming support team sa pamamagitan ng pahinang Makipag-ugnayan sa Amin, Customer Support, o sa pamamagitan ng pag-email sa support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

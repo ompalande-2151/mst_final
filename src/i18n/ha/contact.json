@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Bayanin Tuntuɓa",
+
+    "descriptionLine1": "Kana da tambayoyi ko kana buƙatar taimako? Muna nan don taimaka maka! Tuntuɓi",
+    "descriptionLine2": "ƙungiyar tallafinmu ta musamman don samun mafita da ta dace da kai. Ra’ayinka yana da muhimmanci, kuma",
+    "descriptionLine3": "muna da nisa saƙo ɗaya kacal—tuntuɓe mu yau!",
+
+    "formTitle": "Tuntuɓe Mu",
+
+    "fields": {
+      "fullName": "Cikakken Suna",
+      "email": "Imel",
+      "contact": "Lambar Tuntuɓa",
+      "message": "Saƙo",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Rubuta saƙonka..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Ana buƙatar cikakken suna",
+      "emailRequired": "Ana buƙatar imel",
+      "emailInvalid": "Shigar da sahihin imel",
+      "contactRequired": "Ana buƙatar lambar tuntuɓa",
+      "contactInvalid": "Shigar da sahihiyar lambar tuntuɓa",
+      "messageRequired": "Saƙo ba zai iya zama babu komai ba"
+    },
+
+    "button": {
+      "sending": "Ana Aikawa...",
+      "submit": "Aiko Mana da Saƙo"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "Tambayoyi | MST Blockchain",
+        "description": "Tambayoyin da ake yawan yi game da MST Blockchain — tsaro, walat, tokens, da tallafi."
+      },
+      "headingBadge": "Tambayoyi",
+      "headingTitle": "Kana da Tambayoyi? Muna da Amsoshi.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Menene MST Blockchain?",
+          "answer": "MST Blockchain ita ce blockchain Layer-1 ta farko a Indiya, tsari mai tsaro da rarrabawa wanda aka ƙera don sauƙaƙa sauri, bayyane, da amintattun ma’amalolin dijital, tare da sa fasahar blockchain ta zama mai sauƙin samu ga mutane da kasuwanci."
+        },
+        {
+          "id": "q2",
+          "question": "Shin MST Blockchain tana da tsaro?",
+          "answer": "Eh. An gina MST Blockchain da ingantattun dabarun ɓoye bayanai da tantancewa ta hanyar rarrabawa, wanda ke tabbatar da cewa dukkan ma’amaloli suna da tsaro, ba za a iya lalata su ba, kuma suna da kariya daga hare-hare."
+        },
+        {
+          "id": "q3",
+          "question": "Ta yaya zan ƙirƙiri walat?",
+          "answer": "Don amfani da MST, kana buƙatar walat na crypto mai jituwa. Za ka iya haɗa walat ɗin da kake da shi kamar MetaMask ko Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Zan iya canja wurin MST tokens zuwa wani walat?",
+          "answer": "Eh, ana iya canja MST tokens zuwa kowace adireshin walat da ake tallafawa. Ka tabbata ka kwafi adireshin daidai don kauce wa asarar ma’amala."
+        },
+        {
+          "id": "q5",
+          "question": "Ta yaya MST Blockchain ke tabbatar da bin doka?",
+          "answer": "MST tana haɗa ƙa’idojin KYC/AML da sa ido mai bayyani kan ma’amaloli don cika ƙa’idojin doka yayin kiyaye sirrin masu amfani."
+        },
+        {
+          "id": "q6",
+          "question": "Me ya bambanta MST da sauran blockchains?",
+          "answer": "MST tana mai da hankali kan sauri, ƙarancin kuɗin ma’amala, iya faɗaɗawa, da hanyoyin yarjejeniya masu kare muhalli, wanda ke sa ta zama mafi inganci don amfani a rayuwa ta gaske."
+        },
+        {
+          "id": "q7",
+          "question": "A ina zan sami tallafi idan na fuskanci matsala?",
+          "answer": "Za ka iya tuntuɓar ƙungiyar tallafinmu ta shafin Tuntuɓe Mu, Tallafin Abokan Ciniki, ko ta imel support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

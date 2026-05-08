@@ -1,0 +1,84 @@
+{
+  "heroSection": {
+    "titleLine1": "Maging Tinig ng MST sa",
+    "titleLine2": "Iyong Mundo",
+    "paragraph": "Pinag-iisa ng MST Community ang mga developer, entrepreneur, researcher, at pang-araw-araw na user na naniniwala sa pagbuo ng isang desentralisado at handa-sa-tunay-na-mundo na blockchain. Kung narito ka man para mag-eksperimento, maglunsad, o simpleng matuto—makikita mo ang iyong lugar dito."
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "Mga City Ambassador",
+        "subtitle": "Pangunahan ang iyong lungsod patungo sa hinaharap ng blockchain.",
+        "description": "Magdaos ng mga meetup, workshop, at event na magpapakilala ng MST sa mga lokal na developer, negosyo, at mga mahilig sa teknolohiya.",
+        "highlightTitle": "Makukuha Mo: ",
+        "highlightText": "Pagkilala bilang City Ambassador, suporta sa mga event, networking sa mga pandaigdigang lider, at maagang access sa mga update ng MST.",
+        "buttonText": "Mag-apply bilang City Ambassador",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "Mga Campus Ambassador",
+        "subtitle": "Dalhin ang MST sa iyong unibersidad.",
+        "description": "Magtatag ng student club, magdaos ng hackathons, at turuan ang iyong mga kapwa estudyante kung paano bumuo sa MST Testnet.",
+        "highlightTitle": "Makukuha Mo: ",
+        "highlightText": "Opisyal na sertipiko, mga pagkakataon sa mentorship, access sa mga grant, at eksklusibong mga sesyon sa pagkatuto.",
+        "buttonText": "Mag-apply bilang Campus Ambassador",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "Mga Industry Ambassador",
+        "subtitle": "Dalhin ang MST sa iyong industriya.",
+        "description": "Magtatag ng student club, magdaos ng hackathons, at turuan ang iyong mga kapwa kung paano bumuo sa MST Testnet.",
+        "highlightTitle": "Makukuha Mo: ",
+        "highlightText": "Opisyal na sertipiko, mga pagkakataon sa mentorship, access sa mga grant, at eksklusibong mga sesyon sa pagkatuto.",
+        "buttonText": "Mag-apply bilang Industry Ambassador",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "Bakit Sumali",
+    "cards": {
+      "card1": {
+        "text": "Maging kinikilalang lider sa iyong komunidad.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "Magkaroon ng access sa mga grant, resources, at mentorship.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "Makipag-ugnayan sa isang pandaigdigang network ng mga builder at innovator.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "Hubugin ang hinaharap ng pag-ampon ng blockchain sa tunay na mundo.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "Paano Ito Gumagana",
+    "steps": {
+      "step1": {
+        "title": "Isumite ang iyong aplikasyon sa pamamagitan ng MST Community Hub."
+      },
+      "step2": {
+        "title": "Piliin ang iyong track: Lungsod, Campus, o Industriya."
+      },
+      "step3": {
+        "title": "Sumailalim sa onboarding na may eksklusibong pagsasanay at mga resources."
+      },
+      "step4": {
+        "title": "Simulang manguna, bumuo, at lumikha ng tunay na epekto."
+      }
+    }
+  }
+}

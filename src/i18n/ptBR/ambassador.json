@@ -1,0 +1,84 @@
+{
+  "heroSection": {
+    "titleLine1": "Torne-se a Voz da MST em",
+    "titleLine2": "Seu Mundo",
+    "paragraph": "A Comunidade MST reúne desenvolvedores, empreendedores, pesquisadores e usuários do dia a dia que acreditam na construção de uma blockchain descentralizada e pronta para o mundo real. Seja para experimentar, lançar projetos ou simplesmente aprender — você encontrará seu lugar aqui."
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "Embaixadores da Cidade",
+        "subtitle": "Lidere sua cidade rumo ao futuro da blockchain.",
+        "description": "Organize encontros, workshops e eventos que apresentem a MST a desenvolvedores locais, empresas e entusiastas.",
+        "highlightTitle": "Você Vai Receber: ",
+        "highlightText": "Reconhecimento como Embaixador da Cidade, suporte para eventos, networking com líderes globais e acesso antecipado às atualizações da MST.",
+        "buttonText": "Candidate-se como Embaixador da Cidade",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "Embaixadores de Campus",
+        "subtitle": "Leve a MST para sua universidade.",
+        "description": "Crie um clube estudantil, organize hackathons e ensine seus colegas a construir na MST Testnet.",
+        "highlightTitle": "Você Vai Receber: ",
+        "highlightText": "Certificado oficial, oportunidades de mentoria, acesso a subsídios e sessões exclusivas de aprendizado.",
+        "buttonText": "Candidate-se como Embaixador de Campus",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "Embaixadores da Indústria",
+        "subtitle": "Leve a MST para o seu setor.",
+        "description": "Crie comunidades, organize hackathons e capacite profissionais sobre como construir na MST Testnet.",
+        "highlightTitle": "Você Vai Receber: ",
+        "highlightText": "Certificado oficial, oportunidades de mentoria, acesso a subsídios e sessões exclusivas de aprendizado.",
+        "buttonText": "Candidate-se como Embaixador da Indústria",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "Por Que Participar",
+    "cards": {
+      "card1": {
+        "text": "Seja um líder reconhecido em sua comunidade.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "Tenha acesso a subsídios, recursos e mentoria.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "Conecte-se a uma rede global de construtores e inovadores.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "Ajude a moldar o futuro da adoção da blockchain no mundo real.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "Como Funciona",
+    "steps": {
+      "step1": {
+        "title": "Envie sua candidatura através do Hub da Comunidade MST."
+      },
+      "step2": {
+        "title": "Escolha sua trilha: Cidade, Campus ou Indústria."
+      },
+      "step3": {
+        "title": "Receba integração com treinamentos e recursos exclusivos."
+      },
+      "step4": {
+        "title": "Comece a liderar, construir e gerar impacto."
+      }
+    }
+  }
+}

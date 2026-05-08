@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Terhubung. Bangun. Tumbuh Bersama.",
+    "description": "Komunitas MST mempertemukan developer, pengusaha, peneliti, dan pengguna sehari-hari yang percaya dalam membangun blockchain terdesentralisasi yang siap untuk dunia nyata. Baik Anda datang untuk bereksperimen, meluncurkan, atau sekadar belajar—Anda akan menemukan tempat Anda di sini."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Mengapa Menjadi Bagian dari",
+    "titleLine2": "MST?",
+    "cards": [
+      {
+        "title": "Bangun Koneksi yang Bermakna",
+        "description": "Berkolaborasilah dengan orang-orang yang membentuk gelombang berikutnya dari industri berbasis blockchain."
+      },
+      {
+        "title": "Berkembang Melalui Kontribusi",
+        "description": "Dapatkan pengalaman, asah keterampilan, dan akses peluang yang menghargai usaha Anda."
+      },
+      {
+        "title": "Jadi Agen Perubahan",
+        "description": "Setiap langkah yang Anda ambil membantu MST Blockchain berkembang ke bidang keuangan, ritel, gim, dan seterusnya."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Cara Anda Dapat",
+    "titleLine2": "Berpartisipasi",
+    "cards": [
+      {
+        "title": "Ikut dalam Percakapan",
+        "description": "Jadilah bagian dari diskusi online di berbagai kanal komunitas kami—ajukan pertanyaan, bagikan ide, dan tetap terbarui."
+      },
+      {
+        "title": "Sumbangkan Keahlian Anda",
+        "description": "Baik Anda seorang developer, penulis, atau desainer—kontribusi Anda membantu memperkuat ekosistem open-source MST."
+      },
+      {
+        "title": "Ikut Serta dalam Acara",
+        "description": "Hadiri hackathon, webinar, dan meetup untuk terhubung dengan orang-orang yang sejalan dan memamerkan proyek Anda."
+      },
+      {
+        "title": "Akses Dukungan Builder",
+        "description": "Ajukan permohonan ke Program Hibah Builder untuk pendanaan, mentorship, dan panduan teknis guna mewujudkan ide Anda."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Peluang",
+    "headingLine2": "di MST",
+    "intro": "Kontribusi tidak terbatas pada coding. Anda dapat menambah nilai melalui dokumentasi, desain, terjemahan, pengujian, keterlibatan komunitas, dan pembuatan DApp. MST mengakui dan mendukung kontribusi di berbagai bidang.",
+    "items": [
+      {
+        "title": "Bereksperimen di Testnet",
+        "description": "Gunakan koin MST Testnet, deploy kontrak, dan jelajahi tanpa risiko."
+      },
+      {
+        "title": "Luncurkan Koin Anda Sendiri",
+        "description": "Buat koin MEP-20 dan mulai proyek secara instan."
+      },
+      {
+        "title": "Temukan Aplikasi MST",
+        "description": "Jelajahi ekosistem dApp dan solusi yang terus berkembang yang dibangun di atas MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Komunitas yang",
+    "titleLine2": "Membangun Bersama",
+    "cards": [
+      {
+        "title": "Dukungan Rekan sebagai Prioritas",
+        "description": "Ekosistem kami tumbuh melalui kolaborasi. Dapatkan bantuan, bagikan pengetahuan, dan dukung sesama di forum dan grup obrolan."
+      },
+      {
+        "title": "Bentuk Hub",
+        "description": "Hub ini berkembang bersama kontribusi Anda—tambahkan tutorial, tingkatkan sumber daya, atau lokalkan konten untuk akses global."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Apa yang Akan Anda Temukan",
+    "cards": [
+      {
+        "title": "Belajar",
+        "description": "Panduan, tutorial, dan wawasan blockchain."
+      },
+      {
+        "title": "Mengembangkan",
+        "description": "Alat, dokumentasi, Testnet, dan program hibah."
+      },
+      {
+        "title": "Berinteraksi",
+        "description": "Acara, hackathon, lokalisasi, dan aktivitas komunitas."
+      }
+    ]
+  }
+}

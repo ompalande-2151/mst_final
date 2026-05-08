@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Aprender",
+    "build": "Construir",
+    "community": "Comunidade",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Soluções",
+
+    "links1": {
+      "blockValidation": "Processo de Validação de Blocos",
+      "dao": "DAO e MST Chain",
+      "fractionalNode": "Validador Fracionado sem Código",
+      "solidity": "Solidity : Linguagem de Programação EVM",
+      "transparency": "Transparência"
+    },
+
+    "links2": {
+      "retail": "Varejo, Comércio e Cadeia de Suprimentos",
+      "nft": "NFTs, Artes e Cultura",
+      "defi": "Finanças Descentralizadas (DeFi)",
+      "enterprise": "Aplicativos Corporativos para Consumidores",
+      "institution": "Instituições e Mercados de Capitais"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Recursos para Desenvolvedores",
+    "title2": "Suporte e Programas",
+
+    "links1": {
+      "docs": "Documentação",
+      "faucet": "Testnet e Faucet",
+      "explorer": "Explorador MST"
+    },
+
+    "links2": {
+      "grant": "Programa de Subsídios",
+      "forum": "Fórum de Suporte para Desenvolvedores",
+      "personalSupport": "Suporte Personalizado para Desenvolvedores"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Comunidade e Engajamento",
+    "title2": "Notícias e Oportunidades",
+
+    "links1": {
+      "hub": "Hub da Comunidade",
+      "ambassador": "Programa de Embaixadores",
+      "teamPartners": "Equipe e Parceiros"
+    },
+
+    "links2": {
+      "about": "Sobre",
+      "research": "Programa de Pesquisa",
+      "blogs": "Blogs"
+    }
+  },
+
+  "highlights": {
+    "heading": "Destaques",
+    "latestTweet": "Último Tweet"
+  },
+
+  "language": {
+    "label": "Idioma",
+    "en": "Inglês",
+    "hi": "Hindi"
+  }
+}

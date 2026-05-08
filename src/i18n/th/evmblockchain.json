@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity ขับเคลื่อนสมาร์ตคอนแทรกต์",
+      "titleLine2": "บน MST Chain",
+      "descriptionLine1": "ภาษาโปรแกรมที่ทำให้แอปพลิเคชันแบบกระจายศูนย์",
+      "descriptionLine2": "มีชีวิตขึ้นมา"
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "ภาษาของสมาร์ต",
+      "titleLine2": "คอนแทรกต์",
+
+      "card1": {
+        "text": "Solidity คือภาษาโปรแกรมที่ถูกใช้อย่างแพร่หลายที่สุดสำหรับการสร้างสมาร์ตคอนแทรกต์บนบล็อกเชนที่รองรับ Ethereum — รวมถึง MST Chain",
+        "highlight": "สมาร์ตคอนแทรกต์บน",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "เป็นภาษาระดับสูงเชิงวัตถุ ได้รับแรงบันดาลใจจาก JavaScript, Python และ C++",
+        "highlight": "ภาษาระดับสูงเชิงวัตถุ",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "โค้ด Solidity จะถูกคอมไพล์เป็นไบต์โค้ดของ EVM ซึ่งทำงานบนบล็อกเชน",
+        "highlight": "ไบต์โค้ดของ EVM",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "คุ้นเคย เข้ากันได้ และ",
+      "titleLine2": "เป็นมิตรกับนักพัฒนา",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "รองรับ EVM",
+          "description": "คอนแทรกต์ที่เขียนสำหรับ Ethereum สามารถทำงานบน MST Chain ได้โดยไม่ต้องแก้ไข"
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "ชุมชนนักพัฒนาขนาดใหญ่",
+          "description": "ค้นหาการสนับสนุน เครื่องมือ และโค้ดโอเพ่นซอร์สได้ง่ายขึ้น"
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "ปลอดภัยและผ่านการพิสูจน์แล้ว",
+          "description": "ถูกใช้งานโดยบล็อกเชนชั้นนำ เช่น Ethereum, BNB Chain และ Polygon"
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "ไลบรารีครบครัน",
+          "description": "เข้าถึงเฟรมเวิร์กอย่าง OpenZeppelin สำหรับเทมเพลตคอนแทรกต์ที่ปลอดภัย"
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "มาร่วมกันนิยามใหม่",
+    "titleLine2": "อนาคต",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "การเงินแบบกระจายศูนย์",
+        "title2": "(DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "มาตรฐานโทเคน (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "ระบบกำกับดูแลแบบ DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "ตลาดซื้อขาย NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "เกมและเมตาเวิร์ส",
+        "title2": "แอปพลิเคชัน",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "เริ่มต้นเส้นทางสมาร์ตคอนแทรกต์ของคุณ",
+    "para": "ไม่ว่าคุณจะเป็นมือใหม่หรือเป็นนักพัฒนาที่มีประสบการณ์ แหล่งข้อมูลเหล่านี้จะช่วยให้คุณเชี่ยวชาญ Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "เอกสาร Solidity อย่างเป็นทางการ",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "เอกสารนักพัฒนา Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "แนวปฏิบัติที่ดีที่สุดสำหรับสมาร์ตคอนแทรกต์",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "ปรับใช้สมาร์ตคอนแทรกต์แรกของคุณ",
+    "titleLine2": "วันนี้",
+
+    "descriptionLine1": "MST Chain รองรับ Solidity อย่างเต็มรูปแบบ คุณสามารถปรับใช้คอนแทรกต์ได้โดยตรง",
+    "descriptionLine2Prefix": "โดยใช้เครื่องมืออย่าง",
+    "toolHighlight1": "Remix IDE, Hardhat",
+    "descriptionLine2Middle": "หรือ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ทั้งหมดเชื่อมต่อกับ",
+    "descriptionLine4": "RPC endpoint ของ MST",
+
+    "ctaButton": "เริ่มสร้างบน MST Chain"
+  }
+}

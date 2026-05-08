@@ -1,0 +1,83 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Como os Blocos São Validados na",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "Da transação ao bloco final — seguro, rápido e transparente."
+    },
+    "backboneSection": {
+      "titleTop": "A Espinha Dorsal da",
+      "titleBottom": "MST Blockchain",
+      "pointOne": "Cada transação deve ser verificada antes de entrar na blockchain.",
+      "pointTwo": "Validadores são nós confiáveis que realizam essa verificação.",
+      "pointThree": "Uma vez aprovadas, as transações são agrupadas em um bloco e seladas para sempre."
+    },
+    "posaSection": {
+      "title": "Prova de Autoridade com Stake",
+      "subtitle": "Velocidade Encontra Segurança",
+      "pointOne": "Combina staking (Prova de Participação) + verificação de identidade (Prova de Autoridade).",
+      "pointTwo": "Apenas validadores selecionados criam blocos.",
+      "pointThree": "A seleção é baseada em stake, desempenho e reputação.",
+      "pointFour": "Garante tempo de bloco de 3 segundos e taxas baixas."
+    },
+    "stepsSection": {
+      "titleTop": "Passo a Passo: Como",
+      "titleBottom": "um Bloco Nasce",
+      "items": [
+        {
+          "id": 1,
+          "title": "Envio da Transação",
+          "description": "O usuário envia a transação → ela vai para a lista pendente (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Seleção do Validador",
+          "description": "O sistema escolhe o validador para este bloco.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Verificação da Transação",
+          "description": "O validador verifica saldos, assinaturas e resultados de contratos inteligentes.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Criação do Bloco",
+          "description": "As transações válidas são agrupadas em um novo bloco.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Transmissão do Bloco",
+          "description": "O bloco é compartilhado com todos os validadores para confirmação.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Finalização",
+          "description": "O bloco é adicionado à blockchain e não pode mais ser alterado.",
+          "align": "left"
+        }
+      ]
+    },
+    "participateSection": {
+      "titleTop": "Por Que os Validadores",
+      "titleBottom": "Participam",
+      "blockRewardTitle": "Recompensa por Bloco",
+      "blockRewardDescription": "200 moedas nativas por bloco antes do primeiro halving.",
+      "transactionFeesTitle": "Taxas de Transação",
+      "transactionFeesDescription": "Receba taxas das transações incluídas.",
+      "reputationTitle": "Reputação",
+      "reputationDescription": "Mantenha uma posição confiável na rede."
+    },
+    "trustSection": {
+      "titleTop": "A Confiança Está Integrada em",
+      "titleBottom": "Cada Bloco",
+      "cardOneText": "O gasto duplo é evitado pelas regras de consenso.",
+      "cardTwoText": "Validadores com mau comportamento podem ser removidos ou penalizados.",
+      "cardThreeText": "A descentralização garante que não haja um único ponto de falha."
+    }
+  }
+}

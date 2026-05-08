@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "கற்றுக்கொள்ளுங்கள்",
+    "build": "உருவாக்குங்கள்",
+    "community": "சமூகம்",
+    "portal": "போர்டல்"
+  },
+
+  "learnMenu": {
+    "title1": "பிளாக்செயின்",
+    "title2": "தீர்வுகள்",
+
+    "links1": {
+      "blockValidation": "பிளாக் சரிபார்ப்பு செயல்முறை",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "No Code Fractional Validator",
+      "solidity": "Solidity : EVM நிரலாக்க மொழி",
+      "transparency": "வெளிப்படைத்தன்மை"
+    },
+
+    "links2": {
+      "retail": "சில்லறை, வாணிபம் & விநியோக சங்கிலி",
+      "nft": "NFTs, கலை & கலாச்சாரம்",
+      "defi": "மையமற்ற நிதி (DeFi)",
+      "enterprise": "நிறுவன நுகர்வோர் பயன்பாடுகள்",
+      "institution": "நிறுவனங்கள் & மூலதன சந்தைகள்"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "டெவலப்பர் வளங்கள்",
+    "title2": "ஆதரவு & திட்டங்கள்",
+
+    "links1": {
+      "docs": "ஆவணங்கள்",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "மானிய திட்டம்",
+      "forum": "டெவலப்பர் ஆதரவு மன்றம்",
+      "personalSupport": "தனிப்பட்ட Dev ஆதரவு"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "சமூகம் & ஈடுபாடு",
+    "title2": "செய்திகள் & வாய்ப்புகள்",
+
+    "links1": {
+      "hub": "Community Hub",
+      "ambassador": "Ambassador Programme",
+      "teamPartners": "அணி & கூட்டாளர்கள்"
+    },
+
+    "links2": {
+      "about": "எங்களை பற்றி",
+      "research": "ஆராய்ச்சி திட்டம்",
+      "blogs": "வலைப்பதிவுகள்"
+    }
+  },
+
+  "highlights": {
+    "heading": "முக்கிய அம்சங்கள்",
+    "latestTweet": "சமீபத்திய ட்வீட்"
+  },
+
+  "language": {
+    "label": "மொழி",
+    "en": "ஆங்கிலம்",
+    "hi": "ஹிந்தி"
+  }
+}

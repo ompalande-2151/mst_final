@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Connect. Build. Grow Together.",
+    "description": "The MST Community brings together developers, entrepreneurs, researchers, and everyday users who believe in building a decentralized, real-world ready blockchain. Whether you&apos;re here to experiment, launch, or simply learn—you&apos;ll find your place here."
+  },
+
+   "whyPartOf": {
+    "titleLine1": "Why Be Part Of",
+    "titleLine2": "MST?",
+    "cards": [
+      {
+        "title": "Build Meaningful Connections",
+        "description": "Collaborate with people shaping the next wave of blockchain-powered industries."
+      },
+      {
+        "title": "Grow Through Contribution",
+        "description": "Gain experience, sharpen your skills, and access opportunities that reward your effort."
+      },
+      {
+        "title": "Be a Changemaker",
+        "description": "Every step you take helps MST Blockchain expand into finance, retail, gaming, and beyond."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Ways You Can",
+    "titleLine2": "Participate",
+    "cards": [
+      {
+        "title": "Join the Conversation",
+        "description": "Be part of online discussions across our community channels—ask questions, share ideas, and stay updated."
+      },
+      {
+        "title": "Contribute Your Skills",
+        "description": "Whether you’re a developer, writer, or designer—your contributions help strengthen MST’s open-source ecosystem."
+      },
+      {
+        "title": "Take Part in Events",
+        "description": "Attend hackathons, webinars, and meetups to connect with like-minded people and showcase your projects."
+      },
+      {
+        "title": "Access Builder Support",
+        "description": "Apply to the Builder Grant Program for funding, mentorship, and technical guidance to bring your ideas to life."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Opportunities",
+    "headingLine2": "In MST",
+    "intro": "Contributions are not limited to coding. You can add value through documentation, design, translations, testing, community engagement, and DApp creation. MST recognizes and supports contributions across different domains.",
+    "items": [
+      {
+        "title": "Experiment on Testnet",
+        "description": "Use MST Testnet coins, deploy contracts, and explore without"
+      },
+      {
+        "title": "Launch Your Own Coin",
+        "description": "Create MEP-20 coins and start projects instantly."
+      },
+      {
+        "title": "Discover MST Applications",
+        "description": "Explore the growing ecosystem of dApps and solutions built on MST."
+      }
+    ]
+  },
+
+   "buildsTogether": {
+    "titleLine1": "A Community That",
+    "titleLine2": "Builds Together",
+    "cards": [
+      {
+        "title": "Peer Support First",
+        "description": "Our ecosystem thrives on collaboration. Get help, share knowledge, and support others in forums and chat groups."
+      },
+      {
+        "title": "Shape the Hub",
+        "description": "This hub grows with your contributions—add tutorials, improve resources, or localize content for global access.."
+      }
+    ]
+  },
+
+   "smartContracts": {
+    "heading": "What You'll Find",
+    "cards": [
+      {
+        "title": "Learn",
+        "description": "Guides, tutorials, and blockchain insights."
+      },
+      {
+        "title": "Develop",
+        "description": "Tools, documentation, Testnet, and grant programs."
+      },
+      {
+        "title": "Engage",
+        "description": "Events, hackathons, localization, and community activities."
+      }
+    ]
+  }
+}

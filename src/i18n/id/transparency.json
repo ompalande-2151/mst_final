@@ -1,0 +1,147 @@
+{
+  "heroSection": {
+    "titleLine1": "Transparansi yang Dapat Anda",
+    "titleLine2": "Verifikasi — Live di MST Chain",
+    "description": "Setiap koin, setiap wallet, setiap burn — dapat diverifikasi on-chain secara real time."
+  },
+
+  "coinSupplySection": {
+    "tag": "Ikhtisar Pasokan Koin",
+    "titleLine1": "Membangun Kepercayaan Melalui",
+    "titleLine2": "Pasokan Koin",
+    "titleLine3": "yang Transparan",
+    "liveStats": "Statistik Langsung (Penghitung Animasi):",
+    "desc1": "MST Blockchain menyediakan rincian lengkap distribusi koin untuk reward, operasional, dan cadangan.",
+    "desc2": "Semua data dapat diverifikasi melalui MST Chain Explorer.",
+    "card1Title": "Total Pasokan setelah burn terbaru",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Burn Terbaru",
+    "card2Value": "41,996,612,502 MSTC (31 Des 2024)",
+    "card3Title": "Alamat Burn",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(alamat tidak dapat diakses)",
+    "button": "Lihat di MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Wallet Resmi",
+    "titleLine1": "Setiap Wallet Utama –",
+    "titleLine2": "Publik & Dapat Dilacak",
+    "masterWalletTitle": "Wallet Utama",
+    "masterAddressLabel": "Alamat Master",
+    "otherWalletsTitle": "Wallet Lainnya:",
+    "rewardWalletLabel": "Alamat Wallet Reward",
+    "operationalAdminLabel": "Wallet Admin Operasional"
+  },
+
+  "validatorSection": {
+    "tag": "Transparansi Node Validator",
+    "titleLine1": "Node Validator",
+    "titleLine2": "yang Transparan",
+    "descLine1": "Setiap Node Validator memiliki alamat kontrak sendiri yang menerima reward validasi harian.",
+    "descLine2": "Pemilik fraksi dapat menarik bagian mereka dengan menghubungkan wallet di mstvalidator.com.",
+    "liveNodeTableTitle": "Tabel Status Node Langsung:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Alamat",
+      "status": "Status",
+      "maintainedBy": "Dikelola Oleh",
+      "explorer": "Lihat di Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Node Validator 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      },
+      {
+        "node": "Node Validator 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      },
+      {
+        "node": "Node Validator 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      },
+      {
+        "node": "Node Validator 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      },
+      {
+        "node": "Node Validator 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      },
+      {
+        "node": "Node Validator 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Aktif",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Lihat"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Peristiwa Burn",
+    "titleLine1": "Burn Koin",
+    "titleLine2": "Terdokumentasi",
+    "desc1": "MST Chain secara permanen menghapus koin dari peredaran melalui peristiwa burn untuk menjaga ekonomi yang sehat.",
+    "desc2Part1": "Burn terbaru pada",
+    "desc2Date": "31 Des 2024",
+    "desc2Part2": "menghapus",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Alamat Burn:"
+  },
+
+  "complianceSection": {
+    "tag": "Kepatuhan & Audit",
+    "titleLine1": "Audit Chain oleh",
+    "desc1": "MST Chain telah menjalani audit independen untuk keamanan kontrak dan stabilitas jaringan.",
+    "desc2": "Kebijakan KYC dan operasional dipublikasikan secara terbuka.",
+    "buttonDownload": "Unduh Laporan Audit",
+    "buttonKyc": "Lihat Kebijakan KYC"
+  },
+
+  "verifySection": {
+    "tag": "Data Langsung & Tautan Pemindai",
+    "titleLine1": "Verifikasi Semuanya",
+    "titleLine2": "Sendiri",
+    "desc1": "Kami mendorong setiap anggota komunitas untuk memverifikasi secara mandiri pasokan koin, saldo wallet, dan transaksi.",
+    "button": "Buka MST Chain Explorer"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Penetapan Harga Node Transparan",
+    "titleLine1": "Harga Node Validator",
+    "titleLine2": "Transparansi",
+    "descriptionLine1": "Blockchain MST mengikuti model harga node validator yang transparan dan telah ditentukan sebelumnya.",
+    "descriptionLine2": "Setiap node validator terdiri dari 70.000 fraksi, dan harga node meningkat secara bertahap seiring konsumsi fraksi.",
+    "features": [
+      "Struktur harga node yang tetap dan dapat diprediksi",
+      "Harga meningkat otomatis berdasarkan konsumsi fraksi",
+      "Tidak ada manipulasi harga manual",
+      "Mekanisme yang sepenuhnya dapat diaudit dan transparan"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Harga Awal",
+        "endPrice": "Harga Akhir"
+      }
+    }
+  }
+
+}

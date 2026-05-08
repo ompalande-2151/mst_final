@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Matuto",
+    "build": "Bumuo",
+    "community": "Komunidad",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Mga Solusyon",
+
+    "links1": {
+      "blockValidation": "Proseso ng Pag-validate ng Block",
+      "dao": "DAO at MST Chain",
+      "fractionalNode": "No Code Fractional Validator",
+      "solidity": "Solidity : EVM Programming Language",
+      "transparency": "Transparency"
+    },
+
+    "links2": {
+      "retail": "Retail, Komersyo at Supply Chain",
+      "nft": "NFT, Sining at Kultura",
+      "defi": "Desentralisadong Pananalapi (DeFi)",
+      "enterprise": "Mga Enterprise Consumer App",
+      "institution": "Mga Institusyon at Capital Markets"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Mga Resource para sa Developer",
+    "title2": "Suporta at mga Programa",
+
+    "links1": {
+      "docs": "Dokumentasyon",
+      "faucet": "Testnet at Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Grant Program",
+      "forum": "Forum ng Suporta para sa Developer",
+      "personalSupport": "Personalized na Suporta para sa Developer"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Komunidad at Pakikilahok",
+    "title2": "Balita at mga Oportunidad",
+
+    "links1": {
+      "hub": "Community Hub",
+      "ambassador": "Programa ng Ambassador",
+      "teamPartners": "Team at mga Partner"
+    },
+
+    "links2": {
+      "about": "Tungkol sa Amin",
+      "research": "Programa sa Pananaliksik",
+      "blogs": "Mga Blog"
+    }
+  },
+
+  "highlights": {
+    "heading": "Mga Highlight",
+    "latestTweet": "Pinakabagong Tweet"
+  },
+
+  "language": {
+    "label": "Wika",
+    "en": "Ingles",
+    "hi": "Hindi"
+  }
+}

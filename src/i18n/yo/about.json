@@ -1,0 +1,105 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Kíkọ́ Igbẹ́kẹ̀lé",
+      "descriptionLines": [
+        "MST Blockchain jẹ́ iṣẹ́ ẹgbẹ́ àwọn olùdàgbàsókè àti olùmúlò ìmótuntun",
+        "tí wọ́n pín ìgbàgbọ́ gíga nínú agbára ìpínpin láti yí ayé padà.",
+        "Pẹ̀lú ìfaramo sí ìtóòtọ́ àti ààbò, a ń ṣiṣẹ́ pọ̀ pẹ̀lú àwùjọ àgbáyé",
+        "ti validators, developers, àti àwọn ará intanẹẹti láti tún àyíká dijítàlì ṣe.",
+        "Ilana wa ń pe gbogbo ènìyàn láti kópa, ní fífi iraye SARAL àti pẹpẹ tó dáàbò bo",
+        "fún ìdàgbàsókè iye gidi àti ọjọ́ ọ̀la tí ó dá lórí ìfọwọ́sowọ́pọ̀ àti ìgbẹ́kẹ̀lé."
+      ],
+      "footerLine1": "Darapọ̀ mọ́ wa bí a ṣe ń darí ìrìnàjò sí ayé dijítàlì",
+      "footerLine2": "tó dọ́gba."
+    },
+
+    "foundersSection": {
+      "title": "Àwọn Olùdásílẹ̀ MST Blockchain",
+      "subtitle": "\"Àwọn Olùranlọwọ́ ìran ní iwájú — Bá Wa Pade Àwọn Olùdásílẹ̀ Wa\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Olùdásílẹ̀ & Alákóso Àgbà (CEO)"
+        },
+        { "name": "Pramod Borate", "role": "Olùdásílẹ̀ Pẹ̀lú & Olùdarí" }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "Àwọn Ìgbàgbọ́ Wa",
+      "cards": [
+        {
+          "title": "Ṣíṣe Ọjọ́ Ọ̀la Tó Dọ́gba",
+          "description": "A gbagbọ́ pé gbogbo ènìyàn yẹ kí ó ní ààyè sí ilolupo dijítàlì tó dọ́gba àti tó pin kaakiri."
+        },
+        {
+          "title": "Àwùjọ Gẹ́gẹ́ Bí Ààrín Wa",
+          "description": "Ìfaramo wa ni láti kọ́ ilolupo tí ń dàgbà pẹ̀lú ìtìlẹ́yìn fún developers, partners, àti users."
+        },
+        {
+          "title": "Yíyí Ayé Padà Pẹ̀lú Blockchain",
+          "description": "A fi ara wa sílẹ̀ fún ìtẹ́wọ́gbà blockchain kíákíá àti fífi àǹfààní gidi hàn."
+        },
+        {
+          "title": "Ìlọsíwájú Ààbò àti Ìpínpin",
+          "description": "A ń kọ́ protocols tí ń mú ààbò àti ìpínpin lagbara, tí ń fún àwùjọ àgbáyé ní agbára."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Ibi Ìmọ̀",
+      "subtitle": "Kaabọ̀ sí Ibi Ìmọ̀ MST Blockchain, ibi tí ìmótuntun ti pàdé ìmòye.",
+      "description": "Wọle sí fídíò tí a yàn, ìkọ́ni kíkún, àti ìbéèrè & ìdáhùn aládàáṣiṣẹ́.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Ìkéde Pataki",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Fí MSTC Network Kun & So Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "Ìforúkọsílẹ̀ MST Blockchain & Ilana KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Àwòrán Ìṣàkóso Iṣòwò 2025: Ọ̀nà Ìdàgbàsókè àti Ìmótuntun",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST Blockchain – Ilana Láti So Wallet Rẹ̀",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST Blockchain – Ilana Láti Ra MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain – Ilana Ìmúdájú KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Ìṣẹ̀lẹ̀ Ìbẹ̀rẹ̀ fún MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Ìbáṣepọ̀ Àwùjọ",
+      "subtitle": "Máa bá àwùjọ wa tó lágbára ṣiṣẹ́ nípasẹ̀ WhatsApp group àti channel."
+    }
+  }
+}

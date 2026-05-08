@@ -1,0 +1,243 @@
+{
+  "title": "条款与条件",
+  "effectiveDate": "生效日期：2024 年 10 月 1 日",
+
+  "intro": {
+    "para1": "本协议（以下简称“本协议”）由 MST Blockchain（M/s. Masterstroke Technosoft Private Limited，一家在印度马哈拉施特拉邦浦那注册成立的私人有限公司，“MST Blockchain”“我们”或“本公司”）与您（“您”或“您的”）共同订立，并规范您对 MST Blockchain 服务（定义见下文）的访问和使用。MST Blockchain 通过节点购买及与第三方钱包的集成提供基于区块链的服务（“服务”）。",
+    "para2": "在本协议中，“服务”包括 MST Blockchain 平台、任何相关的移动应用程序、网站以及与该等服务相关的所有内容，具体以 MST Blockchain 平台所述为准。服务允许用户购买节点并将第三方钱包关联至其账户以开展区块链相关活动。请注意，MST Blockchain 不对任何第三方钱包或服务提供方承担责任。",
+    "para3": "在成为用户以及访问或使用服务之前，您必须同意本协议条款。除非您与 MST Blockchain 就服务另行签署了单独协议（“单独协议”），否则本协议构成您与 MST Blockchain 之间关于您访问和使用服务的完整且唯一的协议，并取代此前任何口头或书面提议、未签署协议或其他沟通。",
+    "para4": "通过以电子方式接受本协议（例如点击“我同意”）、访问或使用服务、购买节点、在 MST Blockchain 注册账户或执行本协议，即表示您接受并同意本协议及其中引用的政策与指引。如您不同意本协议，则不得使用服务。",
+    "para5": "此外，如您根据任何司法辖区（包括您居住或使用服务的国家）的适用法律被禁止使用或接收服务，则您不得使用服务或接受本协议。",
+    "important": "请仔细阅读本协议。通过访问或使用服务，或点击表明您接受或同意本条款的选项，即表示您已阅读并同意受本协议约束。",
+    "para6": "如您代表任何组织或商业实体（统称“实体”）签署本协议，您声明您有权使该实体受本协议约束。如您无此授权或不同意本协议条款，请勿访问或使用服务。",
+    "para7": "如您违反本协议的任何条款，您的服务访问权将自动终止，无需另行通知或采取其他行动。"
+  },
+
+  "disclaimer": {
+    "title": "免责声明",
+    "text": "用户明确确认并同意，在 MST Blockchain 平台上购买、持有或出售节点涉及重大风险和不确定性，包括价值损失、市场波动及监管变化的可能性。MST Blockchain 不对任何节点或相关数字资产的盈利能力、财务回报或价值增值作出任何明示或默示的陈述、保证或承诺。用户进一步同意，任何购买、持有或出售节点的决定均由其自行判断并自行承担风险，MST Blockchain 不对由此产生的任何财务损失、价值下降或未达到预期回报承担责任。"
+  },
+
+  "section1": {
+    "title": "1. 期限",
+    "text": "本协议自您首次接受本协议或使用 MST Blockchain 服务之日（“生效日期”）起生效，并持续有效，直至根据本协议终止。如您与 MST Blockchain 存在约定期限的单独协议，则本协议期限应以该单独协议为准。"
+  },
+
+  "section2": {
+    "title": "2. 服务修改",
+    "text": "MST Blockchain 保留在任何时间修改服务及本协议条款的权利。相关修改在发布于服务或按本协议约定向您通知后即生效，法律另有规定的除外。如您不同意修改内容，可随时停止使用服务或终止本协议。您在收到通知后继续使用服务，即视为接受所有修改。"
+  },
+
+  "section3": {
+    "title": "3. 资格",
+    "text": "服务仅供年满 18 周岁的个人或企业使用。为访问和使用服务，您可能还需满足所在司法辖区的其他法律要求。MST Blockchain 不保证服务在所有司法辖区均适用或可用。"
+  },
+
+  "section4": {
+    "title": "4. 账户与行为",
+
+    "accountTitle": "账户创建与责任",
+    "accountText": "在成为用户之前，您必须在 MST Blockchain 创建账户。账户的批准完全由 MST Blockchain 自行决定。账户及其登录凭证仅供您及经授权人员使用。您对通过账户发生的所有行为和交易承担全部责任。",
+
+    "yourContentTitle": "您的内容",
+    "yourContentText": "您对通过服务提供、上传、提交或生成的所有内容承担全部责任。您确认拥有必要权利授权 MST Blockchain 按本协议使用您的内容，并同意授予 MST Blockchain 永久、非独占的使用许可。",
+
+    "acceptableUseTitle": "可接受的使用",
+    "acceptableUseIntro": "您不得直接或间接使用服务从事以下行为：",
+    "acceptableUsePoints": [
+      "上传、存储或传播违法、侵权或包含恶意代码的内容；",
+      "干扰、破坏或未经授权访问服务或其系统；",
+      "将服务用于任何犯罪、欺诈或非法活动；",
+      "向未经授权的第三方提供服务；",
+      "出售、再许可或出租服务；",
+      "规避使用限制；",
+      "移除或破坏版权或专有标识；",
+      "构建竞争性产品；",
+      "披露 MST Blockchain 源代码；",
+      "对服务进行反向工程、反编译或解密。"
+    ],
+
+    "conductTitle": "您的行为",
+    "conductText": "您同意不从事骚扰、辱骂或有害行为。MST Blockchain 保留调查、限制或删除内容的权利，并在必要时向执法机构披露信息。",
+    "conductPoints": [
+      "遵守法律或政府要求；",
+      "运营服务所必需；",
+      "保护 MST Blockchain、用户或第三方权益；",
+      "向执法或监管机构报告。"
+    ],
+
+    "retentionTitle": "保留",
+    "retentionText": "您的内容和账户信息将依据 MST Blockchain 的隐私政策进行保留。"
+  },
+
+  "section5": {
+    "title": "5. 访问",
+
+    "accessServicesTitle": "访问 MST Blockchain 服务",
+    "accessServicesText": "在遵守本协议的前提下，MST Blockchain 允许您为合法商业目的访问和使用服务。第三方钱包的使用受其各自协议约束。",
+
+    "accessContentTitle": "访问内容",
+    "accessContentIntro": "除您的内容外，服务中的其他内容均归 MST Blockchain 或相关权利人所有，仅供信息用途。",
+    "accessContentPoints": [
+      "不得修改或复制服务内容；",
+      "不得分发或转让内容；",
+      "不得移除版权或商标标识。"
+    ],
+
+    "accessContentNote": "MST Blockchain 不保证内容的准确性或完整性。",
+    "thirdPartySitesTitle": "访问第三方网站和服务",
+    "thirdPartySitesText": "第三方网站或服务不受 MST Blockchain 控制，访问风险由您自行承担。",
+    "thirdPartyWalletsTitle": "访问第三方钱包和服务",
+    "thirdPartyWalletsText": "第三方服务由其各自协议管辖，MST Blockchain 不对其安全性或性能负责。",
+    "nodePurchaseTitle": "区块链节点购买",
+    "nodePurchaseText": "您可在平台购买并管理区块链节点，并自行负责其管理与安全。"
+  },
+
+  "section6": {
+    "title": "6. 服务",
+
+    "transactionsTitle": "交易",
+    "transactionsIntro": "所有交易均由您自行承担风险。",
+    "transactionsPoints": [
+      "确认客户身份和钱包信息；",
+      "确认已全额收款；",
+      "确保付款符合平台指引。"
+    ],
+    "transactionsNote": "交易一经发起不可撤销。",
+    "identityVerificationTitle": "身份验证",
+    "identityVerificationText": "MST Blockchain 有权按照法律要求验证并记录您的身份信息。"
+  },
+
+  "section7": {
+    "title": "7. 费用",
+    "feesText": "您应支付使用服务所需的全部费用，费用一经支付不予退还。"
+  },
+
+  "section8": {
+    "title": "8. 支付与退款政策",
+    "para1": "除法律另有规定外，所有付款均为最终且不可退款。",
+    "para2": "任何付款争议须在 30 日内通知 MST Blockchain。"
+  },
+
+  "section9": {
+    "title": "9. 隐私与数据保护",
+    "text": "使用服务即表示您同意我们的隐私政策。"
+  },
+
+  "section10": {
+    "title": "10. 知识产权",
+    "para1": "与 MST Blockchain 相关的所有知识产权均归 MST Blockchain 所有。",
+    "para2": "用户保留其上传内容的所有权，但授予 MST Blockchain 使用许可。",
+    "para3": "未经书面许可不得复制或使用 MST Blockchain 的知识产权。"
+  },
+
+  "section11": {
+    "title": "11. 终止",
+    "description": "任一方均可终止本协议。",
+    "points": [
+      "您的所有使用权终止；",
+      "立即停止使用服务；",
+      "账户和内容可能被删除。"
+    ]
+  },
+
+  "section12": {
+    "title": "12. 暂停",
+    "description": "如发生违约或违法行为，MST Blockchain 可暂停您的账户或服务访问。"
+  },
+
+  "section13": {
+    "title": "13. 服务技术",
+    "description": "服务所使用的技术构成 MST Blockchain 的商业秘密。",
+    "points": [
+      "未经许可不得访问或使用；",
+      "不得非法使用或破坏；",
+      "不得反向工程或规避安全措施。"
+    ]
+  },
+
+  "section14": {
+    "title": "14. 免责声明与责任限制",
+    "warrantyTitle": "免责声明：",
+    "warrantyPoints": [
+      "服务按“现状”和“可用性”提供；",
+      "不保证适销性；",
+      "不保证特定用途适用性；",
+      "不保证不侵权；",
+      "不保证准确性或可靠性。"
+    ],
+    "liabilityTitle": "责任限制：",
+    "liabilityDescription": "在法律允许的最大范围内，MST Blockchain 不对任何间接或附带损失承担责任。"
+  },
+
+  "section15": {
+    "title": "15. 反馈",
+    "description": "您提供的任何反馈将归 MST Blockchain 所有。"
+  },
+
+  "section16": {
+    "title": "16. 可用性",
+    "description": "MST Blockchain 将尽合理努力确保服务可用，但不保证不中断。"
+  },
+
+  "section17": {
+    "title": "17. 陈述与保证",
+    "generalTitle": "一般条款",
+    "generalPoints": [
+      "您有权签署本协议；",
+      "本协议具有法律约束力；",
+      "您有权履行本协议义务。"
+    ],
+    "complianceTitle": "遵守法律",
+    "complianceDescription": "您有责任确保使用服务符合所有适用法律。"
+  },
+
+  "section18": {
+    "title": "18. 禁止行为",
+    "intro": "严禁从事以下行为：",
+    "activities": [
+      "洗钱、欺诈或非法金融活动；",
+      "上传恶意软件或进行黑客攻击；",
+      "利用漏洞进行未授权访问；",
+      "垃圾信息、网络钓鱼或社会工程攻击。"
+    ],
+    "consequence": "违规可能导致账户立即暂停或终止，并承担法律责任。"
+  },
+
+  "section19": {
+    "title": "19. 赔偿",
+    "description": "您同意就以下原因导致的损失对 MST Blockchain 进行赔偿：",
+    "points": [
+      "您使用服务的行为；",
+      "您违反本协议；",
+      "您侵犯第三方权利；",
+      "您通过服务进行的任何非法行为。"
+    ]
+  },
+
+  "section20": {
+    "title": "20. 适用法律与争议解决",
+    "description": "本协议适用印度班加罗尔法律，相关争议由班加罗尔法院专属管辖。"
+  },
+
+  "section21": {
+    "title": "21. 不可抗力",
+    "description1": "因不可抗力事件导致的延误或失败，MST Blockchain 不承担责任。",
+    "description2": "事件结束后将尽合理努力恢复服务。"
+  },
+
+  "section22": {
+    "title": "22. 可分割性",
+    "description": "若本协议任何条款无效，其余条款仍然有效。"
+  },
+
+  "section23": {
+    "title": "23. 转让",
+    "description": "未经书面同意，您不得转让本协议项下权利义务。"
+  },
+
+  "section24": {
+    "title": "24. 修订",
+    "description": "MST Blockchain 可随时修改本条款，继续使用服务即表示您接受修改内容。"
+  }
+}

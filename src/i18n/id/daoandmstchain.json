@@ -1,0 +1,100 @@
+{
+  "heroSection": {
+    "title": "Tata Kelola DAO di MST Chain",
+    "subtitle": "Program Hibah MST Blockchain untuk Insinyur Web3"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Organisasi Otonom",
+    "titleBottom": "Terdesentralisasi",
+
+    "cardOneText": "DAO adalah organisasi yang dipimpin komunitas tanpa otoritas pusat.",
+    "cardTwoText": "Keputusan dibuat oleh pemegang token melalui pemungutan suara on-chain.",
+    "cardThreeText": "Aturan ditulis dalam smart contract.",
+    "cardFourText": "Keputusan dibuat oleh pemegang token melalui pemungutan suara on-chain."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Tata Kelola yang Terintegrasi",
+    "centerTitleLine2": "di Blockchain",
+
+    "topText": "DAO di MST Chain memungkinkan komunitas membentuk masa depan jaringan.",
+    "bottomText": "Setiap keputusan — mulai dari peningkatan teknis hingga perubahan reward — diputuskan melalui voting.",
+    "leftText": "Seluruh suara dicatat on-chain untuk transparansi penuh.",
+    "rightText": "Validator, developer, dan pemegang token dapat mengajukan proposal."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "Cara Kerja DAO di",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Pembuatan Proposal",
+        "description": "Seorang anggota mengajukan ide perubahan."
+      },
+      {
+        "number": 2,
+        "title": "Tinjauan Komunitas",
+        "description": "Proposal didiskusikan secara terbuka."
+      },
+      {
+        "number": 3,
+        "title": "Periode Pemungutan Suara",
+        "description": "Pemegang token memberikan suara sesuai dengan porsi kepemilikan mereka."
+      },
+      {
+        "number": 4,
+        "title": "Hasil & Eksekusi",
+        "description": "Jika disetujui, smart contract akan mengeksekusi perubahan secara otomatis."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Desentralisasi",
+    "titleBottom": "Itu Penting",
+
+    "cardOneTitle": "Transparansi",
+    "cardOneDescription": "Setiap keputusan bersifat publik.",
+
+    "cardTwoTitle": "Keadilan",
+    "cardTwoDescription": "Tidak ada satu entitas pun yang mengendalikan jaringan.",
+
+    "cardThreeTitle": "Suara Komunitas",
+    "cardThreeDescription": "Pemegang token menentukan masa depan.",
+
+    "cardFourTitle": "Adaptabilitas",
+    "cardFourDescription": "MST Chain berkembang bersama komunitas."
+  },
+
+  "decidedSection": {
+    "titleTop": "Apa yang Dapat Diputuskan",
+    "titleBottom": "Melalui MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Menyesuaikan reward blok." },
+      { "num": "02", "text": "Mengubah persyaratan validator." },
+      {
+        "num": "03",
+        "text": "Menyetujui dApp baru untuk pendanaan ekosistem."
+      },
+      { "num": "04", "text": "Menentukan struktur biaya." },
+      { "num": "05", "text": "Mengusulkan peningkatan protokol." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Suara Anda,",
+    "titleBottom": "Pilihan Anda",
+
+    "steps": [
+      "Memiliki token MST.",
+      "Hubungkan wallet Anda ke portal DAO.",
+      "Lihat proposal yang aktif.",
+      "Berikan suara Anda."
+    ],
+
+    "buttonText": "Bergabung dengan MST DAO"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "heroSection": {
+    "title": "MST Chain Üzerinde DAO Yönetişimi",
+    "subtitle": "Web3 Mühendisleri için MST Blockchain Hibe Programı"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Merkeziyetsiz Otonom",
+    "titleBottom": "Organizasyon",
+
+    "cardOneText": "DAO, merkezi bir otorite olmadan topluluk tarafından yönetilen bir organizasyondur.",
+    "cardTwoText": "Kararlar, zincir üzerindeki oylamalar aracılığıyla token sahipleri tarafından alınır.",
+    "cardThreeText": "Kurallar akıllı sözleşmelerle yazılır.",
+    "cardFourText": "Kararlar, zincir üzerindeki oylamalar aracılığıyla token sahipleri tarafından alınır."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Yönetişim",
+    "centerTitleLine2": "Blok Zincire Entegre",
+
+    "topText": "MST Chain’in DAO’su, topluluğun ağın geleceğini şekillendirmesine olanak tanır.",
+    "bottomText": "Teknik yükseltmelerden ödül değişikliklerine kadar her karar oylamaya sunulur.",
+    "leftText": "Tüm oylar tam şeffaflık için zincir üzerinde kaydedilir.",
+    "rightText": "Doğrulayıcılar, geliştiriciler ve token sahipleri öneriler sunabilir."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "DAO Nasıl Çalışır",
+    "titleBottom": "MST Chain Üzerinde",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Öneri Oluşturma",
+        "description": "Bir üye değişiklik fikrini sunar."
+      },
+      {
+        "number": 2,
+        "title": "Topluluk İncelemesi",
+        "description": "Öneri açık şekilde tartışılır."
+      },
+      {
+        "number": 3,
+        "title": "Oylama Süresi",
+        "description": "Token sahipleri, payları oranında oy kullanır."
+      },
+      {
+        "number": 4,
+        "title": "Sonuç ve Uygulama",
+        "description": "Onaylanırsa, akıllı sözleşmeler değişiklikleri otomatik olarak uygular."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Merkeziyetsizlik",
+    "titleBottom": "Neden Önemlidir",
+
+    "cardOneTitle": "Şeffaflık",
+    "cardOneDescription": "Her karar herkese açıktır.",
+
+    "cardTwoTitle": "Adalet",
+    "cardTwoDescription": "Ağı tek bir kurum kontrol etmez.",
+
+    "cardThreeTitle": "Topluluk Sesi",
+    "cardThreeDescription": "Geleceği token sahipleri belirler.",
+
+    "cardFourTitle": "Uyarlanabilirlik",
+    "cardFourDescription": "MST Chain, toplulukla birlikte gelişir."
+  },
+
+  "decidedSection": {
+    "titleTop": "Neler Kararlaştırılabilir",
+    "titleBottom": "MST DAO Üzerinden?",
+
+    "items": [
+      { "num": "01", "text": "Blok ödüllerinin ayarlanması." },
+      { "num": "02", "text": "Doğrulayıcı gereksinimlerinin değiştirilmesi." },
+      {
+        "num": "03",
+        "text": "Ekosistem fonlaması için yeni dApp’lerin onaylanması."
+      },
+      { "num": "04", "text": "Ücret yapılarının belirlenmesi." },
+      { "num": "05", "text": "Protokol yükseltmelerinin önerilmesi." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Oyunuz,",
+    "titleBottom": "Sözünüz",
+
+    "steps": [
+      "MST tokenlarına sahip olun.",
+      "Cüzdanınızı DAO portalına bağlayın.",
+      "Aktif önerileri görüntüleyin.",
+      "Oyunuzu kullanın."
+    ],
+
+    "buttonText": "MST DAO’ya Katıl"
+  }
+}

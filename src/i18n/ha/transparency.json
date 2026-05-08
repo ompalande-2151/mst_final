@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "Gaskiya da Za Ka Iya",
+    "titleLine2": "Tabbatarwa — Kai Tsaye a MST Chain",
+    "description": "Kowane tsabar kuɗi, kowane walat, kowane ƙonewa — ana iya tabbatarwa a kan chain a lokaci na ainihi."
+  },
+
+  "coinSupplySection": {
+    "tag": "Bayani kan Yawan Tsabar Kuɗi",
+    "titleLine1": "Gina Amincewa Ta Hanyar",
+    "titleLine2": "Tsabar Kuɗi Mai",
+    "titleLine3": "Bayyani",
+    "liveStats": "Kididdiga Kai Tsaye (Masu Lissafi Masu Rai):",
+    "desc1": "MST Blockchain tana ba da cikakken bayani kan rarraba tsabar kuɗi tsakanin lada, ayyuka, da ajiyar kuɗi.",
+    "desc2": "Ana iya tabbatar da duk bayanai a MST Chain Explorer.",
+    "card1Title": "Jimillar Tsabar Kuɗi bayan ƙonewa ta ƙarshe",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Ƙonewa ta Ƙarshe",
+    "card2Value": "41,996,612,502 MSTC (31 Disamba, 2024)",
+    "card3Title": "Adireshin Ƙonewa",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(adireshin da ba a iya shiga)",
+    "button": "Duba a MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Wallets na Hukuma",
+    "titleLine1": "Duk Manyan Wallets –",
+    "titleLine2": "A Bayyane & Ana Iya Bibiyarsu",
+    "masterWalletTitle": "Babban Wallet",
+    "masterAddressLabel": "Adireshin Babba",
+    "otherWalletsTitle": "Sauran Wallets:",
+    "rewardWalletLabel": "Adireshin Wallet na Lada",
+    "operationalAdminLabel": "Wallet na Gudanarwa"
+  },
+
+  "validatorSection": {
+    "tag": "Bayyanin Validator Node",
+    "titleLine1": "Validator Node",
+    "titleLine2": "Bayyani",
+    "descLine1": "Kowane Validator Node yana da nasa adireshin kwangila da ke karɓar ladan tabbatarwa kullum.",
+    "descLine2": "Masu mallakar kaso-kaso na iya cire rabonsu ta hanyar haɗa wallet ɗinsu a mstvalidator.com.",
+    "liveNodeTableTitle": "Teburin Matsayin Node Kai Tsaye:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Adireshi",
+      "status": "Matsayi",
+      "maintainedBy": "Wanda Ke Kulawa",
+      "explorer": "Duba a Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Mai Aiki",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Duba"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Abubuwan Ƙonewa",
+    "titleLine1": "Ƙonewar Tsabar Kuɗi",
+    "titleLine2": "Da Aka Rubuta",
+    "desc1": "MST Chain tana cire tsabar kuɗi daga zagayawa har abada ta hanyar ƙonewa domin kiyaye tattalin arziki mai kyau.",
+    "desc2Part1": "Ƙonewa ta ƙarshe a ranar",
+    "desc2Date": "31 Disamba, 2024",
+    "desc2Part2": "ta cire",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Adireshin Ƙonewa:"
+  },
+
+  "complianceSection": {
+    "tag": "Bin Doka & Bincike",
+    "titleLine1": "Binciken Chain daga",
+    "desc1": "MST Chain ta wuce bincike mai zaman kansa don tsaron kwangila da kwanciyar hankali na cibiyar sadarwa.",
+    "desc2": "An wallafa manufofin KYC da ayyuka a bayyane.",
+    "buttonDownload": "Sauke Rahoton Bincike",
+    "buttonKyc": "Duba Manufar KYC"
+  },
+
+  "verifySection": {
+    "tag": "Bayanan Kai Tsaye & Hanyar Scanner",
+    "titleLine1": "Tabbatar da Komai",
+    "titleLine2": "Da Kanka",
+    "desc1": "Muna ƙarfafa kowane memba na al’umma da ya tabbatar da yawan tsabar kuɗi, ma’aunin walat, da ma’amaloli da kansa.",
+    "button": "Buɗe MST Chain Explorer"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Farashin Node Mai Bayyani",
+    "titleLine1": "Farashin Node Validator",
+    "titleLine2": "Bayyani",
+    "descriptionLine1": "MST Blockchain na amfani da tsarin farashi mai bayyani da aka riga aka tsara.",
+    "descriptionLine2": "Kowane node yana da kaso 70,000, farashi yana ƙaruwa yayin amfani.",
+    "features": [
+      "Tsarin farashi mai tabbas",
+      "Ƙarin farashi ta atomatik",
+      "Babu sarrafa farashi da hannu",
+      "Tsarin da za a iya bincikawa"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Farashin Farko",
+        "endPrice": "Farashin Ƙarshe"
+      }
+    }
+  }
+}

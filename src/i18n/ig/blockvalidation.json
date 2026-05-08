@@ -1,0 +1,90 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Otu A Si Ekwado Blocks na",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "Site na azụmahịa ruo block ikpeazụ – nchedo, ngwa ngwa, na nghọta doro anya."
+    },
+    "backboneSection": {
+      "titleTop": "Ọkpụkpụ Isi nke",
+      "titleBottom": "MST Blockchain",
+      "pointOne": "A ghaghị ịlele azụmahịa ọ bụla tupu o tinye na blockchain.",
+      "pointTwo": "Validators bụ nodes a tụkwasịrị obi na-eme nkwenye a.",
+      "pointThree": "Mgbe akwadoro ya, a na-ejikọta azụmahịa n’ime block ma mechie ya ruo mgbe ebighị ebi."
+    },
+    "posaSection": {
+      "title": "Ihe Nkwenye Iwu Tinye Ego (Proof Of Staked Authority)",
+      "subtitle": "Ngwa Ngwa Zutere Nchedo",
+      "pointOne": "Ọ na-ejikọta itinye ego (Proof of Stake) na nkwenye njirimara (Proof of Authority).",
+      "pointTwo": "Naanị validators ahọpụtara na-emepụta blocks.",
+      "pointThree": "Nhọpụta dabere na itinye ego, arụmọrụ, na aha ọma.",
+      "pointFour": "Ọ na-eme ka oge block bụrụ sekọnd 3 na ụgwọ dị ala."
+    },
+
+    "stepsSection": {
+      "titleTop": "Nzọụkwụ site na Nzọụkwụ: Otu",
+      "titleBottom": "E Si Amụ Block",
+      "items": [
+        {
+          "id": 1,
+          "title": "Iziga Azụmahịa",
+          "description": "Onye ọrụ zipụrụ azụmahịa → ọ na-abanye na ndepụta ichere (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Nhọpụta Validator",
+          "description": "Usoro ahọpụtara validator maka block a.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Nyocha Azụmahịa",
+          "description": "Validator na-enyocha ego, mbinye aka, na nsonaazụ smart contract.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Ịmepụta Block",
+          "description": "A na-ejikọta azụmahịa ziri ezi n’ime block ọhụrụ.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Ikesa Block",
+          "description": "A na-ekesa block nye validators niile maka nkwenye.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Mmechi Ikpeazụ",
+          "description": "A na-agbakwunye block na blockchain, a pụghịkwa ịgbanwe ya.",
+          "align": "left"
+        }
+      ]
+    },
+
+    "participateSection": {
+      "titleTop": "Gịnị Mere Validators",
+      "titleBottom": "Ji Esonye",
+
+      "blockRewardTitle": "Nrite Block",
+      "blockRewardDescription": "Ego abinibi 200 kwa block tupu mbelata mbụ.",
+
+      "transactionFeesTitle": "Ụgwọ Azụmahịa",
+      "transactionFeesDescription": "Nnata ụgwọ sitere na azụmahịa etinyere.",
+
+      "reputationTitle": "Aha Ọma",
+      "reputationDescription": "Ịchekwa ọnọdụ ntụkwasị obi n’ime netwọk."
+    },
+
+    "trustSection": {
+      "titleTop": "A Na-ewulite Ntụkwasị Obi n’ime",
+      "titleBottom": "Block Ọ bụla",
+
+      "cardOneText": "Iwu consensus na-egbochi iji ego ugboro abụọ.",
+      "cardTwoText": "A pụkwara iwepu validators na-eme omume ọjọọ ma ọ bụ belata ego ha.",
+      "cardThreeText": "Decentralization na-eme ka ọ ghara ịdị otu ebe mmejọ ga-adabere."
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Sopọ̀. Kọ́. Dagba Papọ̀.",
+    "description": "Àwùjọ MST ń kó àwọn developers, oníṣòwò, aṣàwárí, àti àwọn olùlò ojoojúmọ́ jọ tí wọ́n gbagbọ́ nínú kíkọ blockchain tí ó pin kaakiri tí ó sì ṣetan fún ayé gidi. Boya o wà nibi láti ṣe ìdánwò, dá iṣẹ́ sílẹ̀, tàbí kọ́ ẹ̀kọ́—ìwọ yóò rí ipò rẹ níbí."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Kí Ló Dé Tí O Fi Jẹ́ Apá Kan Ti",
+    "titleLine2": "MST?",
+    "cards": [
+      {
+        "title": "Kọ́ Ìbáṣepọ̀ Tó Ní Itumọ̀",
+        "description": "Ṣiṣẹ́ pọ̀ pẹ̀lú àwọn ènìyàn tí ń dá ìgbésẹ̀ tuntun sílẹ̀ fún àwọn ilé-iṣẹ́ blockchain."
+      },
+      {
+        "title": "Dagba Nípasẹ̀ Ìfikún",
+        "description": "Ri ìrírí, mú ọgbọn rẹ pọ̀ síi, kí o sì rí àǹfààní tí ń san ẹ̀san fún akitiyan rẹ."
+      },
+      {
+        "title": "Di Aláyípadà Ayé",
+        "description": "Gbogbo ìgbésẹ̀ tí o gbà ń ran MST Blockchain lọ́wọ́ láti gbooro sí owó, tita, eré, àti ju bẹ́ẹ̀ lọ."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Àwọn Ọ̀nà Tí O Lè",
+    "titleLine2": "Kópa",
+    "cards": [
+      {
+        "title": "Darapọ̀ Mọ́ Ìjíròrò",
+        "description": "Jẹ́ apá kan nínú ìjíròrò ori ayelujara lórí ikanni àwùjọ wa—béèrè ìbéèrè, pín ìmọ̀ràn, kí o sì tẹ̀lé ìmúdájú."
+      },
+      {
+        "title": "Ṣàfikún Ọgbọn Rẹ",
+        "description": "Bóyá o jẹ́ developer, onkọ̀wé, tàbí oníṣe àwòrán—ìfikún rẹ ń fún ilolupo open-source MST lókun."
+      },
+      {
+        "title": "Kópa Nínú Àwọn Ìṣẹ̀lẹ̀",
+        "description": "Wá sí hackathons, webinars, àti meetups láti pàdé àwọn ẹni tí ń rò bí ìwọ, kí o sì ṣàfihàn àwọn iṣẹ́ rẹ."
+      },
+      {
+        "title": "Wọlé Sí Atilẹ́yìn Builders",
+        "description": "Forúkọsílẹ̀ sí Eto Grant Builders fún owó, ìtọ́sọ́nà, àti ìtọnisọ́nà imọ̀-ẹrọ láti mú ìmọ̀ràn rẹ wá sí ayé."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Àǹfààní",
+    "headingLine2": "Nínú MST",
+    "intro": "Ìfikún kì í dá sí kóòdù nìkan. O lè fi iye kún un nípasẹ̀ ìkọ̀wé, àwòrán, ìtumọ̀ èdè, ìdánwò, ìbáṣepọ̀ àwùjọ, àti ẹda DApp. MST mọ̀ àti ń ṣe àtìlẹ́yìn fún ìfikún nínú ọ̀pọ̀ àgbègbè.",
+    "items": [
+      {
+        "title": "Ṣe Ìdánwò lórí Testnet",
+        "description": "Lo owó MST Testnet, deploy contracts, kí o sì ṣàwárí láìsí ewu"
+      },
+      {
+        "title": "Dá Owó Tirẹ̀ Sílẹ̀",
+        "description": "Ṣẹ̀dá owó MEP-20 kí o sì bẹ̀rẹ̀ iṣẹ́ lẹ́sẹ̀kẹsẹ̀."
+      },
+      {
+        "title": "Ṣàwárí Àwọn App MST",
+        "description": "Ṣàwárí ilolupo dApps àti àwọn ìpinnu tí ń dagba lórí MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Àwùjọ Tí ń",
+    "titleLine2": "Kọ́ Papọ̀",
+    "cards": [
+      {
+        "title": "Atilẹ́yìn Ẹlẹgbẹ́ Ní Àkọ́kọ́",
+        "description": "Ilolupo wa ń dàgbà nípasẹ̀ ifowosowopo. Gba ìrànlọ́wọ́, pín ìmọ̀, kí o sì ṣe àtìlẹ́yìn fún àwọn mìíràn."
+      },
+      {
+        "title": "Ṣàkóso Hub",
+        "description": "Hub yìí ń dagba pẹ̀lú ìfikún rẹ—fikún tutorials, mú resources dára, tàbí túmọ̀ akoonu fún ìraye àgbáyé."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Ohun Tí Iwọ Yóò Rí",
+    "cards": [
+      {
+        "title": "Kọ́",
+        "description": "Àwọn ìtọnisọ́nà, tutorials, àti ìmòye blockchain."
+      },
+      {
+        "title": "Ṣẹ̀dá",
+        "description": "Irinṣẹ́, documentation, Testnet, àti eto grants."
+      },
+      {
+        "title": "Ṣe Ìbáṣepọ̀",
+        "description": "Àwọn ìṣẹ̀lẹ̀, hackathons, localization, àti iṣẹ́ àwùjọ."
+      }
+    ]
+  }
+}

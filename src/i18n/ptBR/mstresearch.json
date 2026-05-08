@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Avançando o Blockchain por meio do",
+    "titleLine2": "Conhecimento e da Inovação",
+    "description": "O Programa de Pesquisa da MST foi desenvolvido para reunir pesquisadores, acadêmicos e inovadores que desejam explorar a próxima fronteira da tecnologia blockchain. Ao promover a colaboração entre universidades, laboratórios de pesquisa e especialistas da indústria, buscamos ampliar os limites dos sistemas descentralizados e criar soluções para adoção no mundo real."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "No Que Nos",
+    "titleLine2": "Concentramos",
+    "items": [
+      {
+        "title": "Pesquisa Fundamental em Blockchain",
+        "description": "Consenso, escalabilidade, interoperabilidade e aprimoramentos de segurança."
+      },
+      {
+        "title": "Pesquisa Aplicada",
+        "description": "Adoção no mundo real em finanças, cadeia de suprimentos, jogos, varejo e infraestrutura pública."
+      },
+      {
+        "title": "Estudos Interdisciplinares",
+        "description": "Explorando blockchain em conjunto com IA, IoT, cibersegurança e modelos de governança."
+      },
+      {
+        "title": "Política e Governança",
+        "description": "Pesquisa de estruturas que equilibrem descentralização com conformidade e regulamentação."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Quem Pode Participar",
+    "cards": [
+      {
+        "title": "Universidades e Faculdades",
+        "description": "Docentes e estudantes que desejam pesquisar conceitos e aplicações de blockchain."
+      },
+      {
+        "title": "Pesquisadores Independentes",
+        "description": "Pessoas apaixonadas por avançar a teoria e a prática do blockchain."
+      },
+      {
+        "title": "Especialistas da Indústria",
+        "description": "Profissionais que trazem desafios práticos e insights setoriais para pesquisa aplicada."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Benefícios do Programa",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Grants e Financiamento para Pesquisa",
+        "description": "Apoio para projetos aprovados e estudos acadêmicos."
+      },
+      {
+        "number": 2,
+        "title": "Oportunidades de Colaboração",
+        "description": "Parceria com a Fundação MST, líderes da indústria e pesquisadores globais."
+      },
+      {
+        "number": 3,
+        "title": "Suporte à Publicação",
+        "description": "Divulgue sua pesquisa em periódicos da MST, relatórios e conferências globais."
+      },
+      {
+        "number": 4,
+        "title": "Acesso Antecipado",
+        "description": "Trabalhe com a Testnet da MST, ferramentas de desenvolvedor e protocolos emergentes."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Como Funciona",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Envie sua proposta de pesquisa por meio do Hub da Comunidade MST."
+      },
+      {
+        "number": 2,
+        "title": "Os candidatos selecionados recebem mentoria, recursos e acesso à infraestrutura da MST."
+      },
+      {
+        "number": 3,
+        "title": "Conduza a pesquisa e colabore com outros especialistas."
+      },
+      {
+        "number": 4,
+        "title": "Publique os resultados e contribua para o crescimento da MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Por Que Participar?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Influencie a direção da tecnologia blockchain de próxima geração."
+      },
+      {
+        "number": "/02",
+        "text": "Aproxime a teoria da adoção no mundo real."
+      },
+      {
+        "number": "/03",
+        "text": "Construa credibilidade como líder de pensamento no ecossistema MST."
+      },
+      {
+        "number": "/04",
+        "text": "Faça parte de uma rede global que impulsiona a inovação descentralizada."
+      }
+    ]
+  }
+}

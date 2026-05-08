@@ -1,0 +1,83 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "区块如何在",
+      "titleBottom": "MST 区块链上被验证",
+      "subtitle": "从交易到最终区块——安全、快速、透明。"
+    },
+    "backboneSection": {
+      "titleTop": "MST 区块链的",
+      "titleBottom": "核心支柱",
+      "pointOne": "每一笔交易在加入区块链之前都必须经过验证。",
+      "pointTwo": "验证者是负责执行验证的可信节点。",
+      "pointThree": "一旦获得批准，交易将被打包成区块并永久封存。"
+    },
+    "posaSection": {
+      "title": "权益权威证明（PoSA）",
+      "subtitle": "速度与安全并存",
+      "pointOne": "结合质押（权益证明）与身份验证（权威证明）。",
+      "pointTwo": "仅由被选定的验证者创建区块。",
+      "pointThree": "选择依据包括质押数量、性能和声誉。",
+      "pointFour": "确保 3 秒出块时间和低手续费。"
+    },
+    "stepsSection": {
+      "titleTop": "逐步解析：",
+      "titleBottom": "区块如何诞生",
+      "items": [
+        {
+          "id": 1,
+          "title": "交易提交",
+          "description": "用户发送交易 → 进入待处理列表（内存池）。",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "验证者选择",
+          "description": "系统为该区块选择验证者。",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "交易验证",
+          "description": "验证者检查余额、签名以及智能合约执行结果。",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "区块创建",
+          "description": "有效交易被打包成一个新区块。",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "区块广播",
+          "description": "区块被共享给所有验证者以进行确认。",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "最终确认",
+          "description": "区块被添加到区块链中，且无法被更改。",
+          "align": "left"
+        }
+      ]
+    },
+    "participateSection": {
+      "titleTop": "为什么验证者",
+      "titleBottom": "要参与",
+      "blockRewardTitle": "区块奖励",
+      "blockRewardDescription": "首次减半前，每个区块奖励 200 枚原生代币。",
+      "transactionFeesTitle": "交易手续费",
+      "transactionFeesDescription": "从所包含的交易中获得手续费。",
+      "reputationTitle": "声誉",
+      "reputationDescription": "在网络中保持可信的地位。"
+    },
+    "trustSection": {
+      "titleTop": "信任内置于",
+      "titleBottom": "每一个区块",
+      "cardOneText": "通过共识规则防止双重支付。",
+      "cardTwoText": "行为不当的验证者可被移除或惩罚。",
+      "cardThreeText": "去中心化确保不存在单点故障。"
+    }
+  }
+}

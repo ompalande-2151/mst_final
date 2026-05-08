@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "Transparência que Você Pode",
+    "titleLine2": "Verificar — Ao Vivo na MST Chain",
+    "description": "Cada moeda, cada carteira, cada queima — verificável on-chain em tempo real."
+  },
+
+  "coinSupplySection": {
+    "tag": "Visão Geral do Suprimento de Moedas",
+    "titleLine1": "Construindo Confiança por Meio de",
+    "titleLine2": "Suprimento de Moedas",
+    "titleLine3": "Transparente",
+    "liveStats": "Estatísticas ao Vivo (Contadores Animados):",
+    "desc1": "A MST Blockchain fornece uma visão detalhada da distribuição de moedas entre recompensas, operações e reservas.",
+    "desc2": "Todos os dados são verificáveis no Explorador da MST Chain.",
+    "card1Title": "Suprimento Total após a última queima",
+    "card1Value": "8.401.387.459 MSTC",
+    "card2Title": "Queima Mais Recente",
+    "card2Value": "41.996.612.502 MSTC (31 de dez de 2024)",
+    "card3Title": "Endereço de Queima",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(endereço inacessível)",
+    "button": "Ver no Explorador MST"
+  },
+
+  "walletSection": {
+    "tag": "Carteiras Oficiais",
+    "titleLine1": "Todas as Principais Carteiras –",
+    "titleLine2": "Públicas e Rastreáveis",
+    "masterWalletTitle": "Carteira Mestra",
+    "masterAddressLabel": "Endereço Mestre",
+    "otherWalletsTitle": "Outras Carteiras:",
+    "rewardWalletLabel": "Endereço da Carteira de Recompensas",
+    "operationalAdminLabel": "Carteira Administrativa Operacional"
+  },
+
+  "validatorSection": {
+    "tag": "Transparência dos Nós Validadores",
+    "titleLine1": "Transparência dos",
+    "titleLine2": "Nós Validadores",
+    "descLine1": "Cada Nó Validador possui seu próprio endereço de contrato que recebe recompensas diárias de validação.",
+    "descLine2": "Proprietários fracionários podem sacar sua parte conectando sua carteira em mstvalidator.com.",
+    "liveNodeTableTitle": "Tabela de Status dos Nós ao Vivo:",
+    "tableHeaders": {
+      "node": "Nó",
+      "address": "Endereço",
+      "status": "Status",
+      "maintainedBy": "Mantido por",
+      "explorer": "Ver no Explorador"
+    },
+    "tableData": [
+      {
+        "node": "Nó Validador 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      },
+      {
+        "node": "Nó Validador 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      },
+      {
+        "node": "Nó Validador 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      },
+      {
+        "node": "Nó Validador 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      },
+      {
+        "node": "Nó Validador 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      },
+      {
+        "node": "Nó Validador 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Ativo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Ver"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Eventos de Queima",
+    "titleLine1": "Queimas de Moedas",
+    "titleLine2": "Documentadas",
+    "desc1": "A MST Chain remove permanentemente moedas de circulação por meio de eventos de queima para manter uma economia saudável.",
+    "desc2Part1": "A queima mais recente em",
+    "desc2Date": "31 de dez de 2024",
+    "desc2Part2": "removeu",
+    "desc2Amount": "41.598.612.502 MSTC",
+    "burnAddressLabel": "Endereço de Queima:"
+  },
+
+  "complianceSection": {
+    "tag": "Conformidade e Auditorias",
+    "titleLine1": "Auditoria da Chain por",
+    "desc1": "A MST Chain passou por auditorias independentes de segurança de contratos e estabilidade da rede.",
+    "desc2": "As políticas de KYC e operacionais são publicadas abertamente.",
+    "buttonDownload": "Baixar Relatório de Auditoria",
+    "buttonKyc": "Ver Política de KYC"
+  },
+
+  "verifySection": {
+    "tag": "Dados ao Vivo e Link do Scanner",
+    "titleLine1": "Verifique Tudo",
+    "titleLine2": "Você Mesmo",
+    "desc1": "Incentivamos cada membro da comunidade a verificar de forma independente o suprimento de moedas, saldos de carteiras e transações.",
+    "button": "Abrir Explorador da MST Chain"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Precificação Transparente de Nós",
+    "titleLine1": "Preço do Nó Validador",
+    "titleLine2": "Transparência",
+    "descriptionLine1": "A MST Blockchain segue um modelo de precificação transparente e pré-definido.",
+    "descriptionLine2": "Cada nó possui 70.000 frações e o preço aumenta conforme o uso.",
+    "features": [
+      "Estrutura de preço fixa e previsível",
+      "Aumento automático baseado no consumo",
+      "Sem manipulação manual de preços",
+      "Mecanismo totalmente auditável"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Nó",
+        "startPrice": "Preço Inicial",
+        "endPrice": "Preço Final"
+      }
+    }
+  }
+}

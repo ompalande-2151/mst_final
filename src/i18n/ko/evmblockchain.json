@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "솔리디티로 구동되는 스마트 컨트랙트",
+      "titleLine2": "MST 체인에서",
+      "descriptionLine1": "탈중앙화 애플리케이션에 생명을 불어넣는",
+      "descriptionLine2": "프로그래밍 언어입니다."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "스마트",
+      "titleLine2": "컨트랙트의 언어",
+
+      "card1": {
+        "text": "솔리디티는 이더리움 호환 블록체인—MST 체인을 포함—에서 스마트 컨트랙트를 생성하는 데 가장 널리 사용되는 프로그래밍 언어입니다.",
+        "highlight": "스마트 컨트랙트",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "자바스크립트, 파이썬, C++에서 영감을 받은 고수준 객체지향 언어입니다.",
+        "highlight": "고수준 객체지향 언어",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "솔리디티 코드는 블록체인에서 실행되는 EVM 바이트코드로 컴파일됩니다.",
+        "highlight": "EVM 바이트코드",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "익숙하고, 호환되며",
+      "titleLine2": "개발자 친화적입니다",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM 호환",
+          "description": "이더리움용으로 작성된 컨트랙트는 수정 없이 MST 체인에서 작동합니다."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "대규모 개발자 커뮤니티",
+          "description": "지원, 도구, 오픈소스 코드를 더 쉽게 찾을 수 있습니다."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "안전하고 검증됨",
+          "description": "이더리움, BNB 체인, 폴리곤 등 주요 블록체인에서 사용되고 있습니다."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "풍부한 라이브러리",
+          "description": "안전한 컨트랙트 템플릿을 위한 OpenZeppelin과 같은 프레임워크에 접근할 수 있습니다."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "함께 재정의하는",
+    "titleLine2": "미래",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "탈중앙화 금융",
+        "title2": "(DeFi) 플랫폼",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "토큰 표준 (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO 거버넌스 시스템",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT 마켓플레이스",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "게임 & 메타버스",
+        "title2": "애플리케이션",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "스마트 컨트랙트 여정을 시작하세요",
+    "para": "초보자든 숙련된 개발자든, 이 리소스들은 솔리디티를 마스터하는 데 도움을 줍니다",
+
+    "cards": {
+      "card1": {
+        "title": "공식 솔리디티 문서",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "크립토좀비",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "예제로 배우는 솔리디티",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "이더리움 개발자 문서",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "스마트 컨트랙트 모범 사례",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "첫 번째 스마트",
+    "titleLine2": "컨트랙트 배포",
+
+    "descriptionLine1": "MST 체인은 솔리디티를 완벽하게 지원합니다. 컨트랙트를 직접 배포할 수 있습니다.",
+    "descriptionLine2Prefix": "다음과 같은 도구를 사용하여",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "또는",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— 모두",
+    "descriptionLine4": "MST의 RPC 엔드포인트에 연결됩니다.",
+
+    "ctaButton": "MST 체인에서 빌드 시작하기"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "联系信息",
+
+    "descriptionLine1": "有问题或需要帮助吗？我们随时为您服务！欢迎联系",
+    "descriptionLine2": "我们专业的支持团队，获取个性化解决方案。您的反馈对我们很重要，",
+    "descriptionLine3": "只需一条消息即可联系到我们——立即与我们取得联系吧！",
+
+    "formTitle": "联系我们",
+
+    "fields": {
+      "fullName": "姓名",
+      "email": "电子邮箱",
+      "contact": "联系电话",
+      "message": "留言",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "请输入您的留言……"
+    },
+
+    "errors": {
+      "fullNameRequired": "姓名为必填项",
+      "emailRequired": "电子邮箱为必填项",
+      "emailInvalid": "请输入有效的电子邮箱地址",
+      "contactRequired": "联系电话为必填项",
+      "contactInvalid": "请输入有效的联系电话",
+      "messageRequired": "留言不能为空"
+    },
+
+    "button": {
+      "sending": "发送中……",
+      "submit": "给我们留言"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "常见问题 | MST 区块链",
+        "description": "关于 MST 区块链的常见问题——安全性、钱包、代币及支持。"
+      },
+      "headingBadge": "常见问题",
+      "headingTitle": "有疑问？我们为您解答。",
+      "items": [
+        {
+          "id": "q1",
+          "question": "什么是 MST 区块链？",
+          "answer": "MST 区块链是印度首个 Layer-1 区块链，是一个安全且去中心化的平台，旨在实现快速、透明和可靠的数字交易，让个人和企业都能便捷地使用区块链技术。"
+        },
+        {
+          "id": "q2",
+          "question": "MST 区块链安全吗？",
+          "answer": "是的。MST 区块链采用先进的加密算法和去中心化验证机制，确保所有交易安全、防篡改，并具备抗攻击能力。"
+        },
+        {
+          "id": "q3",
+          "question": "如何创建钱包？",
+          "answer": "要使用 MST，您需要一个兼容的加密钱包。您可以连接已有的钱包，例如 MetaMask 或 Trust Wallet。"
+        },
+        {
+          "id": "q4",
+          "question": "我可以将 MST 代币转移到其他钱包吗？",
+          "answer": "可以。MST 代币可以转移到任何受支持的钱包地址。请务必复制正确的地址，以避免交易丢失。"
+        },
+        {
+          "id": "q5",
+          "question": "MST 区块链如何确保合规性？",
+          "answer": "MST 集成了 KYC/AML 指南和透明的交易监控，在保护用户隐私的同时满足监管要求。"
+        },
+        {
+          "id": "q6",
+          "question": "MST 与其他区块链相比有何不同？",
+          "answer": "MST 注重高速、低交易费用、可扩展性以及环保的共识机制，使其在现实世界的应用场景中更加高效和实用。"
+        },
+        {
+          "id": "q7",
+          "question": "如果遇到问题，我可以在哪里获得支持？",
+          "answer": "您可以通过“联系我们”页面、客户支持渠道，或发送邮件至 support@mstblockchain.com 与我们的支持团队取得联系。"
+        }
+      ]
+    }
+  }
+}

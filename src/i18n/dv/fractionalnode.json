@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST ބްލޮކްޗެއިންގެ ބައެއް ހޯދާ",
+      "descriptionLines1": "ނޯޑެއްގެ ބައެއް ހޯދުމުން",
+      "descriptionLines2": "ވެލިޑޭޓަރ ރިވޯޑް ލިބުން ފައްޓާ — ހާޑްވެއާއެއް ނުވަތަ ކޯޑިންގް ބޭނުންނުކުރޭ.",
+      "cta": "މިހާރު ގަންނާ"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "ސައިން-އަޕްއިން",
+      "titleLines2": "މިނިޓްތަކުގައި ރިވޯޑަށް",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "އެކައުންޓް ހަދާ",
+          "description": "އަމިއްލަ ޕޯޓަލްގައި ސައިން-އަޕްކޮށް KYC ވެރިފިކޭޝަން ފުރިހަމަކުރޭ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "ޕޭމަންޓް ކުރޭ",
+          "description": "ތިބާ އިޚްތިޔާރު ކަރަންސީގައި ސެކިއުރްކޮށް ޕޭކުރޭ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "ތިބާގެ ފްރެކްޝަން ހޯދާ",
+          "description": "ކޮންފަރމޭޝަން ފަހުން، އޮން-ޗޭން މިލްކިޔަތާއި ވެލިޑޭޓަރ ރިވޯޑް ލިބޭ.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ކީއްވެ",
+      "titleLines2": "ފްރެކްޝަނަލް ވެލިޑޭޓަރުން؟",
+
+      "features": [
+        {
+          "text": "ގިނަ ހާޑްވެއާ ނުވަތަ 24/7 އަޕްޓައިމް ބޭނުންނުވޭ.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކުޑައިން ފައްޓާ — 1 ފްރެކްޝަން ހަމައެކަނި ގަންނާ.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ސާފު ރިވޯޑް ބަހާލުމާއެކު ފުރިހަމަ އޮން-ޗޭން މިލްކިޔަތް.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކޮންމެ ވެލިޑޭޓްކުރެވޭ ބްލޮކަކަށް 200 MST ބްލޮކް ރިވޯޑްގެ ބައެއް ލިބޭ.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "ސާފު ރިވޯޑް ބަހާލުމާއެކު ފުރިހަމަ އޮން-ޗޭން މިލްކިޔަތް.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ކުޑައިން ފައްޓާ — 1 ފްރެކްޝަން ހަމައެކަނި ގަންނާ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ސާފު ރިވޯޑް ބަހާލުމާއެކު ފުރިހަމަ އޮން-ޗޭން މިލްކިޔަތް.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ކޮންމެ ވެލިޑޭޓްކުރެވޭ ބްލޮކަކަށް 200 MST ރިވޯޑްގެ ބައެއް ލިބޭ.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "ބްލޮކްޗެއިން ރިވޯޑް",
+      "titleLine2": "ޓެކްނިކަލް ހުރަސްތަކެއް ނެތި",
+      "point1": {
+        "text": "ކޮމާންޑް ލައިނެއް ނުވަތަ ދަތި ސޮފްޓްވެއާ ސެޓަޕެއް ބޭނުންނުވޭ."
+      },
+      "point2": {
+        "text": "ތިބާގެ ފްރެކްޝަންތައް އަދި ރިވޯޑްތައް",
+        "highlight": "ސާދާ ވެބް ޑޭޝްބޯޑެއް މާދަމާ މެނޭޖްކުރޭ."
+      },
+      "point3": {
+        "text": "ވެލިޑޭޓަރ ޕާފޯމަންސް، ރިވޯޑް، އަދި ޕޭއައުޓް ހިސްޓްރީ މިނިޓުން ބަލާ."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "ތިބާގެ ފްރެކްޝަން",
+      "titleLine2": "މިހާރު ހިފާއްޓާ",
+      "descriptionLine1": "ވެލިޑޭޓަރ ނޯޑް ފްރެކްޝަންތައް މަދު.",
+      "descriptionLine2": "ވިއްކިލެވުމުން ރިވޯޑްތައް ހޯލްޑަރުންނަށް ބަހާލުވެ — އޮން-ޗޭންގައި ދާއިމީކޮށް ރެކޯޑްކުރެވޭ.",
+      "buttonText": "މިހާރު ގަންނާ"
+    }
+  }
+}

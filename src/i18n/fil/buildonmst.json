@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Bumuo sa MST Chain",
+      "description": {
+        "line1": "Maglabas nang mas mabilis at mas matalino — binabawasan ng mga protocol ng MST Chain na inuuna ang developer ang",
+        "line2": "komplikasyon, hindi ang mga posibilidad. Mula testnet hanggang mainnet, ang iyong",
+        "line3": "dApp ay live sa rekord na oras."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "Ang MST Blockchain Grant Program para sa mga Web3 Engineer",
+    "title": "Chain Builders",
+    "description": "Ang ChainBuilders ay ang pangunahing grant initiative ng MST Blockchain, na idinisenyo upang suportahan ang mga developer na bumubuo ng mga desentralisadong aplikasyon, tool, at imprastraktura sa MST. Iginagawad ang mga grant batay sa teknikal na lalim, pagkakaugnay ng arkitektura, at kaugnayan sa MST ecosystem.",
+    "button": "Tuklasin Ngayon"
+  },
+  "grantProgram": {
+    "heading": "Aming Grant Program",
+    "grantTracksTitle": "Mga Grant Track:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Hanggang $50,000.00",
+        "description": "Para sa mga developer na nagsisimula ng mga bagong ideya, side project, o eksperimental na protocol.",
+        "linkText": "Alamin pa",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Hanggang $100,000.00",
+        "description": "Para sa mga proyektong lumampas na sa proof-of-concept. Mainam para sa mga application na handa na sa testnet,",
+        "linkText": "Alamin pa",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Hanggang $500,000.00",
+        "description": "Inilalaan para sa mga sistemang handa na sa produksyon at mga mature na team. Inuuna ang mga high-throughput na dApps,",
+        "linkText": "Alamin pa",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Lahat ng grant ay pinapatakbo batay sa mga milestone at teknikal na sinusuri ng governance at engineering panel ng MST."
+  },
+  "redefineFuture": {
+    "headingLine1": "Muli Nating Ibigay-kahulugan",
+    "headingLine2": "Ang Hinaharap",
+    "card1": {
+      "title": "Matutong Bumuo",
+      "description": "Mag-access ng dokumentasyon, mga starter template, at mga tutorial na idinisenyo upang mabilis kang makapag-code."
+    },
+    "card2": {
+      "title": "Kumuha ng Testnet Coins",
+      "description": "Gamitin ang aming Faucet upang makatanggap ng MST testnet coins—sapat para mag-deploy, mag-iterate, at magsimulate ng mga kondisyon sa totoong mundo."
+    },
+    "card3": {
+      "title": "I-deploy sa Testnet",
+      "description": "Ipadala ang iyong mga smart contract at dApp logic sa MST Testnet. I-validate ang lohika, performance, at mga interaksyon sa mga live node"
+    },
+    "card4": {
+      "title": "Matutong Bumuo",
+      "description": "Mag-access ng dokumentasyon, mga starter template, at mga tutorial na idinisenyo upang mabilis kang makapag-code."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Mula Pag-sign Up hanggang",
+    "headingLine2": "Mga Gantimpala sa Ilang Minuto",
+    "steps": [
+      {
+        "title": "Gumawa ng Account",
+        "description": "Mag-sign up sa aming portal at kumpletuhin ang KYC verification."
+      },
+      {
+        "title": "Magbayad",
+        "description": "Magbayad nang ligtas sa iyong piniling pera."
+      },
+      {
+        "title": "Angkinin ang Iyong Fraction",
+        "description": "Pagkatapos ng kumpirmasyon, makakakuha ng on-chain ownership at mga gantimpala ng validator."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Siguraduhin ang Iyong Fraction",
+    "titleLine2": "Ngayon",
+    "descriptionLine1": "Limitado ang mga fraction ng validator node. Kapag naubos na, ang mga gantimpala ay",
+    "descriptionLine2": "ipinamamahagi sa mga may hawak — permanenteng naitatala sa on-chain.",
+    "button": "Bumili Ngayon"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Mga Gantimpala sa Blockchain",
+    "titleLine2": "Nang Walang Teknikal na Hadlang",
+    "point1": "Walang command line, walang komplikadong setup ng software.",
+    "point2_part1": "Pamahalaan ang iyong mga fraction at gantimpala sa pamamagitan ng isang ",
+    "point2_linkText": "simpleng web dashboard.",
+    "point3": "Subaybayan agad ang performance ng validator, mga gantimpala, at kasaysayan ng payout."
+  },
+  "whyFractional": {
+    "titleLine1": "Bakit Fractional",
+    "titleLine2": "Validators?",
+    "feature1": "Walang mamahaling hardware o 24/7 na kinakailangang uptime.",
+    "feature2": "Magsimula nang maliit — bumili ng kahit 1 fraction lamang.",
+    "feature3": "Ganap na on-chain ownership na may transparent na pamamahagi ng gantimpala.",
+    "feature4": "Tumanggap ng bahagi mula sa 200 MST block rewards sa bawat na-validate na block.",
+    "mobileFeature1": "Ganap na on-chain ownership na may transparent na pamamahagi ng gantimpala.",
+    "mobileFeature2": "Magsimula nang maliit — bumili ng kahit 1 fraction lamang.",
+    "mobileFeature3": "Ganap na on-chain ownership na may transparent na pamamahagi ng gantimpala.",
+    "mobileFeature4": "Tumanggap ng bahagi mula sa 200 MST block rewards sa bawat na-validate na block."
+  }
+}

@@ -1,0 +1,37 @@
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+    max-height:345px !important;
+}
+@media (width < 1441px) {
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+     max-height:320px !important;
+}
+}
+
+@media (width > 1800px) {
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+     max-height:372px !important;
+}
+}
+
+@media (width < 1300px) {
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+    max-height:350px !important;
+}
+}
+
+@media (width < 1130px) {
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+    max-height:335px !important;
+}
+}
+@media (width < 1150px) {
+div[eapps-link="postsContainer"][class="eapps-twitter-feed-posts-container"]{
+    height: auto  !important;
+    max-height:325px !important;
+}
+}

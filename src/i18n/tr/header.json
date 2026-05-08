@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Öğren",
+    "build": "Geliştir",
+    "community": "Topluluk",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Çözümler",
+
+    "links1": {
+      "blockValidation": "Blok Doğrulama Süreci",
+      "dao": "DAO ve MST Chain",
+      "fractionalNode": "Kod Gerektirmeyen Parçalı Doğrulayıcı",
+      "solidity": "Solidity: EVM Programlama Dili",
+      "transparency": "Şeffaflık"
+    },
+
+    "links2": {
+      "retail": "Perakende, Ticaret ve Tedarik Zinciri",
+      "nft": "NFT’ler, Sanat ve Kültür",
+      "defi": "Merkeziyetsiz Finans (DeFi)",
+      "enterprise": "Kurumsal Tüketici Uygulamaları",
+      "institution": "Kurumlar ve Sermaye Piyasaları"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Geliştirici Kaynakları",
+    "title2": "Destek ve Programlar",
+
+    "links1": {
+      "docs": "Dokümantasyon",
+      "faucet": "Testnet ve Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Hibe Programı",
+      "forum": "Geliştirici Destek Forumu",
+      "personalSupport": "Kişiselleştirilmiş Geliştirici Desteği"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Topluluk ve Etkileşim",
+    "title2": "Haberler ve Fırsatlar",
+
+    "links1": {
+      "hub": "Topluluk Merkezi",
+      "ambassador": "Elçi Programı",
+      "teamPartners": "Ekip ve Ortaklar"
+    },
+
+    "links2": {
+      "about": "Hakkımızda",
+      "research": "Araştırma Programı",
+      "blogs": "Bloglar"
+    }
+  },
+
+  "highlights": {
+    "heading": "Öne Çıkanlar",
+    "latestTweet": "Son Tweet"
+  },
+
+  "language": {
+    "label": "Dil",
+    "en": "İngilizce",
+    "hi": "Hintçe"
+  }
+}

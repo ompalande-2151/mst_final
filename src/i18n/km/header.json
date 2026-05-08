@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "រៀន",
+    "build": "សាងសង់",
+    "community": "សហគមន៍",
+    "portal": "ផតថល"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "ដំណោះស្រាយ",
+
+    "links1": {
+      "blockValidation": "ដំណើរការផ្ទៀងផ្ទាត់ប្លុក",
+      "dao": "DAO និង MST Chain",
+      "fractionalNode": "Fractional Validator ដោយមិនចាំបាច់សរសេរកូដ",
+      "solidity": "Solidity ៖ ភាសាកម្មវិធី EVM",
+      "transparency": "ភាពថ្លៃថ្នូរ"
+    },
+
+    "links2": {
+      "retail": "លក់រាយ ពាណិជ្ជកម្ម និងខ្សែសង្វាក់ផ្គត់ផ្គង់",
+      "nft": "NFTs សិល្បៈ និងវប្បធម៌",
+      "defi": "ហិរញ្ញវត្ថុកាត់បន្ថយអំណាចកណ្តាល (DeFi)",
+      "enterprise": "កម្មវិធីអាជីវកម្ម និងអ្នកប្រើប្រាស់",
+      "institution": "ស្ថាប័ន និងទីផ្សារទុន"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "ធនធានសម្រាប់អ្នកអភិវឌ្ឍ",
+    "title2": "ការគាំទ្រ និងកម្មវិធី",
+
+    "links1": {
+      "docs": "ឯកសារ",
+      "faucet": "Testnet និង Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "កម្មវិធីជំនួយ",
+      "forum": "វេទិកាគាំទ្រអ្នកអភិវឌ្ឍ",
+      "personalSupport": "ការគាំទ្រអ្នកអភិវឌ្ឍផ្ទាល់ខ្លួន"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "សហគមន៍ និងការចូលរួម",
+    "title2": "ព័ត៌មាន និងឱកាស",
+
+    "links1": {
+      "hub": "មជ្ឈមណ្ឌលសហគមន៍",
+      "ambassador": "កម្មវិធីឯកអគ្គរដ្ឋទូត",
+      "teamPartners": "ក្រុមការងារ និងដៃគូ"
+    },
+
+    "links2": {
+      "about": "អំពីយើង",
+      "research": "កម្មវិធីស្រាវជ្រាវ",
+      "blogs": "ប្លុក"
+    }
+  },
+
+  "highlights": {
+    "heading": "ចំណុចសំខាន់ៗ",
+    "latestTweet": "Tweet ចុងក្រោយ"
+  },
+
+  "language": {
+    "label": "ភាសា",
+    "en": "អង់គ្លេស",
+    "hi": "ហិណ្ឌី"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "pageTitle": "KEBIJAKAN KENALI PELANGGAN ANDA (KYC)",
+  "subtitle": "Sesuai dengan surat edaran tertanggal 06 November 2024 (Amandemen) oleh Reserve Bank of India.",
+
+  "section1": {
+    "title": "1. Pendahuluan",
+    "text": "Kebijakan KYC ini disusun oleh MST untuk menjelaskan prosedur dan prinsip yang mengatur identifikasi dan verifikasi pelanggan sesuai dengan persyaratan regulasi sebagaimana ditetapkan oleh Reserve Bank of India (RBI), Securities and Exchange Board of India (SEBI), dan otoritas terkait lainnya. Tujuan utama dari kebijakan ini adalah untuk memitigasi risiko yang terkait dengan pencucian uang, pendanaan terorisme, dan aktivitas ilegal lainnya."
+  },
+
+  "section2": {
+    "title": "2. Proses Identifikasi Pelanggan",
+    "cdd": "2.1. Customer Due Diligence (CDD): Identifikasi pelanggan akan dilakukan secara ketat, termasuk verifikasi data pribadi, alamat tempat tinggal, dan informasi relevan lainnya. Untuk individu, dokumen yang diterima dapat mencakup kartu Aadhar, kartu PAN, paspor, kartu pemilih, atau dokumen identitas resmi lainnya yang diterbitkan pemerintah. Pelanggan non-individu wajib menyediakan dokumen pendirian, akta kemitraan, atau dokumentasi bisnis terkait.",
+    "edd": "2.2. Enhanced Due Diligence (EDD): Protokol EDD akan diterapkan untuk pelanggan, transaksi, atau hubungan bisnis berisiko tinggi, yang mungkin memerlukan informasi tambahan dan pemantauan berkelanjutan. MST dapat sewaktu-waktu menentukan, sesuai dengan rekomendasi pemerintah, pihak yang akan dikategorikan sebagai “Pelanggan Berisiko Tinggi”. Enhanced due diligence dapat diminta dari Pelanggan Berisiko Tinggi atau kategori pelanggan lain yang dianggap perlu oleh MST.",
+    "monitoring": "2.3. Pemantauan Berkelanjutan: Pengawasan berkelanjutan atas transaksi pelanggan akan dilakukan untuk mendeteksi aktivitas mencurigakan, memvalidasi keakuratan data, dan secara berkala menilai ulang profil risiko pelanggan."
+  },
+
+  "section3": {
+    "title": "3. Customer Due Diligence pada Tingkat UCIC",
+    "p1": "Institusi akan menerapkan prosedur Customer Due Diligence pada tingkat Unique Customer Identification Code (UCIC), dengan memastikan setiap pelanggan diberikan pengenal unik dalam catatan institusi. Jika pelanggan yang sudah patuh KYC ingin membuka akun tambahan atau menggunakan produk atau layanan baru dari institusi, proses CDD baru tidak diperlukan selama catatan KYC pelanggan tersebut masih terbaru dan sesuai dengan persyaratan regulasi.",
+    "p2": "Meskipun demikian, institusi akan melakukan penilaian risiko pada saat onboarding pelanggan untuk akun atau layanan baru. Jika terdapat perubahan material dalam profil pelanggan, perilaku keuangan, atau kategorisasi risiko, institusi dapat meminta dokumen KYC tambahan atau melakukan enhanced due diligence (EDD) sesuai kebutuhan. Institusi akan memastikan seluruh catatan pelanggan yang terkait dengan UCIC selalu diperbarui dan ditinjau secara berkala sesuai dengan pedoman regulasi.",
+    "p3": "Dalam hal catatan KYC pelanggan yang ada tidak lengkap, kedaluwarsa, atau ditandai untuk peninjauan, institusi akan meminta pelanggan memperbarui informasinya sebelum mengizinkan pembukaan akun baru atau penggunaan layanan tambahan.",
+    "p4": "Institusi akan menerapkan kontrol internal dan langkah teknologi untuk melacak serta menegakkan proses kepatuhan KYC berbasis UCIC, memastikan tidak terjadi duplikasi atau pengulangan proses CDD untuk pelanggan yang sama, sehingga meningkatkan efisiensi dan kepatuhan regulasi."
+  },
+
+  "section4": {
+    "title": "4. Pelaporan dan Penyimpanan Catatan",
+    "point1": "4.1. Pelaporan Transaksi Mencurigakan: MST berkomitmen penuh untuk melaporkan transaksi mencurigakan secara tepat waktu kepada otoritas terkait sesuai dengan ketentuan Financial Intelligence Unit (FIU-IND).",
+    "point2": "4.2. Penyimpanan Catatan: Perusahaan akan menyimpan catatan identifikasi pelanggan dan data transaksi selama minimal lima tahun setelah berakhirnya hubungan dengan pelanggan."
+  },
+
+  "section5": {
+    "title": "5. Pemeliharaan Catatan KYC & Kepatuhan CKYCR",
+    "intro": "MST akan memastikan bahwa seluruh catatan KYC dipelihara dan diperbarui secara akurat sesuai dengan persyaratan regulasi. Sejalan dengan pedoman yang ditetapkan:",
+    "point1": "5.1. MST akan memastikan bahwa data KYC untuk seluruh pelanggan individu dan entitas hukum (LE) diunggah atau diperbarui secara bertahap ke Central KYC Registry (CKYCR) sesuai dengan arahan regulasi.",
+    "point2": "5.2. Sebagai bagian dari proses pembaruan KYC berkala, MST akan memperbarui detail KYC untuk akun yang dibuka sebelum tenggat waktu regulasi yang ditentukan, baik pada saat peninjauan KYC berkala (sesuai Paragraf 38 dari Master Direction) atau lebih awal jika informasi KYC terbaru diperoleh dari pelanggan.",
+    "point3": "5.3. MST akan mematuhi seluruh tenggat waktu pengiriman data wajib dan persyaratan format untuk memastikan integrasi yang lancar dengan CKYCR serta menghindari risiko ketidakpatuhan.",
+    "point4": "5.4. Pelanggan akan diinformasikan dengan semestinya mengenai kebutuhan pembaruan KYC berkala, dan MST akan memfasilitasi pengumpulan dokumentasi terbaru jika diperlukan."
+  },
+
+  "section6": {
+    "title": "6. Pelatihan dan Kesadaran",
+    "point1": "6.1. Pelatihan Karyawan: Kami akan memastikan bahwa karyawan menerima pelatihan komprehensif terkait kebijakan dan prosedur KYC guna menjamin implementasi yang efektif.",
+    "point2": "6.2. Kesadaran Pelanggan: Pelanggan akan diedukasi mengenai kebijakan KYC, pentingnya, serta peran mereka dalam menjaga kepatuhan terhadap kebijakan tersebut."
+  },
+
+  "section7": {
+    "title": "7. Teknologi dan Otomasi",
+    "description": "MST memanfaatkan teknologi dan otomasi untuk meningkatkan proses identifikasi dan verifikasi pelanggan, memfasilitasi penilaian risiko, serta mengotomatiskan pemantauan transaksi."
+  },
+
+  "section8": {
+    "title": "8. Ketidakpatuhan dan Sanksi",
+    "description": "Ketidakpatuhan terhadap Kebijakan KYC ini dan peraturan terkait dapat mengakibatkan sanksi, tindakan hukum, serta potensi penghentian hubungan bisnis sesuai dengan hukum dan peraturan yang berlaku."
+  },
+
+  "section9": {
+    "title": "9. Persyaratan KYC untuk Warga Negara Asing",
+    "description": "Sesuai dengan hukum dan peraturan di India, rincian Know Your Customer (KYC) yang diberikan oleh pelanggan diharapkan mematuhi persyaratan hukum yang berlaku di wilayah India. Platform ini saat ini hanya terbuka bagi warga negara India. Oleh karena itu, seluruh kepatuhan yang diwajibkan oleh hukum harus dipenuhi dan pengguna diharapkan bekerja sama. Warga negara asing yang tinggal di India dikenakan proses KYC khusus. Dalam proses ini, kami dapat meminta bukti tempat tinggal, bukti indemnitas, dan dokumentasi tambahan lainnya yang dianggap perlu untuk tujuan tinggal di India. Selain itu, bukti penghasilan mungkin diperlukan untuk memenuhi persyaratan KYC."
+  },
+
+  "section10": {
+    "title": "10. Pembatasan Negara yang Masuk Daftar Hitam",
+    "description": "Penduduk asing, baik yang tinggal di India maupun di luar India, dilarang membuka akun jika negara tempat tinggalnya tercantum dalam daftar hitam Financial Action Task Force (FATF). Daftar negara yang masuk daftar hitam didasarkan pada informasi terbaru yang disediakan oleh FATF dan dapat berubah sewaktu-waktu. Individu dari negara yang diidentifikasi dalam daftar hitam FATF tidak memenuhi syarat untuk pendaftaran akun sampai status negaranya direvisi dan dihapus dari daftar hitam. Kami berhak memberlakukan pembatasan ini sesuai dengan kebijakan dan persyaratan regulasi kami."
+  },
+
+  "section11": {
+    "title": "11. Kategorisasi Risiko Pelanggan",
+    "para1": "MST akan mengkategorikan pelanggan berdasarkan tingkat risiko untuk memastikan pemantauan dan due diligence yang efektif. Pelanggan akan diklasifikasikan sebagai risiko rendah, menengah, atau tinggi berdasarkan riwayat transaksi, lokasi geografis, aktivitas bisnis, dan sumber dana.",
+    "para2": "Pelanggan berisiko tinggi mencakup individu atau entitas dengan struktur kepemilikan yang kompleks; pelanggan yang terlibat dalam transaksi internasional bernilai besar atau sering; politically exposed persons (PEP) dan pihak terkait; serta pelanggan dari yurisdiksi yang diidentifikasi berisiko tinggi oleh otoritas regulasi.",
+    "para3": "Klasifikasi akun berisiko tinggi akan dikenakan enhanced due diligence (EDD) dan pemantauan yang lebih sering untuk mendeteksi transaksi mencurigakan. Selain itu, penilaian ulang dan pembaruan profil pelanggan akan dilakukan secara berkala dengan mempertimbangkan perubahan perilaku keuangan, aktivitas bisnis, atau pedoman regulasi.",
+    "para4": "MST akan memastikan bahwa proses kategorisasi tetap dinamis, dengan parameter risiko baru yang diperkenalkan oleh regulator segera diintegrasikan ke dalam kerangka pemantauan."
+  },
+
+  "section12": {
+    "title": "12. Kepatuhan Politically Exposed Persons (PEP)",
+    "description": "Pelanggan yang diidentifikasi sebagai politically exposed persons akan dikenakan enhanced due diligence untuk mencegah penyalahgunaan sistem keuangan. PEP mencakup individu yang memegang atau pernah memegang jabatan publik tingkat tinggi di India atau yurisdiksi asing, seperti kepala negara, pejabat pemerintah, anggota yudikatif, perwira militer, dan eksekutif badan usaha milik negara. Saat melakukan onboarding PEP, persetujuan manajemen senior akan diperlukan, dan pengawasan tambahan akan diterapkan terhadap transaksi serta sumber dana mereka. Hubungan dengan PEP akan dipantau secara berkelanjutan, dan jika risiko dianggap berlebihan, MST berhak menolak atau mengakhiri hubungan bisnis."
+  },
+
+  "section13": {
+    "title": "13. Verifikasi Pihak Ketiga dan KYC Digital",
+    "description": "MST akan memanfaatkan solusi verifikasi identitas digital, termasuk autentikasi biometrik, video KYC, dan verifikasi dokumen, untuk memastikan proses KYC yang lancar dan aman. Untuk meningkatkan kepatuhan dan meminimalkan risiko penipuan, verifikasi identitas pelanggan dapat dilakukan melalui penyedia layanan pihak ketiga yang disetujui oleh otoritas regulasi. Pelanggan mungkin diminta untuk menyelesaikan autentikasi eKYC berbasis Aadhaar, verifikasi OTP nomor ponsel, serta pemeriksaan tambahan guna memvalidasi identitas dan alamat mereka. Seluruh metode verifikasi digital akan mematuhi undang-undang perlindungan data dan pedoman regulasi."
+  },
+
+  "section14": {
+    "title": "14. Identifikasi Beneficial Ownership",
+    "description": "Untuk entitas korporasi, kemitraan, dan pelanggan non-individu lainnya, MST akan mengidentifikasi dan memverifikasi pemilik manfaat (beneficial owner) yang pada akhirnya mengendalikan atau memiliki kepemilikan signifikan dalam entitas tersebut. Pemilik manfaat adalah individu yang memiliki kepemilikan langsung atau tidak langsung sebesar 25% atau lebih, atau individu yang menjalankan kendali efektif atas bisnis. Pelanggan diwajibkan menyediakan dokumen pendukung, termasuk deklarasi kepemilikan manfaat, detail KYC pemangku kepentingan utama, dan informasi struktur organisasi."
+  },
+
+  "section15": {
+    "title": "15. Pemantauan Transaksi dan Indikator Red Flag",
+    "description": "Seluruh transaksi pelanggan akan dikenakan pemantauan real-time dan berkala untuk mengidentifikasi aktivitas mencurigakan. MST akan menerapkan sistem pemantauan transaksi otomatis yang menganalisis perilaku pelanggan, mengidentifikasi pola tidak biasa, dan menandai transaksi yang menyimpang dari aktivitas keuangan yang diharapkan. Transaksi yang melibatkan transfer dana bernilai tinggi, remitansi internasional yang sering, upaya pengelompokan untuk menghindari persyaratan pelaporan, atau keterkaitan dengan yurisdiksi berisiko tinggi akan dikenakan pengawasan tambahan."
+  },
+
+  "section16": {
+    "title": "16. Peninjauan Kebijakan & Pembaruan KYC Berkala",
+    "para1": "Kebijakan KYC ini akan ditinjau dan diperbarui secara berkala untuk memastikan kesesuaian dengan standar regulasi yang berubah, faktor risiko yang berkembang, dan kebutuhan operasional. Sebagai bagian dari proses ini, MST akan memastikan bahwa catatan KYC diperbarui secara berkala sesuai dengan pedoman regulasi.",
+    "para2": "Setiap perubahan terhadap kebijakan ini, termasuk persyaratan pembaruan KYC berkala, akan dikomunikasikan kepada karyawan dan pelanggan guna menjaga transparansi dan kepatuhan."
+  },
+
+  "section17": {
+    "title": "17. Penutup",
+    "description": "MST berkomitmen untuk menerapkan prosedur KYC yang kuat guna memastikan integritas operasional bisnis dan kepatuhan penuh terhadap hukum serta peraturan di India. Kebijakan ini menjadi landasan utama dalam menjunjung standar tertinggi transparansi dan keamanan dalam seluruh interaksi dengan pelanggan kami."
+  }
+}

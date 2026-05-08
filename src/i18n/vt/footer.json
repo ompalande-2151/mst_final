@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Cộng đồng",
+      "items": [
+        "Trung tâm Cộng đồng",
+        "Minh bạch",
+        "Đội ngũ & Đối tác",
+        "Giới thiệu",
+        "Chính sách KYC",
+        "Chính sách AML",
+        "Chương trình Nghiên cứu",
+        "Blog",
+        "Sách Trắng"
+      ]
+    },
+    "solutions": {
+      "title": "Giải pháp",
+      "items": [
+        "Bán lẻ, Thương mại & Chuỗi cung ứng",
+        "NFT, Nghệ thuật & Văn hóa",
+        "Tài chính Phi tập trung (DeFi)",
+        "Ứng dụng Doanh nghiệp & Người dùng",
+        "Tổ chức & Thị trường Vốn"
+      ]
+    },
+    "build": {
+      "title": "Xây dựng",
+      "items": [
+        "Liên hệ",
+        "Testnet & Faucet",
+        "Tài liệu",
+        "Trình khám phá MST",
+        "Chương trình Tài trợ",
+        "Diễn đàn Hỗ trợ Nhà phát triển",
+        "Hỗ trợ Nhà phát triển Cá nhân hóa",
+        "Đối tác"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Đăng ký để nhận bản tin MST Blockchain và cập nhật tin tức, thông báo và thông tin chuyên sâu mới nhất",
+    "placeholder": "Địa chỉ Email",
+    "checkbox": "Tôi đồng ý nhận các thông tin tiếp thị từ MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Chính sách Quyền riêng tư",
+    "terms": "Điều khoản & Điều kiện",
+    "cancellation": "Hủy & Hoàn tiền"
+  }
+}

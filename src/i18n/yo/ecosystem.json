@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Agbara AI",
+    "title2": "Nibi Ti Blockchain Ti Pade",
+    "title3": "Ọjọ́ Ọla."
+  },
+
+  "ecosystemPartner": {
+    "title": "Alábàáṣiṣẹ́ Eto MST",
+    "heading1": "Mú Ìpinnu Tí a Pín Kaakiri Lágbára",
+    "heading2": "Pẹ̀lú",
+    "heading3": "Validator",
+    "description": "Àwọn validator nínú MST Blockchain ń kó ipa pàtàkì nipa ìmúdájú ìṣúná àti ìdábò bo nẹ́tíwọ́ọ̀kì. Nípasẹ̀ ìkópa nínú consensus, wọ́n ń mú ìpínpin lágbára tí wọ́n sì ń dènà ìfagilé, kí iṣẹ́ lè lọ láìsí ìdènà. Àwọn validator ń gba ẹ̀san nípasẹ̀ àwọn eto ẹ̀san node fún ìmúdájú block àti ìtìlẹ́yìn staking, tí ń mú iṣẹ́ nẹ́tíwọ́ọ̀kì àti ìgbẹ́kẹ̀lé pọ̀ si.",
+    "cta": "Ṣàwárí Àǹfààní"
+  },
+
+  "netizensSection": {
+    "badge": "Ọjọ́ Ọla Tí a Kọ́ Lórí Ìgbẹ́kẹ̀lé àti Àǹfààní Apapọ̀",
+    "title1": "Netizens",
+    "title2": "Ṣíṣe Atúntúmọ̀",
+    "title3": "Ìrìnàjò Rẹ.",
+    "description": "Wọ inú àgbègbè dijítàlì kan níbi tí ìní àti ìṣàkóso àwọn ohun-ini rẹ ṣe jẹ́ pàtàkì. Pẹ̀lú MST Blockchain, àwọn netizens lè lo agbára ààbò cryptographic láti jẹ́ kó dájú pé a dáàbò bo àwọn ohun-ini dijítàlì wọn, tí wọ́n sì tún rọrùn láti wọle sí i nípasẹ̀ ìlànà SARAL tuntun wa. Àyíká yìí ń fi ododo àti ìmúlòlùfẹ́ sí iwájú, tí ó ń fi àwọn olùlò sí àárín gbogbo ìṣúná. Gbádùn ìtunu ọkàn ní mímọ̀ pé ìbáṣepọ̀ rẹ ní ààbò, tí o sì lè kópa nínú ayé dijítàlì gẹ́gẹ́ bí o ṣe fẹ́."
+  },
+
+  "platformsSection": {
+    "badge": "Fun Dandamali Rẹ Ní Agbara Pẹ̀lú MST Blockchain",
+    "title1": "Àwọn Dandamali Dijítàlì",
+    "title2": "Dagba Jù,",
+    "title3": "Yára & Ọgbọ́n",
+    "description": "MST Blockchain ń yí dandamali dijítàlì padà nipa fífi amayederun ààbò àti ti a pín kaakiri hàn tí ń mú ìmúlòlùfẹ́ àti ìṣe dára síi kọjá ọ̀pọ̀ ilé-iṣẹ́. Láti iṣakoso pq ipese sí ohun-ini gidi, ilera, àti tokenization gidi, MST ń jẹ́ kí ìṣúná jẹ́ àfihàn. Ledger rẹ tí kò yí padà ń jẹ́ kó dájú pé data jẹ́ tòótọ́, yọkúrò ní ìwádìí ẹni-kẹta, tí ó sì dín ewu iṣẹ́ kù. Nípa fífi MST pọ̀, àwọn dandamali dijítàlì lè mu ilolupo wọn dara fún scalability, ìgbẹ́kẹ̀lé, àti iraye ododo, kí wọ́n sì dá ìpìlẹ̀ tuntun fún ìmúlòlùfẹ́ kọja àgbègbè dijítàlì.",
+    "cta": "Kọ́ Sii"
+  },
+
+  "pathSection": {
+    "title1": "Ọ̀nà Rẹ Sí",
+    "title2": "Ọjọ́ Ọla Tí a Pín Kaakiri",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Kọ́ Bí a Ṣe ń Kọ́",
+        "description": "Wọle sí documentation, starter templates, àti tutorials tí a ṣe láti jẹ́ kó rọrùn fún ọ láti bẹ̀rẹ̀ kóòdù yarayara."
+      },
+      {
+        "id": "s2",
+        "title": "Gba Owó Testnet",
+        "description": "Lo Faucet wa láti gba owó MST testnet—tó fún deploy, iteration, àti àfihàn ayé gidi."
+      },
+      {
+        "id": "s3",
+        "title": "Deploy sí Testnet",
+        "description": "Tẹ smart contracts àti dApp logic rẹ sí MST Testnet. Ṣàyẹ̀wò logic, iṣẹ́, àti ìbáṣepọ̀ pẹ̀lú nodes gidi."
+      },
+      {
+        "id": "s4",
+        "title": "Deploy sí Mainnet",
+        "description": "Lẹ́yìn ìdánwò, o ti ṣetan láti lọ sí gbangba. Deploy lọ́nà rọrùn sí MST Mainnet kí o sì jẹ́ kó hàn fún ayé."
+      }
+    ]
+  }
+}

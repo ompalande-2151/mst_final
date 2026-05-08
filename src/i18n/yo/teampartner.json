@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Ẹgbẹ́ & Àwọn Alábàáṣiṣẹ́pọ̀",
+    "description1": "Ẹgbẹ́ wa ati awọn ajọṣepọ̀ wa ni awọn amòye imọ-ẹrọ blockchain ti o ni iriri ati awọn aṣáájú-iṣẹ́ ti o ti pẹ́ ninu ile-iṣẹ, tí wọ́n fọkàn tan si ìmúlòlùfẹ́, ìdásílẹ̀ tuntun, ati fifún awọn olumulo wa ni iye to gaju.",
+    "description2": "A ti dá ajọṣepọ̀ pataki kalẹ̀ pẹlu awọn olórí ile-iṣẹ ninu ináwó, ohun-ini gidi, ati iṣakoso pq ipese, lati rii daju pe MST Blockchain n yanju awọn iṣoro aye gidi daradara ati pe o le gbooro lati pade awọn aini awọn ile-iṣẹ lọpọlọpọ."
+  },
+
+  "founder": {
+    "name": "Àwọn Olùdásílẹ̀:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Olùdásílẹ̀ & Alákóso Gbogbogbo (CEO)",
+      "description": "Gẹ́gẹ́ bí oníṣòwò tí ó ní iriri ju ọdún 20 lọ ninu ikole, imọ-ẹrọ, ati blockchain, mo ti fi ara mi sí mímú idagbasoke ati ìdásílẹ̀ tuntun lagbara kọja ọpọlọpọ ile-iṣẹ. Láti dá Shiv Chidambar Construction sílẹ̀ sí didásílẹ̀ MST Blockchain pọ̀ (Next Generation Gaming), àfojúsùn mi ni lati pese awọn ojútùú tí ń yanju ìṣòro aye gidi nipa ìmúlòlùfẹ́."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Alábàáṣiṣẹ́pọ̀ Olùdásílẹ̀ ati Olùdarí",
+      "description": "Pẹ̀lú iriri ọdún 24 ninu idagbasoke ọja, tita ilana, ati adarí, mo ti dari idagbasoke kọja awọn apakan bii ikole, imọ-ẹrọ, banki ajọṣepọ̀, ati ere blockchain. Láti fifúnni ni imọran tita sí adarí ajọṣepọ̀ ati didásílẹ̀ ile-iṣẹ ere blockchain kan, mo n dojukọ iyipada awọn ile-iṣẹ nipa adarí ati ojútùú tuntun."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Amọ̀ja Ẹgbẹ́",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Olùdásílẹ̀, India Blockchain Alliance\nAlákóso, Global Alliance for Artificial Intelligence",
+        "description": "Raj jẹ́ ọkan ninu awọn olùmọ̀ràn blockchain tí a bọwọ́ fún jùlọ ni agbaye. Raj jẹ́ agbọrọsọ TEDx ni igba mẹrin. Ó tún jẹ́ olùmọ̀ràn igbimọ́ àgbà fún Nappbooks Ltd nibiti ó ti n darí imuse iṣẹ́ E-Notary ti Ijọba India. Raj maa n kọ́we sí Economic Times, Moneycontrol, Mint, NDTV Business Standard ati ọpọlọpọ awọn orukọ olókìkí."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Olókìkí Blockchain ni India,\nAgbọrọsọ TEDx, Olùkọ́ni ni Apiary.",
+        "description": "Kamlesh jẹ́ ẹni tí a mọ̀ dáadáa gẹ́gẹ́ bí olókìkí blockchain ati olùkọ́ni ni India. Ó jẹ́ apakan ti ọpọlọpọ awọn ìlànà blockchain ti Ijọba India. Kamlesh jẹ́ Co-Chair Hyperledger ni India. Bákan náà, awọn ọrọ TEDx rẹ lori blockchain jẹ́ olókìkí gidigidi ninu ile-iṣẹ blockchain."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Akẹ́kọ̀ọ́ PhD ni SP Jain, Mumbai & CEO Brickschain",
+        "description": "Anil ni adalu to dara laarin imọ-ẹrọ ati oye iṣowo. Ó mọ faaji blockchain daradara o si ni iriri ninu imuse blockchain kọja awọn apakan oriṣiriṣi. Anil tun ni awọn ohun elo patent ti a fi silẹ fun awọn iṣowo ohun-ini gidi ti o da lori blockchain ni India."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Àwọn Olùmọ̀ràn Ofin:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Olùdásílẹ̀ – Fathom Legal, Agbẹjọ́rò Ilé-iṣẹ́, NLU, Yunifásítì Harvard",
+      "description": "Ishita jẹ́ agbẹjọ́rò oníṣòwò pẹlu ìtara fun ìdásílẹ̀ tuntun ati ero idagbasoke. Ile-iṣẹ ofin rẹ Fathom Legal Advocates & Corporate Consultants jẹ́ aṣáájú ninu ọpọlọpọ awọn ẹ̀ka ìmọ̀ràn ilé-iṣẹ́ ati ibamu ofin..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Àwọn Olùpèsè Ojútùú Banki:",
+    "technologyPartnersTitle": "Àwọn Alábàáṣiṣẹ́pọ̀ Imọ-ẹrọ:"
+  }
+}

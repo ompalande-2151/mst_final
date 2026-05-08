@@ -1,0 +1,156 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Smart Contracts-க்கு சக்தியளிக்கும் Solidity",
+      "titleLine2": "MST Chain-இல்",
+      "descriptionLine1": "மையமற்ற பயன்பாடுகளை உயிர்ப்பிக்கும்",
+      "descriptionLine2": "நிரலாக்க மொழி."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+      "titleLine1": "Smart Contracts-ன்",
+      "titleLine2": "மொழி",
+      "card1": {
+        "text": "Solidity என்பது Ethereum-க்கு இணக்கமான பிளாக்செயின்களில் — MST Chain உட்பட — smart contracts உருவாக்க மிகவும் பரவலாக பயன்படுத்தப்படும் நிரலாக்க மொழியாகும்.",
+        "highlight": "smart contracts on",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+      "card2": {
+        "text": "இது JavaScript, Python மற்றும் C++ மூலம் தூண்டப்பட்ட உயர்நிலை, object-oriented மொழியாகும்.",
+        "highlight": "high-level, object-oriented language",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+      "card3": {
+        "text": "Solidity code, பிளாக்செயினில் இயங்கும் EVM bytecode-ஆக compile செய்யப்படுகிறது.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "பழக்கமானது, இணக்கமானது மற்றும்",
+      "titleLine2": "டெவலப்பர் நட்பு",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-Compatible",
+          "description": "Ethereum-க்காக எழுதப்பட்ட contracts, மாற்றமின்றி MST Chain-இல் வேலை செய்கின்றன."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "பெரிய டெவலப்பர் சமூகம்",
+          "description": "ஆதரவு, கருவிகள் மற்றும் open-source code எளிதாக கிடைக்கிறது."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "பாதுகாப்பான & நிரூபிக்கப்பட்டது",
+          "description": "Ethereum, BNB Chain மற்றும் Polygon போன்ற முன்னணி பிளாக்செயின்களால் பயன்படுத்தப்படுகிறது."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "பெருமளவு Libraries",
+          "description": "பாதுகாப்பான contract templates க்காக OpenZeppelin போன்ற frameworks-ஐ அணுகலாம்."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+    "titleLine1": "நாம் மறுபரிசீலிக்கலாம்",
+    "titleLine2": "எதிர்காலத்தை",
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Decentralized Finance",
+        "title2": "(DeFi) தளங்கள்",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Token standards (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO governance systems",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT marketplaces",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Gaming & metaverse",
+        "title2": "applications",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+    "heading": "உங்கள் Smart Contract பயணத்தை தொடங்குங்கள்",
+    "para": "நீங்கள் தொடக்க நிலை அல்லது அனுபவமுள்ள டெவலப்பர் என்றாலும், இந்த வளங்கள் Solidity-யை கற்றுக்கொள்ள உதவும்",
+    "cards": {
+      "card1": { 
+        "title": "Official Solidity Docs", 
+        "image": "/images/evm/journey-section-card-bg-1.png", 
+        "icon": "/images/evm/journey-section-card-icon-1.png", 
+        "link": "https://docs.soliditylang.org/en/v0.8.30/" 
+      },
+      "card2": { 
+        "title": "CryptoZombies", 
+        "image": "/images/evm/journey-section-card-bg-2.png", 
+        "icon": "/images/evm/journey-section-card-icon-2.png", 
+        "link": "https://cryptozombies.io/" 
+      },
+      "card3": { 
+        "title": "Solidity by Example", 
+        "image": "/images/evm/journey-section-card-bg-3.png", 
+        "icon": "/images/evm/journey-section-card-icon-3.png", 
+        "link": "https://solidity-by-example.org/" 
+      },
+      "card4": { 
+        "title": "Ethereum Dev Docs", 
+        "image": "/images/evm/journey-section-card-bg-4.png", 
+        "icon": "/images/evm/journey-section-card-icon-4.png", 
+        "link": "https://ethereum.org/en/developers/docs/" 
+      },
+      "card5": { 
+        "title": "Smart Contract Best Practices", 
+        "image": "/images/evm/journey-section-card-bg-5.png", 
+        "icon": "/images/evm/journey-section-card-icon-5.png", 
+        "link": "https://consensys.github.io/smart-contract-best-practices/" 
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "உங்கள் முதல் Smart",
+    "titleLine2": "Contract-ஐ Deploy செய்யுங்கள்",
+    "descriptionLine1": "MST Chain Solidity-ஐ முழுமையாக ஆதரிக்கிறது. Contracts-ஐ நேரடியாக deploy செய்யலாம்",
+    "descriptionLine2Prefix": "Remix IDE, Hardhat போன்ற கருவிகளை பயன்படுத்தி",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "அல்லது",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— இவை அனைத்தும் இணைக்கப்பட்டுள்ளன",
+    "descriptionLine4": "MST-இன் RPC endpoint-க்கு.",
+    "ctaButton": "MST Chain-இல் உருவாக்க தொடங்குங்கள்"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Ka Anyị Tugharia",
+    "title2": "Ọdịnihu",
+    "description": "Ọnọdụ ụwa dijitalụ ugbu a juputara na usoro na-adịghị doo anya na njikwa pere mpe, nke na-etinye ike n’aka ole na ole. MST Blockchain nwere ebumnuche iwulite usoro ziri ezi karị, ebe ndị ọrụ na nyiwe ga-eto ọnụ site na nchekwa kriptọgrafi dị elu na ezigbo njikwa data.",
+
+    "timeline": {
+      "title": "Ahịrị Oge",
+      "subtitle": "Mapụ Ụzọ",
+      "description": "Mapụ ụzọ anyị site na echiche ruo mmalite na-eduzi gị n’ime ogbo niile maka njem mmepe weebụsaịtị dị mfe, rụọ ọrụ nke ọma, ma nwee ihe ịga nke ọma.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Ọnwa Nkeji 1",
+          "description": "Ịmepụta Echiche & Echiche Ọhụụ"
+        },
+        {
+          "id": "q2",
+          "quarter": "Ọnwa Nkeji 2",
+          "description": "Ihiwe Ụlọọrụ & Mmalite Mmepe"
+        }
+      ]
+    }
+  }
+}

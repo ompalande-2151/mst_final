@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Ƙungiya & Abokan Hulɗa",
+    "description1": "Ƙungiyarmu da haɗin gwiwarmu sun ƙunshi ƙwararrun masana fasahar blockchain da tsofaffin masana masana’antu waɗanda suka sadaukar da kansu wajen ƙarfafa ƙirƙira da samar da ƙima ta musamman ga masu amfani da mu.",
+    "description2": "An kafa manyan haɗin gwiwa tare da manyan kamfanoni a fannonin kuɗi, gidaje, da sarrafa sarkar kaya, don tabbatar da cewa MST Blockchain yana magance matsalolin zahirin duniya yadda ya kamata kuma yana iya faɗaɗawa don biyan buƙatun masana’antu daban-daban."
+  },
+
+  "founder": {
+    "name": "Mambobin Kafawa:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Wanda ya Kafa & Shugaba (CEO)",
+      "description": "A matsayina na gogaggen ɗan kasuwa da ke da fiye da shekaru 20 a gine-gine, fasaha, da blockchain, na sadaukar da kaina wajen ƙarfafa ci gaba da ƙirƙira a fannoni daban-daban. Daga kafa Shiv Chidambar Construction zuwa kafa MST Blockchain tare da wasu (Next Generation Gaming), burina shi ne samar da mafita da ke magance ƙalubalen zahirin duniya ta hanyar ƙirƙira."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Abokin Kafa kuma Darakta",
+      "description": "Tare da shekaru 24 na gogewa a bunƙasa kasuwa, tallan dabaru, da jagoranci, na jagoranci ci gaba a fannoni kamar gine-gine, fasaha, bankin haɗin gwiwa, da wasan blockchain. Daga ba da shawara kan dabarun talla zuwa jagorantar ƙungiya da kafa kamfanin wasan blockchain, ina mai da hankali kan sauya masana’antu ta hanyar jagoranci da mafita masu ƙirƙira."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Ƙwarewar Ƙungiya",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Wanda ya Kafa, India Blockchain Alliance\nShugaba, Global Alliance for Artificial Intelligence",
+        "description": "Raj ɗaya ne daga cikin mashahuran masu ba da shawara kan blockchain a duniya. Raj ya yi jawabi a TEDx sau 4. Haka kuma shi ne Babban Mashawarcin Hukuma na Nappbooks Ltd inda yake jagorantar aiwatar da ayyukan E-Notary na Gwamnatin Indiya. Raj yana bayar da gudummawa akai-akai ga Economic Times, Moneycontrol, Mint, NDTV Business Standard da sauran manyan kafafen watsa labarai."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Shahararren Fitaccen Blockchain a Indiya,\nMai Jawabi a TEDx, Mai Ba da Shawara a Apiary.",
+        "description": "Kamlesh sanannen mashahurin blockchain ne kuma mai ba da shawara a Indiya. Yana cikin shirye-shiryen blockchain na Gwamnatin Indiya da dama. Kamlesh shi ne Co-Chair na Hyperledger a Indiya. Haka kuma jawaban TEDx dinsa kan blockchain sun shahara sosai a masana’antar blockchain."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Dalibin Digiri na PhD a SP Jain, Mumbai & Shugaban Kamfanin Brickschain",
+        "description": "Anil yana da haɗin gwiwa mai kyau tsakanin ilimin fasaha da fahimtar kasuwanci. Ya fahimci gine-ginen blockchain sosai kuma yana da ƙwarewa wajen aiwatar da blockchain a fannoni daban-daban. Haka kuma Anil yana da aikace-aikacen lasisi (patent) da aka shigar kan ma’amalolin gidaje ta hanyar blockchain a Indiya."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Masu Ba da Shawarar Shari’a:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Wadda ta Kafa – Fathom Legal, Lauyar Kamfanoni, NLU, Jami’ar Harvard",
+      "description": "Ishita lauya ce mai kasuwanci da ke da sha’awar ƙirƙira da tunanin bunƙasa. Kamfaninta na shari’a Fathom Legal Advocates & Corporate Consultants na ɗaya daga cikin masu jagoranci a sassa da dama na ba da shawara ga kamfanoni da bin doka..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Masu Samar da Mafitar Banki:",
+    "technologyPartnersTitle": "Abokan Hulɗar Fasaha:"
+  }
+}

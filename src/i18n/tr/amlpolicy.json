@@ -1,0 +1,193 @@
+{
+  "pageTitle": "KARA PARA AKLAMAYI ÖNLEME POLİTİKASI",
+
+  "intro1": "Bu politika, 2002 tarihli Kara Para Aklamanın Önlenmesi Kanunu (“Kanun”) ve buna bağlı olarak çıkarılan ve zaman zaman değiştirilen mevzuatlar kapsamında, Aracı Kuruluşların yükümlülükleri doğrultusunda Şirket’in mevcut Kara Para Aklamayı Önleme Politikasında gerekli değişiklikler yapılarak oluşturulmuştur.",
+
+  "intro2": "Şirketin politikası, kara para aklamayı ve kara para aklamayı ya da terörün finansmanını kolaylaştıran her türlü faaliyeti yasaklamak ve aktif olarak önlemektir. Kara Para Aklama (ML), suçtan elde edilen gelirlerin veya varlıkların gerçek kaynağını gizlemek veya meşru kaynaklardan elde edilmiş gibi göstermek amacıyla yapılan faaliyetler olarak anlaşılmaktadır.",
+
+  "section1": {
+    "title": "1. MST Tarafından Alınan Önlemler",
+    "description": "AML Politikasının temel amacı, MST’nin Kara Para Aklamaya (ML) karşı yürütülen uluslararası çabalara katılımını sağlamak, yürürlükteki yasal düzenlemelere ve zaman zaman değiştirilen mevzuat hükümlerine tam uyum göstermek ve MST’nin ML amacıyla kullanılmasını önlemektir. MST’nin AML çerçevesi, mevcut düzenleyici gereklilikleri karşılayacaktır."
+  },
+
+  "section2": {
+    "title": "2. Kapsam:",
+    "description": "Bu AML Politikası, AML uyum standartlarını belirler ve MST’nin tüm faaliyetleri için geçerlidir."
+  },
+
+  "section3": {
+    "title": "3. Politikanın Amaçları:",
+    "points": [
+      "MST’nin operasyonları ve iş süreçlerinde uygun AML prosedürleri ve kontrollerini benimsemek için bir çerçeve oluşturmak.",
+      "Şüpheli faaliyetlerin tespiti ve raporlanması için uygun kontrolleri yürürlükteki mevzuata uygun şekilde uygulamak.",
+      "Yürürlükteki kanun ve düzenleyici rehberlere uyum sağlamak.",
+      "İlgili personelin KYC/AML prosedürleri konusunda yeterli şekilde eğitilmesini sağlamak.",
+      "Kara para aklayanların araştırılması ve izlenmesi konusunda kolluk kuvvetlerine destek olmak."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Baş Sorumlu Yetkili – Görevlendirme ve Sorumluluklar:",
+    "description": "Uyum Görevlisi, şüpheli işlemlerin raporlanmasını kolaylaştıran merkezi bir referans noktası olarak görev yapar ve potansiyel şüpheli işlemlerin tespiti ve değerlendirilmesinde aktif rol oynar. Baş Sorumlu Yetkili, AML yükümlülüklerine uyumu izlemekten, kayıtların tutulmasını, çalışan iletişimini ve eğitimlerini denetlemekten sorumludur. Ayrıca FIU-IND’e gerekli raporların sunulmasını sağlar."
+  },
+
+  "section5": {
+    "title": "5. Müşteri Durum Tespiti:",
+    "para1": "Hesap açılışı sırasında, şirket müşterinin kimlik bilgilerini, adreslerini, iş faaliyetlerinin niteliğini ve finansal durumunu KYC kurallarına uygun şekilde doğrular.",
+    "para2": "KYC işlemleri, yüksek riskli müşteriler için Gelişmiş Müşteri Durum Tespiti prosedürlerini kapsar. Yüksek risk sınıflandırması tamamen MST’nin takdirindedir.",
+    "para3": "Hesaplar yalnızca gerekli tüm belgeler tamamlandıktan ve asıllarıyla doğrulandıktan sonra açılır.",
+    "additionalTitle": "Ayrıca aşağıdaki kurallara uyulacaktır:",
+    "norms": [
+      "Hayali, anonim veya sahte isimler adına hesap açılmaz.",
+      "Müşterilerin düşük, orta ve yüksek risk kategorilerine ayrılması sağlanır.",
+      "Risk seviyesine bağlı olarak ek belge ve bilgi talep edilebilir.",
+      "Şüpheli işlemlerle bağlantılı para veya menkul kıymet iadesi için ilgili makamlarla iletişime geçilir.",
+      "Yetkisiz üçüncü kişiler hesap işlemleri yapamaz.",
+      "Nakit işlemler kabul edilmez, tüm ödemeler banka kanallarıyla yapılır.",
+      "Kimlik bilgileri yeterince doğrulanamayan müşteriler için hesap açılmaz.",
+      "PAN Kartı olmadan hesap açılmaz.",
+      "Müşteri kimlik kayıtları, hesap kapandıktan sonra en az on yıl süreyle saklanır."
+    ],
+    "cscList": [
+      "Yerleşik olmayan müşteriler",
+      "Yüksek net değerli müşteriler",
+      "Vakıflar, dernekler ve STK’lar",
+      "Politik olarak nüfuz sahibi kişiler (PEP)",
+      "Yüksek riskli ülkelerde bulunan müşteriler",
+      "Yüz yüze olmayan müşteriler"
+    ],
+    "conclusion": "Bu liste örnek niteliğindedir ve MST, müşterilerin CSC kapsamında değerlendirilip değerlendirilmeyeceğine bağımsız olarak karar verir."
+  },
+
+  "section6": {
+    "title": "6. İşlem İzleme ve Raporlama",
+    "intro": "MST, aşağıdakiler dahil olmak üzere şüpheli işlemleri tespit etmek için blok zinciri analiz araçları kullanacaktır:",
+    "list": [
+      "Karanlık ağ ile bağlantılı cüzdanlarla yapılan işlemler",
+      "Yüksek riskli bölgelerden gelen yüksek hacimli işlemler",
+      "Karıştırıcı veya gizlilik odaklı teknolojilerin kullanımı"
+    ],
+    "note": "Tespit edilen şüpheli işlemler derhal FIU-IND’e raporlanır."
+  },
+
+  "section7": {
+    "title": "7. Düzenlenmemiş Sanal Varlık Hizmet Sağlayıcılarıyla İşlem Yasağı",
+    "content": "MST, düzenlemeye tabi olmayan sanal varlık hizmet sağlayıcılarıyla işlem yapmaz."
+  },
+
+  "section8": {
+    "title": "8. Yüksek Riskli Müşterilere Yönelik Kısıtlamalar",
+    "intro": "MST aşağıdaki durumlarda işlemleri reddetme veya kısıtlama hakkını saklı tutar:",
+    "list": [
+      "Küresel yaptırım listelerinde yer alan müşteriler",
+      "Anonim işlem veya gizlilik coinleri kullanan müşteriler",
+      "Fon kaynağı doğrulanamayan müşteriler",
+      "Daha önce STR kapsamında raporlanan müşteriler"
+    ]
+  },
+
+  "section9": {
+    "title": "9. Nakit İşlemler ve Üçüncü Taraf Ödemelerine Kısıtlama",
+    "content": "MST, blok zinciri node satışlarında nakit ödemeleri kesinlikle kabul etmez."
+  },
+
+  "section10": {
+    "title": "10. Kayıt Tutma Yükümlülükleri",
+    "intro": "MST, tüm işlem ve KYC kayıtlarını en az on (10) yıl boyunca saklar.",
+    "list": [
+      "Gönderen ve alıcının cüzdan adresleri",
+      "İşlem hash ve onay kayıtları",
+      "IP adresi kayıtları",
+      "KYC ile ilgili tüm iletişimler"
+    ],
+    "note": "Yetkili mercilerin talebi halinde kayıtlar sağlanır."
+  },
+
+  "section11": {
+    "title": "11. Yaptırım Uyum ve Yasaklı Bölgeler",
+    "description": "MST, BM Güvenlik Konseyi, FATF, RBI ve Maliye Bakanlığı tarafından uygulanan yaptırımlara uyar."
+  },
+
+  "section12": {
+    "title": "12. FIU-IND’e Raporlama Yükümlülükleri",
+    "intro": "MST aşağıdaki raporları FIU-IND’e sunar:",
+    "list": [
+      "Şüpheli işlemler",
+      "Aylık 10 lakh INR’yi aşan nakit işlemler",
+      "5 lakh INR’yi aşan sınır ötesi işlemler"
+    ],
+    "note": "Terörün finansmanı şüphesi halinde derhal bildirim yapılır."
+  },
+
+  "section13": {
+    "title": "13. Uyumsuzluk ve Cezalar",
+    "description": "AML politikasını ihlal eden çalışan veya müşterilerin hizmetleri derhal sonlandırılır."
+  },
+
+  "section14": {
+    "title": "14. Kayıtların Saklanması:",
+    "intro": "Baş Sorumlu Yetkili aşağıdaki kayıtların tutulmasını sağlar:",
+    "records": [
+      "Tüm nakit işlemler",
+      "Birbiriyle bağlantılı işlemler",
+      "Sahte para içeren işlemler",
+      "Tüm şüpheli işlemler"
+    ],
+    "recordDetailsIntro": "Kayıtlar aşağıdaki bilgileri içermelidir:",
+    "recordDetails": [
+      "İşlemin niteliği",
+      "İşlem tutarı ve para birimi",
+      "İşlem tarihi",
+      "İşlemin tarafları"
+    ],
+    "finalNote": "Tüm müşteri ve işlem kayıtları yetkili mercilere zamanında sunulabilir durumda tutulur."
+  },
+
+  "section15": {
+    "title": "15. Kayıtların Saklama Süresi:",
+    "description": "Müşteri kimlik kayıtları, işlemlerin sona ermesinden itibaren beş (5) yıl boyunca saklanır."
+  },
+
+  "section16": {
+    "title": "16. Şüpheli Faaliyetlerin İzlenmesi:",
+    "intro": "Aşağıdaki faaliyetler kırmızı bayrak olarak değerlendirilir:",
+    "list": [
+      "Kimlik doğrulaması zor müşteriler",
+      "Fon kaynağı belirsiz işlemler",
+      "Ani ve açıklanamayan işlem artışları"
+    ],
+    "note1": "Bu liste örnek niteliğindedir.",
+    "note2": "Şüpheli durumlar Baş Sorumlu Yetkiliye bildirilir."
+  },
+
+  "section17": {
+    "title": "17. İç Denetim:",
+    "description": "İç denetim, AML politika ve kontrollerine uyumu denetler."
+  },
+
+  "section18": {
+    "title": "18. Çalışan Alımı / Eğitimi / Yatırımcı Bilgilendirmesi:",
+    "para1": "Eğitimler broşürler, videolar, internet sistemleri ve yüz yüze oturumları kapsar.",
+    "para2": "Müşteriler AML gereklilikleri konusunda bilgilendirilir."
+  },
+
+  "section19": {
+    "title": "19. Çalışan Davranışlarının İzlenmesi:",
+    "description": "Çalışan hesapları da AML prosedürlerine tabidir."
+  },
+
+  "section20": {
+    "title": "20. AML Uyumsuzluklarının Gizli Bildirimi:",
+    "description": "İhlaller gizli şekilde raporlanır ve çalışanlar misillemeye maruz kalmaz."
+  },
+
+  "section21": {
+    "title": "21. Gözden Geçirme",
+    "description": "Politika periyodik olarak gözden geçirilir."
+  },
+
+  "section22": {
+    "title": "22. İletişim",
+    "description": "Bu politika tüm ilgili taraflara iletilir."
+  }
+}

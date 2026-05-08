@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "以",
+    "titleLine2": "知识与创新推动区块链发展",
+    "description": "MST 研究计划旨在汇聚希望探索区块链技术下一前沿的研究人员、学者和创新者。通过促进高校、研究实验室与行业专家之间的合作，我们致力于突破去中心化系统的边界，并打造可用于现实世界的解决方案。"
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "我们的",
+    "titleLine2": "研究重点",
+    "items": [
+      {
+        "title": "核心区块链研究",
+        "description": "共识机制、可扩展性、互操作性以及安全性提升。"
+      },
+      {
+        "title": "应用研究",
+        "description": "在金融、供应链、游戏、零售和公共基础设施中的现实应用。"
+      },
+      {
+        "title": "跨学科研究",
+        "description": "探索区块链与人工智能、物联网、网络安全及治理模型的结合。"
+      },
+      {
+        "title": "政策与治理",
+        "description": "研究在去中心化与合规监管之间取得平衡的框架。"
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "谁可以加入",
+    "cards": [
+      {
+        "title": "大学与学院",
+        "description": "希望研究区块链概念与应用的教师和学生。"
+      },
+      {
+        "title": "独立研究人员",
+        "description": "热衷于推动区块链理论与实践发展的个人。"
+      },
+      {
+        "title": "行业专家",
+        "description": "为应用研究带来实际挑战和行业洞察的专业人士。"
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "项目优势",
+    "steps": [
+      {
+        "number": 1,
+        "title": "研究资助与经费支持",
+        "description": "为获批项目和学术研究提供支持。"
+      },
+      {
+        "number": 2,
+        "title": "合作机会",
+        "description": "与 MST 基金会、行业领袖及全球研究人员合作。"
+      },
+      {
+        "number": 3,
+        "title": "发表支持",
+        "description": "在 MST 期刊、报告及全球会议上展示您的研究成果。"
+      },
+      {
+        "number": 4,
+        "title": "优先体验",
+        "description": "抢先使用 MST 测试网、开发者工具和新兴协议。"
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "运作方式",
+    "steps": [
+      {
+        "number": 1,
+        "title": "通过 MST 社区中心提交您的研究提案。"
+      },
+      {
+        "number": 2,
+        "title": "入选申请者将获得导师指导、资源支持以及 MST 基础设施的访问权限。"
+      },
+      {
+        "number": 3,
+        "title": "开展研究并与其他专家协作。"
+      },
+      {
+        "number": 4,
+        "title": "发布研究成果，为 MST 区块链的发展做出贡献。"
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "为什么加入？",
+    "points": [
+      {
+        "number": "/01",
+        "text": "影响下一代区块链技术的发展方向。"
+      },
+      {
+        "number": "/02",
+        "text": "弥合理论与现实应用之间的差距。"
+      },
+      {
+        "number": "/03",
+        "text": "在 MST 生态中建立思想领袖的公信力。"
+      },
+      {
+        "number": "/04",
+        "text": "加入推动去中心化创新的全球网络。"
+      }
+    ]
+  }
+}

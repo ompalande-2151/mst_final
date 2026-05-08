@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "Minh Bạch Bạn Có Thể",
+    "titleLine2": "Xác Minh — Trực Tiếp trên MST Chain",
+    "description": "Mỗi đồng coin, mỗi ví, mỗi lần burn — có thể xác minh trực tiếp trên chuỗi."
+  },
+
+  "coinSupplySection": {
+    "tag": "Tổng Quan Nguồn Cung Coin",
+    "titleLine1": "Xây Dựng Niềm Tin Qua",
+    "titleLine2": "Nguồn Cung Coin",
+    "titleLine3": "Minh Bạch",
+    "liveStats": "Thống Kê Trực Tiếp (Bộ Đếm Hoạt Hình):",
+    "desc1": "MST Blockchain cung cấp phân tích chi tiết về việc phân phối coin trong phần thưởng, hoạt động và dự trữ.",
+    "desc2": "Tất cả dữ liệu có thể xác minh trên MST Chain Explorer.",
+    "card1Title": "Tổng Cung sau lần burn gần nhất",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Lần Burn Gần Nhất",
+    "card2Value": "41,996,612,502 MSTC (31 Tháng 12, 2024)",
+    "card3Title": "Địa Chỉ Burn",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(địa chỉ không thể truy cập)",
+    "button": "Xem trên MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Ví Chính Thức",
+    "titleLine1": "Mọi Ví Lớn –",
+    "titleLine2": "Công Khai & Có Thể Theo Dõi",
+    "masterWalletTitle": "Ví Chính",
+    "masterAddressLabel": "Địa Chỉ Chính",
+    "otherWalletsTitle": "Các Ví Khác:",
+    "rewardWalletLabel": "Địa Chỉ Ví Phần Thưởng",
+    "operationalAdminLabel": "Ví Quản Trị Hoạt Động"
+  },
+
+  "validatorSection": {
+    "tag": "Minh Bạch Node Validator",
+    "titleLine1": "Node Validator",
+    "titleLine2": "Minh Bạch",
+    "descLine1": "Mỗi Node Validator có địa chỉ hợp đồng riêng nhận phần thưởng xác minh hàng ngày.",
+    "descLine2": "Chủ sở hữu phân chia có thể rút phần của họ bằng cách kết nối ví tại mstvalidator.com.",
+    "liveNodeTableTitle": "Bảng Trạng Thái Node Trực Tiếp:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Địa Chỉ",
+      "status": "Trạng Thái",
+      "maintainedBy": "Được Bảo Trì Bởi",
+      "explorer": "Xem trên Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Hoạt Động",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Xem"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Sự Kiện Burn",
+    "titleLine1": "Ghi Nhận",
+    "titleLine2": "Các Lần Burn Coin",
+    "desc1": "MST Chain loại bỏ vĩnh viễn coin khỏi lưu thông thông qua các sự kiện burn để duy trì nền kinh tế lành mạnh.",
+    "desc2Part1": "Lần burn gần nhất vào",
+    "desc2Date": "31 Tháng 12, 2024",
+    "desc2Part2": "đã loại bỏ",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Địa Chỉ Burn:"
+  },
+
+  "complianceSection": {
+    "tag": "Tuân Thủ & Kiểm Toán",
+    "titleLine1": "Kiểm Toán Chuỗi Bởi",
+    "desc1": "MST Chain đã trải qua kiểm toán độc lập về bảo mật hợp đồng và ổn định mạng lưới.",
+    "desc2": "Chính sách KYC và vận hành được công khai minh bạch.",
+    "buttonDownload": "Tải Báo Cáo Kiểm Toán",
+    "buttonKyc": "Xem Chính Sách KYC"
+  },
+
+  "verifySection": {
+    "tag": "Dữ Liệu Trực Tiếp & Liên Kết Scanner",
+    "titleLine1": "Xác Minh Mọi Thứ",
+    "titleLine2": "Bởi Bạn",
+    "desc1": "Chúng tôi khuyến khích mọi thành viên cộng đồng tự xác minh nguồn cung coin, số dư ví và giao dịch.",
+    "button": "Mở MST Chain Explorer"
+  },
+  "validatorPricingSection": {
+    "tag": "Định giá Node Minh bạch",
+    "titleLine1": "Giá Node Validator",
+    "titleLine2": "Minh bạch",
+    "descriptionLine1": "MST Blockchain áp dụng mô hình định giá node minh bạch và được xác định trước.",
+    "descriptionLine2": "Mỗi node validator gồm 70.000 phân đoạn và giá tăng dần theo mức sử dụng.",
+    "features": [
+      "Cấu trúc giá cố định và dễ dự đoán",
+      "Giá tăng tự động theo mức tiêu thụ",
+      "Không có thao túng giá thủ công",
+      "Cơ chế minh bạch và có thể kiểm toán"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Giá khởi điểm",
+        "endPrice": "Giá kết thúc"
+      }
+    }
+  }
+
+}

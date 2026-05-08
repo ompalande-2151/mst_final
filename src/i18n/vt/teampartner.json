@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Đội ngũ & Đối tác",
+    "description1": "Đội ngũ và các quan hệ đối tác của chúng tôi bao gồm các chuyên gia công nghệ blockchain kỳ cựu và những nhà lãnh đạo ngành, cam kết thúc đẩy đổi mới và mang lại giá trị vượt trội cho người dùng.",
+    "description2": "Các mối quan hệ đối tác then chốt đã được thiết lập với các tổ chức hàng đầu trong lĩnh vực tài chính, bất động sản và quản lý chuỗi cung ứng, đảm bảo MST Blockchain giải quyết hiệu quả các vấn đề thực tiễn và mở rộng để đáp ứng nhu cầu của nhiều ngành công nghiệp khác nhau."
+  },
+
+  "founder": {
+    "name": "Các Thành viên Sáng lập:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Người sáng lập & CEO",
+      "description": "Với hơn 20 năm kinh nghiệm trong xây dựng, công nghệ và blockchain, tôi cam kết thúc đẩy tăng trưởng và đổi mới trong các ngành. Từ việc thành lập Shiv Chidambar Construction đến đồng sáng lập MST Blockchain (Next Generation Gaming), tôi tập trung vào việc cung cấp các giải pháp giải quyết thách thức thực tiễn thông qua đổi mới."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Đồng sáng lập & Giám đốc",
+      "description": "Với 24 năm kinh nghiệm trong phát triển thị trường, marketing chiến lược và lãnh đạo, tôi đã thúc đẩy tăng trưởng trong các lĩnh vực như xây dựng, công nghệ, ngân hàng hợp tác và blockchain gaming. Từ việc tư vấn chiến lược marketing đến lãnh đạo một hợp tác xã và đồng sáng lập công ty gaming dựa trên blockchain, tôi tập trung vào việc chuyển đổi các ngành thông qua lãnh đạo và giải pháp sáng tạo."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Chuyên môn Đội ngũ",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Người sáng lập, India Blockchain Alliance\nChủ tịch, Global Alliance for Artificial Intelligence",
+        "description": "Raj là một trong những cố vấn blockchain được kính trọng nhất thế giới. Ông là diễn giả TEDx 4 lần. Raj cũng là cố vấn trưởng hội đồng cho Nappbooks Ltd, phụ trách triển khai dịch vụ E-Notary, Chính phủ Ấn Độ. Raj thường đóng góp cho các ấn phẩm như Economic Times, Moneycontrol, Mint, NDTV Business Standard và nhiều tên tuổi khác."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Ngôi sao Blockchain nổi tiếng tại Ấn Độ,\nDiễn giả TEDx, Mentor tại Apiary",
+        "description": "Kamlesh là một ngôi sao blockchain và mentor nổi tiếng tại Ấn Độ. Ông tham gia nhiều sáng kiến blockchain của Chính phủ Ấn Độ. Kamlesh là Đồng Chủ tịch Hyperledger Ấn Độ. Các bài TEDx của ông về blockchain rất được quan tâm trong ngành."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Học giả Tiến sĩ tại SP Jain, Mumbai & CEO Brickschain",
+        "description": "Anil có sự kết hợp tuyệt vời giữa kiến thức kỹ thuật và khả năng kinh doanh. Anil am hiểu kiến trúc blockchain và có chuyên môn triển khai blockchain trong nhiều lĩnh vực. Anil cũng sở hữu các đơn đăng ký bằng sáng chế liên quan đến giao dịch bất động sản dựa trên blockchain tại Ấn Độ."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Cố vấn Pháp lý:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Người sáng lập - Fathom Legal, Luật sư doanh nghiệp, NLU, Đại học Harvard",
+      "description": "Ishita là một doanh nhân pháp lý với tư duy đổi mới và tập trung vào tăng trưởng. Công ty luật Fathom Legal Advocates & Corporate Consultants của cô tiên phong trong nhiều lĩnh vực tư vấn và tuân thủ doanh nghiệp."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Nhà cung cấp Giải pháp Ngân hàng:",
+    "technologyPartnersTitle": "Đối tác Công nghệ:"
+  }
+}

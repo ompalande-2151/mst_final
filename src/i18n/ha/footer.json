@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Al’umma",
+      "items": [
+        "Cibiyar Al’umma",
+        "Bayyani",
+        "Ƙungiya & Abokan Hulɗa",
+        "Game da Mu",
+        "Manufofin KYC",
+        "Manufofin AML",
+        "Shirin Bincike",
+        "Bulogi",
+        "Takardar Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Mafita",
+      "items": [
+        "Kasuwanci, Ciniki & Sarkar Kaya",
+        "NFTs, Fasaha & Al’adu",
+        "Kuɗin Rarrabawa (DeFi)",
+        "Aikace-aikacen Kamfanoni ga Masu Amfani",
+        "Cibiyoyi & Kasuwannin Jari"
+      ]
+    },
+    "build": {
+      "title": "Gina",
+      "items": [
+        "Tuntuɓe Mu",
+        "Testnet & Faucet",
+        "Takardu",
+        "Binciken MST",
+        "Shirin Tallafi",
+        "Dandalin Taimakon Masu Haɓakawa",
+        "Taimakon Masu Haɓakawa na Musamman",
+        "Abokan Hulɗa"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Yi rajista don karɓar wasiƙar labarai ta MST Blockchain kuma ka sami sabbin labarai, sabuntawa, da bayanai",
+    "placeholder": "Adireshin Imel",
+    "checkbox": "Na amince in karɓi saƙonnin talla daga MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Manufar Sirri",
+    "terms": "Sharuɗɗa & Ka’idoji",
+    "cancellation": "Soke & Mayar da Kuɗi"
+  }
+}

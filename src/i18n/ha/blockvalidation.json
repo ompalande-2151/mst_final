@@ -1,0 +1,90 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Yadda Ake Tantance Blocks a",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "Daga ma’amala zuwa kammalallen block – mai tsaro, sauri, kuma a bayyane."
+    },
+    "backboneSection": {
+      "titleTop": "Ginshikin",
+      "titleBottom": "MST Blockchain",
+      "pointOne": "Dole ne a binciki kowace ma’amala kafin ta shiga blockchain.",
+      "pointTwo": "Validators su ne nodes amintattu da ke yin wannan tantancewa.",
+      "pointThree": "Da zarar an amince, ana haɗa ma’amaloli cikin block kuma a kulle su har abada."
+    },
+    "posaSection": {
+      "title": "Hujjar Iko Mai Ajiya (Proof Of Staked Authority)",
+      "subtitle": "Sauri Ya Haɗu da Tsaro",
+      "pointOne": "Haɗa ajiya (Proof of Stake) da tantance ainihi (Proof of Authority).",
+      "pointTwo": "Validators da aka zaɓa kaɗai ke ƙirƙirar blocks.",
+      "pointThree": "Zaɓi yana dogara da ajiya, aiki, da suna.",
+      "pointFour": "Yana tabbatar da lokacin block na dakika 3 da ƙananan kuɗaɗe."
+    },
+
+    "stepsSection": {
+      "titleTop": "Mataki-mataki: Yadda",
+      "titleBottom": "Block Ke Haihuwa",
+      "items": [
+        {
+          "id": 1,
+          "title": "Gabatar da Ma’amala",
+          "description": "Mai amfani ya aika ma’amala → tana shiga jerin jiran aiki (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Zaɓen Validator",
+          "description": "Tsarin yana zaɓar validator don wannan block.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Tantance Ma’amala",
+          "description": "Validator yana duba ma’auni, sa hannu, da sakamakon smart contract.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Ƙirƙirar Block",
+          "description": "Ana haɗa ingantattun ma’amaloli cikin sabon block.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Yaɗa Block",
+          "description": "Ana raba block ga duk validators don tabbatarwa.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Kammalawa",
+          "description": "Ana ƙara block cikin blockchain kuma ba za a iya canza shi ba.",
+          "align": "left"
+        }
+      ]
+    },
+
+    "participateSection": {
+      "titleTop": "Me Ya Sa Validators",
+      "titleBottom": "Ke Shiga",
+
+      "blockRewardTitle": "Ladan Block",
+      "blockRewardDescription": "Tsabar kuɗi 200 na asali a kowane block kafin rabewa ta farko.",
+
+      "transactionFeesTitle": "Kuɗaɗen Ma’amala",
+      "transactionFeesDescription": "Karɓar kuɗaɗe daga ma’amalolin da aka haɗa.",
+
+      "reputationTitle": "Suna",
+      "reputationDescription": "Kula da matsayi na amincewa a cikin hanyar sadarwa."
+    },
+
+    "trustSection": {
+      "titleTop": "Amincewa An Gina Ta Cikin",
+      "titleBottom": "Kowane Block",
+
+      "cardOneText": "Dokokin yarjejeniya suna hana yin amfani da kuɗi sau biyu.",
+      "cardTwoText": "Ana iya cire validators masu karya doka ko rage musu lada.",
+      "cardThreeText": "Rarrabawa yana tabbatar da babu wuri guda da zai gaza."
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "pageTitle": "USORO MATA ONYE AHỊA (KYC)",
+  "subtitle": "Dabere na nkwupụta e nyere na 06 Nọvemba, 2024 (Ndezigharị) sitere n’aka Banki Etiti India.",
+
+  "section1": {
+    "title": "1. Mmalite",
+    "text": "E mere Usoro KYC a nke MST iji kọwaa ụkpụrụ na usoro maka nkwenye na nyocha njirimara onye ahịa dịka ihe iwu chọrọ site n’aka Banki Etiti India (RBI), Securities and Exchange Board of India (SEBI), na ndị nchịkwa ndị ọzọ dị mkpa. Ebumnuche ya bụ ibelata ihe ize ndụ nke ịsacha ego, nkwado mmegide, na omume iwu na-akwadoghị ndị ọzọ."
+  },
+
+  "section2": {
+    "title": "2. Usoro Nyocha Onye Ahịa",
+    "cdd": "2.1. Nlekọta Onye Ahịa (CDD): A ga-eme nyocha njirimara onye ahịa nke ọma, gụnyere nkwenye ozi onwe onye, adreesị obibi, na ozi dị mkpa ndị ọzọ. Maka ndị mmadụ n'otu n'otu, akwụkwọ a nabatara gụnyere kaadị Aadhar, kaadị PAN, paspọtụ, kaadị ntuli aka, ma ọ bụ akwụkwọ gọọmenti ndị ọzọ. Ndị na-abụghị mmadụ n'otu n'otu ga-eweta akwụkwọ ndebanye aha, nkwekọrịta mmekọrịta, ma ọ bụ akwụkwọ ụlọ ọrụ.",
+    "edd": "2.2. Nlekọta Pụrụ Iche (EDD): A ga-etinye EDD maka ndị ahịa, azụmahịa, ma ọ bụ mmekọrịta azụmahịa nwere ihe ize ndụ dị elu, nke nwere ike ịchọ ozi mgbakwunye na nlekọta na-aga n’ihu. MST nwere ike kpebie ndị a ga-ahụta dị ka “Ndị Ahịa Ihe Ize Ndụ Dị Elu” dabere na ntuziaka gọọmenti.",
+    "monitoring": "2.3. Nlekọta Na-aga n’Ihu: A ga na-enyocha azụmahịa ndị ahịa iji chọpụta omume na-enyo enyo, hụ na ozi kwekọrọ, ma nyochaa ọkwa ihe ize ndụ ugboro ugboro."
+  },
+
+  "section3": {
+    "title": "3. Nlekọta Onye Ahịa n’Ọkwa UCIC",
+    "p1": "Ngalaba ahụ ga-etinye usoro CDD n’ọkwa Nọmba Nyocha Onye Ahịa Pụrụ Iche (UCIC), na-eme ka onye ahịa ọ bụla nwee nọmba pụrụ iche. Mgbe onye ahịa nke mezuru KYC meghere akaụntụ ma ọ bụ ọrụ ọhụrụ, a gaghị achọ CDD ọhụrụ ma ọ bụrụ na ozi KYC ka dị irè ma kwekọọ na iwu.",
+    "p2": "Otú ọ dị, ngalaba ahụ ga-eme nyocha ihe ize ndụ mgbe imeghe akaụntụ ma ọ bụ ọrụ ọhụrụ. Ọ bụrụ na e nwere mgbanwe dị mkpa n’ozi onye ahịa ma ọ bụ omume ego, a nwere ike ịchọ KYC ma ọ bụ EDD mgbakwunye.",
+    "p3": "Ọ bụrụ na ozi KYC onye ahịa agafewo oge, ezughị ezu, ma ọ bụ chọọ nyochaa, onye ahịa ga-emelite ozi ya tupu inweta ọrụ ndị ọzọ.",
+    "p4": "Ngalaba ahụ ga-etinye njikwa ime ụlọ na teknụzụ iji hụ na a na-agbaso KYC n’ọkwa UCIC ma gbochie imeghachi CDD ugboro ugboro."
+  },
+
+  "section4": {
+    "title": "4. Akụkọ na Nchekwa Ozi",
+    "point1": "4.1. Akụkọ Azụmahịa Na-enyo Enyo: MST nwere nkwa zuru oke ịkekọrịta akụkọ gbasara azụmahịa na-enyo enyo nye ndị isi kwesịrị ekwesị dịka FIU-IND si chọọ.",
+    "point2": "4.2. Nchekwa Ozi: Ụlọ ọrụ ahụ ga-echekwa ozi nyocha onye ahịa na azụmahịa maka opekata mpe afọ ise mgbe njedebe nke mmekọrịta azụmahịa."
+  },
+
+  "section5": {
+    "title": "5. Nchekwa Ozi KYC & Nrubeisi CKYCR",
+    "intro": "MST ga-eme ka e chekwaa ozi KYC nke ọma ma na-emelite ya dịka iwu si dị.",
+    "point1": "5.1. MST ga-ebudata ma ọ bụ melite ozi KYC na Central KYC Registry (CKYCR) dịka ụkpụrụ si dị.",
+    "point2": "5.2. A ga-emelite KYC maka akaụntụ ochie n’oge nyocha oge niile ma ọ bụ ozugbo ozi ọhụrụ dị.",
+    "point3": "5.3. MST ga-agbaso oge nnyefe na usoro dịka iwu si kwuo.",
+    "point4": "5.4. A ga-agwa ndị ahịa mkpa imelite KYC ugboro ugboro."
+  },
+
+  "section6": {
+    "title": "6. Ọzụzụ na Mmụta",
+    "point1": "6.1. Ọzụzụ Ndị Ọrụ: A ga-azụ ndị ọrụ nke ọma gbasara Usoro KYC.",
+    "point2": "6.2. Mmụta Ndị Ahịa: A ga-eme ka ndị ahịa ghọta mkpa KYC."
+  },
+
+  "section7": {
+    "title": "7. Teknụzụ na Akpaaka",
+    "description": "MST na-eji teknụzụ na akpaaka eme ka nyocha njirimara onye ahịa na nlekọta azụmahịa ka mma."
+  },
+
+  "section8": {
+    "title": "8. Enweghị Nrubeisi na Ntaramahụhụ",
+    "description": "Enweghị nrubeisi na Usoro KYC a nwere ike ibute ntaramahụhụ, mmeghachi omume iwu, ma ọ bụ nkwụsị mmekọrịta azụmahịa."
+  },
+
+  "section9": {
+    "title": "9. Ihe Achọrọ KYC Maka Ndị Mba Ofesi",
+    "description": "Ikpo okwu a bụ maka ụmụ amaala India naanị n’oge a. Ndị mba ofesi bi na India ga-agbaso Usoro KYC pụrụ iche."
+  },
+
+  "section10": {
+    "title": "10. Mmachibido Ụfọdụ Mba",
+    "description": "A naghị ekwe ka ndị bi na mba FATF tinyere na ndepụta machibidoro meghere akaụntụ."
+  },
+
+  "section11": {
+    "title": "11. Nkewa Ndị Ahịa Dabere na Ihe Ize Ndụ",
+    "para1": "MST ga-ekewa ndị ahịa n’ọkwa ihe ize ndụ dị ala, nkezi, ma ọ bụ dị elu.",
+    "para2": "Ndị ahịa ihe ize ndụ dị elu gụnyere PEP na ndị na-eme nnukwu azụmahịa ego.",
+    "para3": "A ga-etinye EDD na nlekọta siri ike maka akaụntụ ihe ize ndụ dị elu.",
+    "para4": "Usoro nkewa a ga-anọgide na-emelite."
+  },
+
+  "section12": {
+    "title": "12. Nrubeisi PEP",
+    "description": "Ndị ahịa PEP ga-enweta nlekọta pụrụ iche na nlekọta siri ike."
+  },
+
+  "section13": {
+    "title": "13. Nyocha Ndị Otu Nke Atọ & Digital KYC",
+    "description": "MST nwere ike iji eKYC, video KYC, na usoro dijitalụ ndị ọzọ iji hụ na nchekwa."
+  },
+
+  "section14": {
+    "title": "14. Nyocha Onye Nwe Uru",
+    "description": "A ga-enyocha ndị nwere pasent 25% ma ọ bụ karịa n’ụlọ ọrụ ma ọ bụ nzukọ."
+  },
+
+  "section15": {
+    "title": "15. Nlekọta Azụmahịa na Ihe Ịdọ Aka Ná Ntị",
+    "description": "A ga na-enyocha azụmahịa ozugbo na oge ụfọdụ iji chọpụta omume na-enyo enyo."
+  },
+
+  "section16": {
+    "title": "16. Nnyocha na Imelite Usoro",
+    "para1": "A ga-enyocha Usoro a ugboro ugboro dabere na mgbanwe iwu na ihe ize ndụ.",
+    "para2": "A ga-agwa ndị ọrụ na ndị ahịa gbasara mmezi ọ bụla."
+  },
+
+  "section17": {
+    "title": "17. Mmechi",
+    "description": "MST kwadoro nrubeisi siri ike na KYC iji hụ na ntụkwasị obi, nchekwa, na ezi omume."
+  }
+}

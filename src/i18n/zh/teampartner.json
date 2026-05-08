@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "团队与合作伙伴",
+    "description1": "我们的团队和合作伙伴由经验丰富的区块链技术专家和行业资深人士组成，致力于推动创新，并为用户创造卓越价值。",
+    "description2": "我们已与金融、房地产和供应链管理领域的领先企业建立了关键合作关系，确保 MST 区块链能够有效解决现实世界的问题，并具备满足多元化行业需求的可扩展性。"
+  },
+
+  "founder": {
+    "name": "创始成员："
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "创始人兼首席执行官",
+      "description": "作为一名在建筑、科技和区块链领域拥有 20 多年经验的企业家，我致力于推动跨行业的增长与创新。从创立 Shiv Chidambar Construction 到共同创立 MST 区块链（新一代游戏），我始终专注于通过创新提供解决现实世界挑战的解决方案。"
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "联合创始人兼董事",
+      "description": "凭借 24 年的市场拓展、战略营销和领导经验，我在建筑、科技、合作银行以及区块链游戏等多个领域推动了业务增长。从提供营销战略咨询到领导合作机构并共同创立基于区块链的游戏公司，我专注于通过创新型领导力和解决方案推动行业转型。"
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "团队专业能力",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "印度区块链联盟创始人\n全球人工智能联盟主席",
+        "description": "Raj 无疑是全球最受尊敬的区块链顾问之一。他是 4 次 TEDx 演讲者，同时也是 Nappbooks Ltd 的首席董事会顾问，负责印度政府电子公证服务的实施。Raj 还是《经济时报》、《Moneycontrol》、《Mint》、《NDTV Business Standard》等多家主流媒体的常驻撰稿人。"
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "印度知名区块链意见领袖，\nTEDx 演讲者，Apiary 导师",
+        "description": "Kamlesh 是印度知名的区块链领军人物和导师，参与了多项印度政府主导的区块链计划。他是 Hyperledger 印度的联合主席，其关于区块链主题的 TEDx 演讲在行业内广受欢迎。"
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "SP Jain（孟买）博士研究学者 & Brickschain 首席执行官",
+        "description": "Anil 兼具深厚的技术知识与出色的商业洞察力。他对区块链架构有着深入理解，并擅长将区块链应用于多个行业。Anil 还在印度提交了多项基于区块链的房地产交易相关专利申请。"
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "法律顾问：",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "创始人 - Fathom Legal，公司法律师，NLU，哈佛大学",
+      "description": "Ishita 是一位法律企业家，热衷于创新并具备以增长为导向的思维方式。她创立的律所 Fathom Legal Advocates & Corporate Consultants 在多个公司咨询与合规领域处于领先地位……"
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "银行解决方案提供商：",
+    "technologyPartnersTitle": "技术合作伙伴："
+  }
+}

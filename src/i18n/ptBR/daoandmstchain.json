@@ -1,0 +1,100 @@
+{
+  "heroSection": {
+    "title": "Governança DAO na MST Chain",
+    "subtitle": "O Programa de Grants da MST Blockchain para Engenheiros Web3"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Organização Autônoma",
+    "titleBottom": "Descentralizada",
+
+    "cardOneText": "Uma DAO é uma organização liderada pela comunidade, sem autoridade central.",
+    "cardTwoText": "As decisões são tomadas pelos detentores de tokens por meio de votação on-chain.",
+    "cardThreeText": "As regras são escritas em contratos inteligentes.",
+    "cardFourText": "As decisões são tomadas pelos detentores de tokens por meio de votação on-chain."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Governança Integrada",
+    "centerTitleLine2": "à Blockchain",
+
+    "topText": "A DAO da MST Chain permite que a comunidade molde o futuro da rede.",
+    "bottomText": "Cada decisão — de atualizações técnicas a mudanças de recompensas — é votada.",
+    "leftText": "Todos os votos são registrados on-chain para total transparência.",
+    "rightText": "Validadores, desenvolvedores e detentores de tokens podem enviar propostas."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "Como a DAO Funciona na",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Criação de Proposta",
+        "description": "Um membro envia uma ideia de mudança."
+      },
+      {
+        "number": 2,
+        "title": "Revisão da Comunidade",
+        "description": "A proposta é discutida abertamente."
+      },
+      {
+        "number": 3,
+        "title": "Período de Votação",
+        "description": "Os detentores de tokens votam proporcionalmente à sua participação."
+      },
+      {
+        "number": 4,
+        "title": "Resultado e Execução",
+        "description": "Se aprovada, os contratos inteligentes executam as mudanças automaticamente."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "A Descentralização",
+    "titleBottom": "Importa",
+
+    "cardOneTitle": "Transparência",
+    "cardOneDescription": "Cada decisão é pública.",
+
+    "cardTwoTitle": "Equidade",
+    "cardTwoDescription": "Nenhuma entidade única controla a rede.",
+
+    "cardThreeTitle": "Voz da Comunidade",
+    "cardThreeDescription": "Os detentores de tokens decidem o futuro.",
+
+    "cardFourTitle": "Adaptabilidade",
+    "cardFourDescription": "A MST Chain evolui junto com a comunidade."
+  },
+
+  "decidedSection": {
+    "titleTop": "O Que Pode Ser Decidido",
+    "titleBottom": "por Meio da DAO da MST?",
+
+    "items": [
+      { "num": "01", "text": "Ajuste das recompensas de bloco." },
+      { "num": "02", "text": "Alteração dos requisitos para validadores." },
+      {
+        "num": "03",
+        "text": "Aprovação de novos dApps para financiamento do ecossistema."
+      },
+      { "num": "04", "text": "Definição das estruturas de taxas." },
+      { "num": "05", "text": "Proposição de atualizações do protocolo." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Seu Voto,",
+    "titleBottom": "Sua Voz",
+
+    "steps": [
+      "Possua tokens MST.",
+      "Conecte sua carteira ao portal da DAO.",
+      "Visualize as propostas ativas.",
+      "Registre seu voto."
+    ],
+
+    "buttonText": "Participar da DAO da MST"
+  }
+}

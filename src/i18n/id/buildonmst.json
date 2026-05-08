@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Bangun di MST Chain",
+      "description": {
+        "line1": "Rilis lebih cepat dan lebih cerdas — protokol MST Chain yang berfokus pada developer mengurangi",
+        "line2": "kompleksitas, bukan kemungkinan. Dari testnet hingga mainnet,",
+        "line3": "dApp Anda aktif dalam waktu yang sangat singkat."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "Program Hibah MST Blockchain untuk Insinyur Web3",
+    "title": "Chain Builders",
+    "description": "ChainBuilders adalah inisiatif hibah unggulan MST Blockchain yang dirancang untuk mendukung developer yang membangun aplikasi terdesentralisasi, alat, dan infrastruktur di MST. Hibah diberikan berdasarkan kedalaman teknis, koherensi arsitektur, dan relevansi terhadap ekosistem MST.",
+    "button": "Jelajahi Sekarang"
+  },
+  "grantProgram": {
+    "heading": "Program Hibah Kami",
+    "grantTracksTitle": "Jalur Hibah:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Hingga $50.000,00",
+        "description": "Untuk developer yang memulai ide baru, proyek sampingan, atau protokol eksperimental.",
+        "linkText": "Pelajari lebih lanjut",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Hingga $100.000,00",
+        "description": "Untuk proyek yang telah melampaui tahap proof-of-concept. Ideal untuk aplikasi yang siap di testnet.",
+        "linkText": "Pelajari lebih lanjut",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Hingga $500.000,00",
+        "description": "Diperuntukkan bagi sistem siap produksi dan tim yang matang. Memprioritaskan dApp dengan throughput tinggi.",
+        "linkText": "Pelajari lebih lanjut",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Semua hibah berbasis pencapaian (milestone) dan ditinjau secara teknis oleh panel tata kelola dan engineering MST."
+  },
+  "redefineFuture": {
+    "headingLine1": "Mari Mendefinisikan Ulang",
+    "headingLine2": "Masa Depan",
+    "card1": {
+      "title": "Belajar Membangun",
+      "description": "Akses dokumentasi, template awal, dan tutorial yang dirancang agar Anda bisa langsung mulai coding."
+    },
+    "card2": {
+      "title": "Dapatkan Koin Testnet",
+      "description": "Gunakan Faucet kami untuk menerima koin MST testnet—cukup untuk deploy, iterasi, dan simulasi kondisi dunia nyata."
+    },
+    "card3": {
+      "title": "Deploy ke Testnet",
+      "description": "Dorong smart contract dan logika dApp Anda ke MST Testnet. Validasi logika, performa, dan interaksi dengan node aktif."
+    },
+    "card4": {
+      "title": "Belajar Membangun",
+      "description": "Akses dokumentasi, template awal, dan tutorial yang dirancang agar Anda bisa langsung mulai coding."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Dari Pendaftaran hingga",
+    "headingLine2": "Reward dalam Hitungan Menit",
+    "steps": [
+      {
+        "title": "Buat Akun",
+        "description": "Daftar di portal kami dan selesaikan verifikasi KYC."
+      },
+      {
+        "title": "Lakukan Pembayaran",
+        "description": "Bayar dengan aman menggunakan mata uang pilihan Anda."
+      },
+      {
+        "title": "Miliki Fraksi Anda",
+        "description": "Setelah konfirmasi, kepemilikan on-chain dan reward validator akan aktif."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Amankan Fraksi Anda",
+    "titleLine2": "Hari Ini",
+    "descriptionLine1": "Fraksi node validator terbatas. Setelah habis terjual, reward akan",
+    "descriptionLine2": "didistribusikan kepada para pemegang — tercatat permanen di on-chain.",
+    "button": "Beli Sekarang"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Reward Blockchain",
+    "titleLine2": "Tanpa Hambatan Teknis",
+    "point1": "Tanpa command line, tanpa pengaturan perangkat lunak yang rumit.",
+    "point2_part1": "Kelola fraksi dan reward Anda melalui ",
+    "point2_linkText": "dashboard web yang sederhana.",
+    "point3": "Pantau performa validator, reward, dan riwayat pembayaran secara instan."
+  },
+  "whyFractional": {
+    "titleLine1": "Mengapa Validator",
+    "titleLine2": "Fraksional?",
+    "feature1": "Tidak memerlukan perangkat keras mahal atau uptime 24/7.",
+    "feature2": "Mulai dari kecil — beli hanya 1 fraksi.",
+    "feature3": "Kepemilikan sepenuhnya on-chain dengan distribusi reward yang transparan.",
+    "feature4": "Terima bagian dari 200 reward blok MST per blok yang tervalidasi.",
+    "mobileFeature1": "Kepemilikan sepenuhnya on-chain dengan distribusi reward yang transparan.",
+    "mobileFeature2": "Mulai dari kecil — beli hanya 1 fraksi.",
+    "mobileFeature3": "Kepemilikan sepenuhnya on-chain dengan distribusi reward yang transparan.",
+    "mobileFeature4": "Terima bagian dari 200 reward blok MST per blok yang tervalidasi."
+  }
+}

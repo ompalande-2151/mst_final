@@ -1,0 +1,228 @@
+{
+  "title": "Sharudda da Ka'idoji",
+  "effectiveDate": "Ranar Aiki: 1 ga Oktoba 2024",
+
+  "intro": {
+    "para1": "(wannan \"Yarjejeniyar\") an kulla ta tsakanin MST Blockchain (M/s. Masterstroke Technosoft Private Limited.), kamfani mai iyaka da aka yi rajista a Pune, Maharashtra, Indiya (“MST Blockchain,” “mu,” ko “namu”) da kai (“Kai” ko “Naka”) kuma tana tsara amfani da damar shiga da kuma amfani da Ayyukan MST Blockchain.",
+    "para2": "Kamar yadda aka yi amfani da shi a cikin wannan Yarjejeniyar, kalmar “Ayyuka” tana haɗawa da dandalin MST Blockchain, duk wani manhajar waya, shafukan yanar gizo, da duk abin da ya shafi irin waɗannan ayyuka.",
+    "para3": "Kafin ka zama Mai Amfani da kuma kafin ka shiga ko amfani da Ayyukan, dole ne ka amince da sharuddan wannan Yarjejeniyar.",
+    "para4": "Ta hanyar amincewa da wannan Yarjejeniyar ta lantarki, shiga ko amfani da Ayyukan, kana nuna cikakken amincewa da wannan Yarjejeniyar.",
+    "para5": "Ba za ka iya amfani da Ayyukan ba idan doka ta hana ka yin haka a kowace ƙasa.",
+    "important": "DA FATA A KARANTA WANNAN YARJEJENIYA A HANKALI. TA AMFANI DA AYYUKAN, KANA AMINCEWA DA SHARUDDAN.",
+    "para6": "Idan kana shiga wannan Yarjejeniyar a madadin wata ƙungiya, kana tabbatar da cewa kana da cikakken iko don ɗaure ƙungiyar.",
+    "para7": "Keta kowanne sashe na wannan Yarjejeniyar zai kawo ƙarshen damar ka na amfani da Ayyukan nan take."
+  },
+
+  "disclaimer": {
+    "title": "KARIN BAYANI",
+    "text": "Mai amfani ya fahimta kuma ya amince cewa saye, riƙewa ko sayar da nodes a dandalin MST Blockchain na ɗauke da haɗari mai yawa, ciki har da yiwuwar asarar ƙima, sauyin kasuwa da sauye-sauyen doka."
+  },
+
+  "section1": {
+    "title": "1. Lokaci",
+    "text": "Wannan Yarjejeniyar za ta fara aiki daga ranar da ka fara amincewa da ita ko amfani da Ayyukan MST Blockchain."
+  },
+
+  "section2": {
+    "title": "2. Sauye-sauye ga Ayyuka",
+    "text": "MST Blockchain na da ikon canza Ayyukan ko sharuddan wannan Yarjejeniyar a kowane lokaci."
+  },
+
+  "section3": {
+    "title": "3. Cancanta",
+    "text": "Ayyukan an tanadar su ne ga mutane masu shekaru 18 ko fiye."
+  },
+
+  "section4": {
+    "title": "4. Asusu da Hali",
+
+    "accountTitle": "Ƙirƙirar Asusu da Alhaki",
+    "accountText": "Kafin ka zama Mai Amfani, dole ne ka buɗe asusu tare da MST Blockchain. Kai kaɗai ke da alhakin duk wani aiki da aka yi ta asusunka.",
+
+    "yourContentTitle": "Abubuwanka",
+    "yourContentText": "Kai kaɗai ke da alhakin duk wani abun ciki da ka samar ko ka ɗora a dandalin.",
+
+    "acceptableUseTitle": "Amfani da Aka Amince da Shi",
+    "acceptableUseIntro": "Ba za ka yi amfani da Ayyukan ba domin:",
+    "acceptableUsePoints": [
+      "ɗora abun ciki da ya sabawa doka",
+      "lalata ko shiga tsarin ba tare da izini ba",
+      "yin zamba ko ayyukan laifi",
+      "sayarwa ko ba da Ayyukan ga wani"
+    ],
+
+    "conductTitle": "Halinka",
+    "conductText": "Ba za ka tsangwamar ko cutar da wani mutum ko ƙungiya ba.",
+
+    "conductPoints": [
+      "bin umarnin doka",
+      "kare haƙƙin masu amfani",
+      "kare dukiya da tsaro"
+    ],
+
+    "retentionTitle": "Adanawa",
+    "retentionText": "Za a adana bayananka bisa tsarin Sirrin MST Blockchain."
+  },
+
+  "section5": {
+    "title": "5. Samun Dama",
+
+    "accessServicesTitle": "Samun Damar Ayyukan MST Blockchain",
+    "accessServicesText": "Za a ba ka damar amfani da Ayyukan ne kawai bisa doka.",
+
+    "accessContentTitle": "Samun Abun Ciki",
+    "accessContentIntro": "Dukkan abun ciki mallakin MST Blockchain ne sai dai wanda kai ka samar.",
+
+    "accessContentPoints": [
+      "canzawa ba tare da izini ba",
+      "sayarwa ko rarrabawa",
+      "cire alamar haƙƙin mallaka"
+    ],
+
+    "accessContentNote": "Ba a ba ka lasisi ko haƙƙin mallaka ba sai dai abin da aka bayyana.",
+
+    "thirdPartySitesTitle": "Shafukan Waje",
+    "thirdPartySitesText": "MST Blockchain ba ta da alhaki kan shafukan waje.",
+
+    "thirdPartyWalletsTitle": "Wallets na Waje",
+    "thirdPartyWalletsText": "Kai ke da alhakin wallets na ɓangare na uku.",
+
+    "nodePurchaseTitle": "Siyan Blockchain Node",
+    "nodePurchaseText": "Kai ke da alhakin sarrafa node ɗinka."
+  },
+
+  "section6": {
+    "title": "6. Ayyuka",
+
+    "transactionsTitle": "Ma'amaloli",
+    "transactionsIntro": "Dukkan ma'amaloli kana yi ne a kan haɗarinka.",
+
+    "transactionsPoints": [
+      "tantance bayanan mai biyan kuɗi",
+      "karɓar cikakken biya",
+      "bin dokokin hana takunkumi"
+    ],
+
+    "transactionsNote": "Ba za a iya soke ma'amala bayan an amince da ita ba.",
+
+    "identityVerificationTitle": "Tabbatar da Shaida",
+    "identityVerificationText": "Dole ne ka bayar da sahihin bayani domin tabbatar da shaidarka."
+  },
+
+  "section7": {
+    "title": "7. Kuɗaɗe",
+    "feesText": "Kai ne ke da alhakin biyan dukkan kuɗaɗen da suka shafi Ayyukan."
+  },
+
+  "section8": {
+    "title": "8. Biyan Kuɗi da Maidawa",
+    "para1": "Dukkan biyan kuɗi ba za a mayar da su ba sai doka ta tilasta.",
+    "para2": "Rigima kan biyan kuɗi dole ne a sanar cikin kwanaki 30."
+  },
+
+  "section9": {
+    "title": "9. Sirri da Kare Bayanai",
+    "text": "MST Blockchain tana daraja sirrinka."
+  },
+
+  "section10": {
+    "title": "10. Haƙƙin Mallakar Fasaha",
+    "para1": "Dukkan haƙƙin mallaka na MST Blockchain ne.",
+    "para2": "Kai na da mallakar abun da ka ɗora amma ka ba da lasisin amfani.",
+    "para3": "Ba za ka kwafa ko rarraba ba tare da izini ba."
+  },
+
+  "section11": {
+    "title": "11. Ƙarewa",
+    "description": "Kowane ɓangare na iya kawo ƙarshen Yarjejeniyar.",
+    "points": [
+      "duk haƙƙinka zai ƙare",
+      "za ka daina amfani da Ayyukan",
+      "ana iya goge asusunka"
+    ]
+  },
+
+  "section12": {
+    "title": "12. Dakatarwa",
+    "description": "Ana iya dakatar da asusunka idan ka karya doka."
+  },
+
+  "section13": {
+    "title": "13. Fasahar Ayyuka",
+    "description": "Fasahar MST Blockchain sirri ce.",
+    "points": ["ba izinin shiga ba", "ba yin kwafa", "ba lalata tsaro"]
+  },
+
+  "section14": {
+    "title": "14. Rashin Garantin Ayyuka da Iyakance Alhaki",
+    "warrantyTitle": "Rashin Garanti:",
+    "warrantyPoints": [
+      "ayyuka kamar yadda suke",
+      "babu garanti na kasuwanci",
+      "babu garanti na dacewa"
+    ],
+    "liabilityTitle": "Iyakance Alhaki:",
+    "liabilityDescription": "MST Blockchain ba za ta ɗauki alhakin asarar kai tsaye ko ta kaikaice ba."
+  },
+
+  "section15": {
+    "title": "15. Ra'ayi",
+    "description": "Duk wata shawara da ka bayar mallakin MST Blockchain ce."
+  },
+
+  "section16": {
+    "title": "16. Samuwa",
+    "description": "Ba a tabbatar da cewa ayyuka za su kasance a kowane lokaci ba."
+  },
+
+  "section17": {
+    "title": "17. Wakilci da Garanti",
+    "generalTitle": "Gabaɗaya",
+    "generalPoints": [
+      "kana da ikon shari'a",
+      "yarjejeniyar tana da ƙarfi",
+      "kana da ikon aiwatarwa"
+    ],
+    "complianceTitle": "Bin Doka",
+    "complianceDescription": "Kai ne ke da alhakin bin duk dokoki."
+  },
+
+  "section18": {
+    "title": "18. Ayyukan da Aka Haramta",
+    "intro": "An haramta ayyuka kamar:",
+    "activities": ["wanke kuɗi", "satar bayanai", "fashin kwamfuta", "zamba"],
+    "consequence": "Ana iya dakatar da asusu ko ɗaukar matakin doka."
+  },
+
+  "section19": {
+    "title": "19. Kare Hakki",
+    "description": "Kana amincewa da kare MST Blockchain daga duk wata ƙara.",
+    "points": ["amfani da ayyuka", "keta yarjejeniya", "keta haƙƙin wasu"]
+  },
+
+  "section20": {
+    "title": "20. Dokar Gudanarwa da Warware Rikici",
+    "description": "Dokokin Bengaluru ne za su jagoranci wannan Yarjejeniyar."
+  },
+
+  "section21": {
+    "title": "21. Karfin Dole",
+    "description1": "Ba za a ɗauki MST Blockchain da alhaki ba idan wani abin da ba a iya sarrafawa ya faru.",
+    "description2": "Za a yi ƙoƙarin dawo da ayyuka da wuri."
+  },
+
+  "section22": {
+    "title": "22. Rarrabawa",
+    "description": "Idan wani sashe ya zama ba ingantacce ba, sauran za su ci gaba."
+  },
+
+  "section23": {
+    "title": "23. Miƙa Hakki",
+    "description": "Ba za ka miƙa haƙƙinka ba tare da izini ba."
+  },
+
+  "section24": {
+    "title": "24. Gyare-gyare",
+    "description": "MST Blockchain na iya sabunta sharuddan nan a kowane lokaci."
+  }
+}

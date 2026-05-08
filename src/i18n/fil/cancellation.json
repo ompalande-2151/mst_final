@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Patakaran sa Pagkansela at Refund",
+    "lastUpdated": "Huling na-update: 28 Abril, 2024",
+
+    "intro": "Sa MST Blockchain, inuuna namin ang transparency, seguridad, at pagiging patas sa lahat ng transaksyong isinasagawa sa pamamagitan ng aming blockchain at mga platform ng pagbebenta ng node. Mangyaring suriin ang sumusunod na Patakaran sa Pagkansela at Refund, na naaangkop sa lahat ng pagbili at transaksyong ginawa sa aming platform.",
+
+    "section1": {
+      "title": "1. Mga Digital Asset, Pagbili ng NFT at Pagbili ng Fractional Nodes",
+      "description": "Dahil sa likas na katangian ng teknolohiyang blockchain, ang mga transaksyong may kinalaman sa mga digital asset (tulad ng mga NFT, token, o iba pang digital na item) ay karaniwang hindi na mababawi kapag nakumpirma na sa blockchain. Kapag ang isang pagbili o paglilipat ay nakumpleto na, ito ay nagiging permanenteng tala sa blockchain at hindi na maaaring baguhin o baligtarin. Ang mga validator ay magkakaroon lamang ng karapatan sa mga gantimpala mula sa oras ng kanilang pakikilahok sa imprastraktura.",
+      "subTitle": "Walang Refund para sa mga Digital Asset",
+      "subDescription": "Ang lahat ng bentahan ng mga digital asset, NFT, o token ay pinal at hindi na maaaring ibalik. Hindi kami nag-aalok ng refund, return, o exchange para sa mga pagbiling ito sa anumang sitwasyon. Mangyaring tiyakin na lubos mong nauunawaan ang produkto o asset na iyong binibili bago kumpirmahin ang transaksyon."
+    },
+
+    "section2": {
+      "title": "2. Mga Transaksyon sa Smart Contract",
+      "description": "Kapag nakikipag-ugnayan sa mga smart contract sa aming platform, ang mga tuntunin at kundisyong nakapaloob sa kontrata ay awtomatikong isasagawa ayon sa pagkakakodigo. Dahil dito:",
+      "points": [
+        "Anumang serbisyo o produktong nakaangkla sa isang smart contract ay pinal na kapag na-trigger na ang kontrata.",
+        "Hindi kami maaaring makialam o magbaligtad ng mga operasyon ng smart contract matapos makumpirma ang transaksyon."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Pagkansela ng Order",
+      "digitalTitle": "Pagkansela ng Digital Asset",
+      "digitalDescription": "Ang mga pagbili ng digital asset at blockchain nodes ay hindi maaaring kanselahin kapag naisumite at nakumpirma na sa blockchain. Kung makaranas ka ng isyu sa iyong pagbili, inirerekomenda naming makipag-ugnayan ka sa nagbenta o creator para sa tulong, bagama’t hindi sila obligadong magbigay ng refund. Kapag nakumpleto na ang transaksyon, walang refund na ibibigay.",
+      "physicalTitle": "Pagkansela ng Pisikal na Produkto",
+      "physicalDescription": "Para sa mga order na may kinalaman sa pisikal na produkto o blockchain nodes (buo man o fractional), lahat ng bentahan ay pinal. Hindi kami nag-aalok ng refund, return, o exchange para sa mga pagbiling ito sa anumang sitwasyon."
+    },
+
+    "section4": {
+      "title": "4. Mga Bayarin sa Transaksyon",
+      "description": "Pakitandaan na ang mga bayarin sa blockchain network (gas fees) ay hindi mare-refund at kinakailangan upang maproseso ang anumang transaksyon sa blockchain. Sa mga kaso ng refund, ang anumang naaangkop na gas fees o bayarin sa transaksyon na nagastos sa orihinal na pagbili ay hindi ibabalik."
+    },
+
+    "section5": {
+      "title": "5. Resolusyon ng Alitan",
+      "description": "Sa bihirang pagkakataon ng alitan kaugnay ng iyong pagbili:",
+      "points": [
+        "Mangyaring makipag-ugnayan muna sa nagbenta o service provider nang direkta upang subukang maresolba ang isyu.",
+        "Para sa mga blockchain-based na transaksyon, walang kakayahan ang aming platform na baligtarin ang mga transaksyon, ngunit kami ay nakatuon sa pamamagitan sa pagitan ng mga partido upang maresolba ang anumang isyung maaaring lumitaw."
+      ]
+    }
+  }
+}

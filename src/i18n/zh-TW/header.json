@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Learn",
+    "build": "Build",
+    "community": "Community",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Solutions",
+
+    "links1": {
+      "blockValidation": "Block Validation Process",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "No Code Fractional Validator",
+      "solidity": "Solidity : EVM Programming Language",
+      "transparency": "Transparency"
+    },
+
+    "links2": {
+      "retail": "Retail, Commerce & Supply Chain",
+      "nft": "NFTs, Arts & Culture",
+      "defi": "Decentralized Finance (DeFi)",
+      "enterprise": "Enterprise Consumer Apps",
+      "institution": "Institution & Capital Markets"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Developer Resources",
+    "title2": "Support & Programs",
+
+    "links1": {
+      "docs": "Documentation",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Grant Program",
+      "forum": "Developer Support Forum",
+      "personalSupport": "Personalized Dev Support"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Community & Engagement",
+    "title2": "News & Opportunities",
+
+    "links1": {
+      "hub": "Community Hub",
+      "ambassador": "Ambassador Programme",
+      "teamPartners": "Team & Partners"
+    },
+
+    "links2": {
+      "about": "About",
+      "research": "Research Program",
+      "blogs": "Blogs"
+    }
+  },
+
+  "highlights": {
+    "heading": "Highlights",
+    "latestTweet": "Latest Tweet"
+  },
+
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "hi": "Hindi"
+  }
+}

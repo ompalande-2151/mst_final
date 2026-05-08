@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Pagsusulong ng Blockchain sa Pamamagitan ng",
+    "titleLine2": "Kaalaman at Inobasyon",
+    "description": "Ang MST Research Program ay idinisenyo upang pagsamahin ang mga mananaliksik, akademiko, at innovator na nais tuklasin ang susunod na hangganan ng teknolohiyang blockchain. Sa pamamagitan ng pagpapalakas ng kolaborasyon sa pagitan ng mga unibersidad, research lab, at mga eksperto sa industriya, layunin naming palawakin ang mga limitasyon ng mga desentralisadong sistema at lumikha ng mga solusyon para sa aktuwal na paggamit sa totoong mundo."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Ano ang Aming",
+    "titleLine2": "Pinagtutuunan",
+    "items": [
+      {
+        "title": "Pangunahing Pananaliksik sa Blockchain",
+        "description": "Consensus, scalability, interoperability, at mga pagpapahusay sa seguridad."
+      },
+      {
+        "title": "Applied Research",
+        "description": "Aktuwal na paggamit sa pananalapi, supply chain, gaming, retail, at pampublikong imprastraktura."
+      },
+      {
+        "title": "Cross-Disciplinary Studies",
+        "description": "Pagsusuri sa blockchain kasama ang AI, IoT, cybersecurity, at mga modelo ng pamamahala."
+      },
+      {
+        "title": "Policy at Pamamahala",
+        "description": "Pananaliksik sa mga framework na nagbabalanse ng desentralisasyon, pagsunod, at regulasyon."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Sino ang Maaaring Sumali",
+    "cards": [
+      {
+        "title": "Mga Unibersidad at Kolehiyo",
+        "description": "Mga guro at estudyanteng nais magsaliksik ng mga konsepto at aplikasyon ng blockchain."
+      },
+      {
+        "title": "Independent Researchers",
+        "description": "Mga indibidwal na may malasakit sa pagpapaunlad ng teorya at praktika ng blockchain."
+      },
+      {
+        "title": "Mga Eksperto sa Industriya",
+        "description": "Mga propesyonal na nagdadala ng mga praktikal na hamon at kaalaman sa sektor para sa applied research."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Mga Benepisyo ng Programa",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Mga Grant at Pondo sa Pananaliksik",
+        "description": "Suporta para sa mga aprubadong proyekto at akademikong pag-aaral."
+      },
+      {
+        "number": 2,
+        "title": "Mga Oportunidad sa Kolaborasyon",
+        "description": "Makipagtulungan sa MST Foundation, mga lider ng industriya, at mga global na mananaliksik."
+      },
+      {
+        "number": 3,
+        "title": "Suporta sa Publikasyon",
+        "description": "Ipakita ang iyong pananaliksik sa mga journal, ulat, at pandaigdigang kumperensya ng MST."
+      },
+      {
+        "number": 4,
+        "title": "Maagang Access",
+        "description": "Makipagtrabaho gamit ang MST Testnet, mga developer tool, at mga umuusbong na protocol."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Paano Ito Gumagana",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Isumite ang iyong panukalang pananaliksik sa pamamagitan ng MST Community Hub."
+      },
+      {
+        "number": 2,
+        "title": "Ang mga mapipiling aplikante ay makakatanggap ng mentorship, mga resource, at access sa imprastraktura ng MST."
+      },
+      {
+        "number": 3,
+        "title": "Isagawa ang pananaliksik at makipagtulungan sa iba pang mga eksperto."
+      },
+      {
+        "number": 4,
+        "title": "I-publish ang mga natuklasan at mag-ambag sa paglago ng MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Bakit Sumali?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Maimpluwensiyahan ang direksyon ng susunod na henerasyon ng teknolohiyang blockchain."
+      },
+      {
+        "number": "/02",
+        "text": "Pagsamahin ang agwat sa pagitan ng teorya at aktuwal na paggamit sa totoong mundo."
+      },
+      {
+        "number": "/03",
+        "text": "Bumuo ng kredibilidad bilang thought leader sa MST ecosystem."
+      },
+      {
+        "number": "/04",
+        "text": "Maging bahagi ng isang pandaigdigang network na nagtutulak ng desentralisadong inobasyon."
+      }
+    ]
+  }
+}

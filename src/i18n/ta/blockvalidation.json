@@ -1,0 +1,83 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "பிளாக்கள் எவ்வாறு சரிபார்க்கப்படுகின்றன",
+      "titleBottom": "MST Blockchain-இல்",
+      "subtitle": "பரிவர்த்தனையிலிருந்து இறுதி பிளாக்கு வரை – பாதுகாப்பான, வேகமான மற்றும் வெளிப்படையான."
+    },
+    "backboneSection": {
+      "titleTop": "MST Blockchain-இன்",
+      "titleBottom": "முதுகெலும்பு",
+      "pointOne": "ஒவ்வொரு பரிவர்த்தனையும் பிளாக்செயினில் சேருவதற்கு முன் சரிபார்க்கப்பட வேண்டும்.",
+      "pointTwo": "Validator-கள் இந்த சரிபார்ப்பை செய்யும் நம்பகமான node-கள்.",
+      "pointThree": "ஒப்புதல் கிடைத்ததும், பரிவர்த்தனைகள் ஒரு பிளாக்காக குழுவாக்கப்பட்டு நிரந்தரமாக முத்திரையிடப்படும்."
+    },
+    "posaSection": {
+      "title": "Proof Of Staked Authority",
+      "subtitle": "வேகம் பாதுகாப்பை சந்திக்கும் இடம்",
+      "pointOne": "Staking (Proof of Stake) + அடையாள சரிபார்ப்பு (Proof of Authority) இணைக்கப்படுகிறது.",
+      "pointTwo": "தேர்ந்தெடுக்கப்பட்ட validator-கள் மட்டுமே பிளாக்குகளை உருவாக்குவர்.",
+      "pointThree": "தேர்வு stake, செயல்திறன் மற்றும் மதிப்புக்குரிய பெயர் அடிப்படையில் நடக்கிறது.",
+      "pointFour": "3-வினாடி பிளாக் நேரத்தையும் குறைந்த கட்டணங்களையும் உறுதி செய்கிறது."
+    },
+    "stepsSection": {
+      "titleTop": "படிப்படியாக: எப்படி",
+      "titleBottom": "ஒரு பிளாக் உருவாகிறது",
+      "items": [
+        {
+          "id": 1,
+          "title": "பரிவர்த்தனை சமர்ப்பிப்பு",
+          "description": "பயனர் பரிவர்த்தனையை அனுப்புகிறார் → அது நிலுவை பட்டியலில் (mempool) செல்கிறது.",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Validator தேர்வு",
+          "description": "இந்த பிளாக்கிற்கான validator-ஐ அமைப்பு தேர்வு செய்கிறது.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "பரிவர்த்தனை சரிபார்ப்பு",
+          "description": "Validator இருப்புகள், கையெழுத்துகள் மற்றும் smart contract முடிவுகளை சரிபார்க்கிறார்.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "பிளாக் உருவாக்கம்",
+          "description": "சரியான பரிவர்த்தனைகள் புதிய பிளாக்காக தொகுக்கப்படுகின்றன.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "பிளாக் பரவல்",
+          "description": "உறுதிப்படுத்துவதற்காக பிளாக் அனைத்து validator-களுக்கும் பகிரப்படுகிறது.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "இறுதிப்படுத்தல்",
+          "description": "பிளாக் பிளாக்செயினில் சேர்க்கப்பட்டு மாற்ற முடியாததாகிறது.",
+          "align": "left"
+        }
+      ]
+    },
+    "participateSection": {
+      "titleTop": "Validator-கள் ஏன்",
+      "titleBottom": "பங்கேற்கின்றனர்",
+      "blockRewardTitle": "பிளாக் வெகுமதி",
+      "blockRewardDescription": "முதல் halving-க்கு முன் ஒவ்வொரு பிளாக்குக்கும் 200 native coins.",
+      "transactionFeesTitle": "பரிவர்த்தனை கட்டணங்கள்",
+      "transactionFeesDescription": "சேர்க்கப்பட்ட பரிவர்த்தனைகளிலிருந்து கட்டணங்களை பெறுங்கள்.",
+      "reputationTitle": "மதிப்பு",
+      "reputationDescription": "நெட்வொர்க்கில் நம்பகமான நிலையை பராமரிக்கவும்."
+    },
+    "trustSection": {
+      "titleTop": "நம்பிக்கை உட்பொருத்தப்பட்டுள்ளது",
+      "titleBottom": "ஒவ்வொரு பிளாக்கிலும்",
+      "cardOneText": "Consensus விதிகளால் double-spending தடுக்கப்படுகிறது.",
+      "cardTwoText": "தவறாக நடக்கும் validator-கள் நீக்கப்படலாம் அல்லது slashed செய்யப்படலாம்.",
+      "cardThreeText": "மையமற்றமை ஒரு தனி தோல்வி புள்ளி இல்லாததை உறுதி செய்கிறது."
+    }
+  }
+}

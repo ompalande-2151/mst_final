@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Amụma Nkagbu na Nloghachi Ego",
+    "lastUpdated": "Emelitere ikpeazụ: 28 Eprel, 2024",
+
+    "intro": "Na MST Blockchain, anyị na-ebute ụzọ n’ime nghọta doro anya, nchedo, na izi ezi n’ime azụmahịa niile a na-eme site na blockchain anyị na nyiwe ire node. Biko gụọ Amụma Nkagbu na Nloghachi Ego a, nke metụtara ịzụta na azụmahịa niile e mere na nyiwe anyị.",
+
+    "section1": {
+      "title": "1. Akụrụngwa Dijitalụ, Ịzụta NFT na Ịzụta Fractional Nodes",
+      "description": "N’ihi àgwà teknụzụ blockchain, azụmahịa metụtara akụrụngwa dijitalụ (dịka NFTs, tokens, ma ọ bụ ihe dijitalụ ndị ọzọ) na-abụkarị nke a pụghị ịgbanwe ozugbo akwadoro ya na blockchain. Ozugbo e mechara ịzụta ma ọ bụ nyefe, ọ na-abụ ndekọ ebighị ebi na blockchain, a pụghịkwa ịgbanwe ma ọ bụ kagbuo ya. Validators ga-enweta nrite naanị site n’oge ha malitere isonye na akụrụngwa.",
+      "subTitle": "Enweghị Nloghachi Ego Maka Akụrụngwa Dijitalụ",
+      "subDescription": "Ahịa niile nke akụrụngwa dijitalụ, NFTs, ma ọ bụ tokens bụ nke ikpeazụ. Anyi anaghi enye nloghachi ego, nloghachi ihe, ma obu mgbanwe n’okpuru ọnọdụ ọ bụla. Biko hụ na i ghọtara nke ọma ihe i na-azụta tupu ịkwado azụmahịa."
+    },
+
+    "section2": {
+      "title": "2. Azụmahịa Smart Contract",
+      "description": "Mgbe ị na-emekọrịta smart contracts na nyiwe anyị, okwu na ọnọdụ etinyere n’ime contract ga-emezu onwe ha dịka e dere ha. N’ihi ya:",
+      "points": [
+        "Ọrụ ma ọ bụ ngwaahịa ọ bụla jikọtara na smart contract na-abụ nke ikpeazụ ozugbo e kpaliri contract ahụ.",
+        "Anyị apụghị itinye aka ma ọ bụ gbanwee ọrụ smart contract mgbe e kwadoro azụmahịa."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Nkagbu Iwu Ịzụta",
+      "digitalTitle": "Nkagbu Akụrụngwa Dijitalụ",
+      "digitalDescription": "Ịzụta akụrụngwa dijitalụ na blockchain nodes apụghị ikagbu ozugbo e zigara ma kwadoo ha na blockchain. Ọ bụrụ na i nwere nsogbu na ịzụta gị, anyi na-akwado ka i kparịta ụka na onye na-ere ma ọ bụ onye kere ya, n’agbanyeghị na ha adịghị n’okpuru iwu ịnye nloghachi ego. Ozugbo azụmahịa mechara, a gaghị enye nloghachi ego.",
+      "physicalTitle": "Nkagbu Akụrụngwa Ahụ",
+      "physicalDescription": "Maka iwu ịzụta metụtara akụrụngwa ahụ ma ọ bụ blockchain nodes (n’ozuzu ma ọ bụ fractional), ahia niile bụ nke ikpeazụ. Anyi anaghi enye nloghachi ego, nloghachi ihe, ma obu mgbanwe n’okpuru ọnọdụ ọ bụla."
+    },
+
+    "section4": {
+      "title": "4. Ụgwọ Azụmahịa",
+      "description": "Biko mara na ụgwọ nẹ́tíwọ́ọ̀kì blockchain (gas fees) anaghị alaghachi ego ma dị mkpa iji rụọ ọrụ azụmahịa ọ bụla na blockchain. N’ọnọdụ ọ bụla nke nloghachi ego, gas fees ma ọ bụ ụgwọ azụmahịa e jiri mee ịzụta mbụ agaghị akwụghachi."
+    },
+
+    "section5": {
+      "title": "5. Ngwọta Esemokwu",
+      "description": "N’ọnọdụ ole na ole ebe esemokwu gbasara ịzụta gị pụtara:",
+      "points": [
+        "Biko kpọtụrụ onye na-ere ma ọ bụ onye na-enye ọrụ ozugbo iji gbalịa dozie ya.",
+        "Maka azụmahịa blockchain, nyiwe anyị enweghị ike ịtụgharị azụmahịa, mana anyị kwenyere na ime ka ndị metụtara ya kparịta ụka iji dozie nsogbu ọ bụla."
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Điều Khoản và Điều Kiện",
+  "effectiveDate": "Ngày Hiệu Lực: 1 tháng 10, 2024",
+
+  "intro": {
+    "para1": "(“Thỏa thuận” này) được ký kết giữa MST Blockchain (M/s. Masterstroke Technosoft Private Limited.), một công ty TNHH được thành lập tại Pune, Maharashtra, Ấn Độ (“MST Blockchain”, “chúng tôi”) và bạn (“Bạn”) và điều chỉnh việc bạn sử dụng và truy cập các Dịch vụ MST Blockchain (như được định nghĩa dưới đây). MST Blockchain cung cấp các dịch vụ dựa trên blockchain thông qua việc mua node và tích hợp với ví của bên thứ ba (“Dịch vụ”).",
+    "para2": "Như được sử dụng trong Thỏa thuận này, thuật ngữ “Dịch vụ” bao gồm nền tảng MST Blockchain, bất kỳ ứng dụng di động hoặc website liên quan nào, và tất cả nội dung liên quan đến các dịch vụ này, như mô tả trên nền tảng MST Blockchain. Dịch vụ cho phép Người dùng mua node và liên kết ví của bên thứ ba với tài khoản của họ để thực hiện các hoạt động liên quan đến blockchain. Xin lưu ý rằng MST Blockchain không chịu trách nhiệm về bất kỳ ví hoặc nhà cung cấp bên thứ ba nào.",
+    "para3": "Trước khi trở thành Người dùng và trước khi truy cập hoặc sử dụng Dịch vụ, bạn phải đồng ý với các điều khoản của Thỏa thuận này. Trừ khi bạn và MST Blockchain đã ký một thỏa thuận riêng liên quan đến Dịch vụ (“Thỏa thuận Riêng”), Thỏa thuận này là thỏa thuận đầy đủ và độc quyền giữa bạn và MST Blockchain về quyền truy cập và sử dụng Dịch vụ, và thay thế bất kỳ đề xuất, thỏa thuận chưa ký hoặc giao tiếp bằng miệng hoặc văn bản nào giữa bạn và MST Blockchain.",
+    "para4": "Bằng cách chấp nhận Thỏa thuận này điện tử (ví dụ, bằng cách nhấn “Tôi đồng ý”), truy cập hoặc sử dụng Dịch vụ, mua node, đăng ký tài khoản MST Blockchain, hoặc thực hiện Thỏa thuận này, bạn đã chấp nhận và đồng ý với Thỏa thuận này cùng các chính sách và hướng dẫn được đề cập ở đây. Nếu bạn không đồng ý với Thỏa thuận này, bạn không được sử dụng Dịch vụ.",
+    "para5": "Hơn nữa, bạn không được sử dụng Dịch vụ và không được chấp nhận Thỏa thuận này nếu bạn là người bị cấm sử dụng hoặc nhận Dịch vụ theo pháp luật của bất kỳ khu vực pháp lý nào, bao gồm quốc gia nơi bạn cư trú hoặc nơi bạn sử dụng Dịch vụ.",
+    "important": "VUI LÒNG ĐỌC KỸ THỎA THUẬN NÀY. BẰNG CÁCH TRUY CẬP HOẶC SỬ DỤNG DỊCH VỤ, HOẶC NHẤN VÀO Ô CHỨC NĂNG CHẤP NHẬN, BẠN ĐỒNG Ý RẰNG BẠN ĐÃ ĐỌC VÀ ĐỒNG Ý BỊ RÀNG BUỘC BỞI THỎA THUẬN NÀY.",
+    "para6": "Nếu bạn ký Thỏa thuận này thay mặt cho một tổ chức hoặc doanh nghiệp bất kỳ (“Thực thể”), bạn cam kết rằng bạn có quyền ràng buộc Thực thể đó với Thỏa thuận này. Nếu bạn không có quyền này hoặc không đồng ý với các điều khoản của Thỏa thuận này, đừng truy cập hoặc sử dụng Dịch vụ hoặc nhấn vào ô chấp nhận điều khoản.",
+    "para7": "Vi phạm bất kỳ điều khoản nào trong Thỏa thuận này sẽ tự động, mà không cần thông báo hay hành động nào khác, thu hồi và chấm dứt quyền truy cập Dịch vụ của bạn."
+  },
+
+  "disclaimer": {
+    "title": "MIỄN TRỪ TRÁCH NHIỆM",
+    "text": "Người dùng hoàn toàn thừa nhận và đồng ý rằng việc mua, nắm giữ hoặc bán node trên nền tảng MST Blockchain liên quan đến rủi ro và sự không chắc chắn cao, bao gồm khả năng mất giá trị, biến động thị trường và thay đổi quy định. MST Blockchain không đưa ra bất kỳ tuyên bố, bảo đảm hay cam kết nào về lợi nhuận, lợi ích tài chính hoặc tăng giá trị của bất kỳ node hoặc tài sản kỹ thuật số liên quan nào. Người dùng đồng ý rằng mọi quyết định mua, nắm giữ hoặc bán node đều do họ tự chịu trách nhiệm, và MST Blockchain sẽ không chịu trách nhiệm về bất kỳ thiệt hại tài chính nào, giảm giá trị, hoặc thiếu lợi nhuận dự kiến từ các hoạt động này."
+  },
+
+  "section1": {
+    "title": "1. Thời Hạn",
+    "text": "Thỏa thuận này có hiệu lực từ ngày bạn lần đầu tiên chấp nhận hoặc sử dụng Dịch vụ MST Blockchain (“Ngày Hiệu Lực”) và tiếp tục cho đến khi chấm dứt theo quy định ở đây. Nếu bạn có Thỏa thuận Riêng với thời hạn được thỏa thuận, thời hạn của Thỏa thuận này sẽ phụ thuộc vào thời hạn đó."
+  },
+
+  "section2": {
+    "title": "2. Thay đổi Dịch vụ",
+    "text": "MST Blockchain có quyền, vào bất kỳ lúc nào, thay đổi Dịch vụ cũng như các điều khoản của Thỏa thuận này, thông qua việc cập nhật trên Dịch vụ hoặc thông báo cho bạn theo quy định của Thỏa thuận. Mọi thay đổi có hiệu lực khi được đăng trên Dịch vụ hoặc thông báo, trừ khi pháp luật yêu cầu khác. Bạn có thể ngừng sử dụng Dịch vụ hoặc chấm dứt Thỏa thuận nếu không đồng ý với bất kỳ thay đổi nào. Tuy nhiên, việc tiếp tục sử dụng Dịch vụ sau thông báo sẽ được coi là bạn đồng ý với mọi thay đổi."
+  },
+
+  "section3": {
+    "title": "3. Điều kiện đủ điều kiện",
+    "text": "Dịch vụ dành cho các doanh nghiệp và cá nhân từ 18 tuổi trở lên. Ngoài ra, để truy cập và sử dụng Dịch vụ, bạn có thể cần đáp ứng các nghĩa vụ pháp lý hoặc tiêu chí khác theo pháp luật nơi bạn cư trú. MST Blockchain không đảm bảo rằng Dịch vụ phù hợp hoặc có sẵn ở mọi khu vực pháp lý. Truy cập bất kỳ phần nào của Dịch vụ từ nơi bị cấm là vi phạm pháp luật."
+  },
+
+  "section4": {
+    "title": "4. Tài khoản và Hành vi",
+
+    "accountTitle": "Tạo Tài khoản và Trách nhiệm",
+    "accountText": "Trước khi trở thành Người dùng, bạn phải tạo tài khoản với MST Blockchain (“Tài khoản”). Việc chấp thuận tạo Tài khoản hoàn toàn do MST Blockchain quyết định. Mỗi Tài khoản và thông tin đăng nhập (ID Tài khoản) chỉ dành cho bạn và nhân viên, cộng tác viên được ủy quyền. Bạn không được phân phối, chuyển nhượng hoặc cung cấp cho bên thứ ba quyền truy cập Tài khoản. Bạn chịu trách nhiệm về mọi giao dịch và sử dụng Dịch vụ qua Tài khoản của bạn, và phải bảo mật thông tin đăng nhập. Khi tạo Tài khoản, bạn sẽ cung cấp thông tin cá nhân (“Thông tin đăng ký”), đảm bảo đầy đủ và cập nhật chính xác.",
+
+    "yourContentTitle": "Nội dung của bạn",
+    "yourContentText": "Bạn chịu trách nhiệm về tất cả Nội dung bạn cung cấp, tải lên, gửi hoặc tạo thông qua Dịch vụ (“Nội dung của bạn”). Bạn đảm bảo có đầy đủ quyền sở hữu và đồng ý MST Blockchain sử dụng Nội dung này cho mục đích vận hành và cải thiện Dịch vụ. Nội dung có thể được hiển thị cho người dùng khác trong một số trường hợp và bạn đồng ý từ bỏ quyền riêng tư trong các ngữ cảnh này.",
+
+    "acceptableUseTitle": "Sử dụng chấp nhận được",
+    "acceptableUseIntro": "Bạn sẽ không (và không cho phép bên thứ ba) sử dụng hoặc truy cập Dịch vụ trực tiếp hoặc gián tiếp để:",
+    "acceptableUsePoints": [
+      "tải lên, lưu trữ hoặc truyền tải bất kỳ Nội dung nào vi phạm pháp luật, quyền riêng tư, hoặc chứa mã độc;",
+      "can thiệp, làm gián đoạn, làm hỏng hoặc truy cập trái phép Dịch vụ, máy chủ, mạng, dữ liệu hoặc tài sản của MST Blockchain;",
+      "phát triển, phân phối hoặc cung cấp Dịch vụ cho các hoạt động phạm pháp hoặc gian lận;",
+      "cung cấp Dịch vụ cho bất kỳ ai ngoài bạn hoặc đại diện được ủy quyền;",
+      "bán, cấp phép, phân phối, cho thuê bất kỳ Dịch vụ nào;",
+      "cho phép truy cập trực tiếp hoặc gián tiếp để vượt hạn mức sử dụng hợp đồng;",
+      "xóa hoặc phá hủy thông báo bản quyền, nhãn hiệu hoặc thông tin bảo mật;",
+      "tạo sản phẩm hoặc dịch vụ cạnh tranh;",
+      "phân phối Dịch vụ tiết lộ mã nguồn MST Blockchain;",
+      "giải mã, tháo gỡ hoặc cố gắng truy xuất mã nguồn Dịch vụ chưa được cung cấp dưới dạng mã nguồn."
+    ],
+
+    "conductTitle": "Hành vi của bạn",
+    "conductText": "Bạn đồng ý không quấy rối hoặc có hành vi gây hại cho bất kỳ cá nhân hay tổ chức nào. MST Blockchain có quyền, nhưng không bắt buộc, điều tra hoặc cấm bất kỳ hành vi nào hoặc xóa Nội dung mà chúng tôi cho là vi phạm pháp luật, gây hại hoặc xúc phạm.",
+    "conductPoints": [
+      "Để tuân thủ pháp luật hoặc yêu cầu cơ quan nhà nước;",
+      "Nếu cần thiết cho việc vận hành Dịch vụ;",
+      "Để bảo vệ quyền lợi của chúng tôi, người dùng, khách hàng hoặc bên thứ ba;",
+      "Nếu MST Blockchain quyết định chuyển Nội dung hoặc thông tin liên lạc cho cơ quan pháp luật hoặc chính quyền."
+    ],
+
+    "retentionTitle": "Lưu trữ",
+    "retentionText": "Nội dung và thông tin tài khoản của bạn sẽ được lưu giữ theo Chính sách Bảo mật của MST Blockchain."
+  }
+}

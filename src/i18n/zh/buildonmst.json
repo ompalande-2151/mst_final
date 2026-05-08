@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "在 MST 链上构建",
+      "description": {
+        "line1": "更快、更智能地发布 —— MST 链以开发者优先的协议降低",
+        "line2": "复杂性，而不是限制可能性。从测试网到主网，您的",
+        "line3": "dApp 以前所未有的速度上线。"
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "面向 Web3 工程师的 MST 区块链资助计划",
+    "title": "Chain Builders",
+    "description": "ChainBuilders 是 MST 区块链的旗舰资助项目，旨在支持在 MST 上构建去中心化应用、工具和基础设施的开发者。资助将基于技术深度、架构一致性以及与 MST 生态系统的相关性进行评定。",
+    "button": "立即探索"
+  },
+  "grantProgram": {
+    "heading": "我们的资助计划",
+    "grantTracksTitle": "资助轨道：",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "最高可达 $50,000.00",
+        "description": "面向正在启动新想法、个人项目或实验性协议的开发者。",
+        "linkText": "了解更多",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "最高可达 $100,000.00",
+        "description": "适用于已超越概念验证阶段的项目，特别适合可在测试网上运行的应用。",
+        "linkText": "了解更多",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "最高可达 $500,000.00",
+        "description": "专为生产级系统和成熟团队预留，重点支持高吞吐量的 dApp。",
+        "linkText": "了解更多",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "所有资助均以里程碑为导向，并由 MST 的治理与工程评审委员会进行技术审核。"
+  },
+  "redefineFuture": {
+    "headingLine1": "让我们重新定义",
+    "headingLine2": "未来",
+    "card1": {
+      "title": "学习构建",
+      "description": "访问文档、入门模板和教程，帮助你快速开始编码。"
+    },
+    "card2": {
+      "title": "获取测试网代币",
+      "description": "使用我们的水龙头获取 MST 测试网代币——足以部署、迭代并模拟真实世界环境。"
+    },
+    "card3": {
+      "title": "部署到测试网",
+      "description": "将你的智能合约和 dApp 逻辑部署到 MST 测试网，验证逻辑、性能以及与实时节点的交互。"
+    },
+    "card4": {
+      "title": "学习构建",
+      "description": "访问文档、入门模板和教程，帮助你快速开始编码。"
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "从注册到",
+    "headingLine2": "奖励只需几分钟",
+    "steps": [
+      {
+        "title": "创建账户",
+        "description": "在我们的平台注册并完成 KYC 验证。"
+      },
+      {
+        "title": "完成支付",
+        "description": "使用你偏好的货币进行安全支付。"
+      },
+      {
+        "title": "拥有你的份额",
+        "description": "确认后即可获得链上所有权及验证者奖励。"
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "立即锁定",
+    "titleLine2": "你的份额",
+    "descriptionLine1": "验证节点份额数量有限。一旦售罄，奖励将",
+    "descriptionLine2": "分配给持有者——并永久记录在链上。",
+    "button": "立即购买"
+  },
+  "technicalBarriers": {
+    "titleLine1": "区块链奖励",
+    "titleLine2": "零技术门槛",
+    "point1": "无需命令行，也无需复杂的软件配置。",
+    "point2_part1": "通过",
+    "point2_linkText": "简洁的网页仪表盘",
+    "point3": "即可即时监控验证者性能、奖励和支付历史。"
+  },
+  "whyFractional": {
+    "titleLine1": "为什么选择",
+    "titleLine2": "分片验证者？",
+    "feature1": "无需昂贵的硬件或全天候运行要求。",
+    "feature2": "从小开始——最低只需购买 1 个份额。",
+    "feature3": "完全链上所有权，奖励分配透明。",
+    "feature4": "每个已验证区块可获得 200 MST 区块奖励的份额。",
+    "mobileFeature1": "完全链上所有权，奖励分配透明。",
+    "mobileFeature2": "从小开始——最低只需购买 1 个份额。",
+    "mobileFeature3": "完全链上所有权，奖励分配透明。",
+    "mobileFeature4": "每个已验证区块可获得 200 MST 区块奖励的份额。"
+  }
+}

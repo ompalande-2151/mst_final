@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "title": "Team & Partners",
+    "description1": "Our team and partnerships comprise seasoned blockchain technology experts and industry veterans dedicated to driving innovation and delivering exceptional value to our users.",
+    "description2": "Key partnerships have been established with leading players across finance, real estate, and supply chain management, ensuring that MST Blockchain addresses realworld problems effectively and scales to meet the demands of diverse industries."
+  },
+
+  "founder":{
+    "name": "Founding Members:"
+  },
+
+   "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Founder & CEO",
+      "description": "As an experienced entrepreneur with over 20 years in construction, technology, and blockchain, I am dedicated to driving growth and innovation across industries. From founding Shiv Chidambar Construction to co-founding MST Blockchain (Next Generation Gaming), my focus is on delivering solutions that address realworld challenges through innovation."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Co-Founder and Director",
+      "description": "With 24 years of experience in market development, strategic marketing, and leadership, I've driven growth across sectors like construction, technology, cooperative banking, and blockchain gaming. From advising on marketing strategies to leading a cooperative and co-founding a blockchain-based gaming company, I am focused on transforming industries through innovative leadership and solutions."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Team Expertise",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Founder, India Blockchain Alliance\nChairman, Global Alliance for Artificial Intelligence",
+        "description": "Raj is undoubtedly one of most respected blockchain advisors in the world. Raj is 4 times TEDx Speaker. He is also Chief Board advisor for Nappbooks Ltd where he heads implementation of E - Notary services, Govt of India. Raj is regular contributor to Economic Times, Moneycontrol, Mint, NDTV Business standard and many leading names."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Famous Blockchain Celebrity in India,\nTEDx Speaker, Mentor in Apiary.",
+        "description": "Kamlesh is well known blockchain celebrity and mentor in India. He is part of various Government of India blockchain initiatives. Kamlesh is Hyperledger Co-Chair of India. Also his TEDx speaks on blockchain topics are quite popular in blockchain industry."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "PhD Scholar at SP Jain, Mumbai & CEO Brickschain",
+        "description": "Anil hold excellent blend of technical knowledge and business acumen. Anil knows architecture of blockchain very well, and has expertise in implementing blockchain in different sectors. Anil also hold patent filed applications for blockchain based real estate transactions in India."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Legal Advisors:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Founder - Fathom Legal, Corporate Lawyer, NLU, Harvard University",
+      "description": "Ishita is a legal entrepreneur with a passion for innovation and growth focused mindset. Her law firm Fathom Legal Advocates & Corporate Consultants is a pioneer in several Corporate Advisory and compliance departments..."
+    }
+  },
+
+  "partnerSection":{
+    
+  "bankingSolutionProvidersTitle": "Banking Solution Providers:",
+  "technologyPartnersTitle": "Technology Partners:"
+}
+  
+
+}

@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Koponan at mga Partner",
+    "description1": "Ang aming koponan at mga partnership ay binubuo ng mga bihasang eksperto sa teknolohiyang blockchain at mga beterano sa industriya na nakatuon sa pagtutulak ng inobasyon at pagbibigay ng pambihirang halaga sa aming mga gumagamit.",
+    "description2": "Nakapagtatag kami ng mahahalagang partnership kasama ang mga nangungunang organisasyon sa larangan ng pananalapi, real estate, at pamamahala ng supply chain, na tinitiyak na epektibong natutugunan ng MST Blockchain ang mga totoong problema sa mundo at kayang mag-scale upang matugunan ang pangangailangan ng iba’t ibang industriya."
+  },
+
+  "founder": {
+    "name": "Mga Tagapagtatag:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Tagapagtatag at CEO",
+      "description": "Bilang isang bihasang negosyante na may mahigit 20 taong karanasan sa konstruksyon, teknolohiya, at blockchain, ako ay nakatuon sa pagpapaunlad ng paglago at inobasyon sa iba’t ibang industriya. Mula sa pagtatatag ng Shiv Chidambar Construction hanggang sa pagiging co-founder ng MST Blockchain (Next Generation Gaming), ang aking pokus ay ang pagbibigay ng mga solusyong tumutugon sa mga hamon sa totoong mundo sa pamamagitan ng inobasyon."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Co-Founder at Director",
+      "description": "May 24 na taong karanasan sa market development, strategic marketing, at pamumuno, pinangunahan ko ang paglago sa mga sektor tulad ng konstruksyon, teknolohiya, cooperative banking, at blockchain gaming. Mula sa pagbibigay ng payo sa mga estratehiya sa marketing hanggang sa pamumuno sa isang kooperatiba at pagiging co-founder ng isang blockchain-based na gaming company, ako ay nakatuon sa pagbabagong-anyo ng mga industriya sa pamamagitan ng makabagong pamumuno at mga solusyon."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Dalubhasaan ng Koponan",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Founder, India Blockchain Alliance\nChairman, Global Alliance for Artificial Intelligence",
+        "description": "Si Raj ay walang duda na isa sa mga pinakarespetadong blockchain advisor sa buong mundo. Siya ay apat na beses na TEDx Speaker at nagsisilbi ring Chief Board Advisor ng Nappbooks Ltd kung saan pinamumunuan niya ang implementasyon ng E-Notary services para sa Pamahalaan ng India. Siya rin ay regular na contributor sa Economic Times, Moneycontrol, Mint, NDTV Business Standard, at iba pang kilalang publikasyon."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Kilalang Blockchain Celebrity sa India,\nTEDx Speaker, Mentor sa Apiary.",
+        "description": "Si Kamlesh ay isang kilalang blockchain celebrity at mentor sa India. Siya ay bahagi ng iba’t ibang blockchain initiative ng Pamahalaan ng India at nagsisilbing Hyperledger Co-Chair ng India. Ang kanyang mga TEDx talk tungkol sa blockchain ay lubhang popular sa industriya."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "PhD Scholar sa SP Jain, Mumbai at CEO ng Brickschain",
+        "description": "Si Anil ay may pambihirang kombinasyon ng teknikal na kaalaman at business acumen. May malalim siyang kaalaman sa arkitektura ng blockchain at may kadalubhasaan sa pagpapatupad nito sa iba’t ibang sektor. Mayroon din siyang mga patent application para sa blockchain-based na real estate transactions sa India."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Mga Legal na Tagapayo:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Founder - Fathom Legal, Corporate Lawyer, NLU, Harvard University",
+      "description": "Si Ishita ay isang legal entrepreneur na may hilig sa inobasyon at mindset na nakatuon sa paglago. Ang kanyang law firm na Fathom Legal Advocates & Corporate Consultants ay isang nangunguna sa iba’t ibang Corporate Advisory at compliance departments..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Mga Provider ng Solusyong Pang-Banking:",
+    "technologyPartnersTitle": "Mga Technology Partner:"
+  }
+}

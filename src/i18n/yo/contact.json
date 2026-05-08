@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Alaye Ibaraẹnisọrọ",
+
+    "descriptionLine1": "Ṣe o ni awọn ibeere tabi o nilo iranlọwọ? A wa nibi lati ran ọ lọwọ! Kan si",
+    "descriptionLine2": "ẹgbẹ atilẹyin wa ti o yasọtọ fun awọn ojutu ti ara ẹni. Idahun rẹ ṣe pataki, ati",
+    "descriptionLine3": "a wa ijinna ifiranṣẹ kan ṣoṣo—kan si wa loni!",
+
+    "formTitle": "Kan Si Wa",
+
+    "fields": {
+      "fullName": "Orukọ Kikun",
+      "email": "Imeeli",
+      "contact": "Ibaraẹnisọrọ",
+      "message": "Ifiranṣẹ",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Kọ ifiranṣẹ rẹ..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Orukọ kikun jẹ dandan",
+      "emailRequired": "Imeeli jẹ dandan",
+      "emailInvalid": "Tẹ imeeli to wulo sii",
+      "contactRequired": "Nọmba ibaraẹnisọrọ jẹ dandan",
+      "contactInvalid": "Tẹ nọmba ibaraẹnisọrọ to wulo sii",
+      "messageRequired": "Ifiranṣẹ ko le ṣofo"
+    },
+
+    "button": {
+      "sending": "Nfi ranṣẹ...",
+      "submit": "Fi Ifiranṣẹ Ranṣẹ"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST Blockchain",
+        "description": "Awọn ibeere ti a maa n beere nipa MST Blockchain — aabo, awọn apamọwọ, tokens, ati atilẹyin."
+      },
+      "headingBadge": "FAQ",
+      "headingTitle": "Ṣe O Ni Awọn Ibeere? A Ni Awọn Idahun.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Kini MST Blockchain?",
+          "answer": "MST Blockchain ni blockchain Layer-1 akọkọ ti India, pẹpẹ aabo ati ti a pin kaakiri ti a ṣe lati jẹki awọn iṣowo oni-nọmba yiyara, kedere, ati igbẹkẹle fun awọn eniyan ati awọn iṣowo."
+        },
+        {
+          "id": "q2",
+          "question": "Ṣe MST Blockchain ni aabo?",
+          "answer": "Bẹẹni. A kọ MST Blockchain pẹlu awọn ilana cryptography to ti ni ilọsiwaju ati idaniloju pinpin, ti o jẹ ki gbogbo awọn iṣowo ni aabo ati sooro si ikọlu."
+        },
+        {
+          "id": "q3",
+          "question": "Bawo ni mo ṣe le ṣẹda apamọwọ?",
+          "answer": "Lati lo MST, o nilo apamọwọ crypto to baamu. O le sopọ apamọwọ ti o wa tẹlẹ gẹgẹbi MetaMask tabi Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Ṣe mo le gbe MST tokens si apamọwọ miiran?",
+          "answer": "Bẹẹni, a le gbe MST tokens si adirẹsi apamọwọ eyikeyi ti a ṣe atilẹyin. Rii daju pe o daakọ adirẹsi to tọ."
+        },
+        {
+          "id": "q5",
+          "question": "Bawo ni MST Blockchain ṣe n rii daju ibamu ofin?",
+          "answer": "MST n ṣepọ awọn ilana KYC/AML ati abojuto iṣowo kedere lati pade awọn ajohunše ilana lakoko mimu ikọkọ olumulo."
+        },
+        {
+          "id": "q6",
+          "question": "Kini o ṣe MST yatọ si awọn blockchains miiran?",
+          "answer": "MST dojukọ iyara, owo iṣowo kekere, scalability, ati awọn ilana ifọwọsi ti o ni ore ayika."
+        },
+        {
+          "id": "q7",
+          "question": "Nibo ni mo ti le gba atilẹyin ti mo ba ni iṣoro?",
+          "answer": "O le kan si ẹgbẹ atilẹyin wa nipasẹ oju-iwe Kan Si Wa, Atilẹyin Onibara, tabi imeeli support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "menu": {
+    "community": {
+      "title": "Community",
+      "items": [
+        "Community Hub",
+        "Transparency",
+        "Team & Partners",
+        "About",
+        "KYC Policies",
+        "AML Policies",
+        "Research Program",
+        "Blogs",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Solutions",
+      "items": [
+        "Retail, Commerce & Supply Chain",
+        "NFTs, Arts & Culture",
+        "Decentralized Finance (DeFi)",
+        "Enterprise Consumer Apps",
+        "Institution & Capital Markets"
+      ]
+    },
+    "build": {
+      "title": "Build",
+      "items": [
+        "Contact Us",
+        "Testnet & Faucet",
+        "Documentation",
+        "MST Explorer",
+        "Grant Program",
+        "Developer Support Forum",
+        "Personalized Dev Support"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Subscribe to receive MST Blockchain newsletter and get the latest news, updates, and insights",
+    "placeholder": "Email Address",
+    "checkbox": "I agree to receive marketing communications from MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cancellation": "Cancellation & Refund"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "MST Chain Üzerinde Geliştirin",
+      "description": {
+        "line1": "Daha hızlı ve daha akıllı geliştirin — MST Chain’in geliştirici odaklı protokolleri",
+        "line2": "olasılıkları değil, karmaşıklığı azaltır. Testnet’ten mainnet’e,",
+        "line3": "dApp’iniz rekor sürede yayında."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "Web3 Mühendisleri için MST Blockchain Hibe Programı",
+    "title": "Chain Builders",
+    "description": "ChainBuilders, MST üzerinde merkeziyetsiz uygulamalar, araçlar ve altyapılar geliştiren geliştiricileri desteklemek için tasarlanmış MST Blockchain’in amiral gemisi hibe girişimidir. Hibeler; teknik derinlik, mimari tutarlılık ve MST ekosistemiyle uyuma göre verilir.",
+    "button": "Şimdi Keşfet"
+  },
+  "grantProgram": {
+    "heading": "Hibe Programlarımız",
+    "grantTracksTitle": "Hibe Kategorileri:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "$50.000,00’a kadar",
+        "description": "Yeni fikirler, yan projeler veya deneysel protokoller başlatan geliştiriciler için.",
+        "linkText": "Daha fazla bilgi",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "$100.000,00’a kadar",
+        "description": "Kavram kanıtı aşamasını geçmiş projeler için. Testnet’e hazır uygulamalar için idealdir,",
+        "linkText": "Daha fazla bilgi",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "$500.000,00’a kadar",
+        "description": "Üretime hazır sistemler ve olgun ekipler için ayrılmıştır. Yüksek verimli dApp’lere öncelik verir,",
+        "linkText": "Daha fazla bilgi",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Tüm hibeler kilometre taşı bazlıdır ve MST’nin yönetişim ve mühendislik kurulu tarafından teknik olarak incelenir."
+  },
+  "redefineFuture": {
+    "headingLine1": "Gelin Yeniden Tanımlayalım",
+    "headingLine2": "Geleceği",
+    "card1": {
+      "title": "Geliştirmeyi Öğrenin",
+      "description": "Hızla kodlamaya başlamanız için tasarlanmış dokümantasyonlara, başlangıç şablonlarına ve eğitimlere erişin."
+    },
+    "card2": {
+      "title": "Testnet Coinlerini Alın",
+      "description": "Faucet’ımızı kullanarak dağıtım, yineleme ve gerçek dünya koşullarını simüle etmek için yeterli MST testnet coinleri edinin."
+    },
+    "card3": {
+      "title": "Testnet’e Dağıtın",
+      "description": "Akıllı sözleşmelerinizi ve dApp mantığınızı MST Testnet’e gönderin. Canlı node’larla mantığı, performansı ve etkileşimleri doğrulayın"
+    },
+    "card4": {
+      "title": "Geliştirmeyi Öğrenin",
+      "description": "Hızla kodlamaya başlamanız için tasarlanmış dokümantasyonlara, başlangıç şablonlarına ve eğitimlere erişin."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Kayıttan",
+    "headingLine2": "Dakikalar İçinde Ödüllere",
+    "steps": [
+      {
+        "title": "Hesap Oluştur",
+        "description": "Portalımızda kayıt olun ve KYC doğrulamasını tamamlayın."
+      },
+      {
+        "title": "Ödeme Yap",
+        "description": "Tercih ettiğiniz para biriminde güvenli ödeme yapın."
+      },
+      {
+        "title": "Payınıza Sahip Olun",
+        "description": "Onaydan sonra zincir üstü sahiplik ve doğrulayıcı ödülleri."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Payınızı Güvenceye Alın",
+    "titleLine2": "Bugün",
+    "descriptionLine1": "Doğrulayıcı node payları sınırlıdır. Tükendiğinde, ödüller",
+    "descriptionLine2": "sahiplerine dağıtılır — kalıcı olarak zincir üzerinde kaydedilir.",
+    "button": "Şimdi Satın Al"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Blockchain Ödülleri",
+    "titleLine2": "Teknik Engeller Olmadan",
+    "point1": "Komut satırı yok, karmaşık yazılım kurulumu yok.",
+    "point2_part1": "Paylarınızı ve ödüllerinizi ",
+    "point2_linkText": "basit bir web kontrol paneli",
+    "point3": "Doğrulayıcı performansını, ödülleri ve ödeme geçmişini anında izleyin."
+  },
+  "whyFractional": {
+    "titleLine1": "Neden Parçalı",
+    "titleLine2": "Doğrulayıcılar?",
+    "feature1": "Pahalı donanım veya 7/24 çalışma gereksinimi yok.",
+    "feature2": "Küçük başlayın — yalnızca 1 pay satın alın.",
+    "feature3": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+    "feature4": "Doğrulanan her blok için 200 MST blok ödülünden pay alın.",
+    "mobileFeature1": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+    "mobileFeature2": "Küçük başlayın — yalnızca 1 pay satın alın.",
+    "mobileFeature3": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+    "mobileFeature4": "Doğrulanan her blok için 200 MST blok ödülünden pay alın."
+  }
+}

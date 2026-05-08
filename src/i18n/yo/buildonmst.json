@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Kọ́ lórí MST Chain",
+      "description": {
+        "line1": "Ṣe ìkóṣẹ́ rẹ yarayara, pẹ̀lú ọgbọ́n — àwọn ìlànà MST Chain tí a ṣe fún developers dín",
+        "line2": "ìṣòro kù, kì í dín àǹfààní kù. Láti testnet dé mainnet,",
+        "line3": "dApp rẹ ń ṣiṣẹ́ ní àkókò kúkúrú jùlọ."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "Ètò Ìrànlọ́wọ́ MST Blockchain fún Àwọn Ẹnjinia Web3",
+    "title": "Chain Builders",
+    "description": "ChainBuilders jẹ́ ètò ìrànlọ́wọ́ pàtàkì ti MST Blockchain, tí a ṣe láti ṣe àtìlẹ́yìn fún developers tí ń kọ́ dApps, irinṣẹ́, àti amáyédẹrùn lórí MST. A ń fúnni ní ìrànlọ́wọ́ gẹ́gẹ́ bí ìjinlẹ̀ imọ̀-ẹrọ, ìṣọ̀kan àpẹrẹ, àti ibámu pẹ̀lú ilolupo MST.",
+    "button": "Ṣàwárí Ní Bayi"
+  },
+  "grantProgram": {
+    "heading": "Ètò Ìrànlọ́wọ́ Wa",
+    "grantTracksTitle": "Àwọn Ọ̀nà Ìrànlọ́wọ́:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Títí dé $50,000.00",
+        "description": "Fún developers tí ń bẹ̀rẹ̀ àwọn ìmọ̀ràn tuntun, side projects, tàbí àwọn protocol ìdánwò.",
+        "linkText": "Kọ́ síi",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Títí dé $100,000.00",
+        "description": "Fún àwọn iṣẹ́ tí ti kọjá ipele ìdánwò. Dáa fún àwọn app tí ó ti ṣetan fún testnet,",
+        "linkText": "Kọ́ síi",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Títí dé $500,000.00",
+        "description": "Fún àwọn eto tí ó ti ṣetan fún ìṣelọpọ àti ẹgbẹ́ tó ti dàgbà. Ó fojúkan dApps tí ó gaju,",
+        "linkText": "Kọ́ síi",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Gbogbo ìrànlọ́wọ́ dá lórí milestones, a sì ń ṣàyẹ̀wò wọn lọ́dọ̀ igbimọ̀ ìṣàkóso àti ẹnjinia MST."
+  },
+  "redefineFuture": {
+    "headingLine1": "Ẹ Jẹ́ Ká Tun Ṣàlàyé",
+    "headingLine2": "Ọjọ́ Ọ̀la",
+    "card1": {
+      "title": "Kọ́ Bí A Ṣe ń Kọ́",
+      "description": "Wọle sí ìtànkálẹ̀, starter templates, àti tutorials tí a ṣe láti jẹ́ kó rọrùn fún ọ láti bẹ̀rẹ̀ kóòdù."
+    },
+    "card2": {
+      "title": "Gba Owó Testnet",
+      "description": "Lo Faucet wa láti gba owó MST testnet—tó tó láti deploy, túnṣe, àti dán ayé gidi wò."
+    },
+    "card3": {
+      "title": "Deploy sí Testnet",
+      "description": "Fi smart contracts àti dApp logic rẹ ránṣẹ́ sí MST Testnet. Ṣàyẹ̀wò iṣẹ́, iyára, àti ìbáṣepọ̀ pẹ̀lú nodes gidi."
+    },
+    "card4": {
+      "title": "Kọ́ Bí A Ṣe ń Kọ́",
+      "description": "Wọle sí ìtànkálẹ̀, starter templates, àti tutorials tí a ṣe láti jẹ́ kó rọrùn fún ọ láti bẹ̀rẹ̀ kóòdù."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Láti Forúkọsílẹ̀ Dé",
+    "headingLine2": "Ẹ̀san Ní Àwọn Ìṣéjú",
+    "steps": [
+      {
+        "title": "Ṣẹ̀dá Àkántì",
+        "description": "Forúkọsílẹ̀ lórí portal wa kí o sì parí ìmúdájú KYC."
+      },
+      {
+        "title": "Ṣe Ìsanwó",
+        "description": "Sanwó lọ́nà ààbò pẹ̀lú owó tí o fẹ́."
+      },
+      {
+        "title": "Ní Ipín Rẹ",
+        "description": "Lẹ́yìn ìmúdájú, ìní on-chain àti ẹ̀san validator."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Dáàbò Bo Ipín Rẹ",
+    "titleLine2": "Lónìí",
+    "descriptionLine1": "Àwọn ipín node validator ní ìdíwọ̀n. Nígbà tí wọ́n bá tán, ẹ̀san",
+    "descriptionLine2": "a pín fún àwọn oníni — tí a kọ sínú chain lailai.",
+    "button": "Ra Ní Bayi"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Ẹ̀san Blockchain",
+    "titleLine2": "Láìsí Ìdìpọ̀ Imọ̀-ẹ̀rọ",
+    "point1": "Kò sí command line, kò sí ìṣètò software tó nira.",
+    "point2_part1": "Ṣàkóso ipín àti ẹ̀san rẹ nípasẹ̀ ",
+    "point2_linkText": "dashboard wẹẹbu tó rọrùn.",
+    "point3": "Ṣọ́ra iṣẹ́ validator, ẹ̀san, àti ìtàn ìsanwó lẹ́sẹ̀kẹsẹ̀."
+  },
+  "whyFractional": {
+    "titleLine1": "Kí Ló Dé Tí A Fi Yan",
+    "titleLine2": "Fractional Validators?",
+    "feature1": "Kò sí ìbéèrè hardware tó gbowó tàbí iṣẹ́ 24/7.",
+    "feature2": "Bẹ̀rẹ̀ pẹ̀lú kékeré — ra kódà fraction kan.",
+    "feature3": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+    "feature4": "Gba apakan nínú ẹ̀san block MST 200 fún block kọọkan.",
+    "mobileFeature1": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+    "mobileFeature2": "Bẹ̀rẹ̀ pẹ̀lú kékeré — ra kódà fraction kan.",
+    "mobileFeature3": "Ìní on-chain pátápátá pẹ̀lú ìpín ẹ̀san kedere.",
+    "mobileFeature4": "Gba apakan nínú ẹ̀san block MST 200 fún block kọọkan."
+  }
+}

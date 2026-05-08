@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity Impulsionando Contratos Inteligentes",
+      "titleLine2": "na MST Chain",
+      "descriptionLine1": "A linguagem de programação que dá vida",
+      "descriptionLine2": "às aplicações descentralizadas."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "A Linguagem dos",
+      "titleLine2": "Contratos Inteligentes",
+
+      "card1": {
+        "text": "Solidity é a linguagem de programação mais utilizada para criar contratos inteligentes em blockchains compatíveis com Ethereum — incluindo a MST Chain.",
+        "highlight": "contratos inteligentes em",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "É uma linguagem de alto nível e orientada a objetos, inspirada em JavaScript, Python e C++.",
+        "highlight": "linguagem de alto nível e orientada a objetos",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "O código Solidity é compilado em bytecode da EVM, que é executado na blockchain.",
+        "highlight": "bytecode da EVM",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Familiar, Compatível e",
+      "titleLine2": "Amigável para Desenvolvedores",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "Compatível com EVM",
+          "description": "Contratos escritos para Ethereum funcionam na MST Chain sem alterações."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Grande Comunidade de Desenvolvedores",
+          "description": "Mais fácil encontrar suporte, ferramentas e código open source."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Seguro e Comprovado",
+          "description": "Utilizado por grandes blockchains como Ethereum, BNB Chain e Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Bibliotecas Ricas",
+          "description": "Acesso a frameworks como OpenZeppelin para modelos seguros de contratos."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Vamos Redefinir",
+    "titleLine2": "O Futuro",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Plataformas de Finanças",
+        "title2": "Descentralizadas (DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Padrões de tokens (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Sistemas de governança DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Marketplaces de NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Aplicações de jogos",
+        "title2": "e metaverso",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Comece sua Jornada em Contratos Inteligentes",
+    "para": "Seja você iniciante ou desenvolvedor experiente, estes recursos ajudarão você a dominar o Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Documentação Oficial do Solidity",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity por Exemplo",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Documentação para Desenvolvedores Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Boas Práticas em Contratos Inteligentes",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Implante seu Primeiro",
+    "titleLine2": "Contrato Inteligente",
+
+    "descriptionLine1": "A MST Chain oferece suporte completo ao Solidity. Você pode implantar contratos diretamente",
+    "descriptionLine2Prefix": "usando ferramentas como",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "ou",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— todas conectadas ao",
+    "descriptionLine4": "endpoint RPC da MST.",
+
+    "ctaButton": "Comece a Construir na MST Chain"
+  }
+}

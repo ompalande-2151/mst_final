@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Komunitas",
+      "items": [
+        "Pusat Komunitas",
+        "Transparansi",
+        "Tim & Mitra",
+        "Tentang Kami",
+        "Kebijakan KYC",
+        "Kebijakan AML",
+        "Program Riset",
+        "Blog",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Solusi",
+      "items": [
+        "Ritel, Perdagangan & Rantai Pasok",
+        "NFT, Seni & Budaya",
+        "Keuangan Terdesentralisasi (DeFi)",
+        "Aplikasi Konsumen Perusahaan",
+        "Institusi & Pasar Modal"
+      ]
+    },
+    "build": {
+      "title": "Bangun",
+      "items": [
+        "Hubungi Kami",
+        "Testnet & Faucet",
+        "Dokumentasi",
+        "MST Explorer",
+        "Program Hibah",
+        "Forum Dukungan Pengembang",
+        "Dukungan Pengembang yang Dipersonalisasi",
+        "Mitra"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Berlangganan untuk menerima buletin MST Blockchain dan dapatkan berita, pembaruan, serta wawasan terbaru",
+    "placeholder": "Alamat Email",
+    "checkbox": "Saya setuju untuk menerima komunikasi pemasaran dari MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan",
+    "cancellation": "Pembatalan & Pengembalian Dana"
+  }
+}

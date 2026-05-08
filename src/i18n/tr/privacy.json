@@ -1,0 +1,116 @@
+{
+  "title": "Gizlilik Politikası",
+  "effectiveDate": "Yürürlük Tarihi: 1 Ekim 2024",
+
+  "intro": "{{company}} (\"biz\", \"bize\" veya \"bizim\") olarak gizliliğiniz ve kişisel bilgilerinizin güvenliği en yüksek önceliğimizdir. Bu Gizlilik Politikası; bilgilerinizi nasıl topladığımızı, kullandığımızı, koruduğumuzu ve açıkladığımızı, ayrıca Genel Veri Koruma Tüzüğü (GDPR) dahil olmak üzere yürürlükteki veri koruma yasaları kapsamındaki haklarınızı açıklar. Web sitemizi ({{website}}) kullanarak ve hizmetlerimizle etkileşime girerek, bu Gizlilik Politikasında belirtilen uygulamaları kabul etmiş olursunuz.",
+
+  "section1": {
+    "title": "1. Topladığımız Bilgiler",
+
+    "sub1": {
+      "title": "1.1 Doğrudan Sağladığınız Bilgiler",
+      "content": "Web sitemizi ziyaret ettiğinizde veya hizmetlerimizle etkileşime girdiğinizde bilgi toplarız; buna adınız, e-posta adresiniz gibi iletişim bilgileri ve Projemiz hakkında güncellemeler almak veya bilgi almak için sağladığınız diğer bilgiler dahildir. Satın alımınızı kolaylaştırmak ve kayda almak için gerekli olan ödeme bilgilerini, cüzdan adreslerini ve işlem detaylarını da toplarız."
+    },
+
+    "sub2": {
+      "title": "1.2 Otomatik Olarak Toplanan Bilgiler",
+      "intro": "Web sitemizle etkileşime geçtiğinizde teknik bilgileri otomatik olarak toplarız:",
+      "device": "Cihaz ve Kullanım Verileri — Cihazınız, tarayıcı türünüz, IP adresiniz ve web sitemizdeki kullanım kalıplarınız hakkında bilgi toplarız. Bu veriler trafiği analiz etmemize ve gezinme deneyiminizi iyileştirmemize yardımcı olur.",
+      "cookies": "Çerezler ve İzleme Teknolojileri — Web sitemiz tercihlerinizi hatırlamak, işlevselliği optimize etmek ve site performansını analiz etmek için çerezler kullanır. Çerezleri tarayıcı ayarlarınızdan yönetebilirsiniz. Çerez kullanımımız hakkında daha fazla bilgi için lütfen çerez politikamıza bakın."
+    },
+
+    "sub3": {
+      "title": "1.3 Üçüncü Taraflardan Gelen Bilgiler",
+      "content": "Mevzuata uyum sağlamak amacıyla, uygun durumlarda KYC (Müşterini Tanı) ve AML (Kara Para Aklamayı Önleme) gereklilikleri için üçüncü taraf sağlayıcılardan ek veriler temin edebiliriz."
+    }
+  },
+
+  "section2": {
+    "title": "2. Veri İşlemenin Amacı ve Hukuki Dayanağı",
+    "intro": "Kişisel verileri GDPR kapsamında belirtilen çeşitli hukuki dayanaklara göre işleriz:",
+    "points": [
+      "Node satın aldığınızda veya hizmetlerimize eriştiğinizde yükümlülüklerimizi yerine getirmek için işleme gereklidir.",
+      "AML ve KYC düzenlemeleri dahil olmak üzere yasal ve düzenleyici gerekliliklere uyum sağlamak için verilerinizi işleyebiliriz.",
+      "Web sitesi işlevselliğini iyileştirmek, kullanıcı eğilimlerini analiz etmek ve güvenliği artırmak için verilerinizi kullanabiliriz. Meşru menfaatlerimiz, hizmetlerimizin güvenliğini korumayı ve sunduklarımızı geliştirmeyi içerir.",
+      "İsteğe bağlı pazarlama iletişimleri için açık rızanıza dayanırız. Bizimle iletişime geçerek veya iletişimlerimizdeki abonelikten çıkma seçeneğini kullanarak rızanızı dilediğiniz zaman geri çekebilirsiniz."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Bilgilerinizi Nasıl Kullanıyoruz",
+    "intro": "Topladığımız bilgileri aşağıdaki amaçlarla kullanırız:",
+    "points": [
+      "Node satın alımını ve yönetimini kolaylaştırmak ve MST Blockchain ağına erişimi sağlamak.",
+      "Web sitemizi geliştirmek, kullanıcı deneyimini optimize etmek ve site performansını analiz etmek.",
+      "Yasal ve düzenleyici yükümlülüklere uyumu sağlamak (örn. AML/KYC uyumu).",
+      "Sorulara yanıt vermek, müşteri desteği sağlamak ve proje güncellemeleri hakkında bilgilendirmek.",
+      "Pazarlama iletişimleri göndermek (rıza vermiş olmanız halinde). Dilediğiniz zaman vazgeçebilirsiniz."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Bilgilerinizin Paylaşılması ve Açıklanması",
+    "intro": "Gizliliğinizi korumayı taahhüt ederiz ve kişisel bilgilerinizi satmayız veya ticaretini yapmayız. Ancak aşağıdaki durumlarda veri paylaşabiliriz:",
+    "points": [
+      "Ödeme işlemleri ve mevzuata uyum konusunda yardımcı olan üçüncü taraf iş ortaklarıyla.",
+      "Kanunen gerekli olması halinde düzenleyici otoriteler veya hukuki mercilerle.",
+      "Bir birleşme, satın alma veya varlık satışı durumunda veri devri."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Veri Güvenliği Önlemleri",
+    "content": "Şifreleme, güvenli sunucular ve erişim kontrolleri dahil olmak üzere endüstri standartlarında önlemler uygularız. Blockchain işlemleri herkese açık ve değiştirilemezdir. Kullanıcılar özel anahtarlarını korumalıdır; kayıp, Node erişiminin kaybına yol açabilir."
+  },
+
+  "section6": {
+    "title": "6. Uluslararası Veri Aktarımları",
+    "content": "Bilgileriniz ikamet ettiğiniz ülke dışında saklanabilir veya işlenebilir. Uluslararası aktarımlar için GDPR uyumlu güvenceler sağlarız."
+  },
+
+  "section7": {
+    "title": "7. Veri Saklama",
+    "content": "Kişisel verileri yalnızca gerekli olduğu sürece saklarız ve artık gerekli olmadığında güvenli şekilde siler veya anonimleştiririz."
+  },
+
+  "section8": {
+    "title": "8. GDPR Kapsamındaki Haklarınız",
+    "intro": "GDPR kapsamında kullanıcılar aşağıdaki haklara sahiptir:",
+    "points": [
+      "Kişisel verilerinize erişim talep etme",
+      "Yanlış bilgilerin düzeltilmesini isteme",
+      "Verilerinizin silinmesini talep etme",
+      "Belirli koşullarda işlemenin kısıtlanmasını isteme",
+      "Veri taşınabilirliği",
+      "Meşru menfaatlere dayalı işlemeye itiraz etme",
+      "Rızayı dilediğiniz zaman geri çekme"
+    ],
+    "contactBefore": "Bu hakları kullanmak için lütfen bizimle şu adresten iletişime geçin:",
+    "contactAfter": ". Tüm taleplere GDPR süreleri içinde yanıt veririz."
+  },
+
+  "section9": {
+    "title": "9. Küresel Standartlara Uyum",
+    "para1": "Bu Gizlilik Politikası, Hindistan’ın yürürlükteki mevzuat ve düzenlemelerine uygun olarak hazırlanmıştır. Kullanıcılarımız için en yüksek veri koruma ve gizlilik standartlarını sağlamayı taahhüt ediyoruz. Hindistan yasalarına uyumun yanı sıra küresel gizlilik standartlarına bağlılığın önemini kabul ediyoruz.",
+    "para2": "Avrupa Birliği (AB) sakinleri için uygulamalarımız, kişisel verilerin işlenmesi ve korunmasına ilişkin sıkı kurallar getiren Genel Veri Koruma Tüzüğü (GDPR) ile uyumludur. Amerika Birleşik Devletleri (ABD) sakinleri için California Consumer Privacy Act (CCPA) ve ilgili diğer düzenlemelere uyarız. BAE sakinleri için BAE Anayasası (Federal Law 1 of 1971), Suçlar ve Cezalar Kanunu (Federal Law 31 of 2021), Federal Decree Law No. 34 of 2021 ve bölgedeki veri gizliliğine ilişkin diğer ilgili düzenlemelere uyarız.",
+    "para3": "Hizmetlerimizi kullanan farklı bölgelerden kullanıcılar, bu Gizlilik Politikasında belirtilen şartları zımnen kabul eder ve kendi yargı bölgelerine özgü hükümleri kabul etmiş sayılır. Gelişen küresel gizlilik standartlarına sürekli uyumu sağlamak için uygulamalarımızı düzenli olarak izler ve güncelleriz."
+  },
+
+  "section10": {
+    "title": "10. Çerezler ve İzleme Teknolojileri",
+    "para1": "Web sitemiz, kullanıcı deneyimini iyileştirmek, içeriği kişiselleştirmek ve site performansını analiz etmek için çerezler ve benzeri teknolojiler kullanır. Tarayıcı ayarlarınızdan çerezleri devre dışı bırakabilirsiniz; ancak bu, web sitemizin bazı özelliklerine erişiminizi etkileyebilir.",
+    "para2": "Çerezleri nasıl kullandığımıza ilişkin ayrıntılı bilgi için lütfen Çerez Politikamıza bakın."
+  },
+
+  "section11": {
+    "title": "11. Bu Gizlilik Politikasındaki Güncellemeler",
+    "para": "Uygulamalarımızdaki veya yasal gerekliliklerdeki değişiklikleri yansıtmak için bu Gizlilik Politikasını periyodik olarak güncelleyebiliriz. Güncellemeler, revize edilmiş yürürlük tarihiyle birlikte web sitemizde yayınlanacaktır. Bilgilerinizi nasıl koruduğumuz hakkında güncel kalmak için politikayı düzenli olarak gözden geçirmenizi öneririz."
+  },
+
+  "section12": {
+    "title": "12. Bize Ulaşın",
+    "intro": "Sorularınız, endişeleriniz veya haklarınızı kullanmak için lütfen bizimle iletişime geçin:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\n4. Kat Eski Pune - Mumbai otoyolu,\nRanka Jewellers karşısı,\nPimpri, Pune, Hindistan\nPIN: 411018"
+  }
+}

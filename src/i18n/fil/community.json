@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Kumonekta. Bumuo. Umunlad Nang Sama-sama.",
+    "description": "Pinag-iisa ng MST Community ang mga developer, entrepreneur, researcher, at pang-araw-araw na user na naniniwala sa pagbuo ng isang desentralisado at handa-sa-tunay-na-mundo na blockchain. Kung narito ka man para mag-eksperimento, maglunsad, o simpleng matuto—makikita mo ang iyong lugar dito."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Bakit Maging Bahagi ng",
+    "titleLine2": "MST?",
+    "cards": [
+      {
+        "title": "Bumuo ng Makabuluhang Ugnayan",
+        "description": "Makipagtulungan sa mga taong humuhubog sa susunod na alon ng mga industriyang pinapagana ng blockchain."
+      },
+      {
+        "title": "Umunlad sa Pamamagitan ng Kontribusyon",
+        "description": "Makakuha ng karanasan, hasain ang iyong mga kasanayan, at magkaroon ng access sa mga oportunidad na nagbibigay-gantimpala sa iyong pagsisikap."
+      },
+      {
+        "title": "Maging Tagapagbago",
+        "description": "Bawat hakbang na iyong ginagawa ay tumutulong sa MST Blockchain na lumawak sa pananalapi, retail, gaming, at higit pa."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Mga Paraan na Maaari Kang",
+    "titleLine2": "Makilahok",
+    "cards": [
+      {
+        "title": "Sumali sa Usapan",
+        "description": "Maging bahagi ng mga online na talakayan sa aming mga community channel—magtanong, magbahagi ng mga ideya, at manatiling updated."
+      },
+      {
+        "title": "Iambag ang Iyong mga Kasanayan",
+        "description": "Ikaw man ay developer, manunulat, o designer—ang iyong mga ambag ay tumutulong sa pagpapalakas ng open-source ecosystem ng MST."
+      },
+      {
+        "title": "Makibahagi sa mga Kaganapan",
+        "description": "Dumalo sa mga hackathon, webinar, at meetup upang kumonekta sa mga kapareho ng interes at maipakita ang iyong mga proyekto."
+      },
+      {
+        "title": "Magkaroon ng Builder Support",
+        "description": "Mag-apply sa Builder Grant Program para sa pondo, mentorship, at teknikal na gabay upang maisakatuparan ang iyong mga ideya."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "Mga Oportunidad",
+    "headingLine2": "sa MST",
+    "intro": "Ang mga kontribusyon ay hindi limitado sa coding. Maaari kang magdagdag ng halaga sa pamamagitan ng dokumentasyon, disenyo, pagsasalin, testing, pakikilahok sa komunidad, at paglikha ng DApp. Kinikilala at sinusuportahan ng MST ang mga ambag sa iba’t ibang larangan.",
+    "items": [
+      {
+        "title": "Mag-eksperimento sa Testnet",
+        "description": "Gumamit ng MST Testnet coins, mag-deploy ng mga kontrata, at mag-explore nang walang panganib"
+      },
+      {
+        "title": "Ilunsad ang Sarili Mong Coin",
+        "description": "Lumikha ng MEP-20 coins at magsimula ng mga proyekto kaagad."
+      },
+      {
+        "title": "Tuklasin ang mga Aplikasyon ng MST",
+        "description": "I-explore ang lumalaking ecosystem ng mga dApp at solusyong binuo sa MST."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Isang Komunidad na",
+    "titleLine2": "Sabay-sabay na Bumubuo",
+    "cards": [
+      {
+        "title": "Unahin ang Suporta ng Kapwa",
+        "description": "Umuunlad ang aming ecosystem sa pakikipagtulungan. Humingi ng tulong, magbahagi ng kaalaman, at suportahan ang iba sa mga forum at chat group."
+      },
+      {
+        "title": "Hubugin ang Hub",
+        "description": "Lumalaki ang hub na ito kasama ng iyong mga ambag—magdagdag ng mga tutorial, pagbutihin ang mga resources, o i-localize ang content para sa pandaigdigang access."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Ano ang Iyong Matatagpuan",
+    "cards": [
+      {
+        "title": "Matuto",
+        "description": "Mga gabay, tutorial, at kaalaman tungkol sa blockchain."
+      },
+      {
+        "title": "Mag-develop",
+        "description": "Mga tool, dokumentasyon, Testnet, at mga grant program."
+      },
+      {
+        "title": "Makilahok",
+        "description": "Mga event, hackathon, localization, at mga aktibidad ng komunidad."
+      }
+    ]
+  }
+}

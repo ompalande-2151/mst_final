@@ -1,0 +1,147 @@
+{
+  "heroSection": {
+    "titleLine1": "검증 가능한 투명성",
+    "titleLine2": "MST 체인에서 실시간으로",
+    "description": "모든 코인, 모든 지갑, 모든 소각 — 실시간 온체인에서 검증 가능합니다."
+  },
+
+  "coinSupplySection": {
+    "tag": "코인 공급 개요",
+    "titleLine1": "투명한 코인",
+    "titleLine2": "공급을 통한",
+    "titleLine3": "신뢰 구축",
+    "liveStats": "실시간 통계 (애니메이션 카운터):",
+    "desc1": "MST 블록체인은 보상, 운영, 준비금 전반에 걸친 코인 분배 내역을 상세하게 제공합니다.",
+    "desc2": "모든 데이터는 MST 체인 익스플로러에서 검증할 수 있습니다.",
+    "card1Title": "최근 소각 이후 총 공급량",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "가장 최근 소각",
+    "card2Value": "41,996,612,502 MSTC (2024년 12월 31일)",
+    "card3Title": "소각 주소",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(접근 불가능한 주소)",
+
+    "button": "MST 익스플로러에서 보기"
+  },
+
+  "walletSection": {
+    "tag": "공식 지갑",
+    "titleLine1": "모든 주요 지갑 –",
+    "titleLine2": "공개 및 추적 가능",
+    "masterWalletTitle": "마스터 지갑",
+    "masterAddressLabel": "마스터 주소",
+    "otherWalletsTitle": "기타 지갑:",
+    "rewardWalletLabel": "보상 지갑 주소",
+    "operationalAdminLabel": "운영 관리자 지갑"
+  },
+
+  "validatorSection": {
+    "tag": "검증자 노드 투명성",
+    "titleLine1": "검증자 노드",
+    "titleLine2": "투명성",
+    "descLine1": "각 검증자 노드는 일일 검증 보상을 받는 고유한 컨트랙트 주소를 보유합니다.",
+    "descLine2": "분할 소유자는 mstvalidator.com에서 지갑을 연결하여 자신의 지분을 출금할 수 있습니다.",
+    "liveNodeTableTitle": "실시간 노드 상태 표:",
+    "tableHeaders": {
+      "node": "노드",
+      "address": "주소",
+      "status": "상태",
+      "maintainedBy": "운영 주체",
+      "explorer": "익스플로러에서 보기"
+    },
+    "tableData": [
+      {
+        "node": "검증자 노드 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      },
+      {
+        "node": "검증자 노드 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      },
+      {
+        "node": "검증자 노드 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      },
+      {
+        "node": "검증자 노드 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      },
+      {
+        "node": "검증자 노드 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      },
+      {
+        "node": "검증자 노드 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "활성",
+        "maintainedBy": "MST 블록체인",
+        "explorer": "보기"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "소각 이벤트",
+    "titleLine1": "기록된 코인",
+    "titleLine2": "소각",
+    "desc1": "MST 체인은 건전한 경제를 유지하기 위해 소각 이벤트를 통해 코인을 영구적으로 유통에서 제거합니다.",
+    "desc2Part1": "가장 최근 소각은",
+    "desc2Date": "2024년 12월 31일",
+    "desc2Part2": "에 이루어졌으며",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "소각 주소:"
+  },
+
+  "complianceSection": {
+    "tag": "컴플라이언스 및 감사",
+    "titleLine1": "체인 감사 주체",
+    "desc1": "MST 체인은 컨트랙트 보안 및 네트워크 안정성에 대해 독립적인 감사를 완료했습니다.",
+    "desc2": "KYC 및 운영 정책은 공개적으로 게시되어 있습니다.",
+    "buttonDownload": "감사 보고서 다운로드",
+    "buttonKyc": "KYC 정책 보기"
+  },
+
+  "verifySection": {
+    "tag": "실시간 데이터 및 스캐너 링크",
+    "titleLine1": "모든 것을",
+    "titleLine2": "직접 검증하세요",
+    "desc1": "모든 커뮤니티 구성원이 코인 공급량, 지갑 잔액, 트랜잭션을 독립적으로 검증할 것을 권장합니다.",
+    "button": "MST 체인 익스플로러 열기"
+  },
+
+  "validatorPricingSection": {
+    "tag": "투명한 노드 가격 책정",
+    "titleLine1": "검증자 노드 가격",
+    "titleLine2": "투명성",
+    "descriptionLine1": "MST 블록체인은 투명하고 사전에 정의된 검증자 노드 가격 모델을 따릅니다.",
+    "descriptionLine2": "각 검증자 노드는 70,000개의 분할로 구성되며, 분할이 소비됨에 따라 노드 가격이 점진적으로 증가합니다.",
+    "features": [
+      "고정되고 예측 가능한 노드 가격 구조",
+      "분할 소비에 따른 자동 가격 상승",
+      "수동 가격 조작 없음",
+      "완전히 감사 가능하고 투명한 메커니즘"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "노드",
+        "startPrice": "시작 가격",
+        "endPrice": "종료 가격"
+      }
+    }
+  }
+}

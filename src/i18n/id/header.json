@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Belajar",
+    "build": "Bangun",
+    "community": "Komunitas",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Solusi",
+
+    "links1": {
+      "blockValidation": "Proses Validasi Blok",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Validator Fraksional Tanpa Kode",
+      "solidity": "Solidity : Bahasa Pemrograman EVM",
+      "transparency": "Transparansi"
+    },
+
+    "links2": {
+      "retail": "Ritel, Perdagangan & Rantai Pasok",
+      "nft": "NFT, Seni & Budaya",
+      "defi": "Keuangan Terdesentralisasi (DeFi)",
+      "enterprise": "Aplikasi Konsumen Perusahaan",
+      "institution": "Institusi & Pasar Modal"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Sumber Daya Pengembang",
+    "title2": "Dukungan & Program",
+
+    "links1": {
+      "docs": "Dokumentasi",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Program Hibah",
+      "forum": "Forum Dukungan Pengembang",
+      "personalSupport": "Dukungan Pengembang yang Dipersonalisasi"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Komunitas & Keterlibatan",
+    "title2": "Berita & Peluang",
+
+    "links1": {
+      "hub": "Pusat Komunitas",
+      "ambassador": "Program Duta",
+      "teamPartners": "Tim & Mitra"
+    },
+
+    "links2": {
+      "about": "Tentang",
+      "research": "Program Riset",
+      "blogs": "Blog"
+    }
+  },
+
+  "highlights": {
+    "heading": "Sorotan",
+    "latestTweet": "Tweet Terbaru"
+  },
+
+  "language": {
+    "label": "Bahasa",
+    "en": "Inggris",
+    "hi": "Hindi"
+  }
+}

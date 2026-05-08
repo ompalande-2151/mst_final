@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Cancellation and Refund Policy",
+    "lastUpdated": "Last updated: 28 April, 2024",
+
+    "intro": "At MST Blockchain, we prioritize transparency, security, and fairness in all transactions facilitated through our blockchain as well as node selling platforms. Please review the following Cancellation and Refund policy, applicable to all purchases and transactions made on our platform.",
+
+    "section1": {
+      "title": "1. Digital Assets, NFT Purchases and Fractional Nodes Purchases",
+      "description": "Due to the nature of blockchain technology, transactions involving digital assets (such as NFTs, tokens, or other digital items) are typically irreversible once confirmed on the blockchain. Once a purchase or transfer is completed, it becomes a permanent record on the blockchain and cannot be modified or undone. The validators shall own the rewards only from the time of their participation in the infrastructure.",
+      "subTitle": "No Refunds on Digital Assets",
+      "subDescription": "All sales of digital assets, NFTs, or tokens are final. We do not offer refunds, returns, or exchanges for these purchases under any circumstances. Please ensure that you fully understand the product or asset you are purchasing before confirming the transaction."
+    },
+
+    "section2": {
+      "title": "2. Smart Contract Transactions",
+      "description": "When interacting with smart contracts on our platform, the terms and conditions embedded within the contract will automatically execute as coded. As such:",
+      "points": [
+        "Any service or product provision tied to a smart contract is final once the contract has been triggered.",
+        "We cannot intervene or reverse smart contract operations after the transaction has been confirmed."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Order Cancellation",
+      "digitalTitle": "Digital Asset Cancellations",
+      "digitalDescription": "Purchases of digital assets and blockchain nodes cannot be cancelled once they have been submitted and confirmed on the blockchain. If you encounter an issue with your purchase, we recommend reaching out to the seller or creator for assistance, though they are not obligated to issue a refund.ment, based on the transaction value at the time of purchase. Once the transaction is completed, no refunds will be issued.",
+      "physicalTitle": "Physical Goods Cancellations",
+      "physicalDescription": "For orders involving physical goods or blockchain nodes (whole or fractional), All sales are final. We do not offer refunds, returns, or exchanges for these purchases under any circumstances."
+    },
+
+    "section4": {
+      "title": "4. Transaction Fees",
+      "description": "Please note that blockchain network fees (gas fees) are non-refundable and are required to process any transaction on the blockchain. In cases of refunds, any applicable gas fees or transaction fees incurred during the original purchase will not be reimbursed."
+    },
+
+    "section5": {
+      "title": "5. Dispute Resolution",
+      "description": "In the rare event of a dispute regarding your purchase:",
+      "points": [
+        "Please reach out to the seller or service provider directly to attempt resolution.",
+        "For blockchain-based transactions, our platform does not have the ability to reverse transactions, but we are committed to mediating between parties to resolve any issues that arise."
+      ]
+    }
+  }
+}

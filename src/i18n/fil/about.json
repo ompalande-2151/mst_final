@@ -1,0 +1,108 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Pagbuo ng Tiwala",
+      "descriptionLines": [
+        "Ang MST Blockchain ay binuo ng isang koponan ng mga visionary na developer at innovator na",
+        "may iisang matibay na paniniwala sa kapangyarihang nagbabago ng desentralisasyon. Pinagbuklod ng",
+        "pangakong transparency at seguridad, nakikipagtulungan kami sa isang pandaigdigang",
+        "komunidad ng mga validator, developer, at Netizens upang baguhin ang digital na tanawin.",
+        "Inaanyayahan ng aming desentralisadong protocol ang sinuman na makilahok, na nag-aalok ng SARAL at ligtas na access sa platform",
+        "para sa paglikha ng tunay na halaga sa mundo at pagpapaunlad ng hinaharap na pinapatakbo ng pakikipagtulungan at tiwala."
+      ],
+      "footerLine1": "Sumama sa amin habang pinangungunahan namin ang hakbang tungo sa mas patas na digital na",
+      "footerLine2": "hinaharap."
+    },
+
+    "foundersSection": {
+      "title": "Mga Tagapagtatag ng MST Blockchain",
+      "subtitle": "\"Mga Visionaryong Nangunguna — Kumonekta sa Aming mga Tagapagtatag\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Tagapagtatag at CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Kasamang Tagapagtatag at Direktor"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "Aming mga Paniniwala",
+      "cards": [
+        {
+          "title": "Pagpapalakas ng Isang Makatarungang Hinaharap",
+          "description": "Naniniwala kami na ang lahat ay nararapat magkaroon ng access sa isang patas at desentralisadong digital na ecosystem. Sa blockchain, nagkakaroon ang mga indibidwal ng mga oportunidad para sa paglikha ng halaga at pagmamay-ari sa buong mundo."
+        },
+        {
+          "title": "Ang Komunidad bilang Aming Puso",
+          "description": "Nakatutok ang aming pangako sa paglinang ng lumalaking ecosystem sa pamamagitan ng pagsuporta sa mga developer, partner, at user habang sama-samang itinutulak ang inobasyon sa blockchain."
+        },
+        {
+          "title": "Pagbabago ng Mundo sa Pamamagitan ng Blockchain",
+          "description": "Nakatuon kami sa pagpapabilis ng pag-ampon ng teknolohiyang blockchain, na naghahatid ng konkretong benepisyo at mga desentralisadong solusyong pang-network."
+        },
+        {
+          "title": "Pagsulong ng Seguridad at Desentralisasyon",
+          "description": "Bumubuo kami ng mga protocol na nagpapahusay sa seguridad at desentralisasyon, tinitiyak ang kahusayan at binibigyang-kapangyarihan ang isang pandaigdigang komunidad ng mga kalahok."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Knowledge Hub",
+      "subtitle": "Maligayang pagdating sa MST Blockchain Knowledge Hub, kung saan nagtatagpo ang inobasyon at kaalaman.",
+      "description": "Mag-access ng mga piling video, komprehensibong tutorial, at eksklusibong Q&A na nagbibigay-liwanag sa bisyon sa likod ng MST Blockchain.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Mahalagang Anunsyo",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Idagdag ang MSTC Network at Ikonekta ang Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "Proseso ng Pagpaparehistro at KYC ng MST Blockchain",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Blueprint ng Negosyo 2025: Mga Estratehiya para sa Paglago at Inobasyon",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Proseso ng Pagkonekta ng Iyong Wallet",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - Proseso ng Pagbili ng MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - Proseso ng KYC Verification",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Curtain Raiser Event para sa MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Pakikilahok ng Komunidad",
+      "subtitle": "Manatiling konektado at aktibong kasali sa aming masiglang komunidad sa pamamagitan ng nakalaang WhatsApp group at channel."
+    }
+  }
+}

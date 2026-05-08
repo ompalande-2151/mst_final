@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "MST 开发者",
+    "mstDeveloperAdvantages2": "优势",
+    "keyApplicationsPlugAndPlay": "关键应用与即插即用解决方案",
+    "next": "下一步",
+    "previous": "上一步"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "零售、商业与供应链",
+        "description": "MST 区块链通过实现透明性、信任和速度，重塑零售、商业和供应链。从货物追踪到自动化支付和忠诚度计划，企业能够实现运营现代化并提升客户体验。"
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL 用于跨门店、仓库和支付场景的安全密钥管理。"
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify 用于链下、设备端处理——实现实时库存更新与支付验证。"
+        },
+        {
+          "text": "即插即用协议，可集成供应链追踪、订单验证和交易系统。"
+        }
+      ],
+      "features": [
+        {
+          "text": "支付解决方案：即时、可审计且低成本的交易。"
+        },
+        {
+          "text": "文档管理：发票、运输记录和证书以不可篡改方式存储。"
+        },
+        {
+          "text": "产品溯源：验证来源并追踪全生命周期。"
+        },
+        {
+          "text": "忠诚度与奖励计划：基于区块链的消费者奖励机制。"
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFT、艺术与文化",
+        "description": "MST 赋能创作者和文化机构对数字资产进行代币化、认证和变现，同时保留其来源与真实性。"
+      },
+      "developerAdvantages": [
+        {
+          "text": "即插即用的 NFT 协议可加速市场和画廊的创建。"
+        },
+        {
+          "text": "以最少的配置轻松集成拍卖、收藏品和数字画廊。"
+        },
+        {
+          "text": "灵活的架构使链下与链上操作无缝协作。"
+        }
+      ],
+      "features": [
+        {
+          "text": "NFT 的铸造、交易与分片所有权。"
+        },
+        {
+          "text": "活动门票与收藏品。"
+        },
+        {
+          "text": "具备安全溯源的数字博物馆与艺术画廊。"
+        },
+        {
+          "text": "创作者与受众之间的游戏化互动。"
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "去中心化金融（DeFi）",
+        "description": "MST 使开发者能够构建灵活、透明且安全的金融应用——涵盖借贷、资产代币化以及去中心化交易所。"
+      },
+      "developerAdvantages": [
+        {
+          "text": "预配置的金融协议可减少开发时间。"
+        },
+        {
+          "text": "模块化系统支持定制化借贷、质押或代币交换解决方案。"
+        },
+        {
+          "text": "针对性能、可扩展性和安全交易进行优化。"
+        },
+        {
+          "text": "专属钱包以支持 DeFi 操作。"
+        }
+      ],
+      "features": [
+        {
+          "text": "借贷平台。"
+        },
+        {
+          "text": "资产代币化与分片所有权。"
+        },
+        {
+          "text": "去中心化交易所（DEX）与稳定币平台。"
+        },
+        {
+          "text": "支付网关与小额金融解决方案。"
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "企业级与消费者应用",
+        "description": "MST 区块链助力企业打造安全、可扩展且用户友好的应用，用于客户互动、文档管理和数字身份解决方案。"
+      },
+      "developerAdvantages": [
+        {
+          "text": "可直接使用的模块，支持身份验证、文档流程和忠诚度计划。"
+        },
+        {
+          "text": "模块化且可扩展的架构，满足企业与消费者需求。"
+        },
+        {
+          "text": "开发者可专注于创新，而非基础设施。"
+        }
+      ],
+      "features": [
+        {
+          "text": "安全消息与协作应用。"
+        },
+        {
+          "text": "文档验证与公证。"
+        },
+        {
+          "text": "数字身份与 KYC 解决方案。"
+        },
+        {
+          "text": "与区块链支付集成的客户忠诚度计划。"
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "机构与资本市场",
+        "description": "MST 区块链通过提供透明、安全且高效的交易、结算与资产管理工具，实现对金融机构的现代化升级。"
+      },
+      "developerAdvantages": [
+        {
+          "text": "即插即用协议可加速交易、报告和结算解决方案的开发。"
+        },
+        {
+          "text": "模块化且可扩展的架构，满足企业与消费者需求。"
+        },
+        {
+          "text": "安全且可扩展的架构，支持机构级运营。"
+        }
+      ],
+      "features": [
+        {
+          "text": "代币化证券与数字资产。"
+        },
+        {
+          "text": "跨境支付与结算系统。"
+        },
+        {
+          "text": "合规、报告与文档管理。"
+        },
+        {
+          "text": "分片所有权与投资平台。"
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "零售商业与供应链区块链 | MST 区块链解决方案",
+      "description": "通过 MST 区块链改造零售与供应链运营——在 Layer 1 上实现透明追踪、正品验证与物流自动化。",
+      "keywords": "零售区块链, 供应链管理, MST 区块链, 产品真实性, 物流自动化, Layer 1 平台"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFT、艺术与文化 | MST 区块链解决方案",
+      "description": "借助 MST 区块链的 Layer 1 基础设施，为艺术家与收藏家提供安全的 NFT 铸造、溯源与文化保护。",
+      "keywords": "NFT, 区块链艺术, 文化, MST 区块链, NFT 铸造, 溯源, 数字资产, Layer 1 平台"
+    },
+    "decentralized-finance": {
+      "title": "去中心化金融（DeFi） | MST 区块链解决方案",
+      "description": "借助 MST 区块链释放 DeFi 创新：为金融、借贷与资产管理提供快速、安全、透明的 Layer 1 生态。",
+      "keywords": "DeFi, MST 区块链, 去中心化金融, Layer 1 平台, 借贷, 资产管理, 安全区块链"
+    },
+    "enterprise-consumer-apps": {
+      "title": "企业与消费者应用 | MST 区块链解决方案",
+      "description": "基于 Layer 1 技术，使用 MST 区块链构建安全、可扩展的企业级消费者应用与市场。",
+      "keywords": "企业区块链, 消费者应用, MST 区块链, Layer 1 印度, 安全市场, 商业应用"
+    },
+    "institution-and-capital-markets": {
+      "title": "机构与资本市场 | MST 区块链解决方案",
+      "description": "利用 MST 区块链安全透明的 Layer 1 平台，实现资本市场和机构级资产流转的现代化、快速结算与合规。",
+      "keywords": "资本市场区块链, 机构区块链, MST 区块链, 资产流转, 合规, 快速结算, Layer 1"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "heroSection": {
+    "titleLine1": "MST의 목소리가 되어",
+    "titleLine2": "당신의 세상에 전하세요",
+    "paragraph": "MST 커뮤니티는 탈중앙화되고 실제 환경에 바로 적용 가능한 블록체인을 구축한다고 믿는 개발자, 기업가, 연구자, 그리고 일상 사용자들을 하나로 모읍니다. 실험을 위해서든, 출시를 위해서든, 혹은 단순히 배우기 위해서든—이곳에서 당신의 자리를 찾을 수 있습니다."
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "도시 앰배서더",
+        "subtitle": "당신의 도시를 블록체인의 미래로 이끄세요.",
+        "description": "밋업, 워크숍, 이벤트를 개최하여 지역 개발자, 기업, 그리고 커뮤니티에 MST를 소개하세요.",
+        "highlightTitle": "제공 혜택: ",
+        "highlightText": "도시 앰배서더로서의 공식 인정, 이벤트 지원, 글로벌 리더들과의 네트워킹, 그리고 MST 업데이트에 대한 조기 접근 권한.",
+        "buttonText": "도시 앰배서더로 지원하기",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "캠퍼스 앰배서더",
+        "subtitle": "당신의 대학교에 MST를 전하세요.",
+        "description": "학생 동아리를 만들고, 해커톤을 개최하며, 동료들에게 MST 테스트넷 위에서 구축하는 방법을 가르치세요.",
+        "highlightTitle": "제공 혜택: ",
+        "highlightText": "공식 수료증, 멘토링 기회, 보조금 접근 권한, 그리고 독점 학습 세션.",
+        "buttonText": "캠퍼스 앰배서더로 지원하기",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "산업 앰배서더",
+        "subtitle": "당신의 산업 분야에 MST를 전하세요.",
+        "description": "커뮤니티를 조직하고, 해커톤을 개최하며, 업계 동료들에게 MST 테스트넷에서 구축하는 방법을 공유하세요.",
+        "highlightTitle": "제공 혜택: ",
+        "highlightText": "공식 수료증, 멘토링 기회, 보조금 접근 권한, 그리고 독점 학습 세션.",
+        "buttonText": "산업 앰배서더로 지원하기",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "참여해야 하는 이유",
+    "cards": {
+      "card1": {
+        "text": "커뮤니티에서 인정받는 리더가 되세요.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "보조금, 리소스, 멘토링에 접근할 수 있습니다.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "글로벌 빌더 및 혁신가 네트워크와 연결하세요.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "실제 활용 블록체인 도입의 미래를 만들어가세요.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "진행 방식",
+    "steps": {
+      "step1": {
+        "title": "MST 커뮤니티 허브를 통해 지원서를 제출하세요."
+      },
+      "step2": {
+        "title": "도시, 캠퍼스, 산업 중 트랙을 선택하세요."
+      },
+      "step3": {
+        "title": "독점 교육과 리소스를 통해 온보딩을 진행합니다."
+      },
+      "step4": {
+        "title": "리더십을 발휘하고, 구축하며, 영향력을 만들어가세요."
+      }
+    }
+  }
+}

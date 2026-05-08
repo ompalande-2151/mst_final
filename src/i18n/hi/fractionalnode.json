@@ -1,0 +1,118 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST ब्लॉकचेन का एक हिस्सा अपने नाम करें",
+      "descriptionLines1": "वैलिडेटर रिवॉर्ड कमाना शुरू करें—सिर्फ एक नोड का हिस्सा खरीदकर,",
+      "descriptionLines2": "न कोई हार्डवेयर चाहिए, न ही कोडिंग का ज्ञान।",
+      "cta": "अभी खरीदें"
+    },
+  
+
+  "rewardsSection": {
+      "titleLines1":  "साइन-अप से लेकर",
+       "titleLines2":  "रिवॉर्ड तक—बस कुछ ही मिनटों में",
+      "steps": [
+        {
+          "id": "1",
+          "title": "खाता बनाएं",
+          "description": "हमारे पोर्टल पर साइन अप करें और KYC सत्यापन पूरा करें।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "भुगतान करें",
+          "description": "अपनी पसंदीदा मुद्रा में सुरक्षित भुगतान करें।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "अपना फ़्रैक्शन प्राप्त करें",
+          "description": "पुष्टि के बाद ऑन-चेन स्वामित्व और वैलिडेटर रिवॉर्ड्स प्राप्त करें।",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "क्यों फ्रैक्शनल",
+      "titleLines2": "वेलिडेटर?",
+      
+      "features": [
+        {
+          "text": "महंगे हार्डवेयर या 24/7 अपटाइम की जरूरत नहीं।",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "छोटे से शुरू करें — सिर्फ 1 फ्रैक्शन भी खरीदें।",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "पूरा ऑन-चेन स्वामित्व और पारदर्शी रिवार्ड वितरण।",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "प्रत्येक मान्य ब्लॉक पर 200 MST रिवार्ड का अपना हिस्सा प्राप्त करें।",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "पूरा ऑन-चेन स्वामित्व और पारदर्शी रिवार्ड वितरण।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "छोटे से शुरू करें — सिर्फ 1 फ्रैक्शन भी खरीदें।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "पूरा ऑन-चेन स्वामित्व और पारदर्शी रिवार्ड वितरण।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "प्रत्येक मान्य ब्लॉक पर 200 MST रिवार्ड का अपना हिस्सा प्राप्त करें।",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "ब्लॉकचेन रिवार्ड्स",
+      "titleLine2": "बिना किसी तकनीकी बाधा के",
+
+        "point1": {
+        "text": "न कोई कमांड लाइन की आवश्यकता, न कोई जटिल सॉफ़्टवेयर सेटअप।"
+      },
+      "point2": {
+       "text": "अपनी फ़्रैक्शन्स और रिवार्ड्स को प्रबंधित करें एक",
+      "highlight": "सरल वेब डैशबोर्ड।"
+      },
+      "point3": {
+        "text": "वैलिडेटर प्रदर्शन, रिवार्ड्स और भुगतान इतिहास तुरंत मॉनिटर करें।"
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "आज ही सुरक्षित करें",
+      "titleLine2": "अपना फ्रैक्शन",
+      "descriptionLine1": "वैलिडेटर नोड फ्रैक्शन्स सीमित हैं। एक बार बिक जाने पर, रिवार्ड्स",
+      "descriptionLine2": "होल्डर्स को वितरित किए जाते हैं — जो स्थायी रूप से ऑन-चेन रिकॉर्ड होते हैं।",
+      "buttonText": "अभी खरीदें"
+    }
+    }
+}

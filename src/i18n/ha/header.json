@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Koyo",
+    "build": "Gina",
+    "community": "Al’umma",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Mafita",
+
+    "links1": {
+      "blockValidation": "Tsarin Tabbatar da Block",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Fractional Validator Ba Tare da Lamba ba",
+      "solidity": "Solidity : Harshen Shirye-shiryen EVM",
+      "transparency": "Bayyani"
+    },
+
+    "links2": {
+      "retail": "Kasuwanci, Ciniki & Sarkar Kaya",
+      "nft": "NFT, Fasaha & Al’adu",
+      "defi": "Kuɗin Rarrabawa (DeFi)",
+      "enterprise": "Aikace-aikacen Kamfanoni ga Masu Amfani",
+      "institution": "Cibiyoyi & Kasuwannin Jari"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Albarkatun Masu Haɓakawa",
+    "title2": "Tallafi & Shirye-shirye",
+
+    "links1": {
+      "docs": "Takardu",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Shirin Tallafi",
+      "forum": "Dandalin Tallafin Masu Haɓakawa",
+      "personalSupport": "Tallafin Masu Haɓakawa na Musamman"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Al’umma & Haɗin Kai",
+    "title2": "Labari & Dama",
+
+    "links1": {
+      "hub": "Cibiyar Al’umma",
+      "ambassador": "Shirin Jakada",
+      "teamPartners": "Ƙungiya & Abokan Hulɗa"
+    },
+
+    "links2": {
+      "about": "Game da Mu",
+      "research": "Shirin Bincike",
+      "blogs": "Bulogi"
+    }
+  },
+
+  "highlights": {
+    "heading": "Abubuwan Da Suka Fi Daukar Hankali",
+    "latestTweet": "Sabon Tweet"
+  },
+
+  "language": {
+    "label": "Harshe",
+    "en": "Turanci",
+    "hi": "Hindi"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Magmay-ari ng Bahagi ng MST Blockchain",
+      "descriptionLines1": "Magsimulang tumanggap ng mga gantimpala ng validator sa pamamagitan ng pagmamay-ari ng bahagi ng isang",
+      "descriptionLines2": "node — walang hardware, walang kinakailangang coding.",
+      "cta": "Bumili Ngayon"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Mula sa Pag-sign Up hanggang",
+      "titleLines2": "Mga Gantimpala sa Ilang Minuto",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Gumawa ng Account",
+          "description": "Mag-sign up sa aming portal at kumpletuhin ang KYC verification.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Magbayad",
+          "description": "Magbayad nang ligtas sa iyong napiling currency.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Magmay-ari ng Iyong Fraction",
+          "description": "Pagkatapos ng kumpirmasyon, makakuha ng on-chain na pagmamay-ari at mga gantimpala ng validator.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Bakit Fractional",
+      "titleLines2": "Validators?",
+
+      "features": [
+        {
+          "text": "Walang mahal na hardware o kinakailangang 24/7 na uptime.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Magsimula nang maliit — bumili ng kahit 1 fraction lamang.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Ganap na on-chain na pagmamay-ari na may malinaw na pamamahagi ng gantimpala.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Tumanggap ng bahagi mula sa 200 MST block rewards sa bawat na-validate na block.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Ganap na on-chain na pagmamay-ari na may malinaw na pamamahagi ng gantimpala.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Magsimula nang maliit — bumili ng kahit 1 fraction lamang.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Ganap na on-chain na pagmamay-ari na may malinaw na pamamahagi ng gantimpala.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Tumanggap ng bahagi mula sa 200 MST block rewards sa bawat na-validate na block.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Mga Gantimpala sa Blockchain",
+      "titleLine2": "Walang Teknikal na Hadlang",
+      "point1": {
+        "text": "Walang command line, walang komplikadong setup ng software."
+      },
+      "point2": {
+        "text": "Pamahalaan ang iyong mga fraction at gantimpala gamit ang isang",
+        "highlight": "simpleng web dashboard."
+      },
+      "point3": {
+        "text": "Subaybayan agad ang performance ng validator, mga gantimpala, at kasaysayan ng payout."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Siguraduhin ang Iyong Fraction",
+      "titleLine2": "Ngayon",
+      "descriptionLine1": "Limitado ang mga fraction ng validator node. Kapag naubos na, ang mga gantimpala ay",
+      "descriptionLine2": "ipinamamahagi sa mga may hawak — permanenteng naitatala on-chain.",
+      "buttonText": "Bumili Ngayon"
+    }
+  }
+}

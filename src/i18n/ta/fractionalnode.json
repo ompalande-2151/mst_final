@@ -1,0 +1,115 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST Blockchain-இன் ஒரு பகுதியை சொந்தமாக கொள்ளுங்கள்",
+      "descriptionLines1": "ஒரு node-இன் ஒரு fraction-ஐ சொந்தமாக கொண்டு validator rewards பெறத் தொடங்குங்கள்",
+      "descriptionLines2": "— hardware தேவையில்லை, coding தேவையில்லை.",
+      "cta": "இப்போது வாங்குங்கள்"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Sign-Up முதல்",
+      "titleLines2": "நிமிடங்களில் வெகுமதிகள்",
+      "steps": [
+        {
+          "id": "1",
+          "title": "கணக்கு உருவாக்கவும்",
+          "description": "எங்கள் portal-இல் பதிவு செய்து KYC சரிபார்ப்பை முடிக்கவும்.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "கட்டணம் செலுத்தவும்",
+          "description": "உங்கள் விருப்ப நாணயத்தில் பாதுகாப்பாக கட்டணம் செலுத்துங்கள்.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "உங்கள் Fraction-ஐ சொந்தமாக கொள்ளுங்கள்",
+          "description": "உறுதிப்படுத்திய பின், on-chain உரிமை மற்றும் validator வெகுமதிகளைப் பெறுங்கள்.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ஏன் Fractional",
+      "titleLines2": "Validators?",
+      "features": [
+        {
+          "text": "விலையுயர்ந்த hardware அல்லது 24/7 uptime தேவையில்லை.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "சிறியதாக தொடங்குங்கள் — குறைந்தது 1 fraction வாங்கலாம்.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "வெளிப்படையான reward பகிர்வுடன் முழுமையான on-chain உரிமை.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ஒவ்வொரு சரிபார்க்கப்பட்ட block-க்கும் 200 MST block rewards-இல் பங்கு பெறுங்கள்.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "வெளிப்படையான reward பகிர்வுடன் முழுமையான on-chain உரிமை.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "சிறியதாக தொடங்குங்கள் — குறைந்தது 1 fraction வாங்கலாம்.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "வெளிப்படையான reward பகிர்வுடன் முழுமையான on-chain உரிமை.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ஒவ்வொரு சரிபார்க்கப்பட்ட block-க்கும் 200 MST block rewards-இல் பங்கு பெறுங்கள்.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "பிளாக்செயின் வெகுமதிகள்",
+      "titleLine2": "தொழில்நுட்ப தடைகள் இல்லாமல்",
+      "point1": {
+        "text": "Command line தேவையில்லை, சிக்கலான software அமைப்பு தேவையில்லை."
+      },
+      "point2": {
+        "text": "உங்கள் fractions மற்றும் rewards-ஐ நிர்வகிக்கவும்",
+        "highlight": "எளிய web dashboard மூலம்."
+      },
+      "point3": {
+        "text": "Validator செயல்திறன், வெகுமதிகள் மற்றும் payout வரலாற்றை உடனடியாக கண்காணிக்கவும்."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "உங்கள் Fraction-ஐ பாதுகாப்பாக்குங்கள்",
+      "titleLine2": "இன்றே",
+      "descriptionLine1": "Validator node fractions வரம்புடையவை. எல்லாம் விற்றுவிட்டால், வெகுமதிகள்",
+      "descriptionLine2": "உரிமையாளர்களுக்கு பகிரப்படும் — நிரந்தரமாக on-chain-இல் பதிவு செய்யப்படும்.",
+      "buttonText": "இப்போது வாங்குங்கள்"
+    }
+  }
+}

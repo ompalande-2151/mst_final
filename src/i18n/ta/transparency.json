@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "நீங்கள் சரிபார்க்கக்கூடிய",
+    "titleLine2": "வெளிப்படைத்தன்மை — MST Chain-இல் நேரடியாக",
+    "description": "ஒவ்வொரு நாணயமும், ஒவ்வொரு wallet-மும், ஒவ்வொரு burn-மும் — நேரடி on-chain சரிபார்ப்பு."
+  },
+
+  "coinSupplySection": {
+    "tag": "நாணய விநியோக சுருக்கம்",
+    "titleLine1": "நம்பிக்கையை உருவாக்குவது",
+    "titleLine2": "வெளிப்படையான நாணய",
+    "titleLine3": "விநியோகத்தின் மூலம்",
+    "liveStats": "நேரடி புள்ளிவிவரங்கள் (Animated Counters):",
+    "desc1": "MST Blockchain rewards, operations மற்றும் reserves ஆகியவற்றில் நாணய விநியோகத்தின் விரிவான பிரிவை வழங்குகிறது.",
+    "desc2": "அனைத்து தரவும் MST Chain Explorer-இல் சரிபார்க்கக்கூடியது.",
+    "card1Title": "சமீபத்திய burn-க்கு பிறகு மொத்த விநியோகம்",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "சமீபத்திய Burn",
+    "card2Value": "41,996,612,502 MSTC (Dec 31, 2024)",
+    "card3Title": "Burn முகவரி",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(அணுக முடியாத முகவரி)",
+    "button": "MST Explorer-இல் பார்க்கவும்"
+  },
+
+  "walletSection": {
+    "tag": "அதிகாரப்பூர்வ Wallet-கள்",
+    "titleLine1": "ஒவ்வொரு முக்கிய Wallet –",
+    "titleLine2": "பொது & கண்காணிக்கக்கூடியது",
+    "masterWalletTitle": "Master Wallet",
+    "masterAddressLabel": "Master முகவரி",
+    "otherWalletsTitle": "மற்ற Wallet-கள்:",
+    "rewardWalletLabel": "Reward Wallet முகவரி",
+    "operationalAdminLabel": "Operational Admin Wallet"
+  },
+
+  "validatorSection": {
+    "tag": "Validator Node வெளிப்படைத்தன்மை",
+    "titleLine1": "Validator Node",
+    "titleLine2": "வெளிப்படைத்தன்மை",
+    "descLine1": "ஒவ்வொரு Validator Node-க்கும் தனி contract முகவரி உள்ளது.",
+    "descLine2": "Fractional உரிமையாளர்கள் mstvalidator.com மூலம் withdraw செய்யலாம்.",
+    "liveNodeTableTitle": "நேரடி Node நிலை அட்டவணை:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "முகவரி",
+      "status": "நிலை",
+      "maintainedBy": "பராமரிப்பவர்",
+      "explorer": "Explorer-இல் பார்க்கவும்"
+    },
+    "tableData": [
+      { 
+        "node": "Validator Node 1", 
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      },
+      { 
+        "node": "Validator Node 2", 
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      },
+      { 
+        "node": "Validator Node 3", 
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      },
+      { 
+        "node": "Validator Node 4", 
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      },
+      { 
+        "node": "Validator Node 5", 
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      },
+      { 
+        "node": "Validator Node 6", 
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3", 
+        "status": "செயலில்", 
+        "maintainedBy": "MST Blockchain", 
+        "explorer": "பார்க்கவும்" 
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Burn நிகழ்வுகள்",
+    "titleLine1": "ஆவணப்படுத்தப்பட்ட நாணய",
+    "titleLine2": "Burns",
+    "desc1": "MST Chain பொருளாதார சமநிலைக்காக burn நிகழ்வுகள் மூலம் நாணயங்களை நீக்குகிறது.",
+    "desc2Part1": "சமீபத்திய burn",
+    "desc2Date": "Dec 31, 2024",
+    "desc2Part2": "நீக்கியது",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Burn முகவரி:"
+  },
+
+  "complianceSection": {
+    "tag": "இணக்கம் & ஆய்வுகள்",
+    "titleLine1": "Chain Audit மூலம்",
+    "desc1": "MST Chain contract security ஆய்வுகளை கடந்துள்ளது.",
+    "desc2": "KYC கொள்கைகள் திறந்தவெளியில் வெளியிடப்பட்டுள்ளன.",
+    "buttonDownload": "Audit Report பதிவிறக்கவும்",
+    "buttonKyc": "KYC Policy பார்க்கவும்"
+  },
+
+  "verifySection": {
+    "tag": "Live Data & Scanner இணைப்பு",
+    "titleLine1": "எல்லாவற்றையும்",
+    "titleLine2": "நீங்களே சரிபார்க்கவும்",
+    "desc1": "Coin supply மற்றும் transactions அனைத்தையும் சமூக உறுப்பினர்கள் சரிபார்க்க ஊக்குவிக்கிறோம்.",
+    "button": "MST Chain Explorer திறக்கவும்"
+  },
+
+   "validatorPricingSection": {
+    "tag": "தெளிவான நோடு விலை நிர்ணயம்",
+    "titleLine1": "வாலிடேட்டர் நோடு விலை",
+    "titleLine2": "தெளிவுத்தன்மை",
+    "descriptionLine1": "MST பிளாக்செயின் தெளிவான மற்றும் முன் வரையறுக்கப்பட்ட வாலிடேட்டர் நோடு விலை மாடலைப் பின்பற்றுகிறது.",
+    "descriptionLine2": "ஒவ்வொரு வாலிடேட்டர் நோடும் 70,000 பங்குகளை கொண்டுள்ளது, பங்குகள் பயன்படுத்தப்படும் போது விலை படிப்படியாக அதிகரிக்கிறது.",
+    "features": [
+      "நிலையான மற்றும் கணிக்கக்கூடிய விலை அமைப்பு",
+      "பங்கு பயன்பாட்டின் அடிப்படையில் தானாக விலை உயர்வு",
+      "கைமுறை விலை மாற்றம் இல்லை",
+      "முழுமையாக தணிக்கை செய்யக்கூடிய தெளிவான அமைப்பு"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "நோடு",
+        "startPrice": "தொடக்க விலை",
+        "endPrice": "இறுதி விலை"
+      }
+    }
+  }
+}

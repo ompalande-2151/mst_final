@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Được Hỗ Trợ Bởi AI",
+    "title2": "Nơi Blockchain Gặp Gỡ",
+    "title3": "Tương Lai."
+  },
+
+  "ecosystemPartner": {
+    "title": "Đối Tác Hệ Sinh Thái MST",
+    "heading1": "Trao Quyền Cho Các Quyết Định",
+    "heading2": "Phi Tập Trung Với",
+    "heading3": "Validator",
+    "description": "Validator trong MST Blockchain đóng vai trò then chốt trong việc xác thực giao dịch và bảo mật mạng lưới. Thông qua việc tham gia cơ chế đồng thuận, họ tăng cường tính phi tập trung và ngăn chặn kiểm duyệt, đảm bảo hệ thống vận hành trơn tru. Validator nhận phần thưởng thông qua các chương trình thưởng node và khuyến khích staking, qua đó củng cố hiệu suất và độ tin cậy của mạng lưới.",
+    "cta": "Khám Phá Lợi Ích"
+  },
+
+  "netizensSection": {
+    "badge": "Tương Lai Được Xây Dựng Trên Niềm Tin Và Lợi Ích Chung",
+    "title1": "Netizens",
+    "title2": "Tái Định Nghĩa",
+    "title3": "Hành Trình Của Bạn.",
+    "description": "Bước vào một không gian số nơi quyền sở hữu và quyền kiểm soát tài sản của bạn được đặt lên hàng đầu. Với MST Blockchain, netizens có thể tận dụng sức mạnh của bảo mật mật mã để đảm bảo tài sản số không chỉ được bảo vệ mà còn dễ dàng truy cập thông qua giao thức SARAL sáng tạo của chúng tôi. Môi trường này đề cao sự công bằng và minh bạch, đặt người dùng vào trung tâm của mọi giao dịch. Hãy an tâm khi biết rằng mọi tương tác của bạn đều an toàn và bạn hoàn toàn làm chủ hành trình số của mình."
+  },
+
+  "platformsSection": {
+    "badge": "Tăng Cường Nền Tảng Của Bạn Với MST Blockchain",
+    "title1": "Nền Tảng Số",
+    "title2": "Mở Rộng Hơn,",
+    "title3": "Nhanh Hơn & Thông Minh Hơn",
+    "description": "MST Blockchain đang cách mạng hóa các nền tảng số bằng cách cung cấp một hạ tầng phi tập trung, an toàn giúp nâng cao tính minh bạch và hiệu quả trên nhiều lĩnh vực. Từ quản lý chuỗi cung ứng đến bất động sản, y tế và token hóa tài sản thực, MST cho phép các giao dịch có thể xác minh. Sổ cái bất biến đảm bảo tính toàn vẹn dữ liệu, loại bỏ nhu cầu kiểm toán bên thứ ba và giảm rủi ro vận hành. Bằng cách tích hợp MST, các nền tảng số có thể tối ưu hệ sinh thái cho khả năng mở rộng, độ tin cậy và quyền truy cập công bằng, tạo nền tảng cho đổi mới trên toàn bộ không gian số.",
+    "cta": "Tìm Hiểu Thêm"
+  },
+
+  "pathSection": {
+    "title1": "Con Đường Của Bạn Đến",
+    "title2": "Tương Lai Phi Tập Trung",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Học Cách Xây Dựng",
+        "description": "Truy cập tài liệu, mẫu khởi đầu và hướng dẫn được thiết kế để bạn bắt đầu lập trình nhanh chóng."
+      },
+      {
+        "id": "s2",
+        "title": "Nhận Coin Testnet",
+        "description": "Sử dụng Faucet để nhận coin MST Testnet — đủ để triển khai, thử nghiệm và mô phỏng điều kiện thực tế."
+      },
+      {
+        "id": "s3",
+        "title": "Triển Khai Lên Testnet",
+        "description": "Đưa hợp đồng thông minh và logic dApp của bạn lên MST Testnet. Kiểm tra logic, hiệu suất và tương tác với các node đang hoạt động."
+      },
+      {
+        "id": "s4",
+        "title": "Triển Khai Lên Mainnet",
+        "description": "Sau khi kiểm thử hoàn tất, bạn đã sẵn sàng ra mắt. Triển khai liền mạch lên MST Mainnet và đưa sản phẩm của bạn đến với toàn thế giới."
+      }
+    ]
+  }
+}

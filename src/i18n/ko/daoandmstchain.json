@@ -1,0 +1,97 @@
+{
+  "heroSection": {
+    "title": "MST 체인의 DAO 거버넌스",
+    "subtitle": "웹3 엔지니어를 위한 MST 블록체인 그랜트 프로그램"
+  },
+
+  "autonomousSection": {
+    "titleTop": "탈중앙화 자율",
+    "titleBottom": "조직",
+
+    "cardOneText": "DAO는 중앙 권한이 없는 커뮤니티 주도의 조직입니다.",
+    "cardTwoText": "의사결정은 토큰 보유자가 온체인 투표를 통해 진행합니다.",
+    "cardThreeText": "규칙은 스마트 컨트랙트로 작성됩니다.",
+    "cardFourText": "의사결정은 토큰 보유자가 온체인 투표를 통해 진행합니다."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "블록체인에 내장된",
+    "centerTitleLine2": "거버넌스",
+
+    "topText": "MST 체인의 DAO는 커뮤니티가 네트워크의 미래를 만들어가도록 합니다.",
+    "bottomText": "기술 업그레이드부터 보상 변경까지 — 모든 결정은 투표로 이루어집니다.",
+    "leftText": "모든 투표는 완전한 투명성을 위해 온체인에 기록됩니다.",
+    "rightText": "검증자, 개발자, 토큰 보유자는 제안서를 제출할 수 있습니다."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "DAO는 어떻게 작동하나요",
+    "titleBottom": "MST 체인에서",
+    "steps": [
+      {
+        "number": 1,
+        "title": "제안 생성",
+        "description": "구성원이 변경 아이디어를 제출합니다."
+      },
+      {
+        "number": 2,
+        "title": "커뮤니티 검토",
+        "description": "제안은 공개적으로 논의됩니다."
+      },
+      {
+        "number": 3,
+        "title": "투표 기간",
+        "description": "토큰 보유자는 보유 지분에 비례하여 투표합니다."
+      },
+      {
+        "number": 4,
+        "title": "결과 및 실행",
+        "description": "승인되면 스마트 컨트랙트가 변경 사항을 자동으로 실행합니다."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "탈중앙화가",
+    "titleBottom": "중요한 이유",
+
+    "cardOneTitle": "투명성",
+    "cardOneDescription": "모든 결정은 공개됩니다.",
+
+    "cardTwoTitle": "공정성",
+    "cardTwoDescription": "어느 한 주체도 네트워크를 통제하지 않습니다.",
+
+    "cardThreeTitle": "커뮤니티의 목소리",
+    "cardThreeDescription": "토큰 보유자가 미래를 결정합니다.",
+
+    "cardFourTitle": "적응성",
+    "cardFourDescription": "MST 체인은 커뮤니티와 함께 진화합니다."
+  },
+
+  "decidedSection": {
+    "titleTop": "무엇을 결정할 수 있나요",
+    "titleBottom": "MST DAO를 통해?",
+
+    "items": [
+      { "num": "01", "text": "블록 보상 조정." },
+      { "num": "02", "text": "검증자 요구 사항 변경." },
+      { "num": "03", "text": "생태계 자금 지원을 위한 신규 dApp 승인." },
+      { "num": "04", "text": "수수료 구조 결정." },
+      { "num": "05", "text": "프로토콜 업그레이드 제안." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "당신의 투표,",
+    "titleBottom": "당신의 목소리",
+
+    "steps": [
+      "MST 토큰을 보유하세요.",
+      "지갑을 DAO 포털에 연결하세요.",
+      "진행 중인 제안을 확인하세요.",
+      "투표를 진행하세요."
+    ],
+
+    "buttonText": "MST DAO 참여하기"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "How Blocks Are Validated on",
+      "titleBottom": "MST Blockchain",
+      "subtitle": "From transaction to final block – secure, fast, and transparent."
+    },
+    "backboneSection": {
+      "titleTop": "The Backbone of",
+      "titleBottom": "MST Blockchain",
+       "pointOne": "Every transaction must be checked before joining the blockchain.",
+       "pointTwo": "Validators are trusted nodes that do this verification.",
+       "pointThree": "Once approved, transactions are grouped into a block and sealed forever."
+    },
+    "posaSection": {
+      "title": "Proof Of Staked Authority",
+      "subtitle": "Speed Meets Security",
+       "pointOne": "Combines staking (Proof of Stake) + identity verification (Proof of Authority).",
+       "pointTwo": "Only selected validators create blocks.",
+       "pointThree": "Selection is based on stake, performance, and reputation.",
+       "pointFour": "Ensures 3-second block time and low fees."
+    },
+    
+   "stepsSection": {
+  "titleTop": "Step-by-Step: How",
+  "titleBottom": "a Block is Born",
+  "items": [
+    {
+      "id": 1,
+      "title": "Transaction Submission",
+      "description": "User sends transaction → goes into pending list (mempool).",
+      "align": "right"
+    },
+    {
+      "id": 2,
+      "title": "Validator Selection",
+      "description": "System picks the validator for this block.",
+      "align": "left"
+    },
+    {
+      "id": 3,
+      "title": "Transaction Verification",
+      "description": "Validator checks balances, signatures, and smart contract results.",
+      "align": "right"
+    },
+    {
+      "id": 4,
+      "title": "Block Creation",
+      "description": "Valid transactions are bundled into a new block.",
+      "align": "left"
+    },
+    {
+      "id": 5,
+      "title": "Block Broadcasting",
+      "description": "Block is shared with all validators for confirmation.",
+      "align": "right"
+    },
+    {
+      "id": 6,
+      "title": "Finalization",
+      "description": "Block is added to the blockchain and can’t be changed.",
+      "align": "left"
+    }
+  ]
+},
+
+   "participateSection": {
+  "titleTop": "Why Validators",
+  "titleBottom": "Participate",
+
+  "blockRewardTitle": "Block Reward",
+  "blockRewardDescription": "200 native coins per block before first halving.",
+
+  "transactionFeesTitle": "Transaction Fees",
+  "transactionFeesDescription": "Receive fees from included transactions.",
+
+  "reputationTitle": "Reputation",
+  "reputationDescription": "Maintain a trusted position in the network."
+},
+
+
+"trustSection": {
+  "titleTop": "Trust is Built Into",
+  "titleBottom": "Every Block",
+
+  "cardOneText": "Double-spending is prevented by consensus rules.",
+  "cardTwoText": "Misbehaving validators can be removed or slashed.",
+  "cardThreeText": "Decentralization ensures no single point of failure."
+}
+
+  }
+}

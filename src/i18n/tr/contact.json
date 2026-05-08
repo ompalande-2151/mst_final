@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "İletişim Bilgileri",
+
+    "descriptionLine1": "Sorularınız mı var ya da yardıma mı ihtiyacınız var? Yardım etmek için buradayız!",
+    "descriptionLine2": "Size özel çözümler için özel destek ekibimizle iletişime geçin. Geri bildiriminiz bizim için önemli,",
+    "descriptionLine3": "ve sadece bir mesaj uzağınızdayız—bugün bizimle iletişime geçin!",
+
+    "formTitle": "Bize Ulaşın",
+
+    "fields": {
+      "fullName": "Ad Soyad",
+      "email": "E-posta",
+      "contact": "İletişim",
+      "message": "Mesaj",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Mesajınızı yazın..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Ad Soyad zorunludur",
+      "emailRequired": "E-posta gereklidir",
+      "emailInvalid": "Geçerli bir e-posta girin",
+      "contactRequired": "İletişim numarası gereklidir",
+      "contactInvalid": "Geçerli bir iletişim numarası girin",
+      "messageRequired": "Mesaj boş olamaz"
+    },
+
+    "button": {
+      "sending": "Gönderiliyor...",
+      "submit": "Bize Mesaj Bırakın"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "SSS | MST Blockchain",
+        "description": "MST Blockchain hakkında sıkça sorulan sorular — güvenlik, cüzdanlar, token’lar ve destek."
+      },
+      "headingBadge": "SSS",
+      "headingTitle": "Sorularınız mı Var? Cevaplarımız Var.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "MST Blockchain nedir?",
+          "answer": "MST Blockchain, Hindistan’ın ilk Layer-1 blok zinciridir. Hızlı, şeffaf ve güvenilir dijital işlemleri kolaylaştırmak için tasarlanmış, güvenli ve merkeziyetsiz bir platformdur ve blok zinciri teknolojisini bireyler ile işletmeler için erişilebilir hale getirir."
+        },
+        {
+          "id": "q2",
+          "question": "MST Blockchain güvenli mi?",
+          "answer": "Evet. MST Blockchain, gelişmiş kriptografik algoritmalar ve merkeziyetsiz doğrulama ile inşa edilmiştir; tüm işlemlerin güvenli, değiştirilemez ve saldırılara karşı dayanıklı olmasını sağlar."
+        },
+        {
+          "id": "q3",
+          "question": "Nasıl cüzdan oluşturabilirim?",
+          "answer": "MST’yi kullanmak için uyumlu bir kripto cüzdanına ihtiyacınız vardır. MetaMask veya Trust Wallet gibi mevcut bir cüzdanı bağlayabilirsiniz."
+        },
+        {
+          "id": "q4",
+          "question": "MST token’larını başka bir cüzdana transfer edebilir miyim?",
+          "answer": "Evet, MST token’ları desteklenen herhangi bir cüzdan adresine transfer edilebilir. İşlem kaybını önlemek için doğru adresi kopyaladığınızdan emin olun."
+        },
+        {
+          "id": "q5",
+          "question": "MST Blockchain uyumluluğu nasıl sağlar?",
+          "answer": "MST, kullanıcı gizliliğini korurken düzenleyici standartlara uyum sağlamak için KYC/AML yönergelerini ve şeffaf işlem izlemeyi entegre eder."
+        },
+        {
+          "id": "q6",
+          "question": "MST’yi diğer blok zincirlerinden farklı kılan nedir?",
+          "answer": "MST; hız, düşük işlem ücretleri, ölçeklenebilirlik ve çevre dostu mutabakat mekanizmalarına odaklanarak gerçek dünya kullanım senaryoları için daha verimli ve pratik bir çözüm sunar."
+        },
+        {
+          "id": "q7",
+          "question": "Sorun yaşarsam nereden destek alabilirim?",
+          "answer": "Bize İletişim sayfası, Müşteri Desteği üzerinden ulaşabilir veya support@mstblockchain.com adresine e-posta gönderebilirsiniz."
+        }
+      ]
+    }
+  }
+}

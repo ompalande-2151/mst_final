@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Yapay Zeka Destekli",
+    "title2": "Blok Zincirin Buluştuğu Yer",
+    "title3": "Gelecek."
+  },
+
+  "ecosystemPartner": {
+    "title": "MST Ekosistem Ortağı",
+    "heading1": "Merkeziyetsiz",
+    "heading2": "Kararları",
+    "heading3": "Doğrulayıcılarla Güçlendirme",
+    "description": "MST Blockchain’de doğrulayıcılar, işlemleri doğrulayarak ve ağı güvence altına alarak kritik bir rol üstlenir. Mutabakata katılım yoluyla merkeziyetsizliği artırır ve sansürü önleyerek sorunsuz operasyonlar sağlarlar. Doğrulayıcılar, blok doğrulama ve stake teşvikleri için node ödül programları aracılığıyla ödüller kazanır; bu da ağın performansını ve güvenilirliğini güçlendirir.",
+    "cta": "Avantajları Keşfet"
+  },
+
+  "netizensSection": {
+    "badge": "Güven ve Karşılıklı Fayda Üzerine Kurulu Bir Gelecek",
+    "title1": "Netizen’ler",
+    "title2": "Yolculuğunuzu",
+    "title3": "Yeniden Tanımlıyor.",
+    "description": "Varlıklarınız üzerindeki sahiplik ve kontrolün ön planda olduğu dijital bir dünyaya adım atın. MST Blockchain ile netizen’ler, yenilikçi SARAL protokolümüz sayesinde dijital varlıklarının yalnızca güvence altında olmasını değil, aynı zamanda kolayca erişilebilir olmasını sağlayan kriptografik güvenliğin gücünden yararlanabilir. Bu ortam; adalet ve şeffaflığı önceliklendirerek kullanıcıları her işlemin merkezine yerleştirir. Etkileşimlerinizin güvenli olduğunu bilmenin huzuruyla, dijital dünyaya kendi koşullarınızda tam anlamıyla dahil olun."
+  },
+
+  "platformsSection": {
+    "badge": "Platformlarınızı MST Blockchain ile Güçlendirin",
+    "title1": "Dijital Platformlar",
+    "title2": "Daha Büyük,",
+    "title3": "Daha Hızlı ve Daha Akıllı",
+    "description": "MST Blockchain, güvenli ve merkeziyetsiz bir altyapı sunarak dijital platformları dönüştürüyor; birden fazla sektörde şeffaflığı ve verimliliği artırıyor. Tedarik zinciri yönetiminden gayrimenkule, sağlıktan gerçek dünya tokenizasyonuna kadar MST, doğrulanabilir işlemler sağlar. Değiştirilemez defteri veri bütünlüğünü garanti eder, üçüncü taraf denetimlerine olan ihtiyacı ortadan kaldırır ve operasyonel riskleri azaltır. MST entegrasyonu ile dijital platformlar; ölçeklenebilirlik, güven ve adil erişim için ekosistemlerini optimize ederek dijital dünyada inovasyonun temelini oluşturur.",
+    "cta": "Daha Fazla Bilgi"
+  },
+
+  "pathSection": {
+    "title1": "Yolunuz",
+    "title2": "Merkeziyetsiz Bir Geleceğe",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Geliştirmeyi Öğrenin",
+        "description": "Hızlıca kodlamaya başlamanız için tasarlanmış dokümantasyonlara, başlangıç şablonlarına ve eğitimlere erişin."
+      },
+      {
+        "id": "s2",
+        "title": "Testnet Coin’leri Alın",
+        "description": "Faucet’imizi kullanarak dağıtım yapmaya, yinelemeye ve gerçek dünya koşullarını simüle etmeye yetecek MST testnet coin’lerini alın."
+      },
+      {
+        "id": "s3",
+        "title": "Testnet’e Dağıtın",
+        "description": "Akıllı sözleşmelerinizi ve dApp mantığınızı MST Testnet’e gönderin. Canlı node’larla mantığı, performansı ve etkileşimleri doğrulayın."
+      },
+      {
+        "id": "s4",
+        "title": "Mainnet’e Dağıtın",
+        "description": "Testler tamamlandığında yayına hazırsınız. MST Mainnet’e sorunsuzca dağıtın ve çalışmanızı dünyaya açın."
+      }
+    ]
+  }
+}

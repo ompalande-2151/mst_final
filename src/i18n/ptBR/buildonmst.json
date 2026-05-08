@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Construa na MST Chain",
+      "description": {
+        "line1": "Desenvolva mais rápido e de forma mais inteligente — os protocolos focados em desenvolvedores da MST Chain reduzem a",
+        "line2": "complexidade, não as possibilidades. Do testnet ao mainnet, seu",
+        "line3": "dApp entra no ar em tempo recorde."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "O Programa de Grants da MST Blockchain para Engenheiros Web3",
+    "title": "Chain Builders",
+    "description": "ChainBuilders é a iniciativa principal de grants da MST Blockchain, criada para apoiar desenvolvedores que constroem aplicações descentralizadas, ferramentas e infraestrutura na MST. Os grants são concedidos com base na profundidade técnica, coerência arquitetônica e relevância para o ecossistema MST.",
+    "button": "Explorar Agora"
+  },
+  "grantProgram": {
+    "heading": "Nossos Programas de Grant",
+    "grantTracksTitle": "Trilhas de Grant:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Até US$ 50.000,00",
+        "description": "Para desenvolvedores que iniciam novas ideias, projetos paralelos ou protocolos experimentais.",
+        "linkText": "Saiba mais",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Até US$ 100.000,00",
+        "description": "Para projetos que já superaram a prova de conceito. Ideal para aplicações prontas para testnet,",
+        "linkText": "Saiba mais",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Até US$ 500.000,00",
+        "description": "Reservado para sistemas prontos para produção e equipes maduras. Prioriza dApps de alto desempenho,",
+        "linkText": "Saiba mais",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Todos os grants são baseados em marcos e avaliados tecnicamente pelo painel de governança e engenharia da MST."
+  },
+  "redefineFuture": {
+    "headingLine1": "Vamos Redefinir",
+    "headingLine2": "O Futuro",
+    "card1": {
+      "title": "Aprenda a Construir",
+      "description": "Acesse documentação, templates iniciais e tutoriais criados para que você comece a programar rapidamente."
+    },
+    "card2": {
+      "title": "Obtenha Moedas de Testnet",
+      "description": "Use nossa Faucet para receber moedas MST de testnet — suficientes para implantar, iterar e simular condições do mundo real."
+    },
+    "card3": {
+      "title": "Implante na Testnet",
+      "description": "Publique seus contratos inteligentes e a lógica do dApp na MST Testnet. Valide lógica, desempenho e interações com nós ativos."
+    },
+    "card4": {
+      "title": "Aprenda a Construir",
+      "description": "Acesse documentação, templates iniciais e tutoriais criados para que você comece a programar rapidamente."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Do Cadastro aos",
+    "headingLine2": "Ganhos em Minutos",
+    "steps": [
+      {
+        "title": "Criar Conta",
+        "description": "Cadastre-se em nosso portal e conclua a verificação KYC."
+      },
+      {
+        "title": "Efetuar Pagamento",
+        "description": "Pague com segurança na moeda de sua preferência."
+      },
+      {
+        "title": "Possua sua Fração",
+        "description": "Após a confirmação, propriedade on-chain e recompensas de validador."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Garanta sua Fração",
+    "titleLine2": "Hoje",
+    "descriptionLine1": "As frações de nós validadores são limitadas. Quando esgotadas, as recompensas são",
+    "descriptionLine2": "distribuídas aos detentores — registradas permanentemente on-chain.",
+    "button": "Comprar Agora"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Recompensas em Blockchain",
+    "titleLine2": "Sem Barreiras Técnicas",
+    "point1": "Sem linha de comando, sem configuração complexa de software.",
+    "point2_part1": "Gerencie suas frações e recompensas por meio de um ",
+    "point2_linkText": "painel web simples.",
+    "point3": "Monitore instantaneamente o desempenho do validador, recompensas e histórico de pagamentos."
+  },
+  "whyFractional": {
+    "titleLine1": "Por que Validadores",
+    "titleLine2": "Fracionados?",
+    "feature1": "Sem necessidade de hardware caro ou disponibilidade 24/7.",
+    "feature2": "Comece pequeno — compre a partir de apenas 1 fração.",
+    "feature3": "Propriedade totalmente on-chain com distribuição transparente de recompensas.",
+    "feature4": "Receba uma participação de 200 recompensas de bloco MST por bloco validado.",
+    "mobileFeature1": "Propriedade totalmente on-chain com distribuição transparente de recompensas.",
+    "mobileFeature2": "Comece pequeno — compre a partir de apenas 1 fração.",
+    "mobileFeature3": "Propriedade totalmente on-chain com distribuição transparente de recompensas.",
+    "mobileFeature4": "Receba uma participação de 200 recompensas de bloco MST por bloco validado."
+  }
+}

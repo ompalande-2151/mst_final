@@ -1,0 +1,116 @@
+{
+  "title": "Manufar Sirri",
+  "effectiveDate": "Ranar Aiki: 1 Oktoba 2024",
+
+  "intro": "A {{company}} (\"mu,\" \"namu,\" ko \"namu\"), sirrinka da tsaron bayananka na sirri suna da matuƙar muhimmanci. Wannan Manufar Sirri tana bayyana hanyoyin da muke tattara, amfani, karewa, da bayyana bayananka, da kuma haƙƙoƙinka ƙarƙashin dokokin kare bayanai da suka dace, ciki har da Dokar Kare Bayanai ta Gabaɗaya (GDPR). Ta amfani da gidan yanar gizonmu ({{website}}) da yin hulɗa da ayyukanmu, kana amincewa da hanyoyin da aka bayyana a cikin wannan Manufar Sirri.",
+
+  "section1": {
+    "title": "1. Bayanai da Muke Tattara",
+
+    "sub1": {
+      "title": "1.1 Bayanai da Kake Bayarwa Kai Tsaye",
+      "content": "Muna tattara bayanai lokacin da ka ziyarci gidan yanar gizonmu ko ka yi hulɗa da ayyukanmu, ciki har da bayanan tuntuɓa kamar sunanka, adireshin imel, da duk wasu bayanan da ka bayar don samun sabuntawa ko yin tambaya game da Aikinmu. Haka kuma muna tattara bayanan biyan kuɗi, adireshin walat, da bayanan mu’amala da ake buƙata don sauƙaƙa da rubuta sayayyarka."
+    },
+
+    "sub2": {
+      "title": "1.2 Bayanai da Ake Tattara Ta Atomatik",
+      "intro": "Lokacin da kake hulɗa da gidan yanar gizonmu, muna tattara bayanan fasaha ta atomatik:",
+      "device": "Na’ura da Bayanai na Amfani — Muna tattara bayanai game da na’urarka, irin burauzar da kake amfani da ita, adireshin IP, da tsarin amfani a gidan yanar gizonmu. Wannan bayanin yana taimaka mana wajen nazarin zirga-zirga da inganta ƙwarewar bincikarka.",
+      "cookies": "Cookies da Fasahar Bin Sawu — Gidan yanar gizonmu yana amfani da cookies don tunawa da abubuwan da ka fi so, inganta aiki, da nazarin aikin gidan yanar gizo. Za ka iya sarrafa cookies a saitunan burauzarka. Don ƙarin bayani kan amfani da cookies, duba manufar cookies ɗinmu."
+    },
+
+    "sub3": {
+      "title": "1.3 Bayanai daga Bangarori na Uku",
+      "content": "Don bin buƙatun doka, muna iya samun ƙarin bayanai ta hanyar masu samar da sabis na ɓangare na uku don dalilan KYC (Sanin Kwastoma) da AML (Hana Wanke Kuɗi), idan ya dace."
+    }
+  },
+
+  "section2": {
+    "title": "2. Manufa da Tushen Doka don Sarrafa Bayanai",
+    "intro": "Muna sarrafa bayanan sirri bisa wasu tushen doka da GDPR ta tanada:",
+    "points": [
+      "Sarrafa bayanai ya zama dole don cika wajibcinmu lokacin da ka sayi Nodes ko ka yi amfani da ayyukanmu.",
+      "Muna iya sarrafa bayananka don bin dokoki da ƙa’idoji, ciki har da AML da KYC.",
+      "Muna iya amfani da bayananka don inganta aikin gidan yanar gizo, nazarin halayen masu amfani, da ƙarfafa tsaro. Sha’awarmu ta halal ta haɗa da kare tsaron ayyukanmu da inganta tayinmu.",
+      "Don saƙonnin talla na zaɓi, muna dogaro da yardarka kai tsaye. Za ka iya janye yardar a kowane lokaci ta hanyar tuntuɓar mu ko amfani da zaɓin cire rajista a cikin saƙonninmu."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Yadda Muke Amfani da Bayananka",
+    "intro": "Muna amfani da bayanan da muke tattara don:",
+    "points": [
+      "Sauƙaƙa saye da sarrafa Nodes da samun damar hanyar sadarwar MST Blockchain.",
+      "Inganta gidan yanar gizonmu, haɓaka ƙwarewar mai amfani, da nazarin aikin shafin.",
+      "Tabbatar da bin wajibcin doka da ƙa’idoji (misali, bin AML/KYC).",
+      "Amsa tambayoyi, bayar da tallafin abokin ciniki, da sanar da kai game da sabuntawar aikin.",
+      "Aika saƙonnin talla idan ka amince da karɓarsu. Za ka iya ficewa a kowane lokaci."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Raba da Bayyana Bayananka",
+    "intro": "Mun kuduri aniyar kare sirrinka kuma ba ma sayarwa ko musayar bayanan sirrinka. Duk da haka, muna iya raba bayanai a waɗannan lokuta:",
+    "points": [
+      "Abokan hulɗa na ɓangare na uku da ke taimakawa wajen sarrafa biyan kuɗi da bin doka.",
+      "Bayar da bayanai ga hukumomin doka ko na shari’a kamar yadda doka ta tanada.",
+      "Canja bayanai idan aka samu haɗewa, saye, ko sayar da kadarori."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Matakan Tsaron Bayanai",
+    "content": "Muna aiwatar da matakan tsaro na masana’antu don kare bayananka, ciki har da ɓoyewa (encryption), sabobin tsaro, da ikon samun dama. Mu’amalolin blockchain a fili suke kuma ba za a iya canza su ba. Masu amfani dole su kare maɓallan sirrinsu, domin asararsu na iya haifar da rasa damar Node."
+  },
+
+  "section6": {
+    "title": "6. Canja Bayanai na Ƙasashen Waje",
+    "content": "Ana iya adana ko sarrafa bayananka a wajen ƙasar da kake zaune. Muna tabbatar da matakan kariya masu bin GDPR don irin waɗannan canje-canje."
+  },
+
+  "section7": {
+    "title": "7. Riƙe Bayanai",
+    "content": "Muna riƙe bayanan sirri ne kawai muddin ya zama dole, sannan mu share ko mu ɓoye su idan ba a buƙata."
+  },
+
+  "section8": {
+    "title": "8. Haƙƙoƙinka Ƙarƙashin GDPR",
+    "intro": "Ƙarƙashin GDPR, masu amfani suna da haƙƙoƙi masu zuwa:",
+    "points": [
+      "Neman samun damar bayananka na sirri",
+      "Gyara bayanan da ba daidai ba",
+      "Neman goge bayananka",
+      "Takaita sarrafawa a wasu yanayi",
+      "Canja bayanai",
+      "Adawa da sarrafawa bisa sha’awa ta halal",
+      "Janye yarda a kowane lokaci"
+    ],
+    "contactBefore": "Don amfani da waɗannan haƙƙoƙin, tuntuɓe mu a",
+    "contactAfter": ". Za mu amsa duk buƙatu bisa jadawalin GDPR."
+  },
+
+  "section9": {
+    "title": "9. Bin Ka’idojin Duniya",
+    "para1": "An tsara wannan Manufar Sirri bisa dokoki da ƙa’idojin da ke aiki a Indiya. Mun kuduri aniyar kiyaye mafi girman matakan kare bayanai da sirri ga masu amfani.",
+    "para2": "Ga mazauna Tarayyar Turai (EU), ayyukanmu suna bin GDPR. Ga mazauna Amurka (USA), muna bin CCPA da sauran dokoki masu dacewa. Ga mazauna UAE, muna bin Dokar Kundin Tsarin Mulki ta UAE da sauran dokoki masu dacewa da sirri.",
+    "para3": "Ta amfani da ayyukanmu, masu amfani daga yankuna daban-daban suna amincewa da sharuɗɗan wannan Manufar Sirri. Muna ci gaba da sa ido da sabunta ayyukanmu don bin ka’idojin sirri na duniya."
+  },
+
+  "section10": {
+    "title": "10. Cookies da Fasahar Bin Sawu",
+    "para1": "Gidan yanar gizonmu yana amfani da cookies da makamantansu don inganta ƙwarewar mai amfani, keɓance abun ciki, da nazarin aikin shafin. Za ka iya kashe cookies a saitunan burauzarka, amma hakan na iya shafar wasu fasaloli.",
+    "para2": "Don cikakken bayani, duba Manufar Cookies ɗinmu."
+  },
+
+  "section11": {
+    "title": "11. Sabuntawa ga Wannan Manufar Sirri",
+    "para": "Muna iya sabunta wannan Manufar Sirri lokaci-lokaci. Duk wani sabuntawa za a wallafa shi tare da sabuwar ranar aiki. Muna ba da shawarar ka duba manufar a kai a kai."
+  },
+
+  "section12": {
+    "title": "12. Tuntuɓe Mu",
+    "intro": "Idan kana da tambayoyi ko kana son amfani da haƙƙoƙinka, tuntuɓe mu:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\n4th floor Old Pune - Mumbai highway,\nOpposite Ranka Jewellers,\nPimpri, Pune, India\nPIN: 411018"
+  }
+}

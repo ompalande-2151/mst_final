@@ -1,0 +1,76 @@
+{
+  "menu": {
+    "community": {
+      "title": "Community",
+      "items": [
+        "Community Hub",
+        "Transparency",
+        "Team & Partners",
+        "About",
+        "KYC Policies",
+        "AML Policies",
+        "Research Program",
+        "Blogs",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Solutions",
+      "items": [
+        "Retail, Commerce & Supply Chain",
+        "NFTs, Arts & Culture",
+        "Decentralized Finance (DeFi)",
+        "Enterprise Consumer Apps",
+        "Institution & Capital Markets"
+      ]
+    },
+    "build": {
+      "title": "Build",
+      "items": [
+        "Contact Us",
+        "Testnet & Faucet",
+        "Documentation",
+        "MST Explorer",
+        "Grant Program",
+        "Developer Support Forum",
+        "Personalized Dev Support",
+        "Partners"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Subscribe to receive MST Blockchain newsletter and get the latest news, updates, and insights",
+    "placeholder": "Email Address",
+    "checkbox": "I agree to receive marketing communications from MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cancellation": "Cancellation & Refund",
+    "kyc": "KYC Policies",
+    "aml": "AML Policies"
+  },
+  "brand": {
+    "desc": "STRUCTURAL PURITY IN DECENTRALIZED ARCHITECTURE. BUILT FOR THE HIGH-PERFORMANCE INTERNET."
+  },
+  "links": {
+    "validators": "Validators",
+    "grants": "Grants",
+    "dev_support": "Dev Support Forum",
+    "events": "Events",
+    "support": "Support",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "docs": "Docs",
+    "careers": "Careers",
+    "submit": "SUBMIT"
+  },
+  "orbits": {
+    "use_cases": "Use Cases",
+    "active_nodes": "9+ Active Nodes",
+    "posa": "POSA Consensus"
+  },
+  "copyright": "© 2024 MST PROTOCOL. ALL RIGHTS RESERVED. STRUCTURAL PURITY IS THE STANDARD."
+}

@@ -1,0 +1,53 @@
+{
+  "menu": {
+    "community": {
+      "title": "Komunidad",
+      "items": [
+        "Community Hub",
+        "Transparency",
+        "Team at Mga Partner",
+        "Tungkol sa Amin",
+        "Mga Patakaran sa KYC",
+        "Mga Patakaran sa AML",
+        "Programa sa Pananaliksik",
+        "Mga Blog",
+        "Whitepaper"
+      ]
+    },
+    "solutions": {
+      "title": "Mga Solusyon",
+      "items": [
+        "Retail, Komersyo at Supply Chain",
+        "NFT, Sining at Kultura",
+        "Desentralisadong Pananalapi (DeFi)",
+        "Mga Enterprise Consumer App",
+        "Mga Institusyon at Capital Markets"
+      ]
+    },
+    "build": {
+      "title": "Bumuo",
+      "items": [
+        "Makipag-ugnayan sa Amin",
+        "Testnet at Faucet",
+        "Dokumentasyon",
+        "MST Explorer",
+        "Grant Program",
+        "Forum ng Suporta para sa Developer",
+        "Personalized na Suporta para sa Developer",
+        "Mga Kasosyo"
+      ]
+    }
+  },
+
+  "subscribe": {
+    "text": "Mag-subscribe upang makatanggap ng newsletter ng MST Blockchain at makuha ang pinakabagong balita, update, at mga insight",
+    "placeholder": "Email Address",
+    "checkbox": "Sumasang-ayon akong tumanggap ng mga komunikasyong pang-marketing mula sa MST Blockchain"
+  },
+
+  "footerLinks": {
+    "privacy": "Patakaran sa Privacy",
+    "terms": "Mga Tuntunin at Kundisyon",
+    "cancellation": "Pagkansela at Refund"
+  }
+}

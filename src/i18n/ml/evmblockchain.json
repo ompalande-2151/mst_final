@@ -1,0 +1,157 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "സ്മാർട്ട് കോൺട്രാക്ടുകൾക്ക് ശക്തി നൽകുന്ന Solidity",
+      "titleLine2": "MST ചെയിനിൽ",
+      "descriptionLine1": "വികേന്ദ്രീകൃത ആപ്ലിക്കേഷനുകൾക്ക് ജീവൻ നൽകുന്ന",
+      "descriptionLine2": "പ്രോഗ്രാമിംഗ് ഭാഷ."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+      "titleLine1": "സ്മാർട്ട് കോൺട്രാക്ടുകളുടെ",
+      "titleLine2": "ഭാഷ",
+
+      "card1": {
+        "text": "Ethereum-അനുയോജ്യമായ ബ്ലോക്ക്ചെയിനുകളിൽ — MST ചെയിൻ ഉൾപ്പെടെ — സ്മാർട്ട് കോൺട്രാക്ടുകൾ സൃഷ്ടിക്കാൻ ഏറ്റവും വ്യാപകമായി ഉപയോഗിക്കുന്ന പ്രോഗ്രാമിംഗ് ഭാഷയാണ് Solidity.",
+        "highlight": "smart contracts on",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+      "card2": {
+        "text": "JavaScript, Python, C++ എന്നിവയിൽ നിന്ന് പ്രചോദനം ഉൾക്കൊണ്ട ഉയർന്ന തലത്തിലുള്ള, ഒബ്ജക്ട്-ഓറിയന്റഡ് ഭാഷയാണ് ഇത്.",
+        "highlight": "high-level, object-oriented language",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+      "card3": {
+        "text": "Solidity കോഡ് EVM ബൈറ്റ്‌കോഡായി കമ്പൈൽ ചെയ്യപ്പെടുന്നു, ഇത് ബ്ലോക്ക്ചെയിനിൽ പ്രവർത്തിക്കുന്നു.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "പരിചിതവും അനുയോജ്യവും",
+      "titleLine2": "ഡെവലപ്പർ സൗഹൃദവുമാണ്",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-അനുയോജ്യം",
+          "description": "Ethereum-നായി എഴുതിയ കോൺട്രാക്ടുകൾ മാറ്റമില്ലാതെ MST ചെയിനിൽ പ്രവർത്തിക്കും."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "വലിയ ഡെവലപ്പർ കമ്മ്യൂണിറ്റി",
+          "description": "പിന്തുണ, ടൂളുകൾ, ഓപ്പൺ-സോഴ്‌സ് കോഡ് എന്നിവ കണ്ടെത്തുന്നത് എളുപ്പമാണ്."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "സുരക്ഷിതവും തെളിയിച്ചതും",
+          "description": "Ethereum, BNB Chain, Polygon പോലുള്ള പ്രധാന ബ്ലോക്ക്ചെയിനുകൾ ഉപയോഗിക്കുന്നു."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "സമ്പന്നമായ ലൈബ്രറികൾ",
+          "description": "സുരക്ഷിത കോൺട്രാക്ട് ടെംപ്ലേറ്റുകൾക്കായി OpenZeppelin പോലുള്ള ഫ്രെയിംവർക്കുകൾ ലഭ്യമാണ്."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+    "titleLine1": "നമുക്ക് പുനർനിർവചിക്കാം",
+    "titleLine2": "ഭാവിയെ",
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "വികേന്ദ്രീകൃത ഫിനാൻസ്",
+        "title2": "(DeFi) പ്ലാറ്റ്‌ഫോമുകൾ",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "ടോക്കൺ സ്റ്റാൻഡേർഡുകൾ (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO ഗവണൻസ് സിസ്റ്റങ്ങൾ",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT മാർക്കറ്റ്‌പ്ലേസുകൾ",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "ഗെയിമിംഗ് & മെറ്റാവേഴ്സ്",
+        "title2": "ആപ്ലിക്കേഷനുകൾ",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+    "heading": "നിങ്ങളുടെ സ്മാർട്ട് കോൺട്രാക്ട് യാത്ര ആരംഭിക്കുക",
+    "para": "നിങ്ങൾ ഒരു ആരംഭകനായാലും പരിചയസമ്പന്നനായ ഡെവലപ്പറായാലും, Solidity കൈകാര്യം ചെയ്യാൻ ഈ വിഭവങ്ങൾ സഹായിക്കും",
+    "cards": {
+      "card1": {
+        "title": "അധികൃത Solidity ഡോക്സ്",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity ഉദാഹരണങ്ങളിലൂടെ",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum ഡെവ് ഡോക്സ്",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "സ്മാർട്ട് കോൺട്രാക്ട് മികച്ച രീതികൾ",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "നിങ്ങളുടെ ആദ്യ സ്മാർട്ട്",
+    "titleLine2": "കോൺട്രാക്ട് ഡിപ്ലോയ് ചെയ്യുക",
+    "descriptionLine1": "MST ചെയിൻ Solidity പൂർണ്ണമായി പിന്തുണയ്ക്കുന്നു. നിങ്ങൾക്ക് കോൺട്രാക്ടുകൾ നേരിട്ട് ഡിപ്ലോയ് ചെയ്യാം",
+    "descriptionLine2Prefix": "ഇതുപോലുള്ള ടൂളുകൾ ഉപയോഗിച്ച്",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "അല്ലെങ്കിൽ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— എല്ലാം ബന്ധിപ്പിച്ചിരിക്കുന്നത്",
+    "descriptionLine4": "MSTയുടെ RPC എൻഡ്‌പോയിന്റിലേക്ക്.",
+    "ctaButton": "MST ചെയിനിൽ നിർമ്മാണം ആരംഭിക്കുക"
+  }
+}

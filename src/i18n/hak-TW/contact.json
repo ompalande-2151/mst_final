@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Contact Information",
+   
+    "descriptionLine1": "Have questions or need assistance? We're here to help! Reach out to our",
+    "descriptionLine2": "dedicated support team for personalized solutions. Your feedback matters, and",
+    "descriptionLine3": "we're just a message away—contact us today!",
+
+    "formTitle": "Contact Us",
+
+    "fields": {
+      "fullName": "Full Name",
+      "email": "E-mail",
+      "contact": "Contact",
+      "message": "Message",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Write your message..."
+    },
+
+     "errors": {
+      "fullNameRequired": "Full Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email",
+      "contactRequired": "Contact number is required",
+      "contactInvalid": "Enter a valid contact number",
+      "messageRequired": "Message cannot be empty"
+    },
+
+    "button": {
+      "sending": "Sending...",
+      "submit": "Leave us a Message "
+    },
+
+    "faqPage": {
+    "meta": {
+      "title": "FAQ | MST Blockchain",
+      "description": "Frequently asked questions about MST Blockchain — security, wallets, tokens, and support."
+    },
+    "headingBadge": "FAQ",
+    "headingTitle": "Got Questions? We've Got Answers.",
+    "items": [
+      {
+        "id": "q1",
+        "question": "What is MST Blockchain?",
+        "answer": "MST Blockchain is India’s 1st Layer-1 blockchain, a secure and decentralized platform designed to facilitate fast, transparent, and reliable digital transactions, making blockchain technology accessible for individuals and businesses."
+      },
+      {
+        "id": "q2",
+        "question": "Is MST Blockchain secure?",
+        "answer": "Yes. MST Blockchain is built with advanced cryptographic algorithms and decentralized validation, ensuring that all transactions are secure, tamper-proof, and resistant to hacks."
+      },
+      {
+        "id": "q3",
+        "question": "How do I create a wallet?",
+        "answer": "To use MST, you need a compatible crypto wallet. You can connect an existing wallet such as MetaMask or Trust Wallet."
+      },
+      {
+        "id": "q4",
+        "question": "Can I transfer MST tokens to another wallet?",
+        "answer": "Yes, MST tokens can be transferred to any supported wallet address. Make sure you copy the correct address to avoid transaction loss."
+      },
+      {
+        "id": "q5",
+        "question": "How does MST Blockchain ensure compliance?",
+        "answer": "MST integrates KYC/AML guidelines and transparent transaction monitoring to meet regulatory standards while maintaining user privacy."
+      },
+      {
+        "id": "q6",
+        "question": "What makes MST different from other blockchains?",
+        "answer": "MST focuses on speed, low transaction fees, scalability, and eco-friendly consensus mechanisms, making it more efficient and practical for real-world use cases."
+      },
+      {
+        "id": "q7",
+        "question": "Where can I get support if I face issues?",
+        "answer": "You can reach out to our support team via the Contact Us page, Customer Support, or by emailing support@mstblockchain.com."
+      }
+    ]
+  }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Thông tin liên hệ",
+
+    "descriptionLine1": "Bạn có câu hỏi hoặc cần hỗ trợ? Chúng tôi luôn sẵn sàng giúp đỡ!",
+    "descriptionLine2": "Hãy liên hệ với đội ngũ hỗ trợ tận tâm của chúng tôi để nhận giải pháp phù hợp.",
+    "descriptionLine3": "Ý kiến của bạn rất quan trọng — chỉ cần một tin nhắn là có thể kết nối với chúng tôi ngay hôm nay!",
+
+    "formTitle": "Liên hệ với chúng tôi",
+
+    "fields": {
+      "fullName": "Họ và tên",
+      "email": "Email",
+      "contact": "Số liên hệ",
+      "message": "Nội dung",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Nhập nội dung tin nhắn..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Vui lòng nhập họ và tên",
+      "emailRequired": "Vui lòng nhập email",
+      "emailInvalid": "Vui lòng nhập email hợp lệ",
+      "contactRequired": "Vui lòng nhập số liên hệ",
+      "contactInvalid": "Vui lòng nhập số liên hệ hợp lệ",
+      "messageRequired": "Nội dung không được để trống"
+    },
+
+    "button": {
+      "sending": "Đang gửi...",
+      "submit": "Gửi tin nhắn"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST Blockchain",
+        "description": "Các câu hỏi thường gặp về MST Blockchain — bảo mật, ví, token và hỗ trợ."
+      },
+      "headingBadge": "Câu hỏi thường gặp",
+      "headingTitle": "Có thắc mắc? Chúng tôi có câu trả lời.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "MST Blockchain là gì?",
+          "answer": "MST Blockchain là blockchain Layer-1 đầu tiên của Ấn Độ, một nền tảng phi tập trung và an toàn được thiết kế để thực hiện các giao dịch kỹ thuật số nhanh chóng, minh bạch và đáng tin cậy, giúp công nghệ blockchain dễ tiếp cận hơn cho cá nhân và doanh nghiệp."
+        },
+        {
+          "id": "q2",
+          "question": "MST Blockchain có an toàn không?",
+          "answer": "Có. MST Blockchain được xây dựng với các thuật toán mật mã tiên tiến và cơ chế xác thực phi tập trung, đảm bảo mọi giao dịch đều an toàn, không thể bị chỉnh sửa và chống lại các cuộc tấn công."
+        },
+        {
+          "id": "q3",
+          "question": "Làm thế nào để tạo ví?",
+          "answer": "Để sử dụng MST, bạn cần một ví tiền điện tử tương thích. Bạn có thể kết nối ví hiện có như MetaMask hoặc Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Tôi có thể chuyển token MST sang ví khác không?",
+          "answer": "Có, token MST có thể được chuyển đến bất kỳ địa chỉ ví được hỗ trợ nào. Hãy đảm bảo sao chép đúng địa chỉ để tránh mất giao dịch."
+        },
+        {
+          "id": "q5",
+          "question": "MST Blockchain đảm bảo tuân thủ như thế nào?",
+          "answer": "MST tích hợp các hướng dẫn KYC/AML và cơ chế giám sát giao dịch minh bạch để đáp ứng các tiêu chuẩn pháp lý trong khi vẫn bảo vệ quyền riêng tư của người dùng."
+        },
+        {
+          "id": "q6",
+          "question": "Điều gì khiến MST khác biệt so với các blockchain khác?",
+          "answer": "MST tập trung vào tốc độ, phí giao dịch thấp, khả năng mở rộng và cơ chế đồng thuận thân thiện với môi trường, giúp blockchain hiệu quả và phù hợp hơn cho các ứng dụng thực tế."
+        },
+        {
+          "id": "q7",
+          "question": "Tôi có thể nhận hỗ trợ ở đâu nếu gặp sự cố?",
+          "answer": "Bạn có thể liên hệ với đội ngũ hỗ trợ của chúng tôi thông qua trang Liên hệ, bộ phận Chăm sóc Khách hàng hoặc gửi email tới support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

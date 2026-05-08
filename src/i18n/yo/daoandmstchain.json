@@ -1,0 +1,97 @@
+{
+  "heroSection": {
+    "title": "Ìṣàkóso DAO lórí MST Chain",
+    "subtitle": "Ètò Ìrànlọ́wọ́ MST Blockchain fún Àwọn Ẹnjinia Web3"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Àjọṣe Aládàáṣiṣẹ́",
+    "titleBottom": "Tí a Pín Kaakiri",
+
+    "cardOneText": "DAO jẹ́ àjọṣe tí àwùjọ ń darí láìsí àṣẹ aringbungbun.",
+    "cardTwoText": "Àwọn oní token ni ń ṣe ìpinnu nípasẹ̀ ìdìbò on-chain.",
+    "cardThreeText": "A kọ àwọn òfin sínú smart contracts.",
+    "cardFourText": "Àwọn oní token ni ń ṣe ìpinnu nípasẹ̀ ìdìbò on-chain."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Ìṣàkóso Tí a Kọ́ Sínú",
+    "centerTitleLine2": "Blockchain",
+
+    "topText": "DAO ti MST Chain jẹ́ kí àwùjọ lè dá àtòjọ ọjọ́ iwájú nẹ́tíwọ́ọ̀kì.",
+    "bottomText": "Gbogbo ìpinnu — láti ìmúdájú imọ̀ ẹrọ dé àtúnṣe ẹ̀san — ni a dìbò sí.",
+    "leftText": "Gbogbo ìdìbò ni a kọ sínú chain fún ìmúlòlùfẹ́ pipe.",
+    "rightText": "Validators, developers, àti oní token lè fi ìmọ̀ràn ránṣẹ́."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "Bí DAO Ṣe Nṣiṣẹ́ lórí",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Ṣíṣe Ìmọ̀ràn",
+        "description": "Ọmọ ẹgbẹ́ kan fi ero ayipada ránṣẹ́."
+      },
+      {
+        "number": 2,
+        "title": "Àyẹ̀wò Àwùjọ",
+        "description": "A jíròrò ìmọ̀ràn náà ní gbangba."
+      },
+      {
+        "number": 3,
+        "title": "Àkókò Ìdìbò",
+        "description": "Àwọn oní token dìbò gẹ́gẹ́ bí ìfipamọ́ wọn."
+      },
+      {
+        "number": 4,
+        "title": "Abajade àti Ìmúṣe",
+        "description": "Tí a bá fọwọ́si, smart contracts máa ṣe ayipada laifọwọyi."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Ìpínpin",
+    "titleBottom": "Ṣe Pataki",
+
+    "cardOneTitle": "Ìmúlòlùfẹ́",
+    "cardOneDescription": "Gbogbo ìpinnu wà ní gbangba.",
+
+    "cardTwoTitle": "Ìdájọ́ Ododo",
+    "cardTwoDescription": "Kò sí ẹnìkan ṣoṣo tí ń ṣàkóso nẹ́tíwọ́ọ̀kì.",
+
+    "cardThreeTitle": "Ohùn Àwùjọ",
+    "cardThreeDescription": "Àwọn oní token ló ń pinnu ọjọ́ iwájú.",
+
+    "cardFourTitle": "Àfarawà",
+    "cardFourDescription": "MST Chain ń dagbasoke pọ̀ pẹ̀lú àwùjọ."
+  },
+
+  "decidedSection": {
+    "titleTop": "Kí Ni A Lè Pinnu",
+    "titleBottom": "Nípasẹ̀ MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Ṣíṣe àtúnṣe ẹ̀san block." },
+      { "num": "02", "text": "Yíyí àìlànà validator padà." },
+      { "num": "03", "text": "Fífi dApps tuntun sílẹ̀ fún ìrànlọ́wọ́ ilolupo." },
+      { "num": "04", "text": "Pípa àtòjọ owó ìṣúná." },
+      { "num": "05", "text": "Fífìmọ̀ràn ìmúdàgba protocol." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Ìdìbò Rẹ,",
+    "titleBottom": "Ohùn Rẹ",
+
+    "steps": [
+      "Ní MST tokens.",
+      "So wallet rẹ pọ̀ mọ́ DAO portal.",
+      "Wo àwọn ìmọ̀ràn tí ń ṣiṣẹ́.",
+      "Dìbò."
+    ],
+
+    "buttonText": "Darapọ̀ mọ́ MST DAO"
+  }
+}

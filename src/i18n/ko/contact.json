@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "연락처 정보",
+
+    "descriptionLine1": "질문이 있거나 도움이 필요하신가요? 저희가 도와드리겠습니다!",
+    "descriptionLine2": "맞춤형 솔루션을 제공하는 전담 지원팀에 문의해 주세요. 여러분의 의견은 중요하며,",
+    "descriptionLine3": "저희는 언제나 메시지 하나로 연결되어 있습니다—지금 바로 연락해 주세요!",
+
+    "formTitle": "문의하기",
+
+    "fields": {
+      "fullName": "성명",
+      "email": "이메일",
+      "contact": "연락처",
+      "message": "메시지",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "메시지를 작성해 주세요..."
+    },
+
+    "errors": {
+      "fullNameRequired": "성명을 입력해 주세요",
+      "emailRequired": "이메일을 입력해 주세요",
+      "emailInvalid": "유효한 이메일을 입력해 주세요",
+      "contactRequired": "연락처 번호를 입력해 주세요",
+      "contactInvalid": "유효한 연락처 번호를 입력해 주세요",
+      "messageRequired": "메시지는 비워둘 수 없습니다"
+    },
+
+    "button": {
+      "sending": "전송 중...",
+      "submit": "메시지 남기기"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST 블록체인",
+        "description": "MST 블록체인에 대한 자주 묻는 질문 — 보안, 지갑, 토큰 및 지원."
+      },
+      "headingBadge": "자주 묻는 질문",
+      "headingTitle": "궁금한 점이 있으신가요? 저희가 답해드립니다.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "MST 블록체인이란 무엇인가요?",
+          "answer": "MST 블록체인은 인도의 첫 번째 레이어-1 블록체인으로, 빠르고 투명하며 신뢰할 수 있는 디지털 거래를 가능하게 설계된 안전한 탈중앙화 플랫폼입니다. 개인과 기업 모두가 블록체인 기술을 쉽게 활용할 수 있도록 합니다."
+        },
+        {
+          "id": "q2",
+          "question": "MST 블록체인은 안전한가요?",
+          "answer": "네. MST 블록체인은 고급 암호화 알고리즘과 탈중앙화 검증 구조를 기반으로 구축되어 모든 거래가 안전하고 위·변조가 불가능하며 해킹에 강합니다."
+        },
+        {
+          "id": "q3",
+          "question": "지갑은 어떻게 생성하나요?",
+          "answer": "MST를 사용하려면 호환되는 암호화폐 지갑이 필요합니다. MetaMask나 Trust Wallet과 같은 기존 지갑을 연결할 수 있습니다."
+        },
+        {
+          "id": "q4",
+          "question": "MST 토큰을 다른 지갑으로 전송할 수 있나요?",
+          "answer": "네, MST 토큰은 지원되는 모든 지갑 주소로 전송할 수 있습니다. 거래 손실을 방지하기 위해 올바른 주소를 복사했는지 반드시 확인하세요."
+        },
+        {
+          "id": "q5",
+          "question": "MST 블록체인은 규정을 어떻게 준수하나요?",
+          "answer": "MST는 사용자 개인정보를 보호하면서도 규제 기준을 충족하기 위해 KYC/AML 가이드라인과 투명한 거래 모니터링 시스템을 통합하고 있습니다."
+        },
+        {
+          "id": "q6",
+          "question": "MST는 다른 블록체인과 무엇이 다른가요?",
+          "answer": "MST는 빠른 속도, 낮은 거래 수수료, 높은 확장성, 친환경 합의 메커니즘에 중점을 두어 실제 사용 사례에 더욱 효율적이고 실용적입니다."
+        },
+        {
+          "id": "q7",
+          "question": "문제가 발생하면 어디에서 지원을 받을 수 있나요?",
+          "answer": "문의하기 페이지, 고객 지원 센터 또는 support@mstblockchain.com으로 이메일을 보내 지원팀에 연락하실 수 있습니다."
+        }
+      ]
+    }
+  }
+}

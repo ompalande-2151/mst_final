@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Yeniden Tanımlayalım",
+    "title2": "Geleceği",
+    "description": "Dijital dünyanın mevcut manzarası, çoğu zaman gücü az sayıda kişinin elinde toplayan, şeffaf olmayan sistemler ve sınırlı kontrolle gölgelenmiştir. MST Blockchain, gelişmiş kriptografik güvenlik ve gerçek veri sahipliğiyle kullanıcıların ve platformların birlikte geliştiği daha adil bir ekosistem oluşturma misyonundadır.",
+
+    "timeline": {
+      "title": "Zaman Çizelgesi",
+      "subtitle": "Yol Haritası",
+      "description": "Kavramsallaştırmadan lansmana kadar uzanan yol haritamızda, sorunsuz, verimli ve başarılı bir web sitesi geliştirme yolculuğu için sizi her aşamada yönlendiriyoruz.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "1. Çeyrek",
+          "description": "Kavramsallaştırma ve Fikir Geliştirme"
+        },
+        {
+          "id": "q2",
+          "quarter": "2. Çeyrek",
+          "description": "Şirket Kuruluşu ve Geliştirme Başlangıcı"
+        }
+      ]
+    }
+  }
+}

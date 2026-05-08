@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Build On MST Chain",
+      "description": {
+        "line1": "Ship faster, smarter — MST Chain’s developer-first protocols cut",
+        "line2": "complexity, not possibilities. From testnet to mainnet, your",
+        "line3": "dApp is live in record time."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "The MST Blockchain Grant Program for Web3 Engineers",
+    "title": "Chain Builders",
+    "description": "ChainBuilders is MST Blockchain’s flagship grant initiative, designed to back developers building decentralized applications, tools, and infrastructure on MST. Grants are awarded based on technical depth, architectural coherence, and relevance to the MST ecosystem.",
+    "button": "Explore Now"
+  },
+  "grantProgram": {
+    "heading": "Our Grant Program's",
+    "grantTracksTitle": "Grant Tracks:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Up to $50,000.00",
+        "description": "For developers initiating new ideas, side projects, or experimental protocols.",
+        "linkText": "Learn more",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Up to $100,000.00",
+        "description": "For projects that have moved beyond proof-of-concept. Ideal for testnet-ready applications,",
+        "linkText": "Learn more",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Up to $500,000.00",
+        "description": "Reserved for production-ready systems and mature teams. Prioritizes high-throughput dApps,",
+        "linkText": "Learn more",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "All grants are milestone-driven and technically reviewed by MST’s governance and engineering panel."
+  },
+  "redefineFuture": {
+    "headingLine1": "Let's Redefine",
+    "headingLine2": "The Future",
+    "card1": {
+      "title": "Learn to Build",
+      "description": "Access documentation, starter templates, and tutorials designed to get you coding fast."
+    },
+    "card2": {
+      "title": "Get Testnet Coins",
+      "description": "Use our Faucet to receive MST testnet coins—enough to deploy, iterate, and simulate real-world conditions."
+    },
+    "card3": {
+      "title": "Deploy to Testnet",
+      "description": "Push your smart contracts and dApp logic onto MST Testnet. Validate logic, performance, and interactions with live nodes"
+    },
+    "card4": {
+      "title": "Learn to Build",
+      "description": "Access documentation, starter templates, and tutorials designed to get you coding fast."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "From Sign-Up to",
+    "headingLine2": "Rewards in Minutes",
+    "steps": [
+      {
+        "title": "Create Account",
+        "description": "Sign Up On Our Portal And Complete KYC Verification."
+      },
+      {
+        "title": "Make Payment",
+        "description": "Pay Securely in Your Preferred Currency."
+      },
+      {
+        "title": "Own Your Fraction",
+        "description": "After confirmation, On-chain ownership & validator rewards."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Secure Your Fraction",
+    "titleLine2": "Today",
+    "descriptionLine1": "Validator node fractions are limited. Once sold out, rewards are",
+    "descriptionLine2": "distributed to the holders — permanently recorded on-chain.",
+    "button": "Buy Now"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Blockchain Rewards",
+    "titleLine2": "Without Technical Barriers",
+    "point1": "No command line, no complex software setup.",
+    "point2_part1": "Manage your fractions and rewards via a ",
+    "point2_linkText": "simple web dashboard.",
+    "point3": "Monitor validator performance, rewards, and payout history instantly."
+  },
+  "whyFractional": {
+    "titleLine1": "Why Fractional",
+    "titleLine2": "Validators?",
+    "feature1": "No expensive hardware or 24/7 uptime requirements.",
+    "feature2": "Start small — purchase as little as 1 fraction.",
+    "feature3": "Fully on-chain ownership with transparent reward distribution.",
+    "feature4": "Receive a share of 200 MST block rewards per validated block.",
+    "mobileFeature1": "Fully on-chain ownership with transparent reward distribution.",
+    "mobileFeature2": "Start small — purchase as little as 1 fraction.",
+    "mobileFeature3": "Fully on-chain ownership with transparent reward distribution.",
+    "mobileFeature4": "Receive a share of 200 MST block rewards per validated block."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Own a Piece of MST Blockchain",
+      "descriptionLines1": "Start receiving validator rewards by owning a fraction of a",
+      "descriptionLines2" :"node — no hardware, no coding required.",
+      "cta": "Buy Now"
+    },
+  
+   "rewardsSection": {
+      "titleLines1": "From Sign-Up to",
+       "titleLines2":    "Rewards in Minutes",
+      
+      "steps": [
+        {
+          "id": "1",
+          "title": "Create Account",
+          "description": "Sign up on our portal and complete KYC verification.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Make Payment",
+          "description": "Pay securely in your preferred currency.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Own Your Fraction",
+          "description": "After confirmation, get on-chain ownership and validator rewards.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+     "whyFractionalSection": {
+      "titleLines1": "Why Fractional",
+      "titleLines2": "Validators?",
+     
+      "features": [
+        {
+          "text": "No expensive hardware or 24/7 uptime requirements.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Start small — purchase as little as 1 fraction.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Fully on-chain ownership with transparent reward distribution.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Receive a share of 200 MST block rewards per validated block.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Fully on-chain ownership with transparent reward distribution.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Start small — purchase as little as 1 fraction.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Fully on-chain ownership with transparent reward distribution.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Receive a share of 200 MST block rewards per validated block.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+      "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Blockchain Rewards",
+      "titleLine2": "Without Technical Barriers",
+     "point1": {
+        "text": "No command line, no complex software setup."
+      },
+      "point2": {
+        "text": "Manage your fractions and rewards via a",
+        "highlight": "simple web dashboard."
+      },
+      "point3": {
+        "text": "Monitor validator performance, rewards, and payout history instantly."
+      }
+     
+    },
+
+     "secureFractionSection": {
+      "titleLine1": "Secure Your Fraction",
+      "titleLine2": "Today",
+      "descriptionLine1": "Validator node fractions are limited. Once sold out, rewards are",
+      "descriptionLine2": "distributed to the holders — permanently recorded on-chain.",
+      "buttonText": "Buy Now"
+    }
+}
+}

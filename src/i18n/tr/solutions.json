@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "MST Geliştirici",
+    "mstDeveloperAdvantages2": "Avantajları",
+    "keyApplicationsPlugAndPlay": "Temel Uygulamalar ve Tak-Çalıştır Çözümler",
+    "next": "Sonraki",
+    "previous": "Önceki"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Perakende, Ticaret ve Tedarik Zinciri",
+        "description": "MST Blockchain; şeffaflık, güven ve hız sağlayarak perakende, ticaret ve tedarik zincirlerini dönüştürür. Sevkiyatların takibinden ödemelerin ve sadakat programlarının otomasyonuna kadar işletmeler operasyonlarını modernleştirir ve müşterilerini memnun eder."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "Mağazalar, depolar ve ödemeler genelinde güvenli anahtar yönetimi için SARAL."
+        },
+        {
+          "title": "WASMify",
+          "text": "Zincir dışı, cihaz üzerinde işlem için WASMify — gerçek zamanlı stok güncellemeleri ve ödeme doğrulaması."
+        },
+        {
+          "text": "Tedarik zinciri takibi, sipariş doğrulama ve işlem sistemlerinin entegrasyonu için tak-çalıştır protokoller."
+        }
+      ],
+      "features": [
+        {
+          "text": "Ödeme Çözümleri: Anında, Denetlenebilir ve Düşük Maliyetli İşlemler."
+        },
+        {
+          "text": "Doküman Yönetimi: Faturalar, Sevkiyat Kayıtları ve Sertifikaların Değiştirilemez Şekilde Saklanması."
+        },
+        {
+          "text": "Ürün Menşei: Kaynağın Doğrulanması ve Yaşam Döngüsünün Takibi."
+        },
+        {
+          "text": "Sadakat ve Ödül Programları: Tüketiciler İçin Blockchain Destekli Ödüller."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFT’ler, Sanat ve Kültür",
+        "description": "MST; yaratıcıların ve kültürel kuruluşların dijital varlıkları tokenize etmesini, doğrulamasını ve gelir elde etmesini sağlarken menşei ve özgünlüğü korur."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Tak-çalıştır NFT protokolleri, pazar yeri ve galeri oluşturmayı hızlandırır."
+        },
+        {
+          "text": "Minimum kurulumla açık artırmalar, koleksiyonlar ve dijital galerileri kolayca entegre edin."
+        },
+        {
+          "text": "Esnek mimari, zincir dışı ve zincir üzeri işlemlerin sorunsuz çalışmasını sağlar."
+        }
+      ],
+      "features": [
+        {
+          "text": "NFT’lerin basımı, alım-satımı ve parçalı sahipliği."
+        },
+        {
+          "text": "Etkinlik biletleri ve koleksiyon ürünleri."
+        },
+        {
+          "text": "Güvenli menşei sunan dijital müzeler ve sanat galerileri."
+        },
+        {
+          "text": "Yaratıcılar ile izleyiciler arasında oyunlaştırılmış etkileşimler."
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Merkeziyetsiz Finans (DeFi)",
+        "description": "MST; kredi verme, borçlanma, tokenize varlıklar ve merkeziyetsiz borsaları kapsayan esnek, şeffaf ve güvenli finansal uygulamalar geliştirilmesini sağlar."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Önceden yapılandırılmış finansal protokoller geliştirme süresini kısaltır."
+        },
+        {
+          "text": "Modüler sistemler; özel kredi, staking veya token takas çözümleri oluşturmayı mümkün kılar."
+        },
+        {
+          "text": "Yüksek performans, ölçeklenebilirlik ve güvenli işlemler için optimize edilmiştir."
+        },
+        {
+          "text": "DeFi işlemlerini destekleyen özel cüzdan."
+        }
+      ],
+      "features": [
+        {
+          "text": "Kredi verme ve borçlanma platformları."
+        },
+        {
+          "text": "Varlık tokenizasyonu ve parçalı sahiplik."
+        },
+        {
+          "text": "Merkeziyetsiz borsalar (DEX) ve stablecoin platformları."
+        },
+        {
+          "text": "Ödeme ağ geçitleri ve mikrofinans çözümleri."
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Kurumsal Tüketici Uygulamaları",
+        "description": "MST Blockchain; müşteri etkileşimi, doküman yönetimi ve dijital kimlik çözümleri için güvenli, ölçeklenebilir ve kullanıcı dostu uygulamalar geliştirilmesini sağlar."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Kimlik doğrulama, doküman iş akışları ve sadakat programları için kullanıma hazır modüller."
+        },
+        {
+          "text": "Modüler ve ölçeklenebilir mimari, hem kurumsal hem de tüketici ihtiyaçlarını destekler."
+        },
+        {
+          "text": "Geliştiriciler altyapı yerine inovasyona odaklanabilir."
+        }
+      ],
+      "features": [
+        {
+          "text": "Güvenli mesajlaşma ve iş birliği uygulamaları."
+        },
+        {
+          "text": "Doküman doğrulama ve noterlik hizmetleri."
+        },
+        {
+          "text": "Dijital kimlik ve KYC çözümleri."
+        },
+        {
+          "text": "Blockchain ödemeleriyle entegre müşteri sadakat programları."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Kurumlar ve Sermaye Piyasaları",
+        "description": "MST Blockchain; şeffaf, güvenli ve verimli ticaret, mutabakat ve varlık yönetimi araçları sunarak finansal kurumları modernleştirir."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Tak-çalıştır protokoller, ticaret, raporlama ve mutabakat çözümlerinin geliştirilmesini hızlandırır."
+        },
+        {
+          "text": "Modüler ve ölçeklenebilir mimari, hem kurumsal hem de tüketici ihtiyaçlarını destekler."
+        },
+        {
+          "text": "Güvenli ve ölçeklenebilir mimari, kurumsal seviyede operasyonları destekler."
+        }
+      ],
+      "features": [
+        {
+          "text": "Tokenize edilmiş menkul kıymetler ve dijital varlıklar."
+        },
+        {
+          "text": "Sınır ötesi ödemeler ve mutabakat sistemleri."
+        },
+        {
+          "text": "Uyumluluk, raporlama ve doküman yönetimi."
+        },
+        {
+          "text": "Parçalı sahiplik ve yatırım platformları."
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Perakende Ticaret ve Tedarik Zinciri için Blockchain | MST Blockchain Çözümleri",
+      "description": "MST Blockchain ile perakende ve tedarik zinciri operasyonlarını dönüştürün — Layer 1 üzerinde şeffaf takip, gerçek ürün doğrulaması ve lojistik otomasyonu.",
+      "keywords": "perakende blockchain, tedarik zinciri yönetimi, MST Blockchain, ürün özgünlüğü, lojistik otomasyonu, Layer 1 platformu"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFT’ler, Sanat ve Kültür | MST Blockchain Çözümleri",
+      "description": "MST Blockchain’in Layer 1 altyapısıyla güvenli NFT basımı, menşei ve kültürel koruma ile sanatçıları ve koleksiyoncuları güçlendirin.",
+      "keywords": "NFT’ler, blockchain sanatı, kültür, MST Blockchain, NFT basımı, menşei, dijital varlıklar, Layer 1 platformu"
+    },
+    "decentralized-finance": {
+      "title": "Merkeziyetsiz Finans (DeFi) | MST Blockchain Çözümleri",
+      "description": "MST Blockchain ile DeFi inovasyonundan yararlanın: finans, kredi ve varlık yönetimi için hızlı, güvenli ve şeffaf Layer 1 ekosistemi.",
+      "keywords": "DeFi, MST Blockchain, merkeziyetsiz finans, Layer 1 platformu, kredi, varlık yönetimi, güvenli blockchain"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Kurumsal ve Tüketici Uygulamaları | MST Blockchain Çözümleri",
+      "description": "Layer 1 teknolojisiyle MST Blockchain kullanarak güvenli, ölçeklenebilir kurumsal tüketici uygulamaları ve pazar yerleri oluşturun.",
+      "keywords": "kurumsal blockchain, tüketici uygulamaları, MST Blockchain, Layer 1 Hindistan, güvenli pazar yerleri, iş uygulamaları"
+    },
+    "institution-and-capital-markets": {
+      "title": "Kurumlar ve Sermaye Piyasaları | MST Blockchain Çözümleri",
+      "description": "Hızlı mutabakat ve uyumluluk için MST Blockchain’in güvenli ve şeffaf Layer 1 platformunu kullanarak sermaye piyasalarını modernleştirin.",
+      "keywords": "sermaye piyasaları blockchain, kurumsal blockchain, MST Blockchain, varlık akışları, uyumluluk, hızlı mutabakat, Layer 1"
+    }
+  }
+}

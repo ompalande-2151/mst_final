@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "Ike AI",
+    "title2": "Ebe Blockchain Na-ezukọ",
+    "title3": "Ọdịnihu."
+  },
+
+  "ecosystemPartner": {
+    "title": "Onye Mmekọrịta Usoro MST",
+    "heading1": "Ikwado Mkpebi E Kewapụtara",
+    "heading2": "Site na",
+    "heading3": "Validator",
+    "description": "Validators na MST Blockchain na-arụ ọrụ dị oke mkpa site n’ịkwado azụmahịa na ichekwa netwọk. Site na isonye na consensus, ha na-eme ka decentralization sie ike ma gbochie censorship, na-eme ka ọrụ gaa nke ọma. Validators na-enweta nrite site na mmemme nrite node maka nkwenye block na incentives staking, na-eme ka arụmọrụ netwọk na ntụkwasị obi sie ike.",
+    "cta": "Chọpụta Uru"
+  },
+
+  "netizensSection": {
+    "badge": "Ọdịnihu E Wuru N’elu Ntụkwasị Obi na Uru Otu",
+    "title1": "Netizens",
+    "title2": "Ịhazigharị",
+    "title3": "Njem Gị.",
+    "description": "Banye n’ala dijitalụ ebe nwe na njikwa akụrụngwa gị bụ isi. Site na MST Blockchain, netizens nwere ike iji ike nchedo cryptographic mee ka akụrụngwa dijitalụ ha dị nchebe ma dịkwa mfe ịnweta site na usoro SARAL ọhụrụ anyị. Ọnọdụ a na-ebute ododo na nghọta doro anya, na-etinye ndị ọrụ n’etiti azụmahịa ọ bụla. Nwee udo nke obi n’ịmara na mmekọrịta gị dị nchebe ma na ị nwere ike itinye aka n’ụwa dijitalụ n’usoro gị."
+  },
+
+  "platformsSection": {
+    "badge": "Mee Ka Dandamali Gị Sie Ike Site na MST Blockchain",
+    "title1": "Dandamali Dijitalụ",
+    "title2": "Ka O Too,",
+    "title3": "Ngwa Ngwa & Amamihe",
+    "description": "MST Blockchain na-agbanwe dandamali dijitalụ site n’ịnye akụrụngwa dị nchebe na nke a kesaara ekesa nke na-eme ka nghọta na arụmọrụ bawanye n’ọtụtụ ụlọ ọrụ. Site na njikwa supply chain ruo na real estate, ahụike, na tokenization n’ezi ụwa, MST na-eme ka azụmahịa bụrụ nke a pụrụ ịlele. Ledger ya na-enweghị ike ịgbanwe na-ekwe nkwa izi ezi data, na-ewepụ mkpa maka audits nke ndị ọzọ ma na-ebelata ihe ize ndụ ọrụ. Site n’itinye MST, dandamali dijitalụ nwere ike imeziwanye ecosystems ha maka scalability, ntụkwasị obi, na nnweta ziri ezi, na-ewu ntọala maka mmepe ọhụụ n’ụwa dijitalụ.",
+    "cta": "Mụta Ihe Karịa"
+  },
+
+  "pathSection": {
+    "title1": "Ụzọ Gị Si Ruo",
+    "title2": "Ọdịnihu E Kewapụtara",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Mụta Iwu",
+        "description": "Nweta documentation, starter templates, na tutorials e mere iji mee ka ị malite ide koodu ngwa ngwa."
+      },
+      {
+        "id": "s2",
+        "title": "Nweta Ego Testnet",
+        "description": "Jiri Faucet anyị nata ego MST testnet—zuru oke maka deploy, iteration, na ịnwale ọnọdụ ụwa n’eziokwu."
+      },
+      {
+        "id": "s3",
+        "title": "Deploy na Testnet",
+        "description": "Tinye smart contracts na dApp logic gị na MST Testnet. Nyochaa logic, arụmọrụ, na mmekorita na nodes dị ndụ."
+      },
+      {
+        "id": "s4",
+        "title": "Deploy na Mainnet",
+        "description": "Mgbe emechara ịnwale, ị dị njikere ịga ndụ. Deploy n’enweghị nsogbu na MST Mainnet ma mee ka ọrụ gị dịrị ụwa niile."
+      }
+    ]
+  }
+}

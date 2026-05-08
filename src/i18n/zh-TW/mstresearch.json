@@ -1,0 +1,119 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Advancing Blockchain Through",
+    "titleLine2": "Knowledge & Innovation",
+    "description": "The MST Research Program is designed to bring together researchers, academics, and innovators who want to explore the next frontier of blockchain technology. By fostering collaboration between universities, research labs, and industry experts, we aim to push the boundaries of decentralized systems and create solutions for real-world adoption."
+  },
+
+
+  "whatWeFocus": {
+    "titleLine1": "What We Focus",
+    "titleLine2": "On",
+    "items": [
+      {
+        "title": "Core Blockchain Research",
+        "description": "Consensus, scalability, interoperability, and security enhancements."
+      },
+      {
+        "title": "Applied Research",
+        "description": "Real-world adoption in finance, supply chain, gaming, retail, and public infrastructure."
+      },
+      {
+        "title": "Cross-Disciplinary Studies",
+        "description": "Exploring blockchain alongside AI, IoT, cybersecurity, and governance models."
+      },
+      {
+        "title": "Policy & Governance",
+        "description": "Researching frameworks that balance decentralization with compliance and regulation."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Who Can Join",
+    "cards": [
+      {
+        "title": "Universities & Colleges",
+        "description": "Faculty and students who want to research blockchain concepts and applications."
+      },
+      {
+        "title": "Independent Researchers",
+        "description": "Individuals passionate about advancing blockchain theory and practice."
+      },
+      {
+        "title": "Industry Experts",
+        "description": "Professionals bringing practical challenges and sector insights for applied research."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Program Benefits",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Research Grants & Funding",
+        "description": "Support for approved projects and academic studies."
+      },
+      {
+        "number": 2,
+        "title": "Collaboration Opportunities",
+        "description": "Partner with MST Foundation, industry leaders, and global researchers."
+      },
+      {
+        "number": 3,
+        "title": "Publication Support",
+        "description": "Showcase your research in MST journals, reports, and global conferences."
+      },
+      {
+        "number": 4,
+        "title": "Early Access",
+        "description": "Work with MST Testnet, developer tools, and emerging protocols."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "How It Works",
+    "steps": [
+      {
+         "number": 1,
+        "title": "Submit your research proposal via the MST Community Hub."
+      },
+      {
+         "number": 2,
+        "title": "Selected applicants receive mentorship, resources, and access to MST infrastructure."
+      },
+      {
+         "number": 3,
+        "title": "Conduct research and collaborate with other experts."
+      },
+      {
+         "number": 4,
+        "title": "Publish findings and contribute to the growth of MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Why Join?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Influence the direction of next-generation blockchain technology."
+      },
+      {
+        "number": "/02",
+        "text": "Bridge the gap between theory and real-world adoption."
+      },
+      {
+        "number": "/03",
+        "text": "Build credibility as a thought leader in the MST ecosystem."
+      },
+      {
+        "number": "/04",
+        "text": "Be part of a global network driving decentralized innovation."
+      }
+    ]
+  }
+}

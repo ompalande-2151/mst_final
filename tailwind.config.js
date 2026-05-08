@@ -1,0 +1,255 @@
+module.exports = {
+  content: ["./src/**/*.{html,js,jsx,ts,tsx}", "./public/**/*.{html,js}"],
+  darkMode: "class",
+  theme: {
+    extend: {
+      letterSpacing: {
+        "-003": "-0.003em",
+      },
+      backgroundImage: {
+        "btn-bg": "linear-gradient(to right, #5A0101, #171212, #000000)",
+        "btn-hover": "linear-gradient(to right, #5A0101, #171212, #FFFFFF)",
+      },
+      borderImage: {
+        "custom-gradient-border":
+          "linear-gradient(90deg, rgba(230,230,230,0.23) 0%, rgba(179,179,179,0.23) 50%, rgba(154,154,154,0.23) 75%, rgba(179,179,179,0.23) 87.5%, rgba(230,230,230,0.23) 100%) 1",
+      },
+      keyframes: {
+        redWhitePulse: {
+          "0%, 100%": { color: "#ffffff" },
+          "50%": { color: "#EE0000" },
+        },
+        borderLoop: {
+          "0%": { backgroundPosition: "50% 100%" },
+          "25%": { backgroundPosition: "100% 50%" },
+          "50%": { backgroundPosition: "50% 0%" },
+          "75%": { backgroundPosition: "0% 50%" },
+          "100%": { backgroundPosition: "50% 100%" },
+        },
+        aiGlow: {
+          "0%, 100%": {
+            boxShadow: `
+              inset 0 0 6px rgba(255, 0, 0, 0.2),
+              0 2px 10px rgba(255, 0, 0, 0.25),
+              0 0 6px rgba(255, 0, 0, 0.3)
+            `,
+          },
+          "50%": {
+            boxShadow: `
+              inset 0 0 8px rgba(255, 0, 0, 0.3),
+              0 3px 14px rgba(255, 0, 0, 0.4),
+              0 0 8px rgba(255, 0, 0, 0.4)
+            `,
+          },
+        },
+        "wave-scroll": {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
+        bounceCustom: {
+          "0%": {
+            transform: "translateY(0%)",
+            animationTimingFunction: "cubic-bezier(0.33, 0, 0.67, 1)",
+          },
+          "10%": { transform: "translateY(-130%)" },
+          "20%": { transform: "translateY(0%)" },
+          "30%": { transform: "translateY(-80%)" },
+          "40%": { transform: "translateY(0%)" },
+          "50%": { transform: "translateY(-50%)" },
+          "60%": { transform: "translateY(0%)" },
+          "70%": { transform: "translateY(-15%)" },
+          "80%": { transform: "translateY(0%)" },
+          "90%": { transform: "translateY(-5%)" },
+          "100%": { transform: "translateY(0%)" },
+        },
+        rotateBorder: {
+          "0%": { "--border-angle": "360deg" },
+          "100%": { "--border-angle": "0deg" },
+        },
+      },
+      animation: {
+        borderLoop: "borderLoop 6s linear infinite",
+        "ai-glow": "aiGlow 2.5s ease-in-out infinite",
+        borderRotate: "rotateBorder 8s linear infinite",
+        "wave-scroll": "wave-scroll 15s linear infinite",
+        bounceCustom: "bounceCustom 7.5s infinite",
+        "red-white-pulse": "redWhitePulse 1s ease-in-out",
+      },
+      fontFamily: {
+        montserrat: ["Montserrat", "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
+        josefin: ["Josefin", "sans-serif"],
+        work: ["Work Sans", "sans-serif"],
+        generalSans: ["General Sans", "sans-serif"],
+        space: ["Space Grotesk", "sans-serif"],
+        ABeeZee: ["ABeeZee", "sans-serif"],
+        adLam: ["ADLaM Display", "system-ui"],
+        glancyr: ["Glancyr", "sans-serif"],
+        sfPro: ["Sf Pro", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
+        abeezee: ["Abeezee", "sans-serif"],
+        satoshi: ["Satoshi", "sans-serif"],
+        grotesk: ["Space Grotesk", "sans-serif"],
+        orbitron: ["Orbitron", "sans-serif"],
+        touche: ["Touche", "sans-serif"],
+      },
+      boxShadow: {
+        "red-right-bottom": "4px 4px 0px rgba(255, 0, 0, 0.7)",
+        "white-right-bottom": "4px 4px 0px rgba(255, 255, 255, 1)",
+        "white-shadow": "3px 3px 0px #ffffff",
+        "red-shadow": "8px 8px 0px #EE0000",
+        "red-b-shadow": "0px 8px 0px  #EE0000",
+        "gray-shadow": "8px 8px 0px #7C7C7C",
+      },
+      fontSize: {
+        10: "10px",
+        12: "12px",
+        13: "13px",
+        14: "14px", // ✅ ek hi bar rakha
+        15: "15px", // ✅ ek hi bar rakha
+        16: "16px",
+        17: "17px",
+        18: "18px",
+        20: "20px",
+        22: "22px",
+        24: "24px",
+        26: "26px",
+        28: "28px",
+        36: "36px",
+        42: "42px",
+        46: "46px",
+        76: "76px",
+      },
+
+      primary: {
+        // New design colors start
+        red: "#FF0000", //red main heading color
+        100: "#590000",
+        200: "#FF0000",
+        300: "#660000",
+        400: "#CCCCCC",
+        // New design color end
+      },
+      colors: {
+        primary: {
+          red: "#FF0000",
+          // 100: "#0C0C0C",
+          // 200: "#EE0000",
+          // 300: "#6D5AE6",
+          // 400: "#1BCE93",
+          100: "#590000",
+          200: "#FF0000",
+          300: "#660000",
+          400: "#CCCCCC",
+          500: "#FFFFFF",
+          600: "#ffffff14",
+          700: "#F9B223",
+          800: "#ECECEC",
+          900: "#B1B1B5",
+          1000: "#70798B",
+          1100: "#2B3541",
+          1200: "#FF0000", //red
+        },
+        grey: {
+          white: "#FFFFFF",
+          primary: "#323130",
+          secondary: "#605E5C",
+          disabled: "#A19F9D",
+          body: "#EDEBE9",
+          input: "#8A8886",
+          hover: "#323130",
+          dashboard: "#212529",
+          10: "#FAF9F8",
+          20: "#F3F2F1",
+          30: "#EDEBE9",
+          40: "#E1DFDD",
+          50: "#D2D0CE",
+          60: "#C8C6C4",
+          90: "#A19F9D",
+          130: "#605E5C",
+          150: "#3B3A39",
+          160: "#323130",
+          190: "#201F1E",
+          200: "#585858",
+          210: "#919EAB",
+        },
+        theme: {
+          primary: "#244C87",
+          secondary: "#295392",
+          ternary: "#9DB7D9",
+          lighter: "#D0E0F3",
+          darker: "#06b6d4",
+          dark: "#0592aa",
+          light: "#9be2ee",
+          tertiary: "#38c5dd",
+          lighteralt: "#f0f9ff",
+          text: "#636363",
+          text2: "#7A7A7A",
+        },
+        red: {
+          light: "#FDE7E9",
+          dark: "#A80000",
+        },
+        green: {
+          light: "#DFF6DD",
+          dark: "#107C10",
+        },
+        yellow: {
+          light: "#FED9CC",
+          dark: "#D5B031",
+        },
+        blue: {
+          light: "#E3EFF9",
+          dark: "#1890FF",
+          default: "#06b6d4",
+        },
+        overlay: {
+          light: "#F7F7F7",
+          dark: "#919191",
+        },
+        status: {
+          error: "#A4262C",
+        },
+      },
+      borderRadius: {
+        20: "20px",
+      },
+    },
+    screens: {
+      xs: "400px",
+      sm: "	640px",
+      psm: "640px",
+      tablet: "768px",
+      md: "768px",
+      pmd: "992px",
+      lg: "1024px",
+      lg1: "1100px",
+      plg: "1200px",
+      "2lg": "1280px",
+      xl: "1366px",
+      pxl: "1440px",
+      xxl: "1500px",
+      "2xl": "1536px",
+      pxxl: "1700px",
+      // wsm: "640px",
+      // wmd: "768px",
+      // wlg: "1024px",
+      // w2lg: "1280px",
+      // wxl: "1366px",
+      // wxxl: "1500px",
+      // w2xl: "1536px", // ✅ custom alias rakha, default wala hata diya
+      // w3xl: "1700px"
+    },
+    container: {
+      center: true,
+      padding: {
+        DEFAULT: "1rem",
+        sm: "2rem",
+        lg: "4rem",
+        xl: "5rem",
+        "2xl": "6rem",
+      },
+    },
+  },
+  plugins: [],
+};

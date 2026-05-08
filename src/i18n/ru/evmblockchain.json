@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity — основа смарт-контрактов",
+      "titleLine2": "на цепочке MST",
+      "descriptionLine1": "Язык программирования, который оживляет",
+      "descriptionLine2": "децентрализованные приложения."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Язык смарт-",
+      "titleLine2": "контрактов",
+
+      "card1": {
+        "text": "Solidity — самый широко используемый язык программирования для создания смарт-контрактов на блокчейнах, совместимых с Ethereum, включая MST Chain.",
+        "highlight": "смарт-контрактов на",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Это высокоуровневый объектно-ориентированный язык, вдохновлённый JavaScript, Python и C++.",
+        "highlight": "высокоуровневый объектно-ориентированный язык",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Код Solidity компилируется в байткод EVM, который исполняется в блокчейне.",
+        "highlight": "байткод EVM",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Знакомо, совместимо и",
+      "titleLine2": "удобно для разработчиков",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "Совместимо с EVM",
+          "description": "Контракты, написанные для Ethereum, работают на MST Chain без изменений."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Большое сообщество разработчиков",
+          "description": "Проще найти поддержку, инструменты и открытый исходный код."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Безопасно и проверено",
+          "description": "Используется ведущими блокчейнами, такими как Ethereum, BNB Chain и Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Богатые библиотеки",
+          "description": "Доступ к фреймворкам, таким как OpenZeppelin, для безопасных шаблонов контрактов."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Давайте переосмыслим",
+    "titleLine2": "будущее",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Платформы",
+        "title2": "децентрализованных финансов (DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Токен-стандарты (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Системы DAO-управления",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT-маркетплейсы",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Игровые и метавселенные",
+        "title2": "приложения",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Начните путь смарт-контрактов",
+    "para": "Независимо от того, новичок вы или опытный разработчик, эти ресурсы помогут вам освоить Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Официальная документация Solidity",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity на примерах",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Документация для разработчиков Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Лучшие практики смарт-контрактов",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Разверните свой первый",
+    "titleLine2": "смарт-контракт",
+
+    "descriptionLine1": "Цепочка MST полностью поддерживает Solidity. Вы можете развертывать контракты напрямую",
+    "descriptionLine2Prefix": "используя такие инструменты, как",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "или",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— все они подключаются к",
+    "descriptionLine4": "RPC-эндпоинту MST.",
+
+    "ctaButton": "Начать разработку на MST Chain"
+  }
+}

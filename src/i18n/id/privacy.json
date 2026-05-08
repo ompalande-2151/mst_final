@@ -1,0 +1,116 @@
+{
+  "title": "Kebijakan Privasi",
+  "effectiveDate": "Tanggal Berlaku: 1 Oktober 2024",
+
+  "intro": "Di {{company}} (\"kami,\" \"kita,\" atau \"milik kami\"), privasi dan keamanan informasi pribadi Anda adalah prioritas utama kami. Kebijakan Privasi ini menjelaskan cara kami mengumpulkan, menggunakan, melindungi, dan mengungkapkan informasi Anda, serta hak-hak Anda berdasarkan undang-undang perlindungan data yang berlaku, termasuk General Data Protection Regulation (GDPR). Dengan menggunakan situs web kami ({{website}}) dan menggunakan layanan kami, Anda menyetujui praktik yang diuraikan dalam Kebijakan Privasi ini.",
+
+  "section1": {
+    "title": "1. Informasi yang Kami Kumpulkan",
+
+    "sub1": {
+      "title": "1.1 Informasi yang Anda Berikan Secara Langsung",
+      "content": "Kami mengumpulkan informasi saat Anda mengunjungi situs web kami atau menggunakan layanan kami, termasuk detail kontak seperti nama, alamat email, dan informasi lain yang Anda berikan untuk menerima pembaruan atau mengajukan pertanyaan tentang Proyek kami. Kami juga mengumpulkan informasi pembayaran, alamat dompet, dan detail transaksi yang diperlukan untuk memfasilitasi serta mencatat pembelian Anda."
+    },
+
+    "sub2": {
+      "title": "1.2 Informasi yang Dikumpulkan Secara Otomatis",
+      "intro": "Saat Anda berinteraksi dengan situs web kami, kami secara otomatis mengumpulkan informasi teknis:",
+      "device": "Data Perangkat dan Penggunaan — Kami mengumpulkan informasi tentang perangkat Anda, jenis browser, alamat IP, dan pola penggunaan di situs web kami. Data ini membantu kami menganalisis lalu lintas dan meningkatkan pengalaman penelusuran Anda.",
+      "cookies": "Cookie dan Teknologi Pelacakan — Situs web kami menggunakan cookie untuk mengingat preferensi Anda, mengoptimalkan fungsi, dan menganalisis kinerja situs. Anda dapat mengelola cookie melalui pengaturan browser Anda. Untuk informasi lebih lanjut tentang penggunaan cookie kami, silakan lihat Kebijakan Cookie kami."
+    },
+
+    "sub3": {
+      "title": "1.3 Informasi dari Pihak Ketiga",
+      "content": "Untuk mematuhi persyaratan regulasi, kami dapat memperoleh data tambahan melalui penyedia pihak ketiga untuk keperluan KYC (Know Your Customer) dan AML (Anti-Money Laundering), jika berlaku."
+    }
+  },
+
+  "section2": {
+    "title": "2. Tujuan dan Dasar Hukum Pemrosesan Data",
+    "intro": "Kami memproses data pribadi berdasarkan beberapa dasar hukum yang diuraikan oleh GDPR:",
+    "points": [
+      "Pemrosesan diperlukan untuk memenuhi kewajiban kami saat Anda membeli Node atau mengakses layanan kami.",
+      "Kami dapat memproses data Anda untuk mematuhi kewajiban hukum dan regulasi, termasuk peraturan AML dan KYC.",
+      "Kami dapat menggunakan data Anda untuk meningkatkan fungsionalitas situs web, menganalisis tren pengguna, dan meningkatkan keamanan. Kepentingan sah kami mencakup perlindungan keamanan layanan dan peningkatan penawaran kami.",
+      "Untuk komunikasi pemasaran opsional, kami mengandalkan persetujuan eksplisit Anda. Anda dapat menarik persetujuan kapan saja dengan menghubungi kami atau menggunakan opsi berhenti berlangganan dalam komunikasi kami."
+    ]
+  },
+
+  "section3": {
+    "title": "3. Cara Kami Menggunakan Informasi Anda",
+    "intro": "Kami menggunakan informasi yang kami kumpulkan untuk:",
+    "points": [
+      "Memfasilitasi pembelian dan pengelolaan Node serta akses ke jaringan MST Blockchain.",
+      "Meningkatkan situs web kami, mengoptimalkan pengalaman pengguna, dan menganalisis kinerja situs.",
+      "Memastikan kepatuhan terhadap kewajiban hukum dan regulasi (misalnya kepatuhan AML/KYC).",
+      "Menanggapi pertanyaan, memberikan dukungan pelanggan, dan memberi tahu Anda tentang pembaruan proyek.",
+      "Mengirimkan komunikasi pemasaran jika Anda telah memberikan persetujuan. Anda dapat berhenti kapan saja."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Berbagi dan Pengungkapan Informasi Anda",
+    "intro": "Kami berkomitmen untuk melindungi privasi Anda dan tidak menjual atau memperdagangkan informasi pribadi Anda. Namun, kami dapat membagikan data dalam kondisi berikut:",
+    "points": [
+      "Mitra pihak ketiga yang membantu pemrosesan pembayaran dan kepatuhan regulasi.",
+      "Pengungkapan kepada otoritas regulasi atau badan hukum sebagaimana diwajibkan oleh hukum.",
+      "Pengalihan data dalam hal terjadi merger, akuisisi, atau penjualan aset."
+    ]
+  },
+
+  "section5": {
+    "title": "5. Langkah-Langkah Keamanan Data",
+    "content": "Kami menerapkan langkah-langkah standar industri untuk melindungi data Anda, termasuk enkripsi, server aman, dan kontrol akses. Transaksi blockchain bersifat publik dan tidak dapat diubah. Pengguna wajib melindungi kunci pribadi mereka, karena kehilangan kunci dapat mengakibatkan hilangnya akses ke Node."
+  },
+
+  "section6": {
+    "title": "6. Transfer Data Internasional",
+    "content": "Informasi Anda dapat disimpan atau diproses di luar negara tempat tinggal Anda. Kami memastikan perlindungan yang sesuai dengan GDPR untuk transfer internasional."
+  },
+
+  "section7": {
+    "title": "7. Retensi Data",
+    "content": "Kami menyimpan data pribadi hanya selama diperlukan dan menghapus atau menganonimkan data secara aman ketika tidak lagi dibutuhkan."
+  },
+
+  "section8": {
+    "title": "8. Hak Anda Berdasarkan GDPR",
+    "intro": "Berdasarkan GDPR, pengguna memiliki hak-hak berikut:",
+    "points": [
+      "Meminta akses ke data pribadi Anda",
+      "Memperbaiki informasi yang tidak akurat",
+      "Meminta penghapusan data Anda",
+      "Membatasi pemrosesan dalam kondisi tertentu",
+      "Portabilitas data",
+      "Menolak pemrosesan berdasarkan kepentingan sah",
+      "Menarik persetujuan kapan saja"
+    ],
+    "contactBefore": "Untuk menggunakan hak-hak ini, silakan hubungi kami di",
+    "contactAfter": ". Kami menanggapi semua permintaan sesuai dengan tenggat waktu GDPR."
+  },
+
+  "section9": {
+    "title": "9. Kepatuhan terhadap Standar Global",
+    "para1": "Kebijakan Privasi ini disusun sesuai dengan peraturan dan hukum yang berlaku di India. Kami berkomitmen untuk menjunjung standar tertinggi perlindungan data dan privasi bagi pengguna kami. Selain mematuhi hukum India, kami juga mengakui pentingnya kepatuhan terhadap standar privasi global.",
+    "para2": "Bagi penduduk Uni Eropa (UE), praktik kami selaras dengan General Data Protection Regulation (GDPR) yang menetapkan pedoman ketat untuk pemrosesan dan perlindungan data pribadi. Bagi penduduk Amerika Serikat (AS), kami mematuhi standar California Consumer Privacy Act (CCPA) dan peraturan relevan lainnya. Bagi penduduk UEA, kami mematuhi Konstitusi UEA (Undang-Undang Federal 1 Tahun 1971), Undang-Undang Kejahatan dan Hukuman (Undang-Undang Federal 31 Tahun 2021), Federal Decree Law No. 34 Tahun 2021 tentang Pemberantasan Rumor dan Kejahatan Siber, serta peraturan relevan lainnya.",
+    "para3": "Dengan menggunakan layanan kami, pengguna dari berbagai wilayah secara implisit menyetujui ketentuan dalam Kebijakan Privasi ini dan mengakui ketentuan khusus yang disesuaikan dengan yurisdiksi masing-masing. Kami berkomitmen untuk terus memantau dan memperbarui praktik kami guna memastikan kepatuhan berkelanjutan terhadap standar privasi global yang terus berkembang."
+  },
+
+  "section10": {
+    "title": "10. Cookie dan Teknologi Pelacakan",
+    "para1": "Situs web kami menggunakan cookie dan teknologi serupa untuk meningkatkan pengalaman pengguna, mempersonalisasi konten, dan menganalisis kinerja situs. Anda dapat menonaktifkan cookie melalui pengaturan browser Anda, namun hal ini dapat memengaruhi akses Anda ke fitur tertentu di situs web kami.",
+    "para2": "Untuk informasi lebih lanjut tentang cara kami menggunakan cookie, silakan lihat Kebijakan Cookie kami."
+  },
+
+  "section11": {
+    "title": "11. Pembaruan atas Kebijakan Privasi Ini",
+    "para": "Kami dapat memperbarui Kebijakan Privasi ini secara berkala untuk mencerminkan perubahan dalam praktik atau persyaratan hukum. Setiap pembaruan akan dipublikasikan di situs web kami dengan tanggal berlaku yang diperbarui. Kami menyarankan Anda meninjau kebijakan ini secara berkala."
+  },
+
+  "section12": {
+    "title": "12. Hubungi Kami",
+    "intro": "Jika Anda memiliki pertanyaan, kekhawatiran, atau ingin menggunakan hak Anda, silakan hubungi kami:",
+    "company": "Masterstroke Technosoft Private Limited.",
+    "address": "Kohinoor World Towers, Unit no. 403, Tower 3,\nLantai 4 Old Pune - Mumbai highway,\nBerseberangan dengan Ranka Jewellers,\nPimpri, Pune, India\nPIN: 411018"
+  }
+}

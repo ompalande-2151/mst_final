@@ -1,0 +1,240 @@
+{
+  "title": "Şartlar ve Koşullar",
+  "effectiveDate": "Yürürlük Tarihi: 1 Ekim 2024",
+
+  "intro": {
+    "para1": "(bu \"Sözleşme\"), Pune, Maharashtra, Hindistan’da kurulmuş bir Özel Limited şirket olan MST Blockchain (M/s. Masterstroke Technosoft Private Limited.) (\"MST Blockchain\", \"biz\" veya \"bize\") ile Siz (\"Siz\" veya \"Sizin\") arasında akdedilmiştir ve MST Blockchain Hizmetlerine (aşağıda tanımlandığı şekilde) erişiminizi ve kullanımınızı düzenler. MST Blockchain, düğüm (node) satın alınması ve üçüncü taraf cüzdanlarla entegrasyon yoluyla blok zinciri tabanlı hizmetler sunar (\"Hizmetler\").",
+    "para2": "Bu Sözleşmede kullanılan \"Hizmetler\" terimi; MST Blockchain platformunu, ilgili mobil uygulamaları, web sitelerini ve MST Blockchain platformunda açıklandığı şekilde bu hizmetlerle bağlantılı tüm içerikleri kapsar. Hizmetler, Kullanıcıların node satın almasına ve blok zinciriyle ilgili faaliyetler için üçüncü taraf cüzdanları hesaplarına bağlamasına olanak tanır. MST Blockchain’in üçüncü taraf cüzdanlar veya sağlayıcılar için sorumlu olmadığını lütfen unutmayın.",
+    "para3": "Kullanıcı olmadan ve Hizmetlere erişmeden veya kullanmadan önce bu Sözleşmenin şartlarını kabul etmeniz gerekmektedir. Siz ve MST Blockchain, Hizmetler hakkında MST Blockchain ile imzalanmış ayrı bir sözleşmeye (\"Ayrı Sözleşme\") sahip olmadıkça, bu Sözleşme Hizmetlere erişiminiz ve kullanımınızla ilgili olarak Siz ve MST Blockchain arasındaki tek ve münhasır sözleşmedir ve önceki tüm sözlü veya yazılı tekliflerin, imzasız sözleşmelerin veya diğer iletişimlerin yerine geçer.",
+    "para4": "Bu Sözleşmeyi elektronik olarak kabul ederek (örneğin \"Kabul Ediyorum\" seçeneğine tıklayarak), Hizmetlere erişerek veya Hizmetleri kullanarak, node satın alarak, MST Blockchain’de hesap oluşturarak ya da bu Sözleşmeyi yürürlüğe koyarak, bu Sözleşmeyi ve burada atıfta bulunulan politika ve yönergeleri kabul etmiş olursunuz. Bu Sözleşmeyi kabul etmiyorsanız Hizmetleri kullanamazsınız.",
+    "para5": "Ayrıca, yürürlükteki herhangi bir yargı alanındaki yasalar kapsamında Hizmetleri kullanması veya alması yasaklanmış bir kişiyseniz, Hizmetleri kullanamaz ve bu Sözleşmeyi kabul edemezsiniz.",
+    "important": "LÜTFEN BU SÖZLEŞMEYİ DİKKATLİCE OKUYUN. HİZMETLERE ERİŞEREK VEYA KULLANARAK YA DA BU ŞARTLARI KABUL ETTİĞİNİZİ BELİRTEN BİR KUTUCUĞU İŞARETLEYEREK, BU SÖZLEŞMEYİ OKUDUĞUNUZU VE BAĞLAYICI OLARAK KABUL ETTİĞİNİZİ BEYAN EDERSİNİZ.",
+    "para6": "Bu Sözleşmeyi herhangi bir kuruluş veya tüzel kişi adına (topluca “Kurum”) imzalıyorsanız, bu Kurumu bu Sözleşmeye bağlama yetkisine sahip olduğunuzu beyan edersiniz. Böyle bir yetkiniz yoksa veya bu Sözleşmenin şartlarını kabul etmiyorsanız, Hizmetlere erişmeyin, Hizmetleri kullanmayın veya kabul ettiğinizi belirtmeyin.",
+    "para7": "Bu Sözleşmenin herhangi bir hükmünü ihlal etmeniz, bildirim veya başka bir işlem gerekmeksizin, Hizmetlere erişim hakkınızın otomatik olarak iptal edilmesine ve sona ermesine yol açar."
+  },
+
+  "disclaimer": {
+    "title": "FERAGATNAME",
+    "text": "Kullanıcı, MST Blockchain platformunda node satın almanın, elde tutmanın veya satmanın; değer kaybı olasılığı, piyasa oynaklığı ve düzenleyici değişiklikler dahil olmak üzere önemli riskler ve belirsizlikler içerdiğini açıkça kabul ve beyan eder. MST Blockchain, herhangi bir node veya ilgili dijital varlığın kârlılığı, finansal getirileri veya değer artışı konusunda açık veya zımni hiçbir beyan, garanti veya taahhütte bulunmaz. Kullanıcı, node satın alma, elde tutma veya satma kararlarının tamamen kendi takdiri ve riski altında olduğunu kabul eder; bu tür faaliyetlerden kaynaklanan herhangi bir mali kayıp, değer düşüşü veya beklenen getirilerin gerçekleşmemesinden MST Blockchain sorumlu tutulamaz."
+  },
+
+  "section1": {
+    "title": "1. Süre",
+    "text": "Bu Sözleşme, Sizin ilk kez kabul ettiğiniz veya MST Blockchain Hizmetlerini kullandığınız tarihte (“Yürürlük Tarihi”) yürürlüğe girer ve burada belirtilen şekilde feshedilene kadar yürürlükte kalır. Mutabık kalınmış bir süre içeren Ayrı bir Sözleşmeniz varsa, bu Sözleşmenin süresi söz konusu süreye tabi olacaktır."
+  },
+
+  "section2": {
+    "title": "2. Hizmetlerde Değişiklikler",
+    "text": "MST Blockchain, dilediği zaman Hizmetleri ve bu Sözleşmenin şartlarını değiştirme hakkını saklı tutar. Değişiklikler, Hizmetlerde yayınlandığı veya bu Sözleşmede belirtilen şekilde tarafınıza bildirildiği anda yürürlüğe girer. Değişiklikleri kabul etmiyorsanız Hizmetleri kullanmayı bırakabilir veya bu Sözleşmeyi feshedebilirsiniz; ancak bildirimin ardından Hizmetleri kullanmaya devam etmeniz, tüm değişiklikleri kabul ettiğiniz anlamına gelir."
+  },
+
+  "section3": {
+    "title": "3. Uygunluk",
+    "text": "Hizmetler, 18 yaş ve üzeri bireyler ve işletmeler için tasarlanmıştır. Hizmetlere erişmek ve kullanmak için yargı alanınızda geçerli olan ek yasal yükümlülükleri yerine getirmeniz gerekebilir. MST Blockchain, Hizmetlerin tüm yargı alanlarında uygun veya erişilebilir olduğunu garanti etmez."
+  },
+
+  "section4": {
+    "title": "4. Hesaplar ve Davranış",
+
+    "accountTitle": "Hesap Oluşturma ve Sorumluluk",
+    "accountText": "Kullanıcı olmadan önce MST Blockchain’de bir hesap (“Hesap”) oluşturmanız gerekir. Hesap onayı MST Blockchain’in takdirindedir. Hesabınız ve Hesap Kimliğiniz yalnızca sizin kullanımınız içindir. Hesabın güvenliğinden ve Hesap Kimliğinin gizliliğinden siz sorumlusunuz.",
+
+    "yourContentTitle": "İçeriğiniz",
+    "yourContentText": "Hizmetlere sağladığınız, yüklediğiniz veya oluşturduğunuz tüm içeriklerden yalnızca siz sorumlusunuz. İçeriğinizi sağlamakla, MST Blockchain’e bu içeriği Hizmetlerin sunulması ve geliştirilmesi amacıyla kullanma, saklama ve paylaşma hakkını verirsiniz.",
+
+    "acceptableUseTitle": "Kabul Edilebilir Kullanım",
+    "acceptableUseIntro": "Hizmetleri aşağıdaki amaçlarla kullanmayacağınızı kabul edersiniz:",
+    "acceptableUsePoints": [
+      "Yasadışı, iftira niteliğinde veya zararlı içerik yüklemek",
+      "Hizmetlerin işleyişini bozmak veya yetkisiz erişim sağlamak",
+      "Suç veya dolandırıcılık faaliyetlerini desteklemek",
+      "Hizmetleri yetkisiz kişilerin yararına sunmak",
+      "Hizmetleri satmak, kiralamak veya lisanslamak",
+      "Kullanım limitlerini aşmak",
+      "Telif ve mülkiyet bildirimlerini kaldırmak",
+      "Rekabetçi ürün veya hizmet geliştirmek",
+      "Kaynak kodunu ifşa edecek şekilde dağıtım yapmak",
+      "Tersine mühendislik veya çözümleme yapmak"
+    ],
+
+    "conductTitle": "Davranışınız",
+    "conductText": "Herhangi bir kişi veya kuruma karşı taciz edici veya zararlı davranışlarda bulunmamayı kabul edersiniz.",
+    "conductPoints": [
+      "Yasal talepleri karşılamak",
+      "Hizmetlerin işletilmesini sağlamak",
+      "Haklarımızı ve kullanıcılarımızı korumak",
+      "Gerekli görüldüğünde kolluk kuvvetlerine bildirim yapmak"
+    ],
+
+    "retentionTitle": "Saklama",
+    "retentionText": "İçeriğiniz ve hesap bilgileriniz, Gizlilik Politikamıza uygun olarak saklanacaktır."
+  },
+
+  "section5": {
+    "title": "5. Erişim",
+    "accessServicesTitle": "MST Blockchain Hizmetlerine Erişim",
+    "accessServicesText": "Bu Sözleşmeye uymanız koşuluyla, Hizmetlere yasal iş amaçları doğrultusunda erişmenize izin verilir.",
+    "accessContentTitle": "İçeriğe Erişim",
+    "accessContentIntro": "Hizmetler aracılığıyla sunulan içerik yalnızca bilgilendirme amaçlıdır.",
+    "accessContentPoints": [
+      "İçeriği değiştirmek veya çoğaltmak",
+      "İçeriği dağıtmak veya satmak",
+      "Telif bildirimlerini kaldırmak"
+    ],
+    "accessContentNote": "Aksi belirtilmedikçe, herhangi bir lisans verilmez.",
+    "thirdPartySitesTitle": "Üçüncü Taraf Siteler",
+    "thirdPartySitesText": "Üçüncü taraf siteler MST Blockchain’in kontrolünde değildir.",
+    "thirdPartyWalletsTitle": "Üçüncü Taraf Cüzdanlar",
+    "thirdPartyWalletsText": "Üçüncü taraf cüzdanların güvenliği ve yönetimi sizin sorumluluğunuzdadır.",
+    "nodePurchaseTitle": "Blockchain Node Satın Alımları",
+    "nodePurchaseText": "Node satın alımı yalnızca iş amaçları için yapılabilir."
+  },
+
+  "section6": {
+    "title": "6. Hizmetler",
+    "transactionsTitle": "İşlemler",
+    "transactionsIntro": "Tüm işlemler tamamen sizin riskiniz altındadır.",
+    "transactionsPoints": [
+      "Müşteri kimliği ve cüzdan bilgileri",
+      "Ödemenin tam alınması",
+      "Ödemenin doğru talimatlara göre yapılması"
+    ],
+    "transactionsNote": "Başlatılan işlemler iptal edilemez.",
+    "identityVerificationTitle": "Kimlik Doğrulama",
+    "identityVerificationText": "Yasal gereklilikler doğrultusunda kimlik doğrulama yapılır."
+  },
+
+  "section7": {
+    "title": "7. Ücretler",
+    "feesText": "Hizmetler için geçerli tüm ücretleri ödemeyi kabul edersiniz."
+  },
+
+  "section8": {
+    "title": "8. Ödeme ve İade Politikaları",
+    "para1": "Tüm ödemeler nihai ve iadesizdir.",
+    "para2": "Uyuşmazlıklar 30 gün içinde bildirilmelidir."
+  },
+
+  "section9": {
+    "title": "9. Gizlilik ve Veri Koruma",
+    "text": "Hizmetleri kullanarak Gizlilik Politikamızı kabul etmiş olursunuz."
+  },
+
+  "section10": {
+    "title": "10. Fikri Mülkiyet Hakları",
+    "para1": "Tüm fikri mülkiyet hakları MST Blockchain’e aittir.",
+    "para2": "Kullanıcı içerikleri için sınırlı lisans verilir.",
+    "para3": "Önceden yazılı izin olmadan çoğaltılamaz."
+  },
+
+  "section11": {
+    "title": "11. Fesih",
+    "description": "Bu Sözleşme taraflardan herhangi biri tarafından feshedilebilir.",
+    "points": [
+      "Tüm haklar sona erer",
+      "Hizmetlere erişim durdurulur",
+      "Hesap silinebilir"
+    ]
+  },
+
+  "section12": {
+    "title": "12. Askıya Alma",
+    "description": "İhlal durumunda erişim askıya alınabilir."
+  },
+
+  "section13": {
+    "title": "13. Hizmet Teknolojisi",
+    "description": "Teknoloji ticari sır niteliğindedir.",
+    "points": [
+      "Yetkisiz erişim",
+      "Yasadışı kullanım",
+      "Tersine mühendislik",
+      "Güvenlik önlemlerini aşma"
+    ]
+  },
+
+  "section14": {
+    "title": "14. Garantilerin Reddi ve Sorumluluğun Sınırlandırılması",
+    "warrantyTitle": "Garantilerin Reddi:",
+    "warrantyPoints": [
+      "Hizmetler olduğu gibi sunulur",
+      "Ticari elverişlilik",
+      "Belirli bir amaca uygunluk",
+      "İhlal etmeme",
+      "Doğruluk veya güvenilirlik"
+    ],
+    "liabilityTitle": "Sorumluluğun Sınırlandırılması:",
+    "liabilityDescription": "Yasaların izin verdiği ölçüde dolaylı zararlardan sorumluluk kabul edilmez."
+  },
+
+  "section15": {
+    "title": "15. Geri Bildirim",
+    "description": "Sağladığınız geri bildirimler MST Blockchain’in münhasır mülkiyetidir."
+  },
+
+  "section16": {
+    "title": "16. Kullanılabilirlik",
+    "description": "Hizmetlerin kesintisiz olacağı garanti edilmez."
+  },
+
+  "section17": {
+    "title": "17. Beyanlar ve Garantiler",
+    "generalTitle": "Genel",
+    "generalPoints": [
+      "Bu Sözleşmeyi imzalama yetkiniz vardır",
+      "Sözleşme bağlayıcıdır",
+      "Yükümlülükleri yerine getirme yetkiniz vardır"
+    ],
+    "complianceTitle": "Yasalara Uyum",
+    "complianceDescription": "Tüm geçerli yasalara uymaktan siz sorumlusunuz."
+  },
+
+  "section18": {
+    "title": "18. Yasaklı Faaliyetler",
+    "intro": "Aşağıdaki faaliyetler kesinlikle yasaktır:",
+    "activities": [
+      "Kara para aklama veya dolandırıcılık",
+      "Kötü amaçlı yazılım yükleme",
+      "Yetkisiz erişim",
+      "Spam veya kimlik avı"
+    ],
+    "consequence": "İhlaller derhal askıya alma veya fesihle sonuçlanabilir."
+  },
+
+  "section19": {
+    "title": "19. Tazminat",
+    "description": "MST Blockchain’i her türlü talep ve zarara karşı tazmin etmeyi kabul edersiniz.",
+    "points": [
+      "Hizmetlerin kullanımı",
+      "Bu Sözleşmenin ihlali",
+      "Üçüncü taraf haklarının ihlali",
+      "Yasadışı faaliyetler"
+    ]
+  },
+
+  "section20": {
+    "title": "20. Uygulanacak Hukuk ve Uyuşmazlık Çözümü",
+    "description": "Bu Sözleşme Bengaluru yasalarına tabidir."
+  },
+
+  "section21": {
+    "title": "21. Mücbir Sebep",
+    "description1": "Kontrol dışı olaylardan kaynaklanan gecikmelerden sorumlu tutulmaz.",
+    "description2": "Hizmetlerin yeniden başlatılması için makul çaba gösterilir."
+  },
+
+  "section22": {
+    "title": "22. Bölünebilirlik",
+    "description": "Herhangi bir hükmün geçersizliği diğerlerini etkilemez."
+  },
+
+  "section23": {
+    "title": "23. Devir",
+    "description": "Haklarınız yazılı onay olmadan devredilemez."
+  },
+
+  "section24": {
+    "title": "24. Değişiklikler",
+    "description": "Şartlar ve Koşullar her zaman değiştirilebilir."
+  }
+}

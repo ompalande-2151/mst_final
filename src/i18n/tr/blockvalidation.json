@@ -1,0 +1,90 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Bloklar Nasıl Doğrulanır",
+      "titleBottom": "MST Blockchain Üzerinde",
+      "subtitle": "İşlemden nihai bloğa kadar – güvenli, hızlı ve şeffaf."
+    },
+    "backboneSection": {
+      "titleTop": "MST Blockchain’in",
+      "titleBottom": "Omurgası",
+      "pointOne": "Her işlem, blok zincirine eklenmeden önce kontrol edilmelidir.",
+      "pointTwo": "Doğrulayıcılar, bu doğrulamayı yapan güvenilir düğümlerdir.",
+      "pointThree": "Onaylandıktan sonra işlemler bir blokta toplanır ve kalıcı olarak mühürlenir."
+    },
+    "posaSection": {
+      "title": "Stake Edilmiş Yetki Kanıtı",
+      "subtitle": "Hız ve Güvenliğin Buluşması",
+      "pointOne": "Stake etme (Proof of Stake) ve kimlik doğrulamayı (Proof of Authority) birleştirir.",
+      "pointTwo": "Yalnızca seçilmiş doğrulayıcılar blok oluşturabilir.",
+      "pointThree": "Seçim; stake miktarı, performans ve itibara göre yapılır.",
+      "pointFour": "3 saniyelik blok süresi ve düşük işlem ücretleri sağlar."
+    },
+
+    "stepsSection": {
+      "titleTop": "Adım Adım:",
+      "titleBottom": "Bir Blok Nasıl Oluşur",
+      "items": [
+        {
+          "id": 1,
+          "title": "İşlem Gönderimi",
+          "description": "Kullanıcı işlemi gönderir → bekleyen işlemler listesine (mempool) gider.",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Doğrulayıcı Seçimi",
+          "description": "Sistem bu blok için doğrulayıcıyı seçer.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "İşlem Doğrulama",
+          "description": "Doğrulayıcı bakiyeleri, imzaları ve akıllı sözleşme sonuçlarını kontrol eder.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Blok Oluşturma",
+          "description": "Geçerli işlemler yeni bir blokta birleştirilir.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Blok Yayını",
+          "description": "Blok, onay için tüm doğrulayıcılarla paylaşılır.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Nihai Onay",
+          "description": "Blok zincire eklenir ve artık değiştirilemez.",
+          "align": "left"
+        }
+      ]
+    },
+
+    "participateSection": {
+      "titleTop": "Doğrulayıcılar",
+      "titleBottom": "Neden Katılır",
+
+      "blockRewardTitle": "Blok Ödülü",
+      "blockRewardDescription": "İlk yarılanmadan önce blok başına 200 yerel coin.",
+
+      "transactionFeesTitle": "İşlem Ücretleri",
+      "transactionFeesDescription": "Dahil edilen işlemlerden ücret kazanılır.",
+
+      "reputationTitle": "İtibar",
+      "reputationDescription": "Ağ içinde güvenilir bir konum korunur."
+    },
+
+    "trustSection": {
+      "titleTop": "Güven",
+      "titleBottom": "Her Bloğa Dahildir",
+
+      "cardOneText": "Çifte harcama, mutabakat kurallarıyla engellenir.",
+      "cardTwoText": "Kötü davranan doğrulayıcılar kaldırılabilir veya cezalandırılabilir.",
+      "cardThreeText": "Merkeziyetsizlik, tek bir hata noktasını ortadan kaldırır."
+    }
+  }
+}

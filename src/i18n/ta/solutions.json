@@ -1,0 +1,198 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "MST டெவலப்பர்",
+    "mstDeveloperAdvantages2": "நன்மைகள்",
+    "keyApplicationsPlugAndPlay": "முக்கிய பயன்பாடுகள் & Plug-and-Play தீர்வுகள்",
+    "next": "அடுத்து",
+    "previous": "முந்தையது"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "சில்லறை, வாணிபம் & விநியோக சங்கிலி",
+        "description": "MST Blockchain வெளிப்படைத்தன்மை, நம்பிக்கை மற்றும் வேகத்தை வழங்கி சில்லறை மற்றும் விநியோக சங்கிலியை மாற்றுகிறது."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "கடைகள் மற்றும் கிடங்குகளில் பாதுகாப்பான key மேலாண்மைக்கான SARAL."
+        },
+        {
+          "title": "WASMify",
+          "text": "நேரடி சரக்கு புதுப்பிப்புகளுக்கான WASMify."
+        },
+        {
+          "text": "Supply chain tracking மற்றும் பரிவர்த்தனை ஒருங்கிணைப்புக்கான Plug-and-play நெறிமுறைகள்."
+        }
+      ],
+      "features": [
+        { 
+          "text": "கட்டண தீர்வுகள்: உடனடி மற்றும் குறைந்த செலவு பரிவர்த்தனைகள்." 
+        },
+        { 
+          "text": "ஆவண மேலாண்மை: ரசீதுகள் மற்றும் சரக்கு பதிவுகள்." 
+        },
+        { 
+          "text": "தயாரிப்பு மூலாதாரம் சரிபார்ப்பு." 
+        },
+        { 
+          "text": "விசுவாச திட்டங்கள்: Blockchain rewards." 
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, கலை & கலாச்சாரம்",
+        "description": "MST படைப்பாளர்களை டிஜிட்டல் சொத்துகளை tokenize செய்து monetize செய்ய உதவுகிறது."
+      },
+      "developerAdvantages": [
+        { 
+          "text": "NFT marketplace உருவாக்க Plug-and-play protocols." 
+        },
+        { 
+          "text": "ஏலங்கள் மற்றும் digital galleries ஒருங்கிணைப்பு." 
+        },
+        { 
+          "text": "On-chain மற்றும் off-chain இணைப்பு." 
+        }
+      ],
+      "features": [
+        { 
+          "text": "NFT minting மற்றும் fractional ownership." 
+        },
+        { 
+          "text": "Event ticketing மற்றும் collectibles." 
+        },
+        { 
+          "text": "Digital museums." 
+        },
+        { 
+          "text": "Gamified creator interactions." 
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "மையமற்ற நிதி (DeFi)",
+        "description": "MST பாதுகாப்பான நிதி பயன்பாடுகளை உருவாக்க உதவுகிறது."
+      },
+      "developerAdvantages": [
+        { 
+          "text": "Pre-configured நிதி protocols." 
+        },
+        { 
+          "text": "Custom lending மற்றும் staking systems." 
+        },
+        { 
+          "text": "Scalable மற்றும் பாதுகாப்பான பரிவர்த்தனைகள்." 
+        },
+        { 
+          "text": "DeFi operations க்கான wallet." 
+        }
+      ],
+      "features": [
+        { 
+          "text": "Lending platforms." 
+        },
+        { 
+          "text": "Asset tokenization." 
+        },
+        { 
+          "text": "DEX மற்றும் stablecoins." 
+        },
+        { 
+          "text": "Payment gateways." 
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Enterprise Consumer Apps",
+        "description": "பாதுகாப்பான மற்றும் scalable பயன்பாடுகளை MST உருவாக்க உதவுகிறது."
+      },
+      "developerAdvantages": [
+        { 
+          "text": "Identity verification modules." 
+        },
+        { 
+          "text": "Scalable architecture." 
+        },
+        { 
+          "text": "Infrastructure கவலை இல்லாமல் innovation." 
+        }
+      ],
+      "features": [
+        { 
+          "text": "Secure messaging." 
+        },
+        { 
+          "text": "Document verification." 
+        },
+        { 
+          "text": "Digital identity." 
+        },
+        { 
+          "text": "Blockchain loyalty payments." 
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "நிறுவனங்கள் & மூலதன சந்தைகள்",
+        "description": "நிதி நிறுவனங்களுக்கு MST Blockchain பாதுகாப்பான தீர்வுகளை வழங்குகிறது."
+      },
+      "developerAdvantages": [
+        { 
+          "text": "Trading மற்றும் settlement protocols." 
+        },
+        { 
+          "text": "Scalable architecture." 
+        },
+        { 
+          "text": "Institutional-grade பாதுகாப்பு." 
+        }
+      ],
+      "features": [
+        { 
+          "text": "Tokenized securities." 
+        },
+        { 
+          "text": "Cross-border payments." 
+        },
+        { 
+          "text": "Compliance reporting." 
+        },
+        { 
+          "text": "Investment platforms." 
+        }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "சில்லறை & விநியோக சங்கிலி Blockchain தீர்வுகள் | MST Blockchain",
+      "description": "MST மூலம் supply chain வெளிப்படைத்தன்மை மற்றும் automation.",
+      "keywords": "retail blockchain, MST Blockchain, logistics automation"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFTs, கலை & கலாச்சாரம் | MST Blockchain",
+      "description": "NFT minting மற்றும் provenance பாதுகாப்பு.",
+      "keywords": "NFTs, blockchain art, MST Blockchain"
+    },
+    "decentralized-finance": {
+      "title": "DeFi | MST Blockchain",
+      "description": "Layer 1 DeFi ecosystem.",
+      "keywords": "DeFi, MST Blockchain"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Enterprise Apps | MST Blockchain",
+      "description": "Scalable enterprise blockchain apps.",
+      "keywords": "enterprise blockchain, MST Blockchain"
+    },
+    "institution-and-capital-markets": {
+      "title": "Capital Markets | MST Blockchain",
+      "description": "Institutional blockchain platform.",
+      "keywords": "capital markets blockchain, MST Blockchain"
+    }
+  }
+}

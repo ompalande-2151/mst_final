@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Equipe e Parceiros",
+    "description1": "Nossa equipe e parcerias são formadas por especialistas experientes em tecnologia blockchain e veteranos da indústria, dedicados a impulsionar a inovação e entregar valor excepcional aos nossos usuários.",
+    "description2": "Parcerias estratégicas foram estabelecidas com líderes dos setores financeiro, imobiliário e de gestão da cadeia de suprimentos, garantindo que a MST Blockchain resolva problemas do mundo real de forma eficaz e escale para atender às demandas de diversos setores."
+  },
+
+  "founder": {
+    "name": "Membros Fundadores:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Fundador e CEO",
+      "description": "Como empreendedor experiente, com mais de 20 anos nas áreas de construção, tecnologia e blockchain, sou dedicado a impulsionar crescimento e inovação em diferentes setores. Desde a fundação da Shiv Chidambar Construction até a cofundação da MST Blockchain (Next Generation Gaming), meu foco é entregar soluções que enfrentem desafios do mundo real por meio da inovação."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Co-Fundador e Diretor",
+      "description": "Com 24 anos de experiência em desenvolvimento de mercado, marketing estratégico e liderança, impulsionei o crescimento em setores como construção, tecnologia, cooperativas bancárias e jogos em blockchain. Desde a consultoria em estratégias de marketing até a liderança de uma cooperativa e a cofundação de uma empresa de jogos baseada em blockchain, meu foco é transformar setores por meio de liderança e soluções inovadoras."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Especialização da Equipe",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Fundador, India Blockchain Alliance\nPresidente, Global Alliance for Artificial Intelligence",
+        "description": "Raj é, sem dúvida, um dos consultores de blockchain mais respeitados do mundo. Ele é palestrante TEDx por quatro vezes e também atua como principal conselheiro do conselho da Nappbooks Ltd, onde lidera a implementação de serviços de E-Notary do Governo da Índia. Raj é colaborador frequente do Economic Times, Moneycontrol, Mint, NDTV Business Standard e de muitos outros veículos de destaque."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Famosa Personalidade de Blockchain na Índia,\nPalestrante TEDx, Mentor na Apiary",
+        "description": "Kamlesh é um conhecido especialista e mentor em blockchain na Índia. Ele participa de diversas iniciativas de blockchain do Governo da Índia. Kamlesh é Co-Chair da Hyperledger na Índia, e suas palestras TEDx sobre blockchain são bastante populares no setor."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "Doutorando na SP Jain, Mumbai e CEO da Brickschain",
+        "description": "Anil possui uma excelente combinação de conhecimento técnico e visão de negócios. Ele domina profundamente a arquitetura de blockchain e tem experiência na implementação dessa tecnologia em diferentes setores. Anil também possui pedidos de patente registrados para transações imobiliárias baseadas em blockchain na Índia."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Consultores Jurídicos:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "Fundadora – Fathom Legal, Advogada Corporativa, NLU, Universidade de Harvard",
+      "description": "Ishita é uma empreendedora jurídica com paixão por inovação e uma mentalidade focada em crescimento. Seu escritório, Fathom Legal Advocates & Corporate Consultants, é pioneiro em diversos departamentos de consultoria corporativa e compliance..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Provedores de Soluções Bancárias:",
+    "technologyPartnersTitle": "Parceiros de Tecnologia:"
+  }
+}

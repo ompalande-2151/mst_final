@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "កាន់កាប់ផ្នែកមួយនៃ MST Blockchain",
+      "descriptionLines1": "ចាប់ផ្តើមទទួលរង្វាន់អ្នកផ្ទៀងផ្ទាត់ ដោយកាន់កាប់ fraction មួយនៃ",
+      "descriptionLines2": "node — មិនចាំបាច់មាន hardware មិនចាំបាច់សរសេរកូដ។",
+      "cta": "ទិញឥឡូវនេះ"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "ចាប់ពីការចុះឈ្មោះដល់",
+      "titleLines2": "រង្វាន់ក្នុងរយៈពេលនាទី",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "បង្កើតគណនី",
+          "description": "ចុះឈ្មោះលើវេទិការបស់យើង និងបញ្ចប់ការផ្ទៀងផ្ទាត់ KYC។",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "ធ្វើការទូទាត់",
+          "description": "ទូទាត់ដោយសុវត្ថិភាពជាមួយរូបិយប័ណ្ណដែលអ្នកពេញចិត្ត។",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "កាន់កាប់ Fraction របស់អ្នក",
+          "description": "បន្ទាប់ពីការបញ្ជាក់ អ្នកទទួលបានកម្មសិទ្ធិ on-chain និងរង្វាន់អ្នកផ្ទៀងផ្ទាត់។",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ហេតុអ្វីជ្រើសរើស",
+      "titleLines2": "Fractional Validators?",
+
+      "features": [
+        {
+          "text": "មិនចាំបាច់មាន hardware ថ្លៃ ឬតម្រូវឱ្យដំណើរការ 24/7។",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ចាប់ផ្តើមតូច — ទិញបានត្រឹមតែ 1 fraction។",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "កម្មសិទ្ធិពេញលេញលើ on-chain ជាមួយការចែកចាយរង្វាន់ដោយភាពថ្លៃថ្នូរ។",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ទទួលបានភាគរង្វាន់ 200 MST ក្នុងមួយប្លុកដែលបានផ្ទៀងផ្ទាត់។",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "កម្មសិទ្ធិពេញលេញលើ on-chain ជាមួយការចែកចាយរង្វាន់ដោយភាពថ្លៃថ្នូរ។",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ចាប់ផ្តើមតូច — ទិញបានត្រឹមតែ 1 fraction។",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "កម្មសិទ្ធិពេញលេញលើ on-chain ជាមួយការចែកចាយរង្វាន់ដោយភាពថ្លៃថ្នូរ។",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ទទួលបានភាគរង្វាន់ 200 MST ក្នុងមួយប្លុកដែលបានផ្ទៀងផ្ទាត់។",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "រង្វាន់ Blockchain",
+      "titleLine2": "ដោយគ្មានឧបសគ្គបច្ចេកទេស",
+      "point1": {
+        "text": "មិនចាំបាច់ប្រើ command line ឬដំឡើង software ស្មុគស្មាញ។"
+      },
+      "point2": {
+        "text": "គ្រប់គ្រង fraction និងរង្វាន់របស់អ្នកតាមរយៈ",
+        "highlight": "dashboard វេបសាយងាយស្រួល។"
+      },
+      "point3": {
+        "text": "តាមដានប្រសិទ្ធភាពអ្នកផ្ទៀងផ្ទាត់ រង្វាន់ និងប្រវត្តិបង់ប្រាក់បានភ្លាមៗ។"
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "ធានា Fraction របស់អ្នក",
+      "titleLine2": "ថ្ងៃនេះ",
+      "descriptionLine1": "Fraction នៃ validator node មានកំណត់។ នៅពេលលក់អស់",
+      "descriptionLine2": "រង្វាន់នឹងត្រូវចែកចាយទៅអ្នកកាន់ — កត់ត្រាអចិន្ត្រៃយ៍លើ on-chain។",
+      "buttonText": "ទិញឥឡូវនេះ"
+    }
+  }
+}

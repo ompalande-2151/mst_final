@@ -1,0 +1,118 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST 블록체인의 일부를 소유하세요",
+      "descriptionLines1": "노드의 일부를 소유함으로써",
+      "descriptionLines2": "검증자 보상을 받기 시작하세요 — 하드웨어나 코딩이 필요 없습니다.",
+      "cta": "지금 구매"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "가입부터",
+      "titleLines2": "몇 분 만에 보상까지",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "계정 생성",
+          "description": "포털에서 회원가입하고 KYC 인증을 완료하세요.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "결제 진행",
+          "description": "원하는 통화로 안전하게 결제하세요.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "지분 소유",
+          "description": "확인 후 온체인 소유권과 검증자 보상을 받게 됩니다.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "왜",
+      "titleLines2": "분할 검증자인가요?",
+
+      "features": [
+        {
+          "text": "고가의 하드웨어나 24시간 가동 요구 사항이 없습니다.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "소규모로 시작 — 최소 1 지분부터 구매할 수 있습니다.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "완전한 온체인 소유권과 투명한 보상 분배.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "검증된 블록당 200 MST 블록 보상의 일부를 받으세요.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "완전한 온체인 소유권과 투명한 보상 분배.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "소규모로 시작 — 최소 1 지분부터 구매할 수 있습니다.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "완전한 온체인 소유권과 투명한 보상 분배.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "검증된 블록당 200 MST 블록 보상의 일부를 받으세요.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "기술 장벽 없는",
+      "titleLine2": "블록체인 보상",
+      "point1": {
+        "text": "명령줄이나 복잡한 소프트웨어 설정이 필요 없습니다."
+      },
+      "point2": {
+        "text": "지분과 보상을",
+        "highlight": "간단한 웹 대시보드"
+      },
+      "point3": {
+        "text": "를 통해 즉시 관리하고 검증자 성능, 보상, 지급 내역을 확인하세요."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "지분을",
+      "titleLine2": "지금 확보하세요",
+      "descriptionLine1": "검증자 노드 지분은 한정되어 있습니다. 매진되면 보상은",
+      "descriptionLine2": "보유자에게 분배되며 — 온체인에 영구 기록됩니다.",
+      "buttonText": "지금 구매"
+    }
+  }
+}

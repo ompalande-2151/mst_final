@@ -1,0 +1,119 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Sở hữu một phần của MST Blockchain",
+      "descriptionLines1": "Bắt đầu nhận phần thưởng từ validator bằng cách sở hữu",
+      "descriptionLines2": "một phần node — không cần phần cứng, không cần lập trình.",
+      "cta": "Mua ngay"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Từ Đăng ký đến",
+      "titleLines2": "Nhận Thưởng chỉ trong vài phút",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Tạo tài khoản",
+          "description": "Đăng ký trên cổng thông tin của chúng tôi và hoàn tất xác minh KYC.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Thực hiện thanh toán",
+          "description": "Thanh toán an toàn bằng loại tiền bạn ưu tiên.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Sở hữu phần của bạn",
+          "description": "Sau khi xác nhận, bạn nhận quyền sở hữu on-chain và phần thưởng validator.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Tại sao chọn",
+      "titleLines2": "Validator phân đoạn?",
+
+      "features": [
+        {
+          "text": "Không cần phần cứng đắt tiền hoặc yêu cầu hoạt động 24/7.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Bắt đầu với số vốn nhỏ — chỉ cần mua từ 1 phân đoạn.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Quyền sở hữu hoàn toàn on-chain với phân phối phần thưởng minh bạch.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Nhận một phần trong 200 MST phần thưởng khối cho mỗi khối được xác thực.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "Quyền sở hữu hoàn toàn on-chain với phân phối phần thưởng minh bạch.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Bắt đầu với số vốn nhỏ — chỉ cần mua từ 1 phân đoạn.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Quyền sở hữu hoàn toàn on-chain với phân phối phần thưởng minh bạch.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Nhận một phần trong 200 MST phần thưởng khối cho mỗi khối được xác thực.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Phần thưởng Blockchain",
+      "titleLine2": "Không rào cản kỹ thuật",
+
+      "point1": {
+        "text": "Không cần dòng lệnh, không cần cài đặt phần mềm phức tạp."
+      },
+      "point2": {
+        "text": "Quản lý các phân đoạn và phần thưởng của bạn thông qua",
+        "highlight": "bảng điều khiển web đơn giản."
+      },
+      "point3": {
+        "text": "Theo dõi hiệu suất validator, phần thưởng và lịch sử thanh toán ngay lập tức."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Bảo vệ phân đoạn của bạn",
+      "titleLine2": "Ngay hôm nay",
+      "descriptionLine1": "Số lượng phân đoạn node validator là có hạn. Khi bán hết,",
+      "descriptionLine2": "phần thưởng sẽ được phân phối cho người sở hữu — được ghi nhận vĩnh viễn on-chain.",
+      "buttonText": "Mua ngay"
+    }
+  }
+}

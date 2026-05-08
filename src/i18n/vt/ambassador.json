@@ -1,0 +1,79 @@
+{
+  "heroSection": {
+    "titleLine1": "Trở Thành Tiếng Nói Của MST Tại",
+    "titleLine2": "Thế Giới Của Bạn",
+    "paragraph": "Cộng đồng MST quy tụ các nhà phát triển, doanh nhân, nhà nghiên cứu và người dùng phổ thông, những người tin vào việc xây dựng một blockchain phi tập trung sẵn sàng cho thế giới thực. Dù bạn đến để thử nghiệm, ra mắt dự án hay đơn giản là học hỏi — bạn đều có chỗ đứng tại đây."
+  },
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "Đại Sứ Thành Phố",
+        "subtitle": "Dẫn dắt thành phố của bạn bước vào tương lai blockchain.",
+        "description": "Tổ chức các buổi gặp gỡ, hội thảo và sự kiện để giới thiệu MST tới các nhà phát triển, doanh nghiệp và cộng đồng địa phương.",
+        "highlightTitle": "Bạn Sẽ Nhận Được: ",
+        "highlightText": "Sự công nhận với vai trò Đại sứ Thành phố, hỗ trợ tổ chức sự kiện, kết nối với các nhà lãnh đạo toàn cầu và quyền truy cập sớm vào các cập nhật của MST.",
+        "buttonText": "Đăng Ký Làm Đại Sứ Thành Phố",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+      "card2": {
+        "title": "Đại Sứ Trường Học",
+        "subtitle": "Mang MST đến với trường đại học của bạn.",
+        "description": "Thành lập câu lạc bộ sinh viên, tổ chức hackathon và hướng dẫn bạn bè xây dựng trên MST Testnet.",
+        "highlightTitle": "Bạn Sẽ Nhận Được: ",
+        "highlightText": "Chứng nhận chính thức, cơ hội được cố vấn, quyền tiếp cận các khoản tài trợ và các buổi học độc quyền.",
+        "buttonText": "Đăng Ký Làm Đại Sứ Trường Học",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+      "card3": {
+        "title": "Đại Sứ Ngành Nghề",
+        "subtitle": "Mang MST đến với ngành của bạn.",
+        "description": "Xây dựng cộng đồng, tổ chức sự kiện chuyên ngành và thúc đẩy việc ứng dụng MST trong lĩnh vực của bạn.",
+        "highlightTitle": "Bạn Sẽ Nhận Được: ",
+        "highlightText": "Chứng nhận chính thức, cơ hội cố vấn, quyền truy cập các khoản tài trợ và các phiên học tập độc quyền.",
+        "buttonText": "Đăng Ký Làm Đại Sứ Ngành Nghề",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+  "whyJoinSection": {
+    "title": "Vì Sao Nên Tham Gia",
+    "cards": {
+      "card1": {
+        "text": "Trở thành người dẫn dắt được công nhận trong cộng đồng của bạn.",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "Tiếp cận các khoản tài trợ, tài nguyên và cơ hội cố vấn.",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "Kết nối với mạng lưới toàn cầu gồm các nhà xây dựng và nhà đổi mới.",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "Góp phần định hình tương lai của việc ứng dụng blockchain trong thế giới thực.",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+  "howItWorksSection": {
+    "title": "Cách Thức Hoạt Động",
+    "steps": {
+      "step1": {
+        "title": "Gửi đơn đăng ký của bạn thông qua Trung tâm Cộng đồng MST."
+      },
+      "step2": {
+        "title": "Chọn lộ trình của bạn: Thành phố, Trường học hoặc Ngành nghề."
+      },
+      "step3": {
+        "title": "Được đào tạo và tiếp cận các tài nguyên độc quyền."
+      },
+      "step4": {
+        "title": "Bắt đầu dẫn dắt, xây dựng và tạo ra tác động."
+      }
+    }
+  }
+}

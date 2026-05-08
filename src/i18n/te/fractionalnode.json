@@ -1,0 +1,119 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST బ్లాక్‌చైన్‌లో ఒక భాగాన్ని స్వంతం చేసుకోండి",
+      "descriptionLines1": "ఒక నోడ్‌లో భాగాన్ని స్వంతం చేసుకుని వాలిడేటర్ రివార్డ్స్ పొందడం ప్రారంభించండి",
+      "descriptionLines2": "— హార్డ్‌వేర్ అవసరం లేదు, కోడింగ్ అవసరం లేదు.",
+      "cta": "ఇప్పుడే కొనండి"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "సైన్-అప్ నుండి",
+      "titleLines2": "నిమిషాల్లో రివార్డ్స్ వరకు",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "ఖాతా సృష్టించండి",
+          "description": "మా పోర్టల్‌లో సైన్ అప్ చేసి KYC ధృవీకరణను పూర్తి చేయండి.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "చెల్లింపు చేయండి",
+          "description": "మీకు ఇష్టమైన కరెన్సీలో సురక్షితంగా చెల్లించండి.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "మీ భాగాన్ని స్వంతం చేసుకోండి",
+          "description": "ధృవీకరణ తరువాత, ఆన్-చైన్ యాజమాన్యం మరియు వాలిడేటర్ రివార్డ్స్ పొందండి.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "ఎందుకు ఫ్రాక్షనల్",
+      "titleLines2": "వాలిడేటర్లు?",
+
+      "features": [
+        {
+          "text": "ఖరీదైన హార్డ్‌వేర్ లేదా 24/7 అప్టైమ్ అవసరం లేదు.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "చిన్నగా ప్రారంభించండి — కేవలం 1 భాగం మాత్రమే కొనుగోలు చేయవచ్చు.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "పారదర్శక రివార్డ్ పంపిణీతో పూర్తిగా ఆన్-చైన్ యాజమాన్యం.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "ప్రతి ధృవీకరించిన బ్లాక్‌కు 200 MST బ్లాక్ రివార్డ్స్‌లో వాటా పొందండి.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "పారదర్శక రివార్డ్ పంపిణీతో పూర్తిగా ఆన్-చైన్ యాజమాన్యం.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "చిన్నగా ప్రారంభించండి — కేవలం 1 భాగం మాత్రమే కొనుగోలు చేయవచ్చు.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "పారదర్శక రివార్డ్ పంపిణీతో పూర్తిగా ఆన్-చైన్ యాజమాన్యం.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "ప్రతి ధృవీకరించిన బ్లాక్‌కు 200 MST బ్లాక్ రివార్డ్స్‌లో వాటా పొందండి.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "బ్లాక్‌చైన్ రివార్డ్స్",
+      "titleLine2": "టెక్నికల్ అడ్డంకులు లేకుండా",
+
+      "point1": {
+        "text": "కమాండ్ లైన్ అవసరం లేదు, క్లిష్టమైన సాఫ్ట్‌వేర్ సెటప్ అవసరం లేదు."
+      },
+      "point2": {
+        "text": "మీ భాగాలు మరియు రివార్డ్స్‌ను నిర్వహించండి",
+        "highlight": "సరళమైన వెబ్ డ్యాష్‌బోర్డ్ ద్వారా."
+      },
+      "point3": {
+        "text": "వాలిడేటర్ పనితీరు, రివార్డ్స్ మరియు చెల్లింపు చరిత్రను వెంటనే పర్యవేక్షించండి."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "మీ భాగాన్ని సురక్షితం చేసుకోండి",
+      "titleLine2": "ఈరోజే",
+      "descriptionLine1": "వాలిడేటర్ నోడ్ భాగాలు పరిమితంగా ఉంటాయి. పూర్తిగా అమ్ముడైన తర్వాత, రివార్డ్స్",
+      "descriptionLine2": "హోల్డర్లకు పంపిణీ చేయబడతాయి — శాశ్వతంగా ఆన్-చైన్‌లో నమోదు చేయబడతాయి.",
+      "buttonText": "ఇప్పుడే కొనండి"
+    }
+  }
+}

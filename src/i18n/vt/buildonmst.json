@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "Xây dựng trên MST Chain",
+      "description": {
+        "line1": "Phát triển nhanh hơn, thông minh hơn — các giao thức ưu tiên nhà phát triển của MST Chain",
+        "line2": "giảm độ phức tạp, không giới hạn tiềm năng. Từ testnet đến mainnet,",
+        "line3": "dApp của bạn có thể hoạt động trong thời gian kỷ lục."
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "Chương trình tài trợ Blockchain MST dành cho kỹ sư Web3",
+    "title": "Chain Builders",
+    "description": "ChainBuilders là sáng kiến tài trợ chủ lực của MST Blockchain, nhằm hỗ trợ các nhà phát triển xây dựng ứng dụng phi tập trung, công cụ và hạ tầng trên MST. Các khoản tài trợ được cấp dựa trên chiều sâu kỹ thuật, tính nhất quán kiến trúc và mức độ phù hợp với hệ sinh thái MST.",
+    "button": "Khám phá ngay"
+  },
+  "grantProgram": {
+    "heading": "Chương trình tài trợ của chúng tôi",
+    "grantTracksTitle": "Các hạng mục tài trợ:",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "Lên đến $50,000.00",
+        "description": "Dành cho các nhà phát triển khởi tạo ý tưởng mới, dự án phụ hoặc giao thức thử nghiệm.",
+        "linkText": "Tìm hiểu thêm",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "Lên đến $100,000.00",
+        "description": "Dành cho các dự án đã vượt qua giai đoạn proof-of-concept. Phù hợp với các ứng dụng sẵn sàng triển khai trên testnet.",
+        "linkText": "Tìm hiểu thêm",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "Lên đến $500,000.00",
+        "description": "Dành cho các hệ thống sẵn sàng vận hành và đội ngũ trưởng thành. Ưu tiên các dApp thông lượng cao.",
+        "linkText": "Tìm hiểu thêm",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "Tất cả các khoản tài trợ đều được phân bổ theo cột mốc và được đánh giá kỹ thuật bởi hội đồng quản trị và kỹ sư của MST."
+  },
+  "redefineFuture": {
+    "headingLine1": "Hãy cùng tái định nghĩa",
+    "headingLine2": "Tương lai",
+    "card1": {
+      "title": "Học cách xây dựng",
+      "description": "Truy cập tài liệu, mẫu khởi tạo và hướng dẫn được thiết kế để giúp bạn lập trình nhanh chóng."
+    },
+    "card2": {
+      "title": "Nhận coin Testnet",
+      "description": "Sử dụng Faucet để nhận coin MST testnet — đủ để triển khai, thử nghiệm và mô phỏng điều kiện thực tế."
+    },
+    "card3": {
+      "title": "Triển khai lên Testnet",
+      "description": "Đưa smart contract và logic dApp của bạn lên MST Testnet. Kiểm tra logic, hiệu năng và tương tác với các node trực tiếp."
+    },
+    "card4": {
+      "title": "Học cách xây dựng",
+      "description": "Truy cập tài liệu, mẫu khởi tạo và hướng dẫn được thiết kế để giúp bạn lập trình nhanh chóng."
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "Từ đăng ký đến",
+    "headingLine2": "Nhận thưởng chỉ trong vài phút",
+    "steps": [
+      {
+        "title": "Tạo tài khoản",
+        "description": "Đăng ký trên cổng thông tin của chúng tôi và hoàn tất xác minh KYC."
+      },
+      {
+        "title": "Thực hiện thanh toán",
+        "description": "Thanh toán an toàn bằng loại tiền tệ bạn lựa chọn."
+      },
+      {
+        "title": "Sở hữu phần của bạn",
+        "description": "Sau khi xác nhận, quyền sở hữu on-chain và phần thưởng validator sẽ được ghi nhận."
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "Bảo đảm phần sở hữu của bạn",
+    "titleLine2": "Ngay hôm nay",
+    "descriptionLine1": "Số lượng phần node validator là có hạn. Khi bán hết,",
+    "descriptionLine2": "phần thưởng sẽ được phân phối cho người sở hữu — được ghi vĩnh viễn trên blockchain.",
+    "button": "Mua ngay"
+  },
+  "technicalBarriers": {
+    "titleLine1": "Phần thưởng Blockchain",
+    "titleLine2": "Không rào cản kỹ thuật",
+    "point1": "Không cần dòng lệnh, không cần cài đặt phần mềm phức tạp.",
+    "point2_part1": "Quản lý phần sở hữu và phần thưởng của bạn thông qua ",
+    "point2_linkText": "bảng điều khiển web đơn giản.",
+    "point3": "Theo dõi hiệu suất validator, phần thưởng và lịch sử chi trả ngay lập tức."
+  },
+  "whyFractional": {
+    "titleLine1": "Vì sao chọn",
+    "titleLine2": "Validator phân đoạn?",
+    "feature1": "Không cần phần cứng đắt đỏ hay yêu cầu hoạt động 24/7.",
+    "feature2": "Bắt đầu nhỏ — chỉ cần mua từ 1 phần.",
+    "feature3": "Quyền sở hữu on-chain hoàn toàn với phân phối phần thưởng minh bạch.",
+    "feature4": "Nhận phần chia từ 200 phần thưởng khối MST cho mỗi khối được xác thực.",
+    "mobileFeature1": "Quyền sở hữu on-chain hoàn toàn với phân phối phần thưởng minh bạch.",
+    "mobileFeature2": "Bắt đầu nhỏ — chỉ cần mua từ 1 phần.",
+    "mobileFeature3": "Quyền sở hữu on-chain hoàn toàn với phân phối phần thưởng minh bạch.",
+    "mobileFeature4": "Nhận phần chia từ 200 phần thưởng khối MST cho mỗi khối được xác thực."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Vamos Redefinir",
+    "title2": "O Futuro",
+    "description": "O cenário atual do mundo digital é marcado por sistemas opacos e controle limitado, muitas vezes concentrando o poder nas mãos de poucos. A MST Blockchain tem a missão de criar um ecossistema mais justo, onde usuários e plataformas prosperem juntos com segurança criptográfica avançada e verdadeira propriedade de dados.",
+
+    "timeline": {
+      "title": "Linha do Tempo",
+      "subtitle": "Roteiro",
+      "description": "Nosso roteiro, do conceito ao lançamento, guia você por cada fase para uma jornada de desenvolvimento de site contínua, eficiente e bem-sucedida.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Trimestre 1",
+          "description": "Conceituação e Ideação"
+        },
+        {
+          "id": "q2",
+          "quarter": "Trimestre 2",
+          "description": "Estabelecimento da Empresa e Início do Desenvolvimento"
+        }
+      ]
+    }
+  }
+}

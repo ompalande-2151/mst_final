@@ -1,0 +1,171 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Lợi ích",
+    "mstDeveloperAdvantages2": "cho Nhà Phát Triển MST",
+    "keyApplicationsPlugAndPlay": "Ứng dụng chính & Giải pháp Plug-and-Play",
+    "next": "Tiếp theo",
+    "previous": "Trước"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Bán lẻ, Thương mại & Chuỗi Cung ứng",
+        "description": "MST Blockchain biến đổi ngành bán lẻ, thương mại và chuỗi cung ứng bằng cách mang lại sự minh bạch, tin cậy và tốc độ. Từ theo dõi lô hàng đến tự động hóa thanh toán và chương trình khách hàng thân thiết, doanh nghiệp có thể hiện đại hóa hoạt động và làm hài lòng khách hàng."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL cho quản lý khóa an toàn giữa các cửa hàng, kho hàng và thanh toán."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify cho xử lý ngoài chuỗi, trên thiết bị — cập nhật kho và xác thực thanh toán theo thời gian thực."
+        },
+        {
+          "text": "Giao thức plug-and-play để tích hợp theo dõi chuỗi cung ứng, xác thực đơn hàng và hệ thống giao dịch."
+        }
+      ],
+      "features": [
+        {
+          "text": "Giải pháp thanh toán: Giao dịch tức thì, có thể kiểm toán và chi phí thấp."
+        },
+        {
+          "text": "Quản lý tài liệu: Hóa đơn, hồ sơ vận chuyển và chứng chỉ lưu trữ không thể thay đổi."
+        },
+        {
+          "text": "Nguồn gốc sản phẩm: Xác thực xuất xứ và theo dõi vòng đời."
+        },
+        {
+          "text": "Chương trình khách hàng thân thiết & phần thưởng: Phần thưởng dựa trên blockchain cho người tiêu dùng."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, Nghệ thuật & Văn hóa",
+        "description": "MST hỗ trợ các nhà sáng tạo và tổ chức văn hóa mã hóa, xác thực và kiếm tiền từ tài sản số trong khi bảo tồn nguồn gốc và tính xác thực."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Giao thức NFT plug-and-play giúp tăng tốc tạo thị trường và phòng trưng bày."
+        },
+        {
+          "text": "Dễ dàng tích hợp đấu giá, bộ sưu tập và phòng trưng bày số với thiết lập tối thiểu."
+        },
+        {
+          "text": "Kiến trúc linh hoạt cho phép hoạt động ngoài chuỗi và trên chuỗi hoạt động liền mạch."
+        }
+      ],
+      "features": [
+        {
+          "text": "Minting, giao dịch và sở hữu phân mảnh NFT."
+        },
+        {
+          "text": "Vé sự kiện và các bộ sưu tập."
+        },
+        {
+          "text": "Bảo tàng số và phòng trưng bày nghệ thuật với nguồn gốc an toàn."
+        },
+        {
+          "text": "Tương tác gamified giữa nhà sáng tạo và khán giả."
+        }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Tài chính Phi tập trung (DeFi)",
+        "description": "MST cho phép nhà phát triển xây dựng các ứng dụng tài chính linh hoạt, minh bạch và an toàn — từ cho vay, đi vay, tài sản mã hóa đến sàn giao dịch phi tập trung."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Giao thức tài chính được cấu hình sẵn giúp giảm thời gian phát triển."
+        },
+        {
+          "text": "Hệ thống mô-đun cho phép tùy chỉnh cho vay, staking hoặc hoán đổi token."
+        },
+        {
+          "text": "Tối ưu hóa hiệu suất, khả năng mở rộng và giao dịch an toàn."
+        },
+        {
+          "text": "Ví độc quyền hỗ trợ hoạt động DeFi."
+        }
+      ],
+      "features": [
+        {
+          "text": "Nền tảng cho vay và đi vay."
+        },
+        {
+          "text": "Mã hóa tài sản và sở hữu phân mảnh."
+        },
+        {
+          "text": "Sàn giao dịch phi tập trung (DEX) và nền tảng stablecoin."
+        },
+        {
+          "text": "Cổng thanh toán và giải pháp vi tài chính."
+        }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Ứng dụng Doanh nghiệp & Người dùng",
+        "description": "MST Blockchain giúp doanh nghiệp tạo ra các ứng dụng an toàn, mở rộng và thân thiện với người dùng cho tương tác khách hàng, quản lý tài liệu và giải pháp danh tính số."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Module sẵn sàng sử dụng cho xác thực danh tính, quy trình tài liệu và chương trình khách hàng thân thiết."
+        },
+        {
+          "text": "Kiến trúc mô-đun và mở rộng đáp ứng nhu cầu doanh nghiệp và người dùng."
+        },
+        {
+          "text": "Nhà phát triển có thể tập trung vào đổi mới thay vì hạ tầng."
+        }
+      ],
+      "features": [
+        {
+          "text": "Ứng dụng nhắn tin và hợp tác an toàn."
+        },
+        {
+          "text": "Xác thực và công chứng tài liệu."
+        },
+        {
+          "text": "Danh tính số và giải pháp KYC."
+        },
+        {
+          "text": "Chương trình khách hàng thân thiết tích hợp thanh toán blockchain."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Tổ chức & Thị trường vốn",
+        "description": "MST Blockchain hiện đại hóa các tổ chức tài chính bằng công cụ giao dịch, thanh toán và quản lý tài sản minh bạch, an toàn và hiệu quả."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Giao thức plug-and-play tăng tốc phát triển giải pháp giao dịch, báo cáo và thanh toán."
+        },
+        {
+          "text": "Kiến trúc mô-đun và mở rộng hỗ trợ nhu cầu doanh nghiệp và người dùng."
+        },
+        {
+          "text": "Kiến trúc an toàn và mở rộng hỗ trợ hoạt động cấp tổ chức."
+        }
+      ],
+      "features": [
+        {
+          "text": "Chứng khoán mã hóa và tài sản số."
+        },
+        {
+          "text": "Thanh toán và hệ thống thanh toán xuyên biên giới."
+        },
+        {
+          "text": "Tuân thủ, báo cáo và quản lý tài liệu."
+        },
+        {
+          "text": "Sở hữu phân mảnh và nền tảng đầu tư."
+        }
+      ]
+    }
+  }
+}

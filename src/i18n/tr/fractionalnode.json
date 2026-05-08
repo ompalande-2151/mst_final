@@ -1,0 +1,119 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "MST Blockchain’in Bir Parçasına Sahip Olun",
+      "descriptionLines1": "Bir node’un bir bölümüne sahip olarak doğrulayıcı ödülleri",
+      "descriptionLines2": "kazanmaya başlayın — donanım yok, kodlama gerekmez.",
+      "cta": "Şimdi Satın Al"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Kayıttan",
+      "titleLines2": "Dakikalar İçinde Ödüllere",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Hesap Oluştur",
+          "description": "Portalımıza kayıt olun ve KYC doğrulamasını tamamlayın.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Ödeme Yap",
+          "description": "Tercih ettiğiniz para biriminde güvenli ödeme yapın.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Payınıza Sahip Olun",
+          "description": "Onaydan sonra zincir üstü sahiplik ve doğrulayıcı ödülleri elde edin.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Neden Parçalı",
+      "titleLines2": "Doğrulayıcılar?",
+
+      "features": [
+        {
+          "text": "Pahalı donanım veya 7/24 çalışma gereksinimi yok.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Küçük başlayın — yalnızca 1 pay satın alın.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Doğrulanan her blok için 200 MST blok ödülünden pay alın.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Küçük başlayın — yalnızca 1 pay satın alın.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Şeffaf ödül dağıtımıyla tamamen zincir üstü sahiplik.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Doğrulanan her blok için 200 MST blok ödülünden pay alın.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Blockchain Ödülleri",
+      "titleLine2": "Teknik Engeller Olmadan",
+
+      "point1": {
+        "text": "Komut satırı yok, karmaşık yazılım kurulumu yok."
+      },
+      "point2": {
+        "text": "Paylarınızı ve ödüllerinizi",
+        "highlight": "basit bir web kontrol paneli üzerinden yönetin."
+      },
+      "point3": {
+        "text": "Doğrulayıcı performansını, ödülleri ve ödeme geçmişini anında izleyin."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Payınızı Güvenceye Alın",
+      "titleLine2": "Bugün",
+      "descriptionLine1": "Doğrulayıcı node payları sınırlıdır. Tükendiğinde, ödüller",
+      "descriptionLine2": "sahiplerine dağıtılır — kalıcı olarak zincir üzerinde kaydedilir.",
+      "buttonText": "Şimdi Satın Al"
+    }
+  }
+}

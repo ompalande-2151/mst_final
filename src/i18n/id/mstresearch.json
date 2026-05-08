@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Memajukan Blockchain Melalui",
+    "titleLine2": "Pengetahuan & Inovasi",
+    "description": "Program Riset MST dirancang untuk mempertemukan peneliti, akademisi, dan inovator yang ingin mengeksplorasi batas berikutnya dari teknologi blockchain. Dengan mendorong kolaborasi antara universitas, laboratorium riset, dan pakar industri, kami bertujuan untuk melampaui batas sistem terdesentralisasi dan menciptakan solusi yang siap diadopsi di dunia nyata."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Fokus Kami",
+    "titleLine2": "Pada",
+    "items": [
+      {
+        "title": "Riset Blockchain Inti",
+        "description": "Konsensus, skalabilitas, interoperabilitas, dan peningkatan keamanan."
+      },
+      {
+        "title": "Riset Terapan",
+        "description": "Adopsi dunia nyata di bidang keuangan, rantai pasok, gim, ritel, dan infrastruktur publik."
+      },
+      {
+        "title": "Studi Lintas Disiplin",
+        "description": "Mengeksplorasi blockchain bersama AI, IoT, keamanan siber, dan model tata kelola."
+      },
+      {
+        "title": "Kebijakan & Tata Kelola",
+        "description": "Meneliti kerangka kerja yang menyeimbangkan desentralisasi dengan kepatuhan dan regulasi."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Siapa yang Dapat Bergabung",
+    "cards": [
+      {
+        "title": "Universitas & Perguruan Tinggi",
+        "description": "Dosen dan mahasiswa yang ingin meneliti konsep serta penerapan blockchain."
+      },
+      {
+        "title": "Peneliti Independen",
+        "description": "Individu yang bersemangat memajukan teori dan praktik blockchain."
+      },
+      {
+        "title": "Pakar Industri",
+        "description": "Profesional yang membawa tantangan praktis dan wawasan sektor untuk riset terapan."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Manfaat Program",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Hibah & Pendanaan Riset",
+        "description": "Dukungan untuk proyek dan studi akademik yang disetujui."
+      },
+      {
+        "number": 2,
+        "title": "Peluang Kolaborasi",
+        "description": "Bermitra dengan MST Foundation, pemimpin industri, dan peneliti global."
+      },
+      {
+        "number": 3,
+        "title": "Dukungan Publikasi",
+        "description": "Tampilkan riset Anda di jurnal MST, laporan, dan konferensi global."
+      },
+      {
+        "number": 4,
+        "title": "Akses Lebih Awal",
+        "description": "Bekerja dengan MST Testnet, alat developer, dan protokol yang sedang berkembang."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Cara Kerjanya",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Ajukan proposal riset Anda melalui MST Community Hub."
+      },
+      {
+        "number": 2,
+        "title": "Pelamar terpilih menerima pendampingan, sumber daya, dan akses ke infrastruktur MST."
+      },
+      {
+        "number": 3,
+        "title": "Lakukan riset dan berkolaborasi dengan para ahli lainnya."
+      },
+      {
+        "number": 4,
+        "title": "Publikasikan temuan dan berkontribusi pada pertumbuhan MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Mengapa Bergabung?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Mempengaruhi arah teknologi blockchain generasi berikutnya."
+      },
+      {
+        "number": "/02",
+        "text": "Menjembatani kesenjangan antara teori dan adopsi dunia nyata."
+      },
+      {
+        "number": "/03",
+        "text": "Membangun kredibilitas sebagai pemimpin pemikiran di ekosistem MST."
+      },
+      {
+        "number": "/04",
+        "text": "Menjadi bagian dari jaringan global yang mendorong inovasi terdesentralisasi."
+      }
+    ]
+  }
+}

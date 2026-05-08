@@ -1,0 +1,177 @@
+{
+  "pageTitle": "PATAKARAN LABAN SA MONEY LAUNDERING",
+
+  "intro1": "Ang patakarang ito ay binuo alinsunod sa Anti Money Laundering (AML) at Combating Financing of Terrorism (CFT) na binago—mga obligasyon ng mga Intermediary sa ilalim ng Prevention of Money Laundering Act, 2002 (‘Act’) at mga patakarang ipinasa kaugnay nito, matapos gawin ang kinakailangang mga pagbabago sa umiiral na Anti-Money Laundering Policy ng Kumpanya.",
+
+  "intro2": "Layunin ng patakaran ng Kumpanya na ipagbawal at aktibong pigilan ang money laundering at anumang aktibidad na nagpapadali sa money laundering o pagpopondo ng terorismo. Ang Money Laundering (ML) ay karaniwang nauunawaan bilang mga gawaing idinisenyo upang itago o baguhin ang tunay na pinagmulan ng mga nalikom o ari-ariang nagmula sa krimen upang magmukhang lehitimo ang pinanggalingan o maituring na lehitimong ari-arian.",
+
+  "section1": {
+    "title": "1. Mga Inisyatibo ng MST",
+    "description": "Ang pangunahing layunin ng AML Policy ay magtatag ng sistema kung saan ang MST ay makikilahok sa mga pandaigdigang pagsisikap laban sa Money Laundering (ML) at ganap na sumunod sa mga alituntunin at legal na kinakailangan sa ilalim ng batas na naaangkop paminsan-minsan, pati na rin upang matiyak na ang MST ay hindi magagamit bilang kasangkapan sa ML. Ang AML framework ng MST ay tutugon sa umiiral na mga kinakailangan ng regulasyon."
+  },
+
+  "section2": {
+    "title": "2. Saklaw:",
+    "description": "Itinatakda ng AML Policy na ito ang mga pamantayan ng pagsunod sa AML at naaangkop sa lahat ng aktibidad ng MST."
+  },
+
+  "section3": {
+    "title": "3. Mga Layunin ng Patakaran:",
+    "points": [
+      "Magtatag ng balangkas para sa pagpapatupad ng angkop na mga pamamaraan at kontrol sa AML sa mga operasyon at proseso ng negosyo ng MST.",
+      "Magpatupad ng wastong mga kontrol para sa pagtuklas at pag-uulat ng mga kahina-hinalang aktibidad alinsunod sa umiiral na mga batas at itinakdang pamamaraan.",
+      "Sumunod sa mga naaangkop na batas at alituntunin ng regulasyon.",
+      "Gumawa ng kinakailangang mga hakbang upang matiyak na ang mga kaugnay na kawani ay sapat na nasanay sa mga pamamaraan ng KYC/AML.",
+      "Tumulong sa mga ahensyang nagpapatupad ng batas sa kanilang pagsisikap na imbestigahan at subaybayan ang mga sangkot sa money laundering."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Principal Officer - Pagtatalaga at mga Tungkulin:",
+    "description": "Ang Compliance Officer ay magsisilbing pangunahing tagapamagitan sa pagpapadali ng pag-uulat ng mga kahina-hinalang transaksyon at magkakaroon ng aktibong papel sa pagtukoy at pagsusuri ng mga potensyal na kahina-hinalang transaksyon. Kasama sa mga tungkulin ng Principal Officer ang pagsubaybay sa pagsunod ng kumpanya sa mga obligasyon sa AML, pangangasiwa sa pagpapanatili ng mga tala ng AML, komunikasyon, at pagsasanay ng mga empleyado. Titiyakin din ng Principal Officer ang pagsusumite ng mga kinakailangang ulat sa Financial Intelligence Unit (FIU-IND)."
+  },
+
+  "section5": {
+    "title": "5. Customer Due Diligence:",
+    "para1": "Sa oras ng pagbubukas ng account, susuriin ng kumpanya ang pagkakakilanlan at kasalukuyang tirahan ng kliyente, pati na rin ang uri ng negosyo at kalagayang pinansyal, sa pamamagitan ng mahigpit na pagsunod sa mga pamantayan ng KYC.",
+    "para2": "Isasagawa ang mga pamantayan ng KYC alinsunod sa itinatag na mga patakaran ng KYC. Kasama rito ang Enhanced Customer Due Diligence para sa mga kliyenteng itinuturing na ‘High Risk.’",
+    "para3": "Ang pagbubukas ng account ay isasagawa lamang matapos makumpleto ang lahat ng kinakailangang dokumento at beripikasyon sa mga orihinal na kopya.",
+    "additionalTitle": "Dagdag pa rito, susundin ang mga sumusunod na pamantayan:",
+    "norms": [
+      "Walang account ang bubuksan gamit ang pekeng pangalan o anonymous na pagkakakilanlan.",
+      "Pag-uuri ng mga kliyente bilang mababa, katamtaman, o mataas na panganib.",
+      "Maaaring mangolekta ng karagdagang dokumentasyon batay sa antas ng panganib.",
+      "Ang kumpanya ay makikipag-ugnayan sa kaukulang awtoridad kung kinakailangan.",
+      "Ang mga pagbabayad ay dapat isagawa sa pamamagitan ng tseke o opisyal na banking channels lamang.",
+      "Kung hindi makapagbigay ang kliyente ng sapat na ebidensya ng pagkakakilanlan, hindi bubuksan ang account.",
+      "Ang mga tala ng pagkakakilanlan ay pananatilihin sa loob ng sampung (10) taon matapos isara ang account."
+    ],
+    "cscList": [
+      "Mga non-resident na kliyente",
+      "Mga high net worth na kliyente",
+      "Mga trust, charity, NGO, at organisasyong tumatanggap ng donasyon",
+      "Mga politically exposed persons (PEP)",
+      "Mga kliyente mula sa high-risk na bansa",
+      "Mga non-face-to-face na kliyente",
+      "Mga kliyenteng may kahina-hinalang reputasyon"
+    ],
+    "conclusion": "Ang listahang ito ay halimbawa lamang at ginagamit ng kumpanya ang sariling paghatol upang matukoy ang klasipikasyon ng mga kliyente."
+  },
+
+  "section6": {
+    "title": "6. Pagsubaybay at Pag-uulat ng mga Transaksyon",
+    "intro": "Magpapatupad ang MST ng mga blockchain analytics tool upang matukoy ang mga kahina-hinalang transaksyon, kabilang ang:",
+    "list": [
+      "Mga transaksyon na may kaugnayan sa dark web.",
+      "Malalaking o madalas na transaksyon mula sa high-risk na hurisdiksyon.",
+      "Paggamit ng mixers o privacy-enhancing technologies."
+    ],
+    "note": "Ang mga kahina-hinalang transaksyon ay agad na iuulat sa FIU-IND alinsunod sa batas."
+  },
+
+  "section7": {
+    "title": "7. Pagbabawal sa Transaksyon sa Hindi Reguladong Virtual Asset Service Providers",
+    "content": "Hindi makikipagtransaksyon ang MST sa mga hindi reguladong virtual asset service provider."
+  },
+
+  "section8": {
+    "title": "8. Mga Paghihigpit sa High-Risk na Kliyente",
+    "intro": "Inilalaan ng MST ang karapatang tanggihan o limitahan ang mga transaksyon sa mga sumusunod na kaso:",
+    "list": [
+      "Mga kliyenteng nasa global sanctions list.",
+      "Mga kliyenteng gumagamit ng anonymous wallets.",
+      "Mga pondong hindi malinaw ang pinagmulan.",
+      "Mga kliyenteng naiulat na sa STR."
+    ]
+  },
+
+  "section9": {
+    "title": "9. Pagbabawal sa Cash Transactions at Third-Party Payments",
+    "content": "Mahigpit na ipinagbabawal ng MST ang pagtanggap ng cash payments. Lahat ng transaksyon ay dapat dumaan sa mga traceable banking channels."
+  },
+
+  "section10": {
+    "title": "10. Pagpapanatili ng mga Talaan",
+    "intro": "Pananatilihin ng MST ang mga tala ng transaksyon at KYC nang hindi bababa sa sampung (10) taon.",
+    "list": [
+      "Mga wallet address ng nagpadala at tumanggap.",
+      "Transaction hash at kumpirmasyon.",
+      "IP address logs.",
+      "Lahat ng komunikasyon kaugnay ng KYC."
+    ],
+    "note": "Ang mga tala ay ibibigay sa mga awtoridad kapag kinakailangan."
+  },
+
+  "section11": {
+    "title": "11. Pagsunod sa Sanctions",
+    "description": "Susunod ang MST sa mga parusang ipinataw ng UNSC, FATF, RBI, at Ministry of Finance."
+  },
+
+  "section12": {
+    "title": "12. Mga Obligasyon sa Pag-uulat sa FIU-IND",
+    "intro": "Maghahain ang MST ng mga sumusunod na ulat:",
+    "list": [
+      "Mga kahina-hinalang transaksyon.",
+      "Malalaking cash transactions.",
+      "Mga cross-border transactions na lampas sa itinakdang limitasyon."
+    ],
+    "note": "Agad na iuulat ang anumang posibleng money laundering o terror financing."
+  },
+
+  "section13": {
+    "title": "13. Hindi Pagsunod at mga Parusa",
+    "description": "Ang sinumang lalabag sa AML policy ay maaaring agarang mapatawan ng parusa o pagtigil ng serbisyo."
+  },
+
+  "section14": {
+    "title": "14. Pagpapanatili ng mga Rekord",
+    "intro": "Titiyakin ng Principal Officer ang pagpapanatili ng mga rekord ng transaksyon.",
+    "finalNote": "Ang lahat ng rekord ay dapat maging handa para sa pagsusuri ng mga awtoridad."
+  },
+
+  "section15": {
+    "title": "15. Pagpapanatili ng mga Rekord ng Kliyente",
+    "description": "Ang mga rekord ng pagkakakilanlan ng kliyente ay pananatilihin sa loob ng limang (5) taon matapos ang huling transaksyon."
+  },
+
+  "section16": {
+    "title": "16. Pagsubaybay sa Kahina-hinalang Aktibidad",
+    "intro": "Ang mga sumusunod ay ituturing na red flags:",
+    "list": [
+      "Kahirapan sa beripikasyon ng pagkakakilanlan.",
+      "Hindi malinaw na pinagmulan ng pondo.",
+      "Hindi pangkaraniwang malalaking transaksyon."
+    ]
+  },
+
+  "section17": {
+    "title": "17. Panloob na Audit",
+    "description": "Titiyakin ng Internal Audit ang pagsunod sa AML policies at procedures."
+  },
+
+  "section18": {
+    "title": "18. Pagsasanay ng Empleyado at Edukasyon ng Mamumuhunan",
+    "para1": "Kasama sa pagsasanay ang mga materyales pang-edukasyon at seminar.",
+    "para2": "Ipapaliwanag sa mga kliyente ang layunin ng pangangalap ng impormasyon bilang bahagi ng AML framework."
+  },
+
+  "section19": {
+    "title": "19. Pagsubaybay sa Pag-uugali ng Empleyado",
+    "description": "Ang mga account ng empleyado ay sasailalim sa parehong AML procedures."
+  },
+
+  "section20": {
+    "title": "20. Kumpidensyal na Pag-uulat ng Hindi Pagsunod",
+    "description": "Maaaring mag-ulat ang mga empleyado ng paglabag nang kumpidensyal."
+  },
+
+  "section21": {
+    "title": "21. Pagsusuri",
+    "description": "Ang patakaran ay regular na sinusuri at ina-update kung kinakailangan."
+  },
+
+  "section22": {
+    "title": "22. Komunikasyon",
+    "description": "Titiyakin ng Principal Officer na ang patakarang ito ay naipapaalam sa lahat ng may kinalaman."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Tiên phong Blockchain thông qua",
+    "titleLine2": "Kiến thức & Đổi mới",
+    "description": "Chương trình Nghiên cứu MST được thiết kế để kết nối các nhà nghiên cứu, học giả và nhà đổi mới muốn khám phá ranh giới tiếp theo của công nghệ blockchain. Bằng cách thúc đẩy hợp tác giữa các trường đại học, phòng thí nghiệm nghiên cứu và chuyên gia ngành, chúng tôi hướng tới việc mở rộng giới hạn của các hệ thống phi tập trung và tạo ra các giải pháp ứng dụng thực tiễn."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Chúng tôi tập trung",
+    "titleLine2": "vào",
+    "items": [
+      {
+        "title": "Nghiên cứu Blockchain Cốt lõi",
+        "description": "Các vấn đề về đồng thuận, khả năng mở rộng, khả năng tương tác và nâng cao bảo mật."
+      },
+      {
+        "title": "Nghiên cứu Ứng dụng",
+        "description": "Ứng dụng thực tế trong tài chính, chuỗi cung ứng, game, bán lẻ và hạ tầng công cộng."
+      },
+      {
+        "title": "Nghiên cứu Liên ngành",
+        "description": "Khám phá blockchain cùng với AI, IoT, an ninh mạng và các mô hình quản trị."
+      },
+      {
+        "title": "Chính sách & Quản trị",
+        "description": "Nghiên cứu các khung pháp lý cân bằng giữa phi tập trung và tuân thủ quy định."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Ai có thể tham gia",
+    "cards": [
+      {
+        "title": "Các trường đại học & cao đẳng",
+        "description": "Giảng viên và sinh viên muốn nghiên cứu các khái niệm và ứng dụng blockchain."
+      },
+      {
+        "title": "Các nhà nghiên cứu độc lập",
+        "description": "Những cá nhân đam mê thúc đẩy lý thuyết và thực hành blockchain."
+      },
+      {
+        "title": "Chuyên gia ngành",
+        "description": "Các chuyên gia mang đến thách thức thực tiễn và hiểu biết ngành cho nghiên cứu ứng dụng."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Lợi ích của chương trình",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Hỗ trợ nghiên cứu & tài trợ",
+        "description": "Hỗ trợ cho các dự án và nghiên cứu học thuật được phê duyệt."
+      },
+      {
+        "number": 2,
+        "title": "Cơ hội hợp tác",
+        "description": "Hợp tác với MST Foundation, các nhà lãnh đạo ngành và các nhà nghiên cứu toàn cầu."
+      },
+      {
+        "number": 3,
+        "title": "Hỗ trợ xuất bản",
+        "description": "Trình bày nghiên cứu của bạn trong các báo cáo, tạp chí MST và hội nghị quốc tế."
+      },
+      {
+        "number": 4,
+        "title": "Truy cập sớm",
+        "description": "Làm việc với MST Testnet, công cụ phát triển và các giao thức mới nổi."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Cách thức hoạt động",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Gửi đề xuất nghiên cứu của bạn qua MST Community Hub."
+      },
+      {
+        "number": 2,
+        "title": "Ứng viên được chọn sẽ nhận được hướng dẫn, tài nguyên và quyền truy cập vào hạ tầng MST."
+      },
+      {
+        "number": 3,
+        "title": "Tiến hành nghiên cứu và hợp tác với các chuyên gia khác."
+      },
+      {
+        "number": 4,
+        "title": "Xuất bản kết quả nghiên cứu và đóng góp vào sự phát triển của MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Tại sao tham gia?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Ảnh hưởng đến hướng phát triển của công nghệ blockchain thế hệ tiếp theo."
+      },
+      {
+        "number": "/02",
+        "text": "Thu hẹp khoảng cách giữa lý thuyết và ứng dụng thực tế."
+      },
+      {
+        "number": "/03",
+        "text": "Xây dựng uy tín như một nhà lãnh đạo tư tưởng trong hệ sinh thái MST."
+      },
+      {
+        "number": "/04",
+        "text": "Trở thành một phần của mạng lưới toàn cầu thúc đẩy đổi mới phi tập trung."
+      }
+    ]
+  }
+}

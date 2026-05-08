@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "Ekip ve Ortaklar",
+    "description1": "Ekibimiz ve iş ortaklıklarımız, inovasyonu ileri taşımaya ve kullanıcılarımıza olağanüstü değer sunmaya adanmış, deneyimli blok zinciri teknoloji uzmanları ve sektör profesyonellerinden oluşmaktadır.",
+    "description2": "Finans, gayrimenkul ve tedarik zinciri yönetimi alanlarında lider kuruluşlarla önemli ortaklıklar kurulmuştur. Bu sayede MST Blockchain, gerçek dünya sorunlarını etkili bir şekilde ele alır ve farklı sektörlerin ihtiyaçlarını karşılayacak şekilde ölçeklenir."
+  },
+
+  "founder": {
+    "name": "Kurucu Üyeler:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "Kurucu & CEO",
+      "description": "İnşaat, teknoloji ve blok zinciri alanlarında 20 yılı aşkın deneyime sahip bir girişimci olarak, sektörler genelinde büyüme ve inovasyonu desteklemeye odaklanıyorum. Shiv Chidambar Construction’ı kurmaktan, MST Blockchain’i (Yeni Nesil Oyun) birlikte kurmaya kadar, odağım inovasyon yoluyla gerçek dünya zorluklarını çözen çözümler sunmaktır."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "Kurucu Ortak ve Direktör",
+      "description": "Pazar geliştirme, stratejik pazarlama ve liderlik alanlarında 24 yıllık deneyimimle; inşaat, teknoloji, kooperatif bankacılığı ve blok zinciri oyunları gibi sektörlerde büyümeye öncülük ettim. Pazarlama stratejileri konusunda danışmanlıktan bir kooperatife liderlik etmeye ve blok zinciri tabanlı bir oyun şirketinin kurucu ortağı olmaya kadar, yenilikçi liderlik ve çözümlerle sektörleri dönüştürmeye odaklanıyorum."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "Ekip Uzmanlığı",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "Kurucu, India Blockchain Alliance\nBaşkan, Global Alliance for Artificial Intelligence",
+        "description": "Raj, dünyadaki en saygın blok zinciri danışmanlarından biridir. Dört kez TEDx konuşmacısıdır. Ayrıca Hindistan Hükümeti’nin E-Noter hizmetlerinin uygulanmasını yönettiği Nappbooks Ltd.’de Baş Yönetim Kurulu Danışmanı olarak görev yapmaktadır. Economic Times, Moneycontrol, Mint, NDTV Business Standard ve birçok önde gelen yayına düzenli katkı sağlamaktadır."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "Hindistan’da Tanınmış Blok Zinciri Uzmanı,\nTEDx Konuşmacısı, Apiary’de Mentor",
+        "description": "Kamlesh, Hindistan’da tanınmış bir blok zinciri uzmanı ve mentordur. Hindistan Hükümeti’nin çeşitli blok zinciri girişimlerinde yer almaktadır. Kamlesh, Hindistan Hyperledger Eş Başkanıdır. Ayrıca blok zinciri konularındaki TEDx konuşmaları sektörde oldukça popülerdir."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "SP Jain, Mumbai’de Doktora Araştırmacısı & Brickschain CEO’su",
+        "description": "Anil, teknik bilgi ile iş zekâsının mükemmel bir birleşimine sahiptir. Blok zinciri mimarisini çok iyi bilmekte ve farklı sektörlerde blok zinciri uygulamaları konusunda uzmanlığa sahiptir. Ayrıca Hindistan’da blok zinciri tabanlı gayrimenkul işlemleri için patent başvuruları bulunmaktadır."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "Hukuk Danışmanları:",
+    "advisor": {
+      "name": "Av. Ishita Sharma",
+      "designation": "Kurucu - Fathom Legal, Kurumsal Avukat, NLU, Harvard Üniversitesi",
+      "description": "Ishita, inovasyon ve büyüme odaklı bir bakış açısına sahip bir hukuk girişimcisidir. Hukuk firması Fathom Legal Advocates & Corporate Consultants, birçok kurumsal danışmanlık ve uyum alanında öncü konumdadır..."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "Bankacılık Çözüm Sağlayıcıları:",
+    "technologyPartnersTitle": "Teknoloji Ortakları:"
+  }
+}

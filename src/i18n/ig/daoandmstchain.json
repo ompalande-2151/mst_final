@@ -1,0 +1,97 @@
+{
+  "heroSection": {
+    "title": "Nlekọta DAO na MST Chain",
+    "subtitle": "Mmemme Nkwado MST Blockchain Maka Ndị Injiniya Web3"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Òtù Nchekwa Onwe",
+    "titleBottom": "A Kewapụtara",
+
+    "cardOneText": "DAO bụ òtù obodo na-eduzi na-enweghị ọchịchị etiti.",
+    "cardTwoText": "Ndị nwere token na-eme mkpebi site na ntuli aka on-chain.",
+    "cardThreeText": "E dere iwu n’ime smart contracts.",
+    "cardFourText": "Ndị nwere token na-eme mkpebi site na ntuli aka on-chain."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Nlekọta E Wuru N’ime",
+    "centerTitleLine2": "Blockchain",
+
+    "topText": "DAO nke MST Chain na-enye obodo ohere ịkpụzi ọdịnihu netwọk.",
+    "bottomText": "Mkpebi ọ bụla — site na mmelite teknụzụ ruo n’ịgbanwe nrite — na-aga ntuli aka.",
+    "leftText": "A na-edekọ ntuli aka niile on-chain maka nghọta zuru oke.",
+    "rightText": "Validators, developers, na ndị nwere token nwere ike itinye aro."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "Otu DAO Si Arụ Ọrụ na",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Ịmepụta Aro",
+        "description": "Otu onye otu na-etinye echiche mgbanwe."
+      },
+      {
+        "number": 2,
+        "title": "Ntụle Obodo",
+        "description": "A na-atụle aro n’ihu ọha."
+      },
+      {
+        "number": 3,
+        "title": "Oge Ntuli Aka",
+        "description": "Ndị nwere token na-etinye votu dabere na oke ha nwere."
+      },
+      {
+        "number": 4,
+        "title": "Nsonaazụ na Mmejuputa",
+        "description": "Ọ bụrụ na akwadoro ya, smart contracts na-eme mgbanwe ozugbo."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Decentralization",
+    "titleBottom": "Dị Mkpa",
+
+    "cardOneTitle": "Nghọta Doro Anya",
+    "cardOneDescription": "Mkpebi ọ bụla bụ nke ọha.",
+
+    "cardTwoTitle": "Ikpe Ziri Ezi",
+    "cardTwoDescription": "Enweghị otu ụlọ ọrụ na-achị netwọk.",
+
+    "cardThreeTitle": "Olu Obodo",
+    "cardThreeDescription": "Ndị nwere token na-ekpebi ọdịnihu.",
+
+    "cardFourTitle": "Imeghari",
+    "cardFourDescription": "MST Chain na-etolite na obodo."
+  },
+
+  "decidedSection": {
+    "titleTop": "Gịnị Ka A Pụrụ Ikpebi",
+    "titleBottom": "Site na MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Ịhazigharị nrite block." },
+      { "num": "02", "text": "Ịgbanwe ihe achọrọ maka validators." },
+      { "num": "03", "text": "Ịkwado dApps ọhụrụ maka nkwado ecosystem." },
+      { "num": "04", "text": "Ịkpebi usoro ụgwọ." },
+      { "num": "05", "text": "Itinye aro mmelite protocol." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Votu Gị,",
+    "titleBottom": "Olu Gị",
+
+    "steps": [
+      "Jide MST tokens.",
+      "Jikọọ wallet gị na DAO portal.",
+      "Lelee aro na-arụ ọrụ.",
+      "Tinye votu gị."
+    ],
+
+    "buttonText": "Soro na MST DAO"
+  }
+}

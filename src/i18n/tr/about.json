@@ -1,0 +1,108 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Güveni İnşa Ediyoruz",
+      "descriptionLines": [
+        "MST Blockchain, merkeziyetsizliğin dönüştürücü gücüne sarsılmaz bir inanç paylaşan",
+        "vizyoner geliştiriciler ve yenilikçilerden oluşan bir ekip tarafından inşa edilmiştir.",
+        "Şeffaflık ve güvenliğe olan bağlılıkla birleşerek, küresel bir doğrulayıcılar,",
+        "geliştiriciler ve internet kullanıcıları topluluğuyla dijital dünyayı yeniden şekillendiriyoruz.",
+        "Merkeziyetsiz protokolümüz, herkesin katılımına açık olup gerçek dünya değeri yaratmak",
+        "ve iş birliği ile güven odaklı bir gelecek oluşturmak için SARAL ve güvenli bir platform erişimi sunar."
+      ],
+      "footerLine1": "Daha adil bir dijital geleceğe",
+      "footerLine2": "öncülük ederken bize katılın."
+    },
+
+    "foundersSection": {
+      "title": "MST Blockchain Kurucuları",
+      "subtitle": "\"Dümendeki Vizyonerler — Kurucularımızla Bağlantı Kurun\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "Kurucu & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "Kurucu Ortak & Direktör"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "İnançlarımız",
+      "cards": [
+        {
+          "title": "Adil Bir Geleceği Güçlendirmek",
+          "description": "Herkesin adil ve merkeziyetsiz bir dijital ekosisteme erişimi hak ettiğine inanıyoruz. Blockchain ile bireyler, dünya genelinde değer yaratma ve sahiplik fırsatlarına kavuşur."
+        },
+        {
+          "title": "Topluluk Merkezimizdir",
+          "description": "Geliştiricileri, iş ortaklarını ve kullanıcıları destekleyerek birlikte blockchain inovasyonunu ileriye taşıyan büyüyen bir ekosistem oluşturmayı taahhüt ediyoruz."
+        },
+        {
+          "title": "Blockchain ile Dünyayı Dönüştürmek",
+          "description": "Blockchain teknolojisinin benimsenmesini hızlandırmaya, somut faydalar ve merkeziyetsiz ağ çözümleri sunmaya kararlıyız."
+        },
+        {
+          "title": "Güvenlik ve Merkeziyetsizliği İlerletmek",
+          "description": "Güvenliği ve merkeziyetsizliği artıran protokoller geliştirerek verimliliği garanti altına alıyor ve küresel katılımcı topluluğunu güçlendiriyoruz."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Bilgi Merkezi",
+      "subtitle": "Yeniliğin içgörüyle buluştuğu MST Blockchain Bilgi Merkezi’ne hoş geldiniz.",
+      "description": "MST Blockchain’in arkasındaki vizyonu aydınlatan özenle seçilmiş videolara, kapsamlı eğitimlere ve özel Soru-Cevap içeriklerine erişin.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Önemli Duyuru",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: MSTC Ağı Ekleme ve Cüzdan Bağlama",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST Blockchain Kayıt ve KYC Süreci",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "2025 İş Planı: Büyüme ve İnovasyon Stratejileri",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST BLOCKCHAIN - Cüzdan Bağlama Süreci",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST BLOCKCHAIN - MST Fraction Satın Alma Süreci",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain - KYC Doğrulama Süreci",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "MASTERSTROKE TECHNOSOFT Tanıtım Etkinliği",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Topluluk Etkileşimi",
+      "subtitle": "Özel WhatsApp grubu ve kanalı aracılığıyla büyüyen topluluğumuzla bağlantıda kalın ve etkileşimde bulunun."
+    }
+  }
+}

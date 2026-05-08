@@ -1,0 +1,166 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "Masu Haɓaka MST",
+    "mstDeveloperAdvantages2": "Fa'idodi",
+    "keyApplicationsPlugAndPlay": "Manyan Aikace-aikace & Maganganun Plug-and-Play",
+    "next": "Na gaba",
+    "previous": "Na baya"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "Kasuwanci, Ciniki & Sarkar Kaya",
+        "description": "MST Blockchain yana sauya kasuwanci, ciniki, da sarkar kaya ta hanyar samar da gaskiya, amana, da sauri. Daga bibiyar jigila zuwa sarrafa biyan kuɗi da shirye-shiryen lada, kasuwanci na iya sabunta ayyuka da faranta wa kwastomomi rai."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL don amintaccen sarrafa maɓalli a shaguna, ma'ajiya, da biyan kuɗi."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify don sarrafa bayanai a wajen sarkar—sabuntawar kaya kai-tsaye da tabbatar da biyan kuɗi."
+        },
+        {
+          "text": "Maganganun plug-and-play don haɗa bibiyar sarkar kaya, tabbatar da oda, da tsarin mu'amala."
+        }
+      ],
+      "features": [
+        {
+          "text": "Maganganun Biyan Kuɗi: Nan take, Ana iya Bincikawa, Kuma Masu Araha."
+        },
+        {
+          "text": "Gudanar da Takardu: Takardun Biyan Kuɗi, Rikodin Jigila, Da Takaddun Shaida Ana Ajiye Su Ba Tare Da Canji Ba."
+        },
+        {
+          "text": "Asalin Samfura: Tabbatar da Asali Da Bibiyar Rayuwar Samfura."
+        },
+        {
+          "text": "Shirye-shiryen Aminci & Lada: Lada Masu Ƙarfi Ta Blockchain Ga Masu Siya."
+        }
+      ]
+    },
+    "nfts-art-and-culture": {
+      "hero": {
+        "title": "NFTs, Fasaha & Al'adu",
+        "description": "MST yana bai wa masu ƙirƙira da ƙungiyoyin al'adu damar tokenization, tabbatarwa, da samun kuɗi daga kadarorin dijital tare da kiyaye asali da sahihanci."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Ka'idojin NFT na plug-and-play suna hanzarta ƙirƙirar kasuwa da gallery."
+        },
+        {
+          "text": "Sauƙin haɗa gasa, tarin kaya, da gallery na dijital tare da ƙaramin saiti."
+        },
+        {
+          "text": "Tsarin sassauƙa yana ba da damar aiki tsakanin off-chain da on-chain ba tare da matsala ba."
+        }
+      ],
+      "features": [
+        { "text": "Minting, kasuwanci, da mallakar NFT ta rabo." },
+        { "text": "Tikiti na taro da tarin kayan tarihi." },
+        {
+          "text": "Gidajen kayan tarihi na dijital da gallery na fasaha tare da amintaccen asali."
+        },
+        { "text": "Mu'amala mai wasa tsakanin masu ƙirƙira da masu sauraro." }
+      ]
+    },
+    "decentralized-finance": {
+      "hero": {
+        "title": "Kuɗi Masu Rarrabawa (DeFi)",
+        "description": "MST yana ba masu haɓaka damar gina aikace-aikacen kuɗi masu sassauƙa, bayyane, da amintattu—daga ba da rance, karɓar rance, tokenization, zuwa musayar kuɗi masu rarrabawa."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Ka'idojin kuɗi da aka riga aka saita suna rage lokacin haɓakawa."
+        },
+        {
+          "text": "Tsarin modular yana ba da damar ƙirƙirar rance, staking, ko musayar token na musamman."
+        },
+        { "text": "An inganta don aiki, faɗaɗawa, da mu'amala mai tsaro." },
+        { "text": "Walƙiya ta musamman don tallafawa ayyukan DeFi." }
+      ],
+      "features": [
+        { "text": "Dandalin ba da rance da karɓar rance." },
+        { "text": "Tokenization na kadarori da mallaka ta rabo." },
+        { "text": "Musayar kuɗi masu rarrabawa (DEX) da dandalin stablecoin." },
+        { "text": "Ƙofofin biyan kuɗi da hanyoyin microfinance." }
+      ]
+    },
+    "enterprise-consumer-apps": {
+      "hero": {
+        "title": "Manhajojin Kamfanoni & Masu Amfani",
+        "description": "MST Blockchain yana ba kamfanoni damar ƙirƙirar manhajoji masu tsaro, masu faɗaɗawa, da sauƙin amfani don haɗin gwiwar abokan ciniki, sarrafa takardu, da mafita na shaidar dijital."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Modules da aka shirya don tabbatar da shaida, tsarin takardu, da shirye-shiryen aminci."
+        },
+        {
+          "text": "Tsarin modular mai faɗaɗawa yana tallafawa bukatun kamfani da na masu amfani."
+        },
+        {
+          "text": "Masu haɓaka na iya mai da hankali kan ƙirƙira maimakon kayan more rayuwa."
+        }
+      ],
+      "features": [
+        { "text": "Manhajojin saƙo masu tsaro da haɗin gwiwa." },
+        { "text": "Tabbatar da takardu da notarization." },
+        { "text": "Shaidar dijital da mafita KYC." },
+        {
+          "text": "Shirye-shiryen aminci na abokan ciniki da aka haɗa da biyan kuɗin blockchain."
+        }
+      ]
+    },
+    "institution-and-capital-markets": {
+      "hero": {
+        "title": "Cibiyoyi & Kasuwannin Jari",
+        "description": "MST Blockchain yana sabunta cibiyoyin kuɗi ta hanyar samar da kayan aiki don kasuwanci, sulhu, da sarrafa kadarori cikin gaskiya, tsaro, da inganci."
+      },
+      "developerAdvantages": [
+        {
+          "text": "Ka'idojin plug-and-play suna hanzarta haɓakar kasuwanci, rahoto, da sulhu."
+        },
+        {
+          "text": "Tsarin modular mai faɗaɗawa yana tallafawa bukatun kamfani da na masu amfani."
+        },
+        {
+          "text": "Tsarin tsaro mai faɗaɗawa yana tallafawa ayyukan matakin cibiyoyi."
+        }
+      ],
+      "features": [
+        { "text": "Takardun tsaro da kadarorin dijital da aka tokenized." },
+        { "text": "Biyan kuɗi da tsarin sulhu na ketare." },
+        { "text": "Bin doka, rahoto, da sarrafa takardu." },
+        { "text": "Mallaka ta rabo da dandalin saka hannun jari." }
+      ]
+    }
+  },
+  "meta": {
+    "retail-commerce-and-supply-chain": {
+      "title": "Blockchain don Kasuwanci & Sarkar Kaya | Mafita na MST Blockchain",
+      "description": "Canza ayyukan kasuwanci da sarkar kaya tare da MST Blockchain—tabbatar da bibiyar gaskiya, sahihancin samfur, da sarrafa dabaru a Layer 1.",
+      "keywords": "blockchain kasuwanci, sarrafa sarkar kaya, MST Blockchain, sahihancin samfur, sarrafa dabaru, Layer 1"
+    },
+    "nfts-art-and-culture": {
+      "title": "NFTs, Fasaha & Al'adu | Mafita na MST Blockchain",
+      "description": "Ƙarfafa masu fasaha da masu tarawa tare da minting na NFT mai tsaro, asali, da adana al'adu ta amfani da Layer 1 na MST Blockchain.",
+      "keywords": "NFTs, fasahar blockchain, al'adu, MST Blockchain, minting NFT, asali, kadarorin dijital, Layer 1"
+    },
+    "decentralized-finance": {
+      "title": "Kuɗi Masu Rarrabawa (DeFi) | Mafita na MST Blockchain",
+      "description": "Amfani da ƙirƙirar DeFi tare da MST Blockchain: sauri, tsaro, da bayyane Layer 1 don kuɗi, rance, da sarrafa kadarori.",
+      "keywords": "DeFi, MST Blockchain, kuɗi masu rarrabawa, Layer 1, rance, sarrafa kadarori, blockchain mai tsaro"
+    },
+    "enterprise-consumer-apps": {
+      "title": "Manhajojin Kamfanoni & Masu Amfani | Mafita na MST Blockchain",
+      "description": "Samar da manhajojin kamfanoni masu tsaro da faɗaɗawa tare da MST Blockchain a kan fasahar Layer 1.",
+      "keywords": "blockchain kamfani, manhajojin masu amfani, MST Blockchain, Layer 1 India, kasuwanni masu tsaro, manhajojin kasuwanci"
+    },
+    "institution-and-capital-markets": {
+      "title": "Cibiyoyi & Kasuwannin Jari | Mafita na MST Blockchain",
+      "description": "Sabunta kasuwannin jari da kwararar kadarori na matakin cibiyoyi ta amfani da Layer 1 mai tsaro na MST Blockchain don sulhu cikin sauri da bin doka.",
+      "keywords": "blockchain kasuwannin jari, blockchain cibiyoyi, MST Blockchain, kwararar kadarori, bin doka, sulhu mai sauri, Layer 1"
+    }
+  }
+}

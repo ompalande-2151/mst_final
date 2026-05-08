@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Bağlan. Geliştir. Birlikte Büyü.",
+    "description": "MST Topluluğu, merkeziyetsiz ve gerçek dünyaya hazır bir blok zinciri inşa etmeye inanan geliştiricileri, girişimcileri, araştırmacıları ve günlük kullanıcıları bir araya getirir. İster denemek, ister lansman yapmak, ister sadece öğrenmek için burada olun—burada kendinize ait bir yer bulacaksınız."
+  },
+
+  "whyPartOf": {
+    "titleLine1": "Neden",
+    "titleLine2": "MST’nin Bir Parçası Olmalısınız?",
+    "cards": [
+      {
+        "title": "Anlamlı Bağlantılar Kurun",
+        "description": "Blok zinciri destekli endüstrilerin bir sonraki dalgasını şekillendiren insanlarla iş birliği yapın."
+      },
+      {
+        "title": "Katkıyla Büyüyün",
+        "description": "Deneyim kazanın, becerilerinizi geliştirin ve emeğinizi ödüllendiren fırsatlara erişin."
+      },
+      {
+        "title": "Değişimin Parçası Olun",
+        "description": "Attığınız her adım, MST Blockchain’in finans, perakende, oyun ve daha fazlasına genişlemesine katkı sağlar."
+      }
+    ]
+  },
+
+  "waysYouCan": {
+    "titleLine1": "Katılabileceğiniz",
+    "titleLine2": "Yollar",
+    "cards": [
+      {
+        "title": "Sohbete Katılın",
+        "description": "Topluluk kanallarımızdaki çevrimiçi tartışmaların parçası olun—sorular sorun, fikirlerinizi paylaşın ve güncel kalın."
+      },
+      {
+        "title": "Becerilerinizle Katkı Sağlayın",
+        "description": "Geliştirici, yazar veya tasarımcı olun—katkılarınız MST’nin açık kaynak ekosistemini güçlendirir."
+      },
+      {
+        "title": "Etkinliklere Katılın",
+        "description": "Hackathonlara, webinarlara ve buluşmalara katılarak benzer düşünen kişilerle bağlantı kurun ve projelerinizi sergileyin."
+      },
+      {
+        "title": "Geliştirici Desteğine Erişin",
+        "description": "Fikirlerinizi hayata geçirmek için finansman, mentorluk ve teknik rehberlik sunan Builder Hibe Programına başvurun."
+      }
+    ]
+  },
+
+  "opportunities": {
+    "headingLine1": "MST’deki",
+    "headingLine2": "Fırsatlar",
+    "intro": "Katkılar yalnızca kodlamayla sınırlı değildir. Dokümantasyon, tasarım, çeviri, test, topluluk etkileşimi ve dApp geliştirme yoluyla da değer katabilirsiniz. MST, farklı alanlardaki katkıları tanır ve destekler.",
+    "items": [
+      {
+        "title": "Testnet’te Deney Yapın",
+        "description": "MST Testnet coinlerini kullanın, sözleşmeler dağıtın ve risksiz şekilde keşfedin."
+      },
+      {
+        "title": "Kendi Coin’inizi Başlatın",
+        "description": "MEP-20 coinleri oluşturun ve projelere anında başlayın."
+      },
+      {
+        "title": "MST Uygulamalarını Keşfedin",
+        "description": "MST üzerinde geliştirilen dApp’ler ve çözümlerden oluşan büyüyen ekosistemi keşfedin."
+      }
+    ]
+  },
+
+  "buildsTogether": {
+    "titleLine1": "Birlikte",
+    "titleLine2": "Geliştiren Bir Topluluk",
+    "cards": [
+      {
+        "title": "Önce Eş Desteği",
+        "description": "Ekosistemimiz iş birliğiyle gelişir. Forumlarda ve sohbet gruplarında yardım alın, bilgi paylaşın ve başkalarını destekleyin."
+      },
+      {
+        "title": "Merkezi Şekillendirin",
+        "description": "Bu merkez, katkılarınızla büyür—eğitimler ekleyin, kaynakları geliştirin veya küresel erişim için içerikleri yerelleştirin."
+      }
+    ]
+  },
+
+  "smartContracts": {
+    "heading": "Neler Bulacaksınız",
+    "cards": [
+      {
+        "title": "Öğrenin",
+        "description": "Rehberler, eğitimler ve blok zinciri içgörüleri."
+      },
+      {
+        "title": "Geliştirin",
+        "description": "Araçlar, dokümantasyon, Testnet ve hibe programları."
+      },
+      {
+        "title": "Etkileşime Geçin",
+        "description": "Etkinlikler, hackathonlar, yerelleştirme ve topluluk aktiviteleri."
+      }
+    ]
+  }
+}

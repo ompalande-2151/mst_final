@@ -1,0 +1,26 @@
+{
+  "topSection": {
+    "title1": "Ẹ Jẹ́ Ká Tun Ṣàlàyé",
+    "title2": "Ọjọ́ Ọla",
+    "description": "Àyíká ayé dijítàlì lónìí kún fún àwọn eto tí kò ṣíṣí àti àìní ìṣàkóso, tí ó sábà máa fi agbára sí ọwọ́ díẹ̀. MST Blockchain ní ètò láti dá àyíká tó dá lórí ìdájọ́ pọ̀ sílẹ̀, níbi tí àwọn olumulo àti pẹpẹ yóò ti dagba pọ̀ pẹ̀lú ààbò ìkọ̀kọ̀ gíga àti ìní data tòótọ́.",
+
+    "timeline": {
+      "title": "Àtòjọ Akoko",
+      "subtitle": "Ilana Ọna",
+      "description": "Ilana ọ̀nà wa láti ìmọ̀ràn dé ìbẹ̀rẹ̀ iṣẹ́ ń tọ́ ọ lọ nípasẹ̀ gbogbo ìpele fún irin-ajo ìdàgbàsókè oju opo wẹẹbu tí ó rọrùn, munadoko, tí ó sì ṣàṣeyọrí.",
+
+      "items": [
+        {
+          "id": "q1",
+          "quarter": "Ìdámẹ́rin 1",
+          "description": "Ìdásílẹ̀ Èrò & Ìmọ̀ràn"
+        },
+        {
+          "id": "q2",
+          "quarter": "Ìdámẹ́rin 2",
+          "description": "Ìdásílẹ̀ Ilé-iṣẹ́ & Ìbẹ̀rẹ̀ Ìdàgbàsókè"
+        }
+      ]
+    }
+  }
+}

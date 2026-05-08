@@ -1,0 +1,207 @@
+{
+  "pageTitle": "ATỤMATỤ AMỤMA MGBOCHI EGO AKWỤKWỌ IKE",
+
+  "intro1": "E hibere atụmatụ a n’ịdabere na iwu mgbochi ego akwadoghị (AML) na mgbochi ego maka mmegbu iyi ọha (CFT) dịka e si gbanwee ya n’okpuru Iwu Mgbochi Ego Akwadoghị, 2002 (‘Iwu‘).",
+
+  "intro2": "Ebumnuche ụlọ ọrụ bụ igbochi na iguzogide mmefu ego akwadoghị ma ọ bụ nkwado mmegbu iyi ọha. Ego akwadoghị pụtara ịzobe ma ọ bụ gbanwee ebe ego si bịa ka o yie nke ziri ezi.",
+
+  "section1": {
+    "title": "1. Nzọụkwụ MST Were",
+    "description": "Ebumnuche bụ isi nke atụmatụ AML bụ ịmepụta usoro nke MST ga-eji sonye n’ịlụso ego akwadoghị ọgụ n’ụwa niile ma jide n'aka na a naghị eji MST eme ihe n'ụzọ iwu na-akwadoghị."
+  },
+
+  "section2": {
+    "title": "2. Oke Iwu:",
+    "description": "Atụmatụ AML a metụtara ọrụ na mmemme niile nke MST."
+  },
+
+  "section3": {
+    "title": "3. Ebumnuche Atụmatụ:",
+    "points": [
+      "Iwulite usoro AML kwesịrị ekwesị n’ọrụ MST.",
+      "Ịmepụta njikwa maka ịchọpụta na ịkọ akụkọ ihe na-enyo enyo.",
+      "Iso iwu na ụkpụrụ gọọmentị niile.",
+      "Ịhụ na a zụrụ ndị ọrụ nke ọma na KYC/AML.",
+      "Inye ndị uwe ojii na ụlọ ọrụ iwu aka n’ịchọpụta ndị na-eme ego akwadoghị."
+    ]
+  },
+  "section4": {
+    "title": "4. Onye Ọrụ Isi – Nhọpụta na Ọrụ:",
+    "description": "Onye Ọrụ Nlekọta (Compliance Officer) ga-abụ isi ebe a na-ezo aka maka ịnyefe akụkọ gbasara azụmahịa a na-enyo enyo ma werekwa ọrụ dị mkpa n’ịchọpụta na ịtụle azụmahịa nwere ike ịbụ ihe ize ndụ. Ọrụ Onye Ọrụ Isi gụnyere ileba anya n’itinye iwu AML n’ọrụ, ilekọta ndekọ AML, nkwurịta okwu, na ịzụ ndị ọrụ. Onye Ọrụ Isi ga-ahụkwa na a na-eziga akụkọ kwesịrị ekwesị na FIU-IND ma nwee ikike ịnye ntuziaka na ọkwa mgbakwunye mgbe ọ dị mkpa."
+  },
+
+  "section5": {
+    "title": "5. Nnyocha Onyenwe Akaụntụ (Customer Due Diligence):",
+    "para1": "N’oge mmeghe akaụntụ, ụlọ ọrụ ga-enyocha njirimara onye ahịa na adreesị ya site n’ịgbaso iwu KYC nke ọma.",
+    "para2": "A ga-eme nnyocha KYC dịka iwu e guzobere si dị, tinyere Nnyocha Elu Maka Ndị Ahịa A Kewapụtara Dị Ka Ndị Ewu Elu.",
+    "para3": "A gaghị emeghe akaụntụ ma e wezụga ma emechara akwụkwọ niile achọrọ ma nyochaa ha site na nke mbụ.",
+    "additionalTitle": "Tụkwasị na nke a, a ga-edobe ụkpụrụ ndị a:",
+    "norms": [
+      "A gaghị emeghe akaụntụ n’aha ụgha, benami, ma ọ bụ n’enweghị aha onye nwe ya.",
+      "Ịkewa ndị ahịa n’ọkwa ewu dị ala, etiti, na elu.",
+      "Ịnakọta akwụkwọ na ozi dị ka Iwu Mgbochi Ego Akwadoghị, 2002 si chọọ.",
+      "A naghị ekwe ka azụmahịa ego aka (cash transactions).",
+      "A ga-edobe ndekọ njirimara maka afọ iri mgbe emechiri akaụntụ."
+    ],
+    "cscList": [
+      "Ndị ahịa na-abụghị ndị bi n’ala",
+      "Ndị ahịa nwere nnukwu akụ (HNI)",
+      "Trusts, Charities, NGOs",
+      "Ndị mmadụ nwere mmetụta ndọrọ ndọrọ ọchịchị (PEP)",
+      "Mba ndị a na-ewere dị ka ebe ewu ego dị elu"
+    ],
+    "conclusion": "Ndepụta a bụ nke atụnyere naanị; ụlọ ọrụ ga-eji nghọta onwe ya kpebie ma a ga-akpọ onye ahịa CSC ma ọ bụ na ọ gaghị."
+  },
+
+  "section6": {
+    "title": "6. Nlekọta Azụmahịa na Ịnye Akụkọ",
+    "intro": "MST ga-eji ngwaọrụ nyocha blockchain soro ma kọwaa azụmahịa a na-enyo enyo, gụnyere:",
+    "list": [
+      "Azụmahịa na wallets ejikọrọ na dark web",
+      "Azụmahịa buru ibu ma ọ bụ ugboro ugboro sitere na mpaghara ewu elu",
+      "Ojiji mixers, tumblers, ma ọ bụ teknụzụ blockchain na-eme ka nzuzo sie ike"
+    ],
+    "note": "A ga-akọ ozugbo azụmahịa niile a na-enyo enyo na FIU-IND dịka Iwu Mgbochi Ego Akwadoghị, 2002 si dị."
+  },
+
+  "section7": {
+    "title": "7. Mmachibido Azụmahịa na Ndị Na-enye Ọrụ Akụrụngwa Dijitalụ Na-enweghị Nlekọta",
+    "content": "MST agaghị etinye aka n’azụmahịa ọ bụla na Virtual Asset Service Providers (VASP) na-enweghị ndebanye ma ọ bụ usoro AML/KYC kwesịrị ekwesị, gụnyere exchanges na DeFi protocols na-enweghị usoro nnabata iwu."
+  },
+
+  "section8": {
+    "title": "8. Mmachi Maka Ndị Ahịa Ewu Elu",
+    "intro": "MST nwere ikike ịjụ ma ọ bụ igbochi azụmahịa n’ọnọdụ ndị a:",
+    "list": [
+      "Ọ bụrụ na e depụtara onye ahịa n’akwụkwọ mmachi mba ụwa",
+      "Ọ bụrụ na ejikọtara onye ahịa na wallets ma ọ bụ coins na-ezobe njirimara",
+      "Ọ bụrụ na isi ego adịghị doo anya ma ọ bụ ejikọrọ ya na shell companies",
+      "Ọ bụrụ na e tinyela onye ahịa na Suspicious Transaction Reports (STRs) n’oge gara aga"
+    ]
+  },
+
+  "section9": {
+    "title": "9. Mmachi Maka Ego Aka na Ịkwụ Ụgwọ Onye Nke Atọ",
+    "content": "MST machibidoro nnabata ego aka maka ire blockchain nodes. A ga-eme azụmahịa niile site na usoro banki dịka NEFT, RTGS, UPI, ma ọ bụ ụzọ a na-enyocha nke ọma. A gaghị anabata ịkwụ ụgwọ sitere n’aka onye nke atọ."
+  },
+
+  "section10": {
+    "title": "10. Idebe Ndekọ Maka Azụmahịa Akụrụngwa Dijitalụ",
+    "intro": "MST ga-edobe ndekọ azụmahịa, gụnyere KYC na ndekọ blockchain, maka opekata mpe afọ iri mgbe emechiri akaụntụ ma ọ bụ mezue azụmahịa.",
+    "list": [
+      "Adreesị wallet onye zitere na onye natara",
+      "Transaction hash na ndekọ nkwenye",
+      "Ndekọ adreesị IP maka nbanye na mmejuputa azụmahịa",
+      "Nkwurịta okwu niile gbasara KYC na nnyocha azụmahịa"
+    ],
+    "note": "Ọ bụrụ na FIU-IND, RBI, ma ọ bụ ndị uwe ojii rịọrọ ya, MST ga-enye nkọwa azụmahịa ọbụna ma akaụntụ emechiela."
+  },
+
+  "section11": {
+    "title": "11. Ibanye N’iwu Mmachi na Mpaghara A Machibidoro",
+    "description": "MST ga-agbaso mmachi niile sitere na UNSC, FATF, RBI, na Ministry of Finance. A gaghị ekwe ka ndị ahịa si n’mpaghara e machibidoro zụta blockchain nodes.",
+    "list": [
+      "Mba ndị FATF tinyere na blacklist",
+      "Mba ndị nọ n’okpuru mmachi gọọmentị India ma ọ bụ òtù mba ụwa",
+      "Mpaghara na-anaghị eso iwu AML/KYC mba ụwa"
+    ]
+  },
+
+  "section12": {
+    "title": "12. Ọrụ Ịnye Akụkọ na FIU-IND",
+    "intro": "MST ga-eziga akụkọ ndị a na FIU-IND:",
+    "list": [
+      "Azụmahịa a na-enyo enyo na-ejikọta ya na mmebi iwu",
+      "Azụmahịa ego aka karịrị INR 10 lakh n’ime otu ọnwa",
+      "Azụmahịa gafere ókèala karịrị INR 5 lakh"
+    ],
+    "note": "Ọ bụrụ na a chọpụta mmefu ego metụtara mmegbu iyi ọha ma ọ bụ ego akwadoghị, MST ga-akọ ya ozugbo na FIU-IND na RBI."
+  },
+
+  "section13": {
+    "title": "13. Nnupụisi Iwu na Ntaramahụhụ",
+    "description": "Onye ọrụ ma ọ bụ onye ahịa MST ọ bụla a hụrụ na-emebi iwu AML ga-enweta nkwụsị ọrụ ozugbo. MST nwere ikike ịkọ onye ahụ na ndị uwe ojii na ndị na-achịkwa ego."
+  },
+
+  "section14": {
+    "title": "14. Idebe Ndekọ:",
+    "intro": "Onye Ọrụ Isi ga-ahụ na a na-edobe ndekọ ndị a:",
+    "records": [
+      "Azụmahịa ego aka niile dịka MST kpebiri n’okpuru iwu gọọmentị",
+      "Usoro azụmahịa ego aka jikọtara n’ime otu ọnwa",
+      "Azụmahịa gụnyere ego adịgboroja ma ọ bụ akwụkwọ ego ụgha",
+      "Azụmahịa niile a na-enyo enyo"
+    ],
+    "recordDetailsIntro": "Ndekọ ga-enwe ozi ndị a:",
+    "recordDetails": [
+      "Ụdị azụmahịa;",
+      "Ọnụego na ego eji mee ya;",
+      "Ụbọchị e mere azụmahịa;",
+      "Ndị sonyere na azụmahịa."
+    ],
+    "additionalInfo": "Ụlọ ọrụ ga-edobe ndekọ zuru ezu iji kwe ka e wughachi azụmahịa ọ bụla ma ọ bụrụ na achọrọ ya maka nyocha iwu.",
+    "documents": [
+      "Onye nwe uru n’eziokwu (beneficial owner);",
+      "Ogo ego na-agafe akaụntụ;",
+      "Ndị sonyere na azụmahịa ahọpụtara."
+    ],
+    "fundDetails": [
+      "Isi mmalite ego;",
+      "Ụdị ego e ji tinye ma ọ bụ wepụ ya;",
+      "Njirimara onye rụrụ azụmahịa;",
+      "Ebe ego gara;",
+      "Ụdị ntuziaka na ikike"
+    ],
+    "finalNote": "Onye Ọrụ Isi ga-ahụ na ndekọ niile dị ngwa maka nnyefe nye ndị uwe ojii ma ọ bụ ụlọ ọrụ nyocha mgbe achọrọ."
+  },
+
+  "section15": {
+    "title": "15. Idebe Ndekọ Maka Oge A Kapịrị:",
+    "description": "A ga-edobe ndekọ njirimara ndị ahịa maka afọ ise site n’oge kwụsịrị azụmahịa. Ọ bụrụ na e nwere nnyocha na-aga n’ihu, a ga-edobe ndekọ ruo mgbe emechara ya."
+  },
+
+  "section16": {
+    "title": "16. Nlekọta Akaụntụ Maka Omume A Na-enyo Enyo:",
+    "intro": "A ga-ewere omume ndị a dị ka akara ịdọ aka ná ntị:",
+    "list": [
+      "Nsogbu n’ịnweta ma ọ bụ ịkọwapụta njirimara onye ahịa",
+      "Isi ego na-apụghị ịkọwapụta nke ọma",
+      "Mmụba azụmahịa na-enweghị ihe kpatara ya",
+      "Itinye ego buru ibu na mberede",
+      "Nyefe ego buru ibu n’ụzọ na-adịghị nkịtị"
+    ],
+    "note1": "Ndepụta a bụ nke atụnyere naanị.",
+    "note2": "A ga-enyocha akara ịdọ aka ná ntị ọ bụla nke ọma ma kọọ ya ma ọ dị mkpa."
+  },
+
+  "section17": {
+    "title": "17. Nnyocha N’ime Ụlọ Ọrụ",
+    "description": "Nnyocha n’ime ụlọ ọrụ ga-ahụ na a na-agbaso iwu, usoro, na njikwa metụtara mgbochi ego akwadoghị na nkwado mmegbu iyi ọha."
+  },
+
+  "section18": {
+    "title": "18. Ịnabata Ndị Ọrụ / Ịzụ Ha / Mmụta Maka Ndị Itinye Ego",
+    "para1": "Ụzọ mmụta nwere ike ịgụnye akwụkwọ ntuziaka, vidio, usoro ịntanetị, nkuzi ihu na ihu, na akwụkwọ nkọwa.",
+    "para2": "A ga-akọwa ndị ahịa ihe kpatara nchịkọta ozi AML ka ha ghọta ebumnuche mmemme AML."
+  },
+
+  "section19": {
+    "title": "19. Nlekọta Omume na Akaụntụ Ndị Ọrụ",
+    "description": "A ga-enyocha akaụntụ ndị ọrụ n’okpuru otu iwu AML dị ka nke ndị ahịa, n’okpuru nlekọta Onye Ọrụ Isi."
+  },
+
+  "section20": {
+    "title": "20. Ịkọ Nzuzo Maka Mmebi Iwu AML",
+    "description": "Ndị ọrụ nwere ike ịkọ mmebi iwu AML n’enweghị egwu mmegbu. Akụkọ ndị a ga-anọgide na nzuzo."
+  },
+
+  "section21": {
+    "title": "21. Nlele na Ndozi",
+    "description": "Ụlọ ọrụ ga-eme nnyocha oge na oge n’atụmatụ a ma gbanwee ya ma ọ bụrụ na iwu gọọmentị gbanwee."
+  },
+
+  "section22": {
+    "title": "22. Nkwurịta Ozi",
+    "description": "Onye Ọrụ Isi ga-ahụ na a na-ekesa atụmatụ a nye ndị isi, ndị ọrụ, na ndị metụtara ya niile."
+  }
+}

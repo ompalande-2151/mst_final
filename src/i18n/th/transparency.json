@@ -1,0 +1,145 @@
+{
+  "heroSection": {
+    "titleLine1": "ความโปร่งใสที่คุณสามารถ",
+    "titleLine2": "ตรวจสอบได้ — แบบเรียลไทม์บน MST Chain",
+    "description": "ทุกเหรียญ ทุกกระเป๋า ทุกการเบิร์น — ตรวจสอบได้บนเชนแบบเรียลไทม์"
+  },
+
+  "coinSupplySection": {
+    "tag": "ภาพรวมอุปทานเหรียญ",
+    "titleLine1": "สร้างความเชื่อมั่นผ่าน",
+    "titleLine2": "อุปทานเหรียญที่",
+    "titleLine3": "โปร่งใส",
+    "liveStats": "สถิติแบบเรียลไทม์ (ตัวนับเคลื่อนไหว):",
+    "desc1": "MST Blockchain แสดงรายละเอียดการกระจายเหรียญในส่วนของรางวัล การดำเนินงาน และเงินสำรองอย่างครบถ้วน",
+    "desc2": "ข้อมูลทั้งหมดสามารถตรวจสอบได้บน MST Chain Explorer",
+    "card1Title": "อุปทานรวมหลังการเบิร์นล่าสุด",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "การเบิร์นล่าสุด",
+    "card2Value": "41,996,612,502 MSTC (31 ธ.ค. 2024)",
+    "card3Title": "ที่อยู่สำหรับการเบิร์น",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(ที่อยู่ไม่สามารถเข้าถึงได้)",
+    "button": "ดูบน MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "กระเป๋าเงินทางการ",
+    "titleLine1": "ทุกกระเป๋าหลัก –",
+    "titleLine2": "สาธารณะและติดตามได้",
+    "masterWalletTitle": "กระเป๋าเงินหลัก",
+    "masterAddressLabel": "ที่อยู่หลัก",
+    "otherWalletsTitle": "กระเป๋าเงินอื่น ๆ:",
+    "rewardWalletLabel": "ที่อยู่กระเป๋าเงินรางวัล",
+    "operationalAdminLabel": "กระเป๋าเงินฝ่ายปฏิบัติการ"
+  },
+
+  "validatorSection": {
+    "tag": "ความโปร่งใสของโหนดผู้ตรวจสอบ",
+    "titleLine1": "โหนดผู้ตรวจสอบ",
+    "titleLine2": "ความโปร่งใส",
+    "descLine1": "โหนดผู้ตรวจสอบแต่ละโหนดมีที่อยู่สัญญาเฉพาะซึ่งรับรางวัลการยืนยันรายวัน",
+    "descLine2": "ผู้ถือครองแบบแบ่งส่วนสามารถถอนส่วนแบ่งได้โดยเชื่อมต่อกระเป๋าเงินที่ mstvalidator.com",
+    "liveNodeTableTitle": "ตารางสถานะโหนดแบบเรียลไทม์:",
+    "tableHeaders": {
+      "node": "โหนด",
+      "address": "ที่อยู่",
+      "status": "สถานะ",
+      "maintainedBy": "ดูแลโดย",
+      "explorer": "ดูบน Explorer"
+    },
+    "tableData": [
+      {
+        "node": "โหนดผู้ตรวจสอบ 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      },
+      {
+        "node": "โหนดผู้ตรวจสอบ 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      },
+      {
+        "node": "โหนดผู้ตรวจสอบ 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      },
+      {
+        "node": "โหนดผู้ตรวจสอบ 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      },
+      {
+        "node": "โหนดผู้ตรวจสอบ 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      },
+      {
+        "node": "โหนดผู้ตรวจสอบ 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "ใช้งานอยู่",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "ดู"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "เหตุการณ์การเบิร์น",
+    "titleLine1": "การเบิร์นเหรียญที่",
+    "titleLine2": "บันทึกไว้",
+    "desc1": "MST Chain นำเหรียญออกจากระบบหมุนเวียนอย่างถาวรผ่านเหตุการณ์การเบิร์นเพื่อรักษาเศรษฐกิจที่แข็งแรง",
+    "desc2Part1": "การเบิร์นล่าสุดเมื่อ",
+    "desc2Date": "31 ธ.ค. 2024",
+    "desc2Part2": "ได้ลบออก",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "ที่อยู่สำหรับการเบิร์น:"
+  },
+
+  "complianceSection": {
+    "tag": "การปฏิบัติตามกฎและการตรวจสอบ",
+    "titleLine1": "การตรวจสอบเชนโดย",
+    "desc1": "MST Chain ผ่านการตรวจสอบอิสระด้านความปลอดภัยของสัญญาและเสถียรภาพของเครือข่าย",
+    "desc2": "นโยบาย KYC และนโยบายการดำเนินงานเผยแพร่อย่างเปิดเผย",
+    "buttonDownload": "ดาวน์โหลดรายงานการตรวจสอบ",
+    "buttonKyc": "ดูนโยบาย KYC"
+  },
+
+  "verifySection": {
+    "tag": "ข้อมูลสดและลิงก์สแกนเนอร์",
+    "titleLine1": "ตรวจสอบทุกอย่าง",
+    "titleLine2": "ด้วยตัวคุณเอง",
+    "desc1": "เราสนับสนุนให้สมาชิกชุมชนทุกคนตรวจสอบอุปทานเหรียญ ยอดคงเหลือกระเป๋าเงิน และธุรกรรมด้วยตนเอง",
+    "button": "เปิด MST Chain Explorer"
+  },
+  "validatorPricingSection": {
+    "tag": "การกำหนดราคาโหนดอย่างโปร่งใส",
+    "titleLine1": "ราคาโหนดผู้ตรวจสอบ",
+    "titleLine2": "ความโปร่งใส",
+    "descriptionLine1": "MST Blockchain ใช้โมเดลการกำหนดราคาโหนดที่โปร่งใสและกำหนดไว้ล่วงหน้า",
+    "descriptionLine2": "แต่ละโหนดมี 70,000 ส่วน และราคาจะเพิ่มขึ้นตามการใช้งาน",
+    "features": [
+      "โครงสร้างราคาที่แน่นอนและคาดการณ์ได้",
+      "ราคาเพิ่มขึ้นอัตโนมัติตามการใช้งาน",
+      "ไม่มีการควบคุมราคาด้วยมือ",
+      "ระบบโปร่งใสและตรวจสอบได้"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "โหนด",
+        "startPrice": "ราคาเริ่มต้น",
+        "endPrice": "ราคาสิ้นสุด"
+      }
+    }
+  }
+}

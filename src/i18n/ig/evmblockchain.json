@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity Na-enye Ike Smart Contracts",
+      "titleLine2": "na MST Chain",
+      "descriptionLine1": "Asụsụ mmemme nke na-eme ka ngwa",
+      "descriptionLine2": "a kesaara ekesa dịrị ndụ."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Asụsụ nke",
+      "titleLine2": "Smart Contracts",
+
+      "card1": {
+        "text": "Solidity bụ asụsụ mmemme a na-ejikarị eme smart contracts na blockchains kwekọrọ na Ethereum — gụnyere MST Chain.",
+        "highlight": "smart contracts na",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Ọ bụ asụsụ ogo-elu, object-oriented nke sitere n’ike mmụọ nsọ JavaScript, Python, na C++.",
+        "highlight": "asụsụ ogo-elu, object-oriented",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "A na-agbanwe koodu Solidity gaa na EVM bytecode, nke na-agba na blockchain.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Ama Ama, Kwesịrị Ekwe, Na",
+      "titleLine2": "Enyi Nye Developers",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-Compatible",
+          "description": "Contracts e dere maka Ethereum na-arụ ọrụ na MST Chain na-enweghị mgbanwe."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Obodo Developers Ukwu",
+          "description": "Ọ dị mfe ịchọta nkwado, ngwá ọrụ, na koodu open-source."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Nchekwa & E Gosipụtara",
+          "description": "Blockchains dị elu dịka Ethereum, BNB Chain, na Polygon na-eji ya."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Libraries Bara Ọgaranya",
+          "description": "Nweta frameworks dịka OpenZeppelin maka template contract dị nchebe."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Ka Anyị Tunyeghachi",
+    "titleLine2": "Ọdịnihu",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Usoro Ego A Kewapụtara",
+        "title2": "(DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Ụkpụrụ Token (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Usoro nchịkwa DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Ahịa NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Egwuregwu & Metaverse",
+        "title2": "ngwa",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Malite Njem Smart Contract Gị",
+    "para": "Ma ị bụ onye mbido ma ọ bụ developer nwere ahụmịhe, akụrụngwa ndị a ga-enyere gị ịmụta Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Akwụkwọ Solidity Gọọmentị",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity Site na Ihe Nlereanya",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Akwụkwọ Developers Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Omume Kasị Mma nke Smart Contract",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Deploy Smart Contract",
+    "titleLine2": "Mbụ Gị",
+
+    "descriptionLine1": "MST Chain na-akwado Solidity n’ụzọ zuru oke. Ị nwere ike deploy contracts ozugbo",
+    "descriptionLine2Prefix": "iji ngwá ọrụ dịka",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "ma ọ bụ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ha niile jikọtara na",
+    "descriptionLine4": "RPC endpoint nke MST.",
+
+    "ctaButton": "Malite Iwu n’elu MST Chain"
+  }
+}

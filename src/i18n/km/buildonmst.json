@@ -1,0 +1,111 @@
+{
+  "buildOnMst": {
+    "hero": {
+      "title": "សាងសង់លើ MST Chain",
+      "description": {
+        "line1": "បញ្ចេញផលិតផលបានលឿន ឆ្លាតវៃ — ពិធីការដែលផ្តោតលើអ្នកអភិវឌ្ឍរបស់ MST Chain កាត់បន្ថយ",
+        "line2": "ភាពស្មុគស្មាញ មិនមែនឱកាសទេ។ ចាប់ពី testnet ទៅ mainnet",
+        "line3": "dApp របស់អ្នកអាចដំណើរការបានក្នុងរយៈពេលកំណត់ត្រា។"
+      }
+    }
+  },
+  "chainBuilders": {
+    "tagline": "កម្មវិធីជំនួយរបស់ MST Blockchain សម្រាប់វិស្វករ Web3",
+    "title": "Chain Builders",
+    "description": "ChainBuilders គឺជាគម្រោងជំនួយសំខាន់របស់ MST Blockchain ដែលត្រូវបានរចនាឡើងដើម្បីគាំទ្រអ្នកអភិវឌ្ឍក្នុងការសាងសង់កម្មវិធីកាត់បន្ថយអំណាចកណ្តាល ឧបករណ៍ និងហេដ្ឋារចនាសម្ព័ន្ធលើ MST។ ជំនួយត្រូវបានផ្តល់ជូនដោយផ្អែកលើជម្រៅបច្ចេកទេស សមរម្យភាពស្ថាបត្យកម្ម និងភាពពាក់ព័ន្ធជាមួយប្រព័ន្ធអេកូ MST។",
+    "button": "ស្វែងយល់ឥឡូវនេះ"
+  },
+  "grantProgram": {
+    "heading": "កម្មវិធីជំនួយរបស់យើង",
+    "grantTracksTitle": "ប្រភេទជំនួយ៖",
+    "tracks": [
+      {
+        "title": "initGrant( )",
+        "amount": "រហូតដល់ $50,000.00",
+        "description": "សម្រាប់អ្នកអភិវឌ្ឍដែលចាប់ផ្តើមគំនិតថ្មី គម្រោងចំហៀង ឬពិធីការសាកល្បង។",
+        "linkText": "ស្វែងយល់បន្ថែម",
+        "link": "https://docs.google.com/forms/d/1DOX2kzNRxYmNuA8URD3LeVJl5QTRspvOcuqmNvfkpKQ/edit"
+      },
+      {
+        "title": "buildGrant( )",
+        "amount": "រហូតដល់ $100,000.00",
+        "description": "សម្រាប់គម្រោងដែលបានឆ្លងកាត់ដំណាក់កាល proof-of-concept។ សមស្របសម្រាប់កម្មវិធីដែលត្រៀមសម្រាប់ testnet,",
+        "linkText": "ស្វែងយល់បន្ថែម",
+        "link": "https://docs.google.com/forms/d/18P04X_WSBgqOxjr5Era3hH8Q2ejDMs6disV6u5u06yk/edit"
+      },
+      {
+        "title": "scaleGrant( )",
+        "amount": "រហូតដល់ $500,000.00",
+        "description": "រក្សាទុកសម្រាប់ប្រព័ន្ធដែលត្រៀមផលិតកម្ម និងក្រុមដែលមានភាពចាស់ទុំ។ ផ្តោតលើ dApps ដែលមាន throughput ខ្ពស់,",
+        "linkText": "ស្វែងយល់បន្ថែម",
+        "link": "https://docs.google.com/forms/d/1DC1vwBGkdb5dr3UUTC9sxm0AQeD8lUE-i0cRMehEWFA/edit"
+      }
+    ],
+    "note": "ជំនួយទាំងអស់ផ្អែកលើ milestone ហើយត្រូវបានពិនិត្យផ្នែកបច្ចេកទេសដោយក្រុមគ្រប់គ្រង និងវិស្វកម្មរបស់ MST។"
+  },
+  "redefineFuture": {
+    "headingLine1": "មកកំណត់ឡើងវិញ",
+    "headingLine2": "អនាគត",
+    "card1": {
+      "title": "រៀនសាងសង់",
+      "description": "ចូលប្រើឯកសារ គំរូចាប់ផ្តើម និងមេរៀន ដែលត្រូវបានរចនាឡើងដើម្បីឲ្យអ្នកចាប់ផ្តើមសរសេរកូដបានលឿន។"
+    },
+    "card2": {
+      "title": "ទទួល Testnet Coins",
+      "description": "ប្រើ Faucet របស់យើងដើម្បីទទួល MST testnet coins — គ្រប់គ្រាន់សម្រាប់ deploy សាកល្បង និងសមុលកម្មលក្ខខណ្ឌពិភពពិត។"
+    },
+    "card3": {
+      "title": "Deploy ទៅ Testnet",
+      "description": "ដាក់ Smart Contracts និង dApp logic របស់អ្នកទៅលើ MST Testnet។ ផ្ទៀងផ្ទាត់ logic ប្រសិទ្ធភាព និងអន្តរកម្មជាមួយ node ពេលដំណើរការ។"
+    },
+    "card4": {
+      "title": "រៀនសាងសង់",
+      "description": "ចូលប្រើឯកសារ គំរូចាប់ផ្តើម និងមេរៀន ដែលត្រូវបានរចនាឡើងដើម្បីឲ្យអ្នកចាប់ផ្តើមសរសេរកូដបានលឿន។"
+    }
+  },
+  "rewardsSection": {
+    "headingLine1": "ចាប់ពីការចុះឈ្មោះដល់",
+    "headingLine2": "រង្វាន់ក្នុងរយៈពេលនាទី",
+    "steps": [
+      {
+        "title": "បង្កើតគណនី",
+        "description": "ចុះឈ្មោះលើ Portal របស់យើង និងបញ្ចប់ការផ្ទៀងផ្ទាត់ KYC។"
+      },
+      {
+        "title": "ធ្វើការទូទាត់",
+        "description": "ទូទាត់ដោយសុវត្ថិភាពជាមួយរូបិយប័ណ្ណដែលអ្នកពេញចិត្ត។"
+      },
+      {
+        "title": "កាន់កាប់ Fraction របស់អ្នក",
+        "description": "បន្ទាប់ពីការបញ្ជាក់ កម្មសិទ្ធិ On-chain និងរង្វាន់អ្នកផ្ទៀងផ្ទាត់។"
+      }
+    ]
+  },
+  "secureFraction": {
+    "titleLine1": "ធានា Fraction របស់អ្នក",
+    "titleLine2": "ថ្ងៃនេះ",
+    "descriptionLine1": "Fraction នៃ Validator node មានកំណត់។ នៅពេលលក់អស់",
+    "descriptionLine2": "រង្វាន់នឹងត្រូវចែកចាយទៅអ្នកកាន់ — កត់ត្រាអចិន្ត្រៃយ៍លើ On-chain។",
+    "button": "ទិញឥឡូវនេះ"
+  },
+  "technicalBarriers": {
+    "titleLine1": "រង្វាន់ Blockchain",
+    "titleLine2": "ដោយគ្មានឧបសគ្គបច្ចេកទេស",
+    "point1": "មិនចាំបាច់ប្រើ command line ឬដំឡើង software ស្មុគស្មាញ។",
+    "point2_part1": "គ្រប់គ្រង fraction និងរង្វាន់របស់អ្នកតាមរយៈ ",
+    "point2_linkText": "dashboard វេបសាយងាយស្រួល។",
+    "point3": "តាមដានប្រសិទ្ធភាពអ្នកផ្ទៀងផ្ទាត់ រង្វាន់ និងប្រវត្តិបង់ប្រាក់បានភ្លាមៗ។"
+  },
+  "whyFractional": {
+    "titleLine1": "ហេតុអ្វីជ្រើសរើស",
+    "titleLine2": "Fractional Validators?",
+    "feature1": "មិនចាំបាច់មាន hardware ថ្លៃ ឬការដំណើរការ 24/7។",
+    "feature2": "ចាប់ផ្តើមតូច — ទិញបានត្រឹមតែ 1 fraction។",
+    "feature3": "កម្មសិទ្ធិពេញលេញលើ On-chain ជាមួយការចែកចាយរង្វាន់ថ្លៃថ្នូរ។",
+    "feature4": "ទទួលបានភាគរង្វាន់ 200 MST ក្នុងមួយប្លុកដែលបានផ្ទៀងផ្ទាត់។",
+    "mobileFeature1": "កម្មសិទ្ធិពេញលេញលើ On-chain ជាមួយការចែកចាយរង្វាន់ថ្លៃថ្នូរ។",
+    "mobileFeature2": "ចាប់ផ្តើមតូច — ទិញបានត្រឹមតែ 1 fraction។",
+    "mobileFeature3": "កម្មសិទ្ធិពេញលេញលើ On-chain ជាមួយការចែកចាយរង្វាន់ថ្លៃថ្នូរ។",
+    "mobileFeature4": "ទទួលបានភាគរង្វាន់ 200 MST ក្នុងមួយប្លុកដែលបានផ្ទៀងផ្ទាត់។"
+  }
+}

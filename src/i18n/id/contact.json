@@ -1,0 +1,82 @@
+{
+  "contactPage": {
+    "headerTitle": "Informasi Kontak",
+
+    "descriptionLine1": "Punya pertanyaan atau butuh bantuan? Kami siap membantu! Hubungi",
+    "descriptionLine2": "tim dukungan khusus kami untuk solusi yang dipersonalisasi. Masukan Anda sangat berarti, dan",
+    "descriptionLine3": "kami hanya sejauh satu pesan—hubungi kami hari ini!",
+
+    "formTitle": "Hubungi Kami",
+
+    "fields": {
+      "fullName": "Nama Lengkap",
+      "email": "E-mail",
+      "contact": "Kontak",
+      "message": "Pesan",
+      "placeholderName": "Michael",
+      "placeholderEmail": "Michael.scott@gmail.com",
+      "placeholderContact": "+91 365595236",
+      "placeholderMessage": "Tulis pesan Anda..."
+    },
+
+    "errors": {
+      "fullNameRequired": "Nama lengkap wajib diisi",
+      "emailRequired": "Email wajib diisi",
+      "emailInvalid": "Masukkan email yang valid",
+      "contactRequired": "Nomor kontak wajib diisi",
+      "contactInvalid": "Masukkan nomor kontak yang valid",
+      "messageRequired": "Pesan tidak boleh kosong"
+    },
+
+    "button": {
+      "sending": "Mengirim...",
+      "submit": "Kirim Pesan kepada Kami"
+    },
+
+    "faqPage": {
+      "meta": {
+        "title": "FAQ | MST Blockchain",
+        "description": "Pertanyaan yang sering diajukan tentang MST Blockchain — keamanan, dompet, token, dan dukungan."
+      },
+      "headingBadge": "FAQ",
+      "headingTitle": "Punya Pertanyaan? Kami Punya Jawabannya.",
+      "items": [
+        {
+          "id": "q1",
+          "question": "Apa itu MST Blockchain?",
+          "answer": "MST Blockchain adalah blockchain Layer-1 pertama di India, sebuah platform terdesentralisasi dan aman yang dirancang untuk memfasilitasi transaksi digital yang cepat, transparan, dan andal, sehingga teknologi blockchain dapat diakses oleh individu dan bisnis."
+        },
+        {
+          "id": "q2",
+          "question": "Apakah MST Blockchain aman?",
+          "answer": "Ya. MST Blockchain dibangun dengan algoritma kriptografi canggih dan validasi terdesentralisasi, memastikan semua transaksi aman, tahan manipulasi, dan tahan terhadap peretasan."
+        },
+        {
+          "id": "q3",
+          "question": "Bagaimana cara membuat dompet?",
+          "answer": "Untuk menggunakan MST, Anda memerlukan dompet kripto yang kompatibel. Anda dapat menghubungkan dompet yang sudah ada seperti MetaMask atau Trust Wallet."
+        },
+        {
+          "id": "q4",
+          "question": "Bisakah saya mentransfer token MST ke dompet lain?",
+          "answer": "Ya, token MST dapat ditransfer ke alamat dompet yang didukung. Pastikan Anda menyalin alamat yang benar untuk menghindari kehilangan transaksi."
+        },
+        {
+          "id": "q5",
+          "question": "Bagaimana MST Blockchain memastikan kepatuhan?",
+          "answer": "MST mengintegrasikan pedoman KYC/AML dan pemantauan transaksi yang transparan untuk memenuhi standar regulasi sambil tetap menjaga privasi pengguna."
+        },
+        {
+          "id": "q6",
+          "question": "Apa yang membuat MST berbeda dari blockchain lainnya?",
+          "answer": "MST berfokus pada kecepatan, biaya transaksi rendah, skalabilitas, dan mekanisme konsensus ramah lingkungan, sehingga lebih efisien dan praktis untuk kasus penggunaan dunia nyata."
+        },
+        {
+          "id": "q7",
+          "question": "Di mana saya bisa mendapatkan dukungan jika mengalami masalah?",
+          "answer": "Anda dapat menghubungi tim dukungan kami melalui halaman Hubungi Kami, Layanan Pelanggan, atau dengan mengirim email ke support@mstblockchain.com."
+        }
+      ]
+    }
+  }
+}

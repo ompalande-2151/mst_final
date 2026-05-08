@@ -1,0 +1,118 @@
+{
+  "mstResearchHero": {
+    "titleLine1": "Ilọ́síwájú Blockchain Nípasẹ̀",
+    "titleLine2": "Ìmọ̀ & Ìdásílẹ̀",
+    "description": "Ètò Ìwádìí MST jẹ́ àpẹrẹ lati kó àwọn olùwádìí, akẹ́kọ̀ọ́, ati àwọn aládásílẹ̀ jọ tí wọ́n fẹ́ ṣàwárí ìpele tuntun ti imọ-ẹrọ blockchain. Nípa mímú ìfọwọ́sowọpọ̀ láàárín àwọn yunifásítì, ilé ìwádìí, ati amòye ilé-iṣẹ́ lagbara, a ń gbero láti fa ààlà eto ìpínpin jìnà sí i ki a sì dá ojútùú fún ìlò ayé gidi."
+  },
+
+  "whatWeFocus": {
+    "titleLine1": "Ohun Tí A",
+    "titleLine2": "N Fojú Kàn",
+    "items": [
+      {
+        "title": "Ìwádìí Ipilẹ̀ Blockchain",
+        "description": "Ìbámu àdéhùn, ìgbòòrò, ìbáṣepọ̀, ati ìmúdàgba ààbò."
+      },
+      {
+        "title": "Ìwádìí Tí A N Lò",
+        "description": "Ìmúlò ayé gidi ninu ináwó, pq ipese, ere, ọjà, ati amáyédẹrùn gbogboogbo."
+      },
+      {
+        "title": "Ìkẹ́kọ̀ọ́ Àpapọ̀ Ẹ̀ka",
+        "description": "Ṣíṣe àwárí blockchain pẹ̀lú AI, IoT, ààbò ayélujára, ati àpẹẹrẹ ìṣàkóso."
+      },
+      {
+        "title": "Ilana & Ìṣàkóso",
+        "description": "Ìwádìí àwọn àpẹẹrẹ tó dọ́gba ìpínpin pẹ̀lú ìbámu òfin."
+      }
+    ]
+  },
+
+  "whoCanJoin": {
+    "heading": "Ta Ni Le Darapọ̀",
+    "cards": [
+      {
+        "title": "Yunifásítì & Kọlẹ́ẹ̀jì",
+        "description": "Àwọn olùkọ́ ati akẹ́kọ̀ọ́ tí ń fẹ́ ṣàwárí àfọwọ́kọ ati ìmúlò blockchain."
+      },
+      {
+        "title": "Olùwádìí Olómìnira",
+        "description": "Àwọn ẹni-kọọkan tí ó ní ìtara láti túbọ̀ dagbasoke ìmọ̀ blockchain."
+      },
+      {
+        "title": "Amòye Ilé-iṣẹ́",
+        "description": "Àwọn amòye tí ń mú ìṣòro gidi ati ìrírí ẹ̀ka wá fún ìwádìí ìmúlò."
+      }
+    ]
+  },
+
+  "programBenefits": {
+    "heading": "Àwọn Anfààní Ètò",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Ìtìlẹ́yìn Ìwádìí & Ináwó",
+        "description": "Ìtìlẹ́yìn fún àwọn iṣẹ́ tí a fọwọ́sowọ́pọ̀ ati ìwádìí ẹ̀kọ́."
+      },
+      {
+        "number": 2,
+        "title": "Àǹfààní Ìfọwọ́sowọpọ̀",
+        "description": "Ṣe ìfọwọ́sowọpọ̀ pẹ̀lú MST Foundation, àwọn aṣáájú ilé-iṣẹ́, ati olùwádìí káàkiri ayé."
+      },
+      {
+        "number": 3,
+        "title": "Ìtìlẹ́yìn Ìtẹ̀jáde",
+        "description": "Ṣàfihàn ìwádìí rẹ nínú ìwé iroyin, àbájáde, ati ìpàdé àgbáyé MST."
+      },
+      {
+        "number": 4,
+        "title": "Ìraye Síwájú Akókò",
+        "description": "Ṣiṣẹ́ pẹ̀lú MST Testnet, irinṣẹ́ olùdàgbàsókè, ati àwọn ilana tuntun."
+      }
+    ]
+  },
+
+  "howItWorks": {
+    "heading": "Bí Ó Ṣe N Ṣiṣẹ́",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Firanṣẹ ìpèníjà ìwádìí rẹ nípasẹ̀ MST Community Hub."
+      },
+      {
+        "number": 2,
+        "title": "Àwọn tí a yàn yóò gba ìtọ́sọ́nà, ohun elo, ati ìraye sí amáyédẹrùn MST."
+      },
+      {
+        "number": 3,
+        "title": "Ṣe ìwádìí ki o sì fọwọ́sowọpọ̀ pẹ̀lú àwọn amòye míì."
+      },
+      {
+        "number": 4,
+        "title": "Tẹ̀jáde àbájáde ki o sì ṣe àfikún sí ìdagbasoke MST Blockchain."
+      }
+    ]
+  },
+
+  "whyJoin": {
+    "heading": "Kí Ló Dé Tí O Fi Darapọ̀?",
+    "points": [
+      {
+        "number": "/01",
+        "text": "Nípa ipa lori itọ́sọ́nà imọ-ẹrọ blockchain ìran tuntun."
+      },
+      {
+        "number": "/02",
+        "text": "Dín ààfo tó wà láàárín ẹ̀kọ́ ati ìmúlò ayé gidi kù."
+      },
+      {
+        "number": "/03",
+        "text": "Kọ orúkọ rere gẹ́gẹ́ bí adarí ìròyìn nínú eto MST."
+      },
+      {
+        "number": "/04",
+        "text": "Darapọ̀ mọ́ nẹ́tíwọ́ọ̀kì àgbáyé tí ń darí ìdásílẹ̀ pínpín."
+      }
+    ]
+  }
+}

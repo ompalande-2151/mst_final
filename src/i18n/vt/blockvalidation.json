@@ -1,0 +1,92 @@
+{
+  "blockValidationPage": {
+    "heroSection": {
+      "titleTop": "Cách các khối được xác thực trên",
+      "titleBottom": "Blockchain MST",
+      "subtitle": "Từ giao dịch đến khối cuối cùng – an toàn, nhanh chóng và minh bạch."
+    },
+
+    "backboneSection": {
+      "titleTop": "Nền tảng cốt lõi của",
+      "titleBottom": "Blockchain MST",
+      "pointOne": "Mỗi giao dịch đều phải được kiểm tra trước khi được thêm vào blockchain.",
+      "pointTwo": "Các trình xác thực (validator) là những nút đáng tin cậy thực hiện việc xác minh này.",
+      "pointThree": "Sau khi được phê duyệt, các giao dịch sẽ được gom lại thành một khối và được niêm phong vĩnh viễn."
+    },
+
+    "posaSection": {
+      "title": "Bằng chứng Ủy quyền Có đặt cọc",
+      "subtitle": "Tốc độ kết hợp với bảo mật",
+      "pointOne": "Kết hợp đặt cọc (Proof of Stake) và xác minh danh tính (Proof of Authority).",
+      "pointTwo": "Chỉ các validator được chọn mới có quyền tạo khối.",
+      "pointThree": "Việc lựa chọn dựa trên mức đặt cọc, hiệu suất và uy tín.",
+      "pointFour": "Đảm bảo thời gian tạo khối 3 giây và phí giao dịch thấp."
+    },
+
+    "stepsSection": {
+      "titleTop": "Từng bước:",
+      "titleBottom": "Một khối được tạo ra như thế nào",
+      "items": [
+        {
+          "id": 1,
+          "title": "Gửi giao dịch",
+          "description": "Người dùng gửi giao dịch → giao dịch được đưa vào danh sách chờ (mempool).",
+          "align": "right"
+        },
+        {
+          "id": 2,
+          "title": "Chọn validator",
+          "description": "Hệ thống chọn validator để tạo khối này.",
+          "align": "left"
+        },
+        {
+          "id": 3,
+          "title": "Xác minh giao dịch",
+          "description": "Validator kiểm tra số dư, chữ ký và kết quả hợp đồng thông minh.",
+          "align": "right"
+        },
+        {
+          "id": 4,
+          "title": "Tạo khối",
+          "description": "Các giao dịch hợp lệ được gộp vào một khối mới.",
+          "align": "left"
+        },
+        {
+          "id": 5,
+          "title": "Phát tán khối",
+          "description": "Khối được chia sẻ với tất cả validator để xác nhận.",
+          "align": "right"
+        },
+        {
+          "id": 6,
+          "title": "Hoàn tất",
+          "description": "Khối được thêm vào blockchain và không thể thay đổi.",
+          "align": "left"
+        }
+      ]
+    },
+
+    "participateSection": {
+      "titleTop": "Vì sao các Validator",
+      "titleBottom": "Tham gia",
+
+      "blockRewardTitle": "Phần thưởng khối",
+      "blockRewardDescription": "200 đồng coin gốc cho mỗi khối trước lần halving đầu tiên.",
+
+      "transactionFeesTitle": "Phí giao dịch",
+      "transactionFeesDescription": "Nhận phí từ các giao dịch được đưa vào khối.",
+
+      "reputationTitle": "Uy tín",
+      "reputationDescription": "Duy trì vị thế đáng tin cậy trong mạng lưới."
+    },
+
+    "trustSection": {
+      "titleTop": "Niềm tin được xây dựng",
+      "titleBottom": "Trong từng khối",
+
+      "cardOneText": "Chi tiêu hai lần được ngăn chặn bởi các quy tắc đồng thuận.",
+      "cardTwoText": "Các validator hoạt động sai có thể bị loại bỏ hoặc bị phạt (slashing).",
+      "cardThreeText": "Phi tập trung đảm bảo không có điểm lỗi duy nhất."
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "सॉलिडिटी: स्मार्ट कॉन्ट्रैक्ट्स को शक्ति देती हुई",
+      "titleLine2": "MST चेन पर",
+      "descriptionLine1": "वह प्रोग्रामिंग भाषा जो विकेन्द्रीकृत",
+      "descriptionLine2": "एप्लिकेशन्स को जीवन देती है।"
+    }
+  },
+
+   "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "स्मार्ट",
+      "titleLine2": "कॉन्ट्रैक्ट्स की भाषा",
+
+      "card1": {
+        "text": "Solidity वह सबसे व्यापक रूप से उपयोग की जाने वाली प्रोग्रामिंग भाषा है जो Ethereum-संगत ब्लॉकचेन पर स्मार्ट कॉन्ट्रैक्ट्स बनाने के लिए प्रयोग होती है — जिसमें MST Chain भी शामिल है।",
+        "highlight": "स्मार्ट कॉन्ट्रैक्ट्स पर",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "यह एक उच्च-स्तरीय, ऑब्जेक्ट-ओरिएंटेड भाषा है जो JavaScript, Python और C++ से प्रेरित है।",
+        "highlight": "उच्च-स्तरीय, ऑब्जेक्ट-ओरिएंटेड भाषा",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "दृढ़ता कोड EVM बाइटकोड में परिवर्तित होता है, जो ब्लॉकचेन पर चलता है।",
+        "highlight": "EVM बाइटकोड",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "परिचित, संगत, और",
+      "titleLine2": "डेवलपर-फ्रेंडली",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-संगत",
+          "description": "Ethereum के लिए लिखे गए कॉन्ट्रैक्ट बिना बदलाव के MST Chain पर काम करते हैं।"
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "बड़ी डेवलपर कम्युनिटी",
+          "description": "सहायता, टूल्स और ओपन-सोर्स कोड मिलना आसान।"
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "सुरक्षित और सिद्ध",
+          "description": "Ethereum, BNB Chain और Polygon जैसे प्रमुख ब्लॉकचेन द्वारा उपयोग किया जाता है।"
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "समृद्ध लाइब्रेरीज़",
+          "description": "सुरक्षित कॉन्ट्रैक्ट टेम्पलेट्स के लिए OpenZeppelin जैसे फ्रेमवर्क्स तक पहुंच।"
+        }
+      }
+    }
+  },
+
+"redefineSection": {
+  "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+  "titleLine1": "आइए पुनर्परिभाषित करें",
+  "titleLine2": "भविष्य को",
+
+  "cards": {
+    "card1": {
+      "bgImg": "/images/evm/redefine-card-bg-1.png",
+      "icon": "/images/evm/redefine-card-icon-1.png",
+      "title1": "विकेंद्रीकृत वित्त",
+      "title2": "(DeFi) प्लेटफ़ॉर्म",
+      "align": "left"
+    },
+    "card2": {
+      "bgImg": "/images/evm/redefine-card-bg-2.png",
+      "icon": "/images/evm/redefine-card-icon-2.png",
+      "title1": "टोकन मानक (ERC-20,",
+      "title2": "ERC-721, ERC-1155)",
+      "align": "right"
+    },
+    "card3": {
+      "bgImg": "/images/evm/redefine-card-bg-3.png",
+      "icon": "/images/evm/redefine-card-icon-3.png",
+      "title": "DAO शासन प्रणालियाँ",
+      "align": "left"
+    },
+    "card4": {
+      "bgImg": "/images/evm/redefine-card-bg-4.png",
+      "icon": "/images/evm/redefine-card-icon-4.png",
+      "title": "NFT मार्केटप्लेस",
+      "align": "center"
+    },
+    "card5": {
+      "bgImg": "/images/evm/redefine-card-bg-5.png",
+      "icon": "/images/evm/redefine-card-icon-5.png",
+      "title1": "गेमिंग और मेटावर्स",
+      "title2": "एप्लिकेशन्स",
+      "align": "right"
+    }
+  }
+},
+
+"journeySection": {
+  "backgroundImage": "/images/evm/journey-section-bg.png",
+
+  "heading": "अपनी स्मार्ट कॉन्ट्रैक्ट यात्रा शुरू करें",
+  "para": "चाहे आप एक शुरुआती हों या अनुभवी डेवलपर, ये संसाधन आपको Solidity में महारत हासिल करने में मदद करेंगे",
+
+  "cards": {
+    "card1": {
+      "title": "ऑफिशियल Solidity डॉक्यूमेंटेशन",
+      "image": "/images/evm/journey-section-card-bg-1.png",
+      "icon": "/images/evm/journey-section-card-icon-1.png",
+      "link": "https://docs.soliditylang.org/en/v0.8.30/"
+    },
+    "card2": {
+      "title": "CryptoZombies",
+      "image": "/images/evm/journey-section-card-bg-2.png",
+      "icon": "/images/evm/journey-section-card-icon-2.png",
+      "link": "https://cryptozombies.io/"
+    },
+    "card3": {
+      "title": "उदाहरण द्वारा दृढ़ता",
+      "image": "/images/evm/journey-section-card-bg-3.png",
+      "icon": "/images/evm/journey-section-card-icon-3.png",
+      "link": "https://solidity-by-example.org/"
+    },
+    "card4": {
+      "title": "Ethereum डेवलपर डॉक्यूमेंटेशन",
+      "image": "/images/evm/journey-section-card-bg-4.png",
+      "icon": "/images/evm/journey-section-card-icon-4.png",
+      "link": "https://ethereum.org/en/developers/docs/"
+    },
+    "card5": {
+      "title": "स्मार्ट कॉन्ट्रैक्ट बेस्ट प्रैक्टिसेज",
+      "image": "/images/evm/journey-section-card-bg-5.png",
+      "icon": "/images/evm/journey-section-card-icon-5.png",
+      "link": "https://consensys.github.io/smart-contract-best-practices/"
+    }
+  }
+},
+
+"deploySection": {
+  "backgroundImage": "/images/evm/deploy-section-bg.png",
+  "titleLine1": "अपना पहला स्मार्ट",
+  "titleLine2": "कॉन्ट्रैक्ट तैनात करें",
+
+  "descriptionLine1": "MST चेन पूरी तरह Solidity का समर्थन करती है। आप सीधे कॉन्ट्रैक्ट तैनात कर सकते हैं",
+  "descriptionLine2Prefix": "इन टूल्स का उपयोग करके",
+  "toolHighlight1": "Remix IDE, Hardhat,",
+  "descriptionLine2Middle": "या",
+  "toolHighlight2": "Truffle",
+  "descriptionLine3Prefix": "— ये सब जुड़ा हुआ है",
+  "descriptionLine4": "MST के RPC एंडपॉइंट से।",
+
+  "ctaButton": "MST चेन पर बिल्डिंग शुरू करें"
+
+}
+}

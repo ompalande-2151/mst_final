@@ -1,0 +1,104 @@
+{
+  "pageTitle": "POLÍTICA DE CONHEÇA SEU CLIENTE (KYC)",
+  "subtitle": "Em conformidade com a circular datada de 06 de novembro de 2024 (Emenda) do Reserve Bank of India.",
+
+  "section1": {
+    "title": "1. Introdução",
+    "text": "Esta Política de KYC foi elaborada pela MST para definir os procedimentos e princípios que regem a identificação e verificação de clientes, em conformidade com os requisitos regulatórios estabelecidos pelo Reserve Bank of India (RBI), pela Securities and Exchange Board of India (SEBI) e por outras autoridades competentes. O principal objetivo desta política é mitigar riscos associados à lavagem de dinheiro, financiamento ao terrorismo e outras atividades ilícitas."
+  },
+
+  "section2": {
+    "title": "2. Processo de Identificação do Cliente",
+    "cdd": "2.1. Diligência devida do cliente (CDD): A identificação do cliente será realizada de forma rigorosa, envolvendo a verificação de dados pessoais, endereço residencial e outras informações relevantes. Para pessoas físicas, os documentos aceitos podem incluir cartão Aadhaar, PAN, passaporte, título de eleitor ou outros documentos de identificação emitidos pelo governo. Clientes não individuais deverão fornecer documentos de constituição, contratos sociais ou documentação empresarial pertinente.",
+    "edd": "2.2. Diligência devida reforçada (EDD): Protocolos de EDD serão aplicados a clientes, transações ou relações comerciais de alto risco, podendo exigir informações adicionais e monitoramento contínuo. A MST poderá, periodicamente, decidir de acordo com recomendações governamentais quem será classificado como “Clientes de Alto Risco”. A diligência devida reforçada poderá ser solicitada a clientes de alto risco ou a qualquer outra categoria de clientes que a MST considerar apropriada.",
+    "monitoring": "2.3. Monitoramento contínuo: A supervisão contínua das transações dos clientes será realizada para detectar atividades suspeitas, validar a precisão dos dados e reavaliar periodicamente os perfis de risco dos clientes."
+  },
+
+  "section3": {
+    "title": "3. Diligência devida do cliente no nível UCIC",
+    "p1": "A instituição aplicará o procedimento de diligência devida do cliente no nível do Código Único de Identificação do Cliente (UCIC), garantindo que cada cliente receba um identificador exclusivo nos registros da instituição. Caso um cliente já em conformidade com KYC deseje abrir uma conta adicional ou contratar um novo produto ou serviço, não será necessário realizar um novo processo de CDD, desde que os registros de KYC estejam atualizados e em conformidade com os requisitos regulatórios.",
+    "p2": "Não obstante o acima exposto, a instituição realizará uma avaliação de risco no momento da integração do cliente para uma nova conta ou serviço. Caso haja qualquer alteração relevante no perfil do cliente, comportamento financeiro ou categorização de risco, a instituição poderá solicitar documentação adicional de KYC ou conduzir um processo de diligência reforçada (EDD), conforme considerado necessário. A instituição garantirá que todos os registros de clientes vinculados ao UCIC permaneçam atualizados e sejam periodicamente revisados de acordo com as diretrizes regulatórias.",
+    "p3": "Nos casos em que os registros de KYC de um cliente existente estiverem incompletos, desatualizados ou sinalizados para revisão, a instituição exigirá que o cliente atualize suas informações antes de permitir a abertura de uma nova conta ou a contratação de serviços adicionais.",
+    "p4": "A instituição implementará controles internos e medidas tecnológicas para acompanhar e aplicar o processo de conformidade de KYC baseado no UCIC, garantindo que não sejam realizados processos de CDD duplicados ou redundantes para o mesmo cliente, aumentando assim a eficiência e a aderência regulatória."
+  },
+
+  "section4": {
+    "title": "4. Relatórios e Manutenção de Registros",
+    "point1": "4.1. Relato de Transações Suspeitas: A MST está firmemente comprometida com o reporte oportuno de transações suspeitas às autoridades competentes, conforme as diretrizes da Financial Intelligence Unit (FIU-IND).",
+    "point2": "4.2. Manutenção de registros: A empresa manterá registros de identificação dos clientes e dados de transações por um período mínimo de cinco anos após o encerramento do relacionamento com o cliente."
+  },
+
+  "section5": {
+    "title": "5. Manutenção de Registros KYC e Conformidade com CKYCR",
+    "intro": "A MST garantirá que todos os registros de KYC sejam mantidos de forma precisa e atualizados em conformidade com os requisitos regulatórios. Em linha com as diretrizes estabelecidas:",
+    "point1": "5.1. A MST garantirá que os dados de KYC de todos os clientes individuais e entidades legais (LE) sejam carregados ou atualizados de forma incremental no Registro Central de KYC (CKYCR), conforme as diretrizes regulatórias.",
+    "point2": "5.2. Como parte do processo periódico de atualização de KYC, a MST atualizará os dados de KYC de contas abertas antes dos prazos regulatórios estipulados, seja no momento da revisão periódica de KYC (conforme o Parágrafo 38 da Diretriz Mestra) ou anteriormente, caso informações atualizadas sejam obtidas junto ao cliente.",
+    "point3": "5.3. A MST cumprirá todos os prazos obrigatórios e requisitos de formato para envio de dados, garantindo integração adequada com o CKYCR e evitando riscos de não conformidade.",
+    "point4": "5.4. Os clientes serão devidamente informados sobre a necessidade de atualizações periódicas de KYC, e a MST facilitará a coleta da documentação atualizada quando necessário."
+  },
+
+  "section6": {
+    "title": "6. Treinamento e Conscientização",
+    "point1": "6.1. Treinamento de funcionários: Garantiremos que os funcionários recebam treinamento abrangente sobre políticas e procedimentos de KYC para assegurar uma implementação eficaz.",
+    "point2": "6.2. Conscientização dos clientes: Os clientes serão educados sobre as políticas de KYC, sua importância e seu papel na manutenção da conformidade."
+  },
+
+  "section7": {
+    "title": "7. Tecnologia e Automação",
+    "description": "A MST utiliza tecnologia e automação para aprimorar os processos de identificação e verificação de clientes, facilitar a avaliação de riscos e automatizar o monitoramento de transações."
+  },
+
+  "section8": {
+    "title": "8. Não Conformidade e Penalidades",
+    "description": "O não cumprimento desta Política de KYC e das regulamentações relacionadas poderá resultar em penalidades, ações legais e possível encerramento de relações comerciais, de acordo com as leis e regulamentos aplicáveis."
+  },
+
+  "section9": {
+    "title": "9. Requisitos de KYC para Estrangeiros",
+    "description": "Em conformidade com as leis e regulamentos da Índia, os dados de KYC fornecidos pelos clientes devem atender aos requisitos legais aplicáveis dentro da jurisdição indiana. Atualmente, a plataforma está aberta apenas a cidadãos da Índia. Portanto, todas as conformidades exigidas por lei deverão ser seguidas e os usuários deverão cooperar adequadamente. Estrangeiros residentes na Índia estão sujeitos a um processo específico de KYC. Como parte desse processo, poderemos solicitar comprovante de residência, comprovante de indenização e qualquer documentação adicional considerada necessária para fins de residência na Índia. Além disso, poderá ser exigido comprovante de renda para atender aos requisitos de KYC. Isso visa garantir conformidade com as regulamentações relevantes e manter a integridade de nossos procedimentos de KYC."
+  },
+
+  "section10": {
+    "title": "10. Restrição a Países em Lista Negra",
+    "description": "Residentes estrangeiros, estejam residindo na Índia ou fora dela, estão proibidos de abrir uma conta caso seu país de residência esteja listado nas listas negras da Financial Action Task Force (FATF). A lista de países em lista negra baseia-se nas informações mais recentes fornecidas pela FATF e está sujeita a alterações. Indivíduos de países identificados nessas listas não são elegíveis para registro de conta até que o status do país seja revisado e removido da lista. Reservamo-nos o direito de aplicar essa restrição de acordo com nossas políticas e requisitos regulatórios."
+  },
+
+  "section11": {
+    "title": "11. Categorização de Risco dos Clientes",
+    "para1": "A MST classificará os clientes com base em níveis de risco para garantir monitoramento e diligência eficazes. Os clientes serão classificados como de baixo, médio ou alto risco, considerando histórico de transações, localização geográfica, atividades comerciais e origem dos recursos.",
+    "para2": "Clientes de alto risco incluem indivíduos ou entidades com estruturas de propriedade complexas; clientes envolvidos em grandes ou frequentes transações internacionais; pessoas politicamente expostas (PEPs) e seus associados; e clientes de jurisdições identificadas como de alto risco pelas autoridades regulatórias.",
+    "para3": "A classificação de contas de alto risco estará sujeita a diligência devida reforçada (EDD) e monitoramento mais frequente para detectar transações suspeitas. Além disso, reavaliações periódicas e atualizações dos perfis dos clientes serão realizadas, considerando mudanças no comportamento financeiro, atividades comerciais ou diretrizes regulatórias.",
+    "para4": "A MST garantirá que o processo de categorização permaneça dinâmico, incorporando prontamente quaisquer novos parâmetros de risco introduzidos pelos reguladores."
+  },
+
+  "section12": {
+    "title": "12. Conformidade com Pessoas Politicamente Expostas (PEP)",
+    "description": "Clientes identificados como pessoas politicamente expostas estarão sujeitos a diligência devida reforçada para prevenir o uso indevido dos sistemas financeiros. PEPs incluem indivíduos que ocupam ou ocuparam cargos públicos de alto nível na Índia ou em jurisdições estrangeiras, como chefes de Estado, autoridades governamentais, membros do judiciário, oficiais militares e executivos de empresas estatais. A integração de um PEP exigirá aprovação da alta administração, com análise adicional de transações e origem dos recursos. A relação com um PEP será continuamente monitorada e, caso o risco seja considerado excessivo, a MST reserva-se o direito de recusar ou encerrar o relacionamento comercial."
+  },
+
+  "section13": {
+    "title": "13. Verificação por Terceiros e KYC Digital",
+    "description": "A MST utilizará soluções de verificação de identidade digital, incluindo autenticação biométrica, KYC por vídeo e verificação de documentos, para garantir um processo de KYC seguro e eficiente. Para reforçar a conformidade e reduzir riscos de fraude, a verificação de identidades poderá ser realizada por prestadores de serviços terceirizados autorizados pelos órgãos reguladores. Os clientes poderão ser solicitados a concluir autenticação eKYC baseada no Aadhaar, verificação por OTP de número de celular e verificações adicionais para validar identidade e endereço. Todos os métodos digitais de verificação seguirão as leis de proteção de dados e diretrizes regulatórias."
+  },
+
+  "section14": {
+    "title": "14. Identificação do Beneficiário Final",
+    "description": "Para entidades corporativas, parcerias e outros clientes não individuais, a MST identificará e verificará os beneficiários finais que controlam ou detêm participação significativa na entidade. Considera-se beneficiário final qualquer indivíduo que detenha participação direta ou indireta de 25% ou mais, ou que exerça controle efetivo sobre o negócio. Os clientes deverão fornecer documentos de suporte, incluindo declarações de propriedade beneficiária, dados de KYC das principais partes interessadas e informações sobre a estrutura organizacional. Os registros de beneficiários finais serão mantidos e atualizados periodicamente conforme os requisitos regulatórios."
+  },
+
+  "section15": {
+    "title": "15. Monitoramento de Transações e Indicadores de Alerta",
+    "description": "Todas as transações dos clientes estarão sujeitas a monitoramento em tempo real e periódico para identificar atividades suspeitas. A MST implementará sistemas automatizados de monitoramento que analisam comportamentos, identificam padrões incomuns e sinalizam transações que se desviam da atividade financeira esperada. Transações de alto valor, remessas internacionais frequentes, estruturação para evitar requisitos de reporte ou conexões com jurisdições de alto risco estarão sujeitas a análise adicional. Qualquer transação suspeita será encaminhada à equipe de conformidade e, se necessário, reportada à Financial Intelligence Unit (FIU-IND)."
+  },
+
+  "section16": {
+    "title": "16. Revisão da Política e Atualização Periódica do KYC",
+    "para1": "Esta Política de KYC será revisada e atualizada periodicamente para garantir conformidade com padrões regulatórios em evolução, fatores de risco emergentes e necessidades operacionais. Como parte desse processo, a MST garantirá a atualização periódica dos registros de KYC conforme as diretrizes regulatórias, incluindo ciclos regulares de atualização baseados na classificação de risco; revalidação obrigatória de KYC em intervalos definidos para clientes de alto risco; registro imediato de informações atualizadas nos sistemas internos e no CKYCR; e incorporação de novas diretrizes regulatórias.",
+    "para2": "Quaisquer alterações nesta política, incluindo requisitos de atualização periódica de KYC, serão comunicadas a funcionários e clientes para manter transparência e conformidade."
+  },
+
+  "section17": {
+    "title": "17. Conclusão",
+    "description": "A MST está comprometida com a implementação de procedimentos robustos de KYC para garantir a integridade de suas operações comerciais e total conformidade com as leis e regulamentos da Índia. Esta política serve como base para manter os mais altos padrões de transparência e segurança em todas as interações com nossos valiosos clientes."
+  }
+}

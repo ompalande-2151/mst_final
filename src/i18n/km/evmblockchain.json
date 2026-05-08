@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity បង្កើតអំណាចដល់ Smart Contracts",
+      "titleLine2": "លើ MST Chain",
+      "descriptionLine1": "ភាសាកម្មវិធីដែលនាំយកកម្មវិធី",
+      "descriptionLine2": "កាត់បន្ថយអំណាចកណ្តាលឲ្យរស់ឡើង។"
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "ភាសានៃ Smart",
+      "titleLine2": "Contracts",
+
+      "card1": {
+        "text": "Solidity គឺជាភាសាកម្មវិធីដែលត្រូវបានប្រើយ៉ាងទូលំទូលាយបំផុតសម្រាប់ការបង្កើត smart contracts លើប្លុកឆេនដែលអាចប្រើជាមួយ Ethereum — រួមទាំង MST Chain។",
+        "highlight": "smart contracts លើ",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "វាជាភាសាកម្រិតខ្ពស់ មានលក្ខណៈ object-oriented ដែលបានទទួលឥទ្ធិពលពី JavaScript, Python និង C++។",
+        "highlight": "ភាសាកម្រិតខ្ពស់ មានលក្ខណៈ object-oriented",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "កូដ Solidity ត្រូវបានបម្លែងទៅជា EVM bytecode ដែលដំណើរការលើប្លុកឆេន។",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "ស្គាល់ច្បាស់ អាចប្រើរួមបាន និង",
+      "titleLine2": "មិត្តភាពសម្រាប់អ្នកអភិវឌ្ឍ",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "អាចប្រើជាមួយ EVM",
+          "description": "Smart contracts ដែលសរសេរសម្រាប់ Ethereum អាចដំណើរការលើ MST Chain ដោយមិនចាំបាច់កែប្រែ។"
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "សហគមន៍អ្នកអភិវឌ្ឍធំ",
+          "description": "ងាយស្រួលស្វែងរកការគាំទ្រ ឧបករណ៍ និងកូដ open-source។"
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "មានសុវត្ថិភាព និងបានបញ្ជាក់",
+          "description": "ត្រូវបានប្រើដោយប្លុកឆេនធំៗដូចជា Ethereum, BNB Chain និង Polygon។"
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "បណ្ណាល័យសម្បូរ",
+          "description": "អាចចូលប្រើ framework ដូចជា OpenZeppelin សម្រាប់គំរូ smart contract ដែលមានសុវត្ថិភាព។"
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "មកកំណត់ឡើងវិញ",
+    "titleLine2": "អនាគត",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "ហិរញ្ញវត្ថុកាត់បន្ថយអំណាចកណ្តាល",
+        "title2": "(DeFi) platforms",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "ស្តង់ដារ Token (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "ប្រព័ន្ធគ្រប់គ្រង DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "ទីផ្សារ NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Gaming & metaverse",
+        "title2": "applications",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "ចាប់ផ្តើមដំណើរ Smart Contract របស់អ្នក",
+    "para": "មិនថាអ្នកជាអ្នកចាប់ផ្តើម ឬជាអ្នកអភិវឌ្ឍមានបទពិសោធន៍ទេ ធនធានទាំងនេះនឹងជួយអ្នកឲ្យស្ទាត់ជំនាញ Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "ឯកសារ Solidity ផ្លូវការ",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "ឯកសារអភិវឌ្ឍ Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "ការអនុវត្តល្អបំផុតសម្រាប់ Smart Contract",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Deploy Smart Contract",
+    "titleLine2": "ដំបូងរបស់អ្នក",
+
+    "descriptionLine1": "MST Chain គាំទ្រ Solidity ដោយពេញលេញ។ អ្នកអាច deploy smart contracts ដោយផ្ទាល់",
+    "descriptionLine2Prefix": "ដោយប្រើឧបករណ៍ដូចជា",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "ឬ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ទាំងអស់ភ្ជាប់ទៅ",
+    "descriptionLine4": "RPC endpoint របស់ MST។",
+
+    "ctaButton": "ចាប់ផ្តើមសាងសង់លើ MST Chain"
+  }
+}

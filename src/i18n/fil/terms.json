@@ -1,0 +1,163 @@
+{
+  "title": "Mga Tuntunin at Kundisyon",
+  "effectiveDate": "Petsa ng Pagkakabisa: ika-1 ng Oktubre 2024",
+
+  "intro": {
+    "para1": "(ang \"Kasunduang\" ito) ay napagkasunduan sa pagitan ng MST Blockchain (M/s. Masterstroke Technosoft Private Limited.), isang Private Limited na kumpanya na nakarehistro sa Pune, Maharashtra, India (“MST Blockchain,” “kami,” o “amin”) at ikaw (“Ikaw” o “Iyo”) at namamahala sa iyong paggamit at pag-access sa Mga Serbisyo ng MST Blockchain (na tinukoy sa ibaba). Nag-aalok ang MST Blockchain ng mga serbisyong nakabatay sa blockchain sa pamamagitan ng pagbili ng mga node at integrasyon sa mga third-party wallet (“Mga Serbisyo”).",
+    "para2": "Sa Kasunduang ito, ang terminong “Mga Serbisyo” ay kinabibilangan ng platform ng MST Blockchain, anumang kaugnay na mobile application, website, at lahat ng nilalamang may kaugnayan sa mga serbisyong ito. Pinapahintulutan ng Mga Serbisyo ang mga User na bumili ng mga node at ikonekta ang mga third-party wallet sa kanilang account para sa mga aktibidad na may kaugnayan sa blockchain. Pakitandaan na ang MST Blockchain ay hindi responsable para sa anumang third-party wallet o provider.",
+    "para3": "Bago maging User at bago i-access o gamitin ang Mga Serbisyo, kinakailangan mong sumang-ayon sa mga tuntunin ng Kasunduang ito. Maliban kung ikaw at ang MST Blockchain ay parehong lumagda sa isang hiwalay na kasunduan hinggil sa Mga Serbisyo (“Hiwalay na Kasunduan”), ang Kasunduang ito ang kumpleto at eksklusibong kasunduan sa pagitan mo at ng MST Blockchain hinggil sa iyong pag-access at paggamit ng Mga Serbisyo at pinapalitan nito ang anumang naunang pasalita o nakasulat na panukala o komunikasyon.",
+    "para4": "Sa pamamagitan ng elektronikong pagtanggap sa Kasunduang ito (hal., pag-click sa “I Agree”), pag-access o paggamit ng Mga Serbisyo, pagbili ng mga node, pagrehistro ng account sa MST Blockchain, o pagpapatupad ng Kasunduang ito, ikaw ay tumatanggap at sumasang-ayon sa Kasunduang ito at sa mga patakaran at gabay na tinutukoy dito. Kung hindi ka sumasang-ayon, hindi mo maaaring gamitin ang Mga Serbisyo.",
+    "para5": "Dagdag pa rito, hindi mo maaaring gamitin ang Mga Serbisyo at hindi mo maaaring tanggapin ang Kasunduang ito kung ikaw ay ipinagbabawal sa paggamit o pagtanggap ng Mga Serbisyo sa ilalim ng mga naaangkop na batas ng anumang hurisdiksiyon.",
+    "important": "MAHALAGANG BASAHIN NANG MABUTI ANG KASUNDUANG ITO. SA PAG-ACCESS O PAGGAMIT NG MGA SERBISYO, O SA PAG-CLICK NG KAHON NA NAGSASAAD NA TINATANGGAP O SINASANG-AYUNAN MO ANG MGA TUNTUNIN, IKAW AY SUMASANG-AYON NA NABASA MO AT TATANGGAPIN ANG KASUNDUANG ITO.",
+    "para6": "Kung ikaw ay pumapasok sa Kasunduang ito sa ngalan ng isang organisasyon o entidad ng negosyo (“Entidad”), kinakatawan mo na ikaw ay may awtoridad na igapos ang Entidad sa Kasunduang ito. Kung wala kang ganitong awtoridad o hindi ka sumasang-ayon sa mga tuntunin, huwag i-access o gamitin ang Mga Serbisyo.",
+    "para7": "Ang anumang paglabag mo sa alinmang probisyon ng Kasunduang ito ay awtomatikong magwawakas sa iyong karapatang mag-access sa Mga Serbisyo."
+  },
+
+  "disclaimer": {
+    "title": "PAALALA (DISCLAIMER)",
+    "text": "Hayagang kinikilala at sinasang-ayunan ng User na ang pagbili, paghawak, o pagbebenta ng mga node sa platform ng MST Blockchain ay may kasamang malalaking panganib at kawalan ng katiyakan, kabilang ang posibleng pagkawala ng halaga, pabago-bagong merkado, at mga pagbabago sa regulasyon. Walang ibinibigay na garantiya ang MST Blockchain tungkol sa kita, pagbabalik sa pananalapi, o pagtaas ng halaga ng anumang node o kaugnay na digital asset. Ang anumang desisyon ng User ay ginagawa sa sariling pasya at panganib."
+  },
+
+  "section1": {
+    "title": "1. Tagal",
+    "text": "Ang Kasunduang ito ay magkakabisa sa petsa ng unang pagtanggap o paggamit mo ng Mga Serbisyo at magpapatuloy hanggang sa ito ay wakasan."
+  },
+
+  "section2": {
+    "title": "2. Mga Pagbabago sa Mga Serbisyo",
+    "text": "Inilalaan ng MST Blockchain ang karapatang baguhin ang Mga Serbisyo at ang Kasunduang ito anumang oras. Ang patuloy mong paggamit pagkatapos ng abiso ay ituturing na pagtanggap sa mga pagbabago."
+  },
+
+  "section3": {
+    "title": "3. Kwalipikasyon",
+    "text": "Ang Mga Serbisyo ay para lamang sa mga indibidwal at negosyo na 18 taong gulang pataas at maaaring hindi available sa lahat ng hurisdiksiyon."
+  },
+
+  "section4": {
+    "title": "4. Mga Account at Pag-uugali",
+    "accountTitle": "Paglikha at Pananagutan ng Account",
+    "accountText": "Kinakailangan ang paglikha ng account. Ikaw ang responsable sa seguridad at paggamit ng iyong Account ID at lahat ng transaksyong isinasagawa dito.",
+    "yourContentTitle": "Iyong Nilalaman",
+    "yourContentText": "Ikaw ang tanging responsable sa nilalamang iyong ina-upload o nililikha. Sa pagsusumite nito, binibigyan mo ang MST Blockchain ng karapatang gamitin ito para sa operasyon ng Mga Serbisyo.",
+    "acceptableUseTitle": "Katanggap-tanggap na Paggamit",
+    "acceptableUseIntro": "Hindi mo maaaring gamitin ang Mga Serbisyo para sa ilegal, mapanlinlang, o mapanirang aktibidad.",
+    "acceptableUsePoints": [
+      "Pag-upload ng ilegal o mapaminsalang nilalaman;",
+      "Hindi awtorisadong pag-access o panghihimasok sa sistema;",
+      "Pagbebenta o muling pamamahagi ng Mga Serbisyo;",
+      "Pag-reverse engineer ng teknolohiya."
+    ],
+    "conductTitle": "Iyong Pag-uugali",
+    "conductText": "Sumasang-ayon kang iwasan ang panliligalig o mapanirang asal. Maaaring alisin ng MST Blockchain ang anumang nilalaman na lumalabag sa Kasunduang ito.",
+    "retentionTitle": "Pagpapanatili",
+    "retentionText": "Ang iyong nilalaman at impormasyon ng account ay pananatilihin alinsunod sa Patakaran sa Privacy ng MST Blockchain."
+  },
+
+  "section5": {
+    "title": "5. Pag-access",
+    "accessServicesTitle": "Pag-access sa Mga Serbisyo ng MST Blockchain",
+    "accessServicesText": "Pinahihintulutan ang pag-access sa Mga Serbisyo para lamang sa lehitimong layunin ng negosyo alinsunod sa Kasunduang ito.",
+    "thirdPartyWalletsTitle": "Mga Third-Party Wallet",
+    "thirdPartyWalletsText": "Ang MST Blockchain ay hindi responsable sa seguridad o performance ng mga third-party wallet."
+  },
+
+  "section6": {
+    "title": "6. Mga Transaksyon",
+    "transactionsTitle": "Mga Transaksyon",
+    "transactionsNote": "Kapag naisagawa na ang transaksyon, hindi na ito maaaring kanselahin o ibalik."
+  },
+
+  "section7": {
+    "title": "7. Mga Bayarin",
+    "feesText": "Lahat ng bayarin ay hindi mare-refund at maaaring magbago nang walang abiso."
+  },
+
+  "section8": {
+    "title": "8. Pagbabayad at Refund",
+    "para1": "Ang lahat ng bayad ay pinal at hindi mare-refund maliban kung hinihingi ng batas."
+  },
+
+  "section9": {
+    "title": "9. Privacy at Proteksyon ng Datos",
+    "text": "Kinikilala mo ang aming Patakaran sa Privacy sa paggamit ng Mga Serbisyo."
+  },
+
+  "section10": {
+    "title": "10. Karapatang Intelektwal",
+    "para1": "Ang lahat ng intellectual property ng MST Blockchain ay pagmamay-ari ng kumpanya."
+  },
+
+  "section11": {
+    "title": "11. Pagwawakas",
+    "description": "Maaaring wakasan ang Kasunduang ito ng alinmang panig alinsunod sa mga tuntunin."
+  },
+
+  "section12": {
+    "title": "12. Pagsuspinde",
+    "description": "Maaaring suspindihin ng MST Blockchain ang iyong access kung may paglabag."
+  },
+
+  "section13": {
+    "title": "13. Teknolohiya ng Serbisyo",
+    "description": "Ang teknolohiya ng MST Blockchain ay itinuturing na mahalagang trade secret."
+  },
+
+  "section14": {
+    "title": "14. Pagwawaksi ng Warranty at Limitasyon ng Pananagutan",
+    "liabilityDescription": "Hindi mananagot ang MST Blockchain sa anumang hindi tuwirang pinsala."
+  },
+
+  "section15": {
+    "title": "15. Feedback",
+    "description": "Ang anumang feedback na ibibigay mo ay magiging pagmamay-ari ng MST Blockchain."
+  },
+
+  "section16": {
+    "title": "16. Availability",
+    "description": "Walang garantiya ng tuloy-tuloy na availability ng Mga Serbisyo."
+  },
+
+  "section17": {
+    "title": "17. Mga Representasyon at Warranty",
+    "generalTitle": "Pangkalahatan",
+    "generalPoints": ["May legal kang awtoridad na pumasok sa Kasunduang ito."]
+  },
+
+  "section18": {
+    "title": "18. Mga Ipinagbabawal na Aktibidad",
+    "activities": [
+      "Money laundering o ilegal na aktibidad;",
+      "Pag-hack o panlilinlang."
+    ]
+  },
+
+  "section19": {
+    "title": "19. Indemnification",
+    "description": "Sumasang-ayon kang ipagtanggol ang MST Blockchain laban sa anumang claim."
+  },
+
+  "section20": {
+    "title": "20. Namamahalang Batas at Resolusyon ng Alitan",
+    "description": "Ang Kasunduang ito ay pamamahalaan ng mga batas ng Bengaluru."
+  },
+
+  "section21": {
+    "title": "21. Force Majeure",
+    "description1": "Hindi mananagot ang MST Blockchain sa pagkaantala dahil sa mga pangyayaring lampas sa kontrol."
+  },
+
+  "section22": {
+    "title": "22. Severability",
+    "description": "Kung may probisyong maging hindi wasto, mananatili ang iba."
+  },
+
+  "section23": {
+    "title": "23. Assignment",
+    "description": "Hindi mo maaaring ilipat ang iyong mga karapatan nang walang pahintulot."
+  },
+
+  "section24": {
+    "title": "24. Mga Pagbabago",
+    "description": "Maaaring baguhin ng MST Blockchain ang mga tuntunin anumang oras."
+  }
+}

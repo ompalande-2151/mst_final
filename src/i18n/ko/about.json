@@ -1,0 +1,109 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "신뢰를 구축하다",
+      "descriptionLines": [
+        "MST 블록체인은 탈중앙화의 혁신적인 힘을 굳게 믿는",
+        "비전 있는 개발자와 혁신가들로 구성된 팀에 의해 구축되었습니다.",
+        "투명성과 보안에 대한 공동의 약속 아래, 우리는 전 세계의",
+        "검증자, 개발자, 네티즌 커뮤니티와 협력하여 디지털 환경을 재정의합니다.",
+        "우리의 탈중앙화 프로토콜은 누구나 참여할 수 있도록 초대하며,",
+        "실질적인 가치를 창출하고 협업과 신뢰로 움직이는 미래를 촉진하는",
+        "간결하고 안전한 플랫폼 접근을 제공합니다."
+      ],
+      "footerLine1": "더 공정한 디지털",
+      "footerLine2": "미래를 향한 여정에 함께하세요."
+    },
+
+    "foundersSection": {
+      "title": "MST 블록체인의 창립자",
+      "subtitle": "\"선두에 선 비전가들 — 창립자들과 연결하세요\"",
+      "founders": [
+        {
+          "name": "Mahendra Dhomase",
+          "role": "창립자 & CEO"
+        },
+        {
+          "name": "Pramod Borate",
+          "role": "공동 창립자 & 디렉터"
+        }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "우리의 신념",
+      "cards": [
+        {
+          "title": "공정한 미래를 위한 역량 강화",
+          "description": "우리는 모든 사람이 공정하고 탈중앙화된 디지털 생태계에 접근할 권리가 있다고 믿습니다. 블록체인을 통해 개인은 전 세계적으로 가치 창출과 소유의 기회를 얻습니다."
+        },
+        {
+          "title": "핵심은 커뮤니티",
+          "description": "우리는 개발자, 파트너, 사용자를 지원하여 블록체인 혁신을 함께 이끄는 성장하는 생태계를 육성하는 데 전념합니다."
+        },
+        {
+          "title": "블록체인을 통한 세상의 변화",
+          "description": "우리는 블록체인 기술의 채택을 가속화하고, 실질적인 혜택과 탈중앙화된 네트워크 솔루션을 제공하는 데 헌신합니다."
+        },
+        {
+          "title": "보안과 탈중앙화의 발전",
+          "description": "우리는 보안과 탈중앙화를 강화하는 프로토콜을 구축하여 효율성을 보장하고 전 세계 참여자 커뮤니티에 힘을 실어줍니다."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "지식 허브",
+      "subtitle": "혁신과 통찰이 만나는 MST 블록체인 지식 허브에 오신 것을 환영합니다.",
+      "description": "엄선된 영상, 종합적인 튜토리얼, 독점 Q&A를 통해 MST 블록체인의 비전을 깊이 이해해 보세요.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST 블록체인: 중요 공지사항",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST 블록체인: MSTC 네트워크 추가 및 지갑 연결",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST 블록체인 회원가입 및 KYC 절차",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "2025 비즈니스 블루프린트: 성장과 혁신 전략",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST 블록체인 - 지갑 연결 프로세스",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST 블록체인 - MST 프랙션 구매 절차",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST 블록체인 - KYC 인증 절차",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "MASTERSTROKE TECHNOSOFT 커튼 레이저 이벤트",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "커뮤니티 참여",
+      "subtitle": "전용 WhatsApp 그룹과 채널을 통해 활발한 커뮤니티와 지속적으로 소통하고 참여하세요."
+    }
+  }
+}

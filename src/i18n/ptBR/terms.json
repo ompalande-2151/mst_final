@@ -1,0 +1,236 @@
+{
+  "title": "Termos e Condições",
+  "effectiveDate": "Data de Vigência: 1º de outubro de 2024",
+
+  "intro": {
+    "para1": "(este \"Acordo\") é celebrado entre a MST Blockchain (M/s. Masterstroke Technosoft Private Limited.), uma empresa privada incorporada em Pune, Maharashtra, Índia (“MST Blockchain”, “nós” ou “nos”), e você (“Você” ou “Seu”), e rege o seu uso e acesso aos Serviços da MST Blockchain (conforme definidos abaixo). A MST Blockchain oferece seus serviços baseados em blockchain por meio da compra de nós e da integração com carteiras de terceiros (“Serviços”).",
+    "para2": "Conforme utilizado neste Acordo, o termo “Serviços” inclui a plataforma MST Blockchain, quaisquer aplicativos móveis associados, websites e todo o conteúdo relacionado a tais serviços, conforme descrito na plataforma MST Blockchain. Os Serviços permitem que os Usuários comprem nós e vinculem carteiras de terceiros às suas contas para atividades relacionadas à blockchain. Observe que a MST Blockchain não é responsável por quaisquer carteiras ou provedores de terceiros.",
+    "para3": "Antes de se tornar um Usuário e antes de acessar ou utilizar os Serviços, você deve concordar com os termos deste Acordo. Salvo se você e a MST Blockchain tiverem assinado um acordo separado em relação aos Serviços (“Acordo Separado”), este Acordo constitui o acordo completo e exclusivo entre você e a MST Blockchain quanto ao seu acesso e uso dos Serviços, substituindo quaisquer propostas orais ou escritas, acordos não assinados ou outras comunicações entre você e a MST Blockchain.",
+    "para4": "Ao aceitar este Acordo eletronicamente (por exemplo, clicando em “Eu Concordo”), acessar ou utilizar os Serviços, adquirir nós, registrar uma conta na MST Blockchain ou executar este Acordo, você aceita e concorda com este Acordo e com as políticas e diretrizes aqui referenciadas. Caso você não concorde com este Acordo, não poderá utilizar os Serviços.",
+    "para5": "Além disso, você não poderá utilizar os Serviços nem aceitar este Acordo se for uma pessoa impedida de usar ou receber os Serviços sob as leis aplicáveis de qualquer jurisdição, incluindo o país em que você reside ou a partir do qual utiliza os Serviços.",
+    "important": "LEIA ATENTAMENTE ESTE ACORDO. AO ACESSAR OU UTILIZAR OS SERVIÇOS, OU AO CLICAR EM UMA CAIXA QUE INDIQUE QUE VOCÊ ACEITA OU CONCORDA COM ESTES TERMOS, VOCÊ DECLARA QUE LEU E CONCORDA EM SE VINCULAR A ESTE ACORDO.",
+    "para6": "Se você estiver celebrando este Acordo em nome de uma organização ou entidade empresarial de qualquer tipo (“Entidade”), você declara que possui autoridade para vincular essa Entidade a este Acordo. Caso não possua tal autoridade ou não concorde com os termos deste Acordo, não acesse nem utilize os Serviços nem clique para aceitar ou concordar com estes termos.",
+    "para7": "A violação por você de qualquer disposição deste Acordo resultará automaticamente, sem necessidade de aviso prévio ou outra ação, na revogação e encerramento do seu direito de acesso aos Serviços."
+  },
+
+  "disclaimer": {
+    "title": "ISENÇÃO DE RESPONSABILIDADE",
+    "text": "O Usuário reconhece expressamente e concorda que a compra, posse ou venda de nós na plataforma MST Blockchain envolve riscos e incertezas significativos, incluindo a possibilidade de perda de valor, volatilidade de mercado e mudanças regulatórias. A MST Blockchain não faz quaisquer declarações, garantias ou promessas, expressas ou implícitas, quanto à lucratividade, retornos financeiros ou valorização de qualquer nó ou ativo digital relacionado. O Usuário concorda ainda que qualquer decisão de comprar, manter ou vender nós é tomada por sua exclusiva discrição e risco, e a MST Blockchain não será responsável por quaisquer perdas financeiras, diminuição de valor ou ausência de retornos esperados decorrentes dessas atividades."
+  },
+
+  "section1": {
+    "title": "1. Vigência",
+    "text": "Este Acordo entra em vigor na data em que você o aceitar pela primeira vez ou utilizar os Serviços da MST Blockchain (“Data de Vigência”) e permanecerá válido até ser rescindido conforme estabelecido neste instrumento. Caso exista um Acordo Separado com prazo definido, a vigência deste Acordo estará sujeita ao prazo ali estabelecido."
+  },
+
+  "section2": {
+    "title": "2. Modificações dos Serviços",
+    "text": "A MST Blockchain reserva-se o direito de, a qualquer momento, modificar os Serviços, bem como os termos deste Acordo, seja disponibilizando tais modificações nos Serviços ou fornecendo aviso conforme previsto neste Acordo. Quaisquer modificações entrarão em vigor após sua publicação nos Serviços ou após o envio do aviso correspondente, salvo exigência legal em contrário. Você poderá cessar o uso dos Serviços ou rescindir este Acordo a qualquer momento se não concordar com qualquer modificação. Contudo, o uso continuado dos Serviços após tal aviso será considerado como aceitação de todas as modificações."
+  },
+
+  "section3": {
+    "title": "3. Elegibilidade",
+    "text": "Os Serviços destinam-se a empresas e indivíduos com 18 anos ou mais. Além disso, para acessar e utilizar os Serviços, você poderá precisar cumprir outras obrigações legais ou critérios exigidos em sua jurisdição. A MST Blockchain não declara que os Serviços sejam apropriados ou estejam disponíveis em todas as jurisdições. O acesso aos Serviços é proibido em qualquer jurisdição onde tal acesso ou uso seja vedado."
+  },
+
+  "section4": {
+    "title": "4. Contas e Conduta",
+
+    "accountTitle": "Criação de Conta e Responsabilidade",
+    "accountText": "Antes de se tornar um Usuário, você deve criar uma conta na MST Blockchain (“Conta”). A aprovação da sua solicitação ficará a exclusivo critério da MST Blockchain. Cada Conta e a identificação e senha associadas (“ID da Conta”) destinam-se exclusivamente ao seu uso e somente podem ser utilizadas por você e por seus funcionários e contratados autorizados. Você não poderá distribuir ou transferir sua Conta ou ID da Conta, nem conceder a terceiros o direito de acesso. Você é o único responsável por todo o uso dos Serviços por meio de sua Conta. Todas as transações realizadas por meio da sua Conta serão consideradas legalmente realizadas por você. Você deverá garantir a segurança e confidencialidade do seu ID da Conta e notificar imediatamente a MST Blockchain por e-mail caso haja perda, roubo ou comprometimento. Para a criação da Conta, você fornecerá determinadas informações (“Informações de Registro”), declarando que: (1) todas as informações fornecidas são verdadeiras e completas; e (2) você manterá tais informações atualizadas. É vedado: (a) utilizar ID de Conta de outra pessoa para se passar por ela; e (b) utilizar ID que a MST Blockchain considere ofensivo.",
+
+    "yourContentTitle": "Seu Conteúdo",
+    "yourContentText": "Você é o único responsável por todo o conteúdo que fornecer, enviar, publicar ou gerar por meio dos Serviços (“Seu Conteúdo”). Você declara possuir todos os direitos necessários para permitir que a MST Blockchain utilize o Seu Conteúdo para os fins pretendidos. Ao fornecer Seu Conteúdo, você concede à MST Blockchain uma licença perpétua e não exclusiva para utilizar, processar, armazenar, transmitir e divulgar o conteúdo para fornecer e aprimorar os Serviços. Você reconhece que, em determinados contextos, Seu Conteúdo poderá ser visualizado por outros Usuários e renuncia a quaisquer direitos de privacidade nesses casos.",
+
+    "acceptableUseTitle": "Uso Aceitável",
+    "acceptableUseIntro": "Você não deverá utilizar os Serviços para:",
+    "acceptableUsePoints": [
+      "carregar ou transmitir conteúdo ilegal, difamatório ou que viole direitos;",
+      "interferir ou acessar os Serviços de forma não autorizada;",
+      "promover atividades criminosas ou fraudulentas;",
+      "disponibilizar os Serviços a terceiros não autorizados;",
+      "vender, sublicenciar ou alugar os Serviços;",
+      "contornar limites contratuais;",
+      "remover avisos de direitos autorais;",
+      "criar produtos concorrentes;",
+      "reverter engenharia ou decodificar os Serviços."
+    ],
+
+    "conductTitle": "Sua Conduta",
+    "conductText": "Você concorda em não praticar assédio ou qualquer conduta abusiva. A MST Blockchain poderá investigar, remover conteúdo ou tomar medidas conforme julgar apropriado.",
+    "conductPoints": [
+      "para cumprir exigências legais;",
+      "para operar os Serviços;",
+      "para proteger direitos e propriedades;",
+      "para encaminhar às autoridades competentes."
+    ],
+
+    "retentionTitle": "Retenção",
+    "retentionText": "Seu Conteúdo e informações da Conta serão retidos de acordo com a Política de Privacidade da MST Blockchain."
+  },
+
+  "section5": {
+    "title": "5. Acesso",
+    "accessServicesTitle": "Acesso aos Serviços da MST Blockchain",
+    "accessServicesText": "Sujeito à conformidade com este Acordo, a MST Blockchain permitirá o acesso aos Serviços para fins comerciais lícitos.",
+    "accessContentTitle": "Acesso ao Conteúdo",
+    "accessContentIntro": "Todo o conteúdo dos Serviços é de propriedade da MST Blockchain ou de seus provedores.",
+    "accessContentPoints": [
+      "alterar ou reproduzir conteúdo;",
+      "distribuir ou sublicenciar conteúdo;",
+      "remover avisos legais."
+    ],
+    "accessContentNote": "Nenhum direito adicional é concedido além do previsto neste Acordo.",
+    "thirdPartySitesTitle": "Acesso a Sites de Terceiros",
+    "thirdPartySitesText": "Links para terceiros são fornecidos apenas por conveniência.",
+    "thirdPartyWalletsTitle": "Carteiras de Terceiros",
+    "thirdPartyWalletsText": "A MST Blockchain não se responsabiliza por serviços de terceiros.",
+    "nodePurchaseTitle": "Compra de Nós Blockchain",
+    "nodePurchaseText": "A compra de nós concede direito de uso conforme este Acordo."
+  },
+
+  "section6": {
+    "title": "6. Serviços",
+    "transactionsTitle": "Transações",
+    "transactionsIntro": "Todas as transações são realizadas por sua conta e risco.",
+    "transactionsPoints": [
+      "verificar identidade do cliente;",
+      "confirmar recebimento de pagamento;",
+      "cumprir instruções de pagamento."
+    ],
+    "transactionsNote": "Transações não podem ser canceladas após iniciadas.",
+    "identityVerificationTitle": "Verificação de Identidade",
+    "identityVerificationText": "A MST Blockchain poderá solicitar informações para verificação de identidade."
+  },
+
+  "section7": {
+    "title": "7. Taxas",
+    "feesText": "Todas as taxas são não reembolsáveis, salvo exigência legal."
+  },
+
+  "section8": {
+    "title": "8. Pagamentos e Reembolsos",
+    "para1": "Todos os pagamentos são finais e não reembolsáveis, salvo disposição legal.",
+    "para2": "Disputas devem ser notificadas em até 30 dias."
+  },
+
+  "section9": {
+    "title": "9. Privacidade e Proteção de Dados",
+    "text": "O uso dos Serviços está sujeito à Política de Privacidade."
+  },
+
+  "section10": {
+    "title": "10. Direitos de Propriedade Intelectual",
+    "para1": "Todos os direitos pertencem à MST Blockchain.",
+    "para2": "Usuários concedem licença para uso de conteúdo enviado.",
+    "para3": "É proibida a reprodução sem consentimento."
+  },
+
+  "section11": {
+    "title": "11. Rescisão",
+    "description": "Este Acordo pode ser rescindido a qualquer momento.",
+    "points": [
+      "encerramento de direitos;",
+      "cessação do uso dos Serviços;",
+      "possível exclusão de Conta."
+    ]
+  },
+
+  "section12": {
+    "title": "12. Suspensão",
+    "description": "A MST Blockchain poderá suspender o acesso em caso de violação."
+  },
+
+  "section13": {
+    "title": "13. Tecnologia dos Serviços",
+    "description": "A tecnologia constitui segredo comercial da MST Blockchain.",
+    "points": [
+      "não acessar indevidamente;",
+      "não modificar;",
+      "não distribuir;",
+      "não reverter engenharia."
+    ]
+  },
+
+  "section14": {
+    "title": "14. Isenção de Garantias e Limitação de Responsabilidade",
+    "warrantyTitle": "Isenção de Garantias",
+    "warrantyPoints": [
+      "Serviços fornecidos “no estado em que se encontram”;",
+      "Sem garantias implícitas."
+    ],
+    "liabilityTitle": "Limitação de Responsabilidade",
+    "liabilityDescription": "A MST Blockchain não será responsável por danos indiretos."
+  },
+
+  "section15": {
+    "title": "15. Feedback",
+    "description": "Todo feedback torna-se propriedade da MST Blockchain."
+  },
+
+  "section16": {
+    "title": "16. Disponibilidade",
+    "description": "Não há garantia de disponibilidade contínua dos Serviços."
+  },
+
+  "section17": {
+    "title": "17. Declarações e Garantias",
+    "generalTitle": "Geral",
+    "generalPoints": [
+      "autoridade legal;",
+      "acordo vinculante;",
+      "cumprimento de obrigações."
+    ],
+    "complianceTitle": "Conformidade com a Lei",
+    "complianceDescription": "Você é responsável por cumprir todas as leis aplicáveis."
+  },
+
+  "section18": {
+    "title": "18. Atividades Proibidas",
+    "intro": "Atividades proibidas incluem:",
+    "activities": [
+      "lavagem de dinheiro;",
+      "software malicioso;",
+      "exploração de vulnerabilidades;",
+      "phishing."
+    ],
+    "consequence": "Violações podem resultar em suspensão imediata."
+  },
+
+  "section19": {
+    "title": "19. Indenização",
+    "description": "Você concorda em indenizar a MST Blockchain.",
+    "points": [
+      "uso dos Serviços;",
+      "violação do Acordo;",
+      "violação de direitos de terceiros;",
+      "atividades ilegais."
+    ]
+  },
+
+  "section20": {
+    "title": "20. Lei Aplicável e Foro",
+    "description": "Este Acordo será regido pelas leis de Bengaluru."
+  },
+
+  "section21": {
+    "title": "21. Força Maior",
+    "description1": "A MST Blockchain não será responsável por eventos fora de seu controle.",
+    "description2": "Os Serviços serão retomados quando possível."
+  },
+
+  "section22": {
+    "title": "22. Divisibilidade",
+    "description": "Disposições inválidas não afetam as demais."
+  },
+
+  "section23": {
+    "title": "23. Cessão",
+    "description": "Direitos não podem ser cedidos sem consentimento."
+  },
+
+  "section24": {
+    "title": "24. Alterações",
+    "description": "Os Termos podem ser alterados a qualquer momento."
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "topSection": {
+    "title1": "AI-Powered",
+    "title2": "Where Blockchain Meets",
+    "title3": "The Future."
+  },
+
+  "ecosystemPartner": {
+    "title": "MSTEcosystem Partner",
+    "heading1": "Empowering Decentralised ",
+    "heading2": "Decisions with",
+    "heading3": "Validator",
+    "description": "Validators in the MST Blockchain play a pivotal role by validating transactions and securing the network. Through consensus participation, they enhance decentralization and prevent censorship, ensuring smooth operations. Validators receive rewards through node reward programs for block validation and staking incentives, reinforcing the network’s performance and trustworthiness.",
+    "cta": "Explore Benefits"
+  },
+
+  "netizensSection": {
+    "badge": "A Future Built On Trust And Mutual Benefits",
+    "title1": "Netizens",
+    "title2": "Redefining ",
+    "title3": "Your Journey.",
+    "description": "Step into a digital landscape where ownership and control over your assets are paramount. With MST Blockchain, netizens can harness the power of cryptographic security to ensure that their digital assets are not only safeguarded but also easily accessible through our innovative SARAL protocol. This environment prioritizes fairness and transparency, placing users at the center of every transaction. Enjoy peace of mind knowing that your interactions are secure and that you can fully engage with the digital world on your terms."
+  },
+
+  "platformsSection": {
+    "badge": "Power Your Platforms With MST Blockchain",
+    "title1": "Digital Platforms",
+    "title2": "Go Bigger,",
+    "title3": "Faster & Smarter",
+    "description": "MST Blockchain is revolutionizing digital platforms by delivering a secure, decentralized infrastructure that enhances transparency and efficiency across multiple industries. From supply chain management to real estate, healthcare, and real-world tokenization, MST enables verifiable transactions. Its immutable ledger guarantees data integrity, eliminating the need for third-party audits and reducing operational risks. By integrating MST, digital platforms can optimize their ecosystems for scalability, trust, and equitable access, creating a foundation for innovation across the digital landscape.",
+    "cta": "Learn More"
+  },
+
+  "pathSection": {
+    "title1": "Your Path To",
+    "title2": "A Decentralized Future",
+
+    "steps": [
+      {
+        "id": "s1",
+        "title": "Learn to Build",
+        "description": "Access documentation, starter templates, and tutorials designed to get you coding fast."
+      },
+      {
+        "id": "s2",
+        "title": "Get Testnet Coins",
+        "description": "Use our Faucet to receive MST testnet coins—enough to deploy, iterate, and simulate real-world conditions."
+      },
+      {
+        "id": "s3",
+        "title": "Deploy to Testnet",
+        "description": "Push your smart contracts and dApp logic onto MST Testnet. Validate logic, performance, and interactions with live nodes."
+      },
+      {
+        "id": "s4",
+        "title": "Deploy to Mainnet",
+        "description": "Once tested, you're ready to go live. Deploy seamlessly to the MST Mainnet and make your work available to the world."
+      }
+    ]
+  }
+}

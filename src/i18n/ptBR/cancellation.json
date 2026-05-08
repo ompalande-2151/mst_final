@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Política de Cancelamento e Reembolso",
+    "lastUpdated": "Última atualização: 28 de abril de 2024",
+
+    "intro": "Na MST Blockchain, priorizamos transparência, segurança e justiça em todas as transações realizadas por meio de nossa blockchain, bem como das plataformas de venda de nós. Leia atentamente a seguinte Política de Cancelamento e Reembolso, aplicável a todas as compras e transações realizadas em nossa plataforma.",
+
+    "section1": {
+      "title": "1. Ativos Digitais, Compras de NFTs e Compras de Nós Fracionados",
+      "description": "Devido à natureza da tecnologia blockchain, as transações envolvendo ativos digitais (como NFTs, tokens ou outros itens digitais) geralmente são irreversíveis após a confirmação na blockchain. Uma vez concluída uma compra ou transferência, ela se torna um registro permanente na blockchain e não pode ser modificada ou desfeita. Os validadores terão direito às recompensas apenas a partir do momento de sua participação na infraestrutura.",
+      "subTitle": "Sem Reembolsos para Ativos Digitais",
+      "subDescription": "Todas as vendas de ativos digitais, NFTs ou tokens são finais. Não oferecemos reembolsos, devoluções ou trocas para essas compras sob nenhuma circunstância. Certifique-se de compreender totalmente o produto ou ativo que está adquirindo antes de confirmar a transação."
+    },
+
+    "section2": {
+      "title": "2. Transações com Contratos Inteligentes",
+      "description": "Ao interagir com contratos inteligentes em nossa plataforma, os termos e condições incorporados ao contrato serão executados automaticamente conforme programado. Dessa forma:",
+      "points": [
+        "Qualquer prestação de serviço ou fornecimento de produto vinculada a um contrato inteligente é final após o acionamento do contrato.",
+        "Não podemos intervir ou reverter operações de contratos inteligentes após a confirmação da transação."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Cancelamento de Pedido",
+      "digitalTitle": "Cancelamentos de Ativos Digitais",
+      "digitalDescription": "Compras de ativos digitais e nós de blockchain não podem ser canceladas após serem enviadas e confirmadas na blockchain. Caso encontre algum problema com sua compra, recomendamos entrar em contato com o vendedor ou criador para obter assistência, embora eles não sejam obrigados a emitir um reembolso. Uma vez concluída a transação, nenhum reembolso será concedido.",
+      "physicalTitle": "Cancelamentos de Bens Físicos",
+      "physicalDescription": "Para pedidos que envolvam bens físicos ou nós de blockchain (inteiros ou fracionados), todas as vendas são finais. Não oferecemos reembolsos, devoluções ou trocas para essas compras sob nenhuma circunstância."
+    },
+
+    "section4": {
+      "title": "4. Taxas de Transação",
+      "description": "Observe que as taxas da rede blockchain (taxas de gas) não são reembolsáveis e são necessárias para processar qualquer transação na blockchain. Em casos de reembolso, quaisquer taxas de gas ou taxas de transação incorridas durante a compra original não serão reembolsadas."
+    },
+
+    "section5": {
+      "title": "5. Resolução de Disputas",
+      "description": "No raro caso de uma disputa relacionada à sua compra:",
+      "points": [
+        "Entre em contato diretamente com o vendedor ou prestador de serviços para tentar uma resolução.",
+        "Para transações baseadas em blockchain, nossa plataforma não tem a capacidade de reverter transações, mas estamos comprometidos em mediar entre as partes para resolver quaisquer problemas que surjam."
+      ]
+    }
+  }
+}

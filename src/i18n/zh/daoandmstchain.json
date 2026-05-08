@@ -1,0 +1,97 @@
+{
+  "heroSection": {
+    "title": "MST 链上的 DAO 治理",
+    "subtitle": "面向 Web3 工程师的 MST 区块链资助计划"
+  },
+
+  "autonomousSection": {
+    "titleTop": "去中心化自治",
+    "titleBottom": "组织",
+
+    "cardOneText": "DAO 是一个没有中央权威、由社区主导的组织。",
+    "cardTwoText": "决策由代币持有者通过链上投票完成。",
+    "cardThreeText": "规则写入智能合约中。",
+    "cardFourText": "决策由代币持有者通过链上投票完成。"
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "治理机制",
+    "centerTitleLine2": "内置于区块链之中",
+
+    "topText": "MST 链的 DAO 让社区共同塑造网络的未来。",
+    "bottomText": "从技术升级到奖励调整——每一项决策都通过投票完成。",
+    "leftText": "所有投票均记录在链上，实现完全透明。",
+    "rightText": "验证者、开发者和代币持有者都可以提交提案。"
+  },
+
+  "daoWorksSection": {
+    "titleTop": "DAO 如何在",
+    "titleBottom": "MST 链上运作",
+    "steps": [
+      {
+        "number": 1,
+        "title": "提案创建",
+        "description": "社区成员提交变更提议。"
+      },
+      {
+        "number": 2,
+        "title": "社区审议",
+        "description": "提案将被公开讨论。"
+      },
+      {
+        "number": 3,
+        "title": "投票阶段",
+        "description": "代币持有者根据其质押数量进行投票。"
+      },
+      {
+        "number": 4,
+        "title": "结果与执行",
+        "description": "若获批准，智能合约将自动执行变更。"
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "去中心化",
+    "titleBottom": "至关重要",
+
+    "cardOneTitle": "透明性",
+    "cardOneDescription": "每一项决策都是公开的。",
+
+    "cardTwoTitle": "公平性",
+    "cardTwoDescription": "没有任何单一实体控制网络。",
+
+    "cardThreeTitle": "社区之声",
+    "cardThreeDescription": "代币持有者决定未来走向。",
+
+    "cardFourTitle": "适应性",
+    "cardFourDescription": "MST 链与社区共同进化。"
+  },
+
+  "decidedSection": {
+    "titleTop": "通过 MST DAO",
+    "titleBottom": "可以决定什么？",
+
+    "items": [
+      { "num": "01", "text": "调整区块奖励。" },
+      { "num": "02", "text": "修改验证者要求。" },
+      { "num": "03", "text": "批准新的 dApp 获得生态资金支持。" },
+      { "num": "04", "text": "决定费用结构。" },
+      { "num": "05", "text": "提出协议升级方案。" }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "你的投票，",
+    "titleBottom": "你的声音",
+
+    "steps": [
+      "持有 MST 代币。",
+      "将你的钱包连接到 DAO 门户。",
+      "查看当前活跃的提案。",
+      "投出你的选票。"
+    ],
+
+    "buttonText": "加入 MST DAO"
+  }
+}

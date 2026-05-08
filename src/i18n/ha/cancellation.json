@@ -1,0 +1,46 @@
+{
+  "cancellation": {
+    "pageTitle": "Manufar Soke da Mayar da Kuɗi",
+    "lastUpdated": "An sabunta ƙarshe: 28 Afrilu, 2024",
+
+    "intro": "A MST Blockchain, muna fifita gaskiya, tsaro, da adalci a duk ma’amalolin da ake aiwatarwa ta hanyar blockchain ɗinmu da kuma dandamalin sayar da nodes. Da fatan za a karanta wannan Manufar Soke da Mayar da Kuɗi, wadda ta shafi dukkan sayayya da ma’amaloli da aka yi a kan dandamalinmu.",
+
+    "section1": {
+      "title": "1. Kadarorin Dijital, Sayen NFT da Sayen Fractional Nodes",
+      "description": "Saboda yanayin fasahar blockchain, ma’amaloli da suka shafi kadarorin dijital (kamar NFTs, tokens, ko sauran abubuwan dijital) yawanci ba za a iya juyar da su ba bayan an tabbatar da su akan blockchain. Da zarar an kammala sayayya ko canja wuri, tana zama rikodi na dindindin akan blockchain kuma ba za a iya canza ko soke ta ba. Validators za su mallaki lada ne kawai daga lokacin da suka fara shiga cikin tsarin.",
+      "subTitle": "Babu Mayar da Kuɗi ga Kadarorin Dijital",
+      "subDescription": "Dukkan sayar da kadarorin dijital, NFTs, ko tokens na ƙarshe ne. Ba mu bayar da mayar da kuɗi, dawowa, ko musanya ga waɗannan sayayyar a kowane hali. Da fatan za a tabbatar ka fahimci abin da kake saya kafin ka tabbatar da ma’amala."
+    },
+
+    "section2": {
+      "title": "2. Ma’amalolin Smart Contract",
+      "description": "Lokacin mu’amala da smart contracts a kan dandamalinmu, sharuɗɗa da ƙa’idojin da ke cikin contract ɗin za su aiwatar da kansu kamar yadda aka tsara. Don haka:",
+      "points": [
+        "Duk wani sabis ko samfur da ke da alaƙa da smart contract yana zama na ƙarshe da zarar an kunna contract ɗin.",
+        "Ba za mu iya tsoma baki ko juyar da ayyukan smart contract bayan an tabbatar da ma’amala ba."
+      ]
+    },
+
+    "section3": {
+      "title": "3. Soke Umarni",
+      "digitalTitle": "Soke Kadarorin Dijital",
+      "digitalDescription": "Ba za a iya soke sayen kadarorin dijital da blockchain nodes ba bayan an tura su kuma an tabbatar da su akan blockchain. Idan ka fuskanci matsala da sayayyarka, muna ba da shawarar ka tuntubi mai sayarwa ko mahalicci don taimako, kodayake ba wajibi ba ne su mayar da kuɗi. Da zarar an kammala ma’amala, ba za a bayar da mayar da kuɗi ba.",
+      "physicalTitle": "Soke Kayayyakin Jiki",
+      "physicalDescription": "Ga umarnin da suka shafi kayayyakin jiki ko blockchain nodes (cikakke ko fractional), dukkan sayayya na ƙarshe ne. Ba mu bayar da mayar da kuɗi, dawowa, ko musanya a kowane hali."
+    },
+
+    "section4": {
+      "title": "4. Kuɗaɗen Ma’amala",
+      "description": "Da fatan za a lura cewa kuɗaɗen hanyar sadarwar blockchain (gas fees) ba za a mayar da su ba kuma suna da wajibci don aiwatar da kowace ma’amala. A duk wani yanayi na mayar da kuɗi, duk kuɗaɗen gas ko kuɗaɗen ma’amala da aka biya a farkon sayayya ba za a biya su ba."
+    },
+
+    "section5": {
+      "title": "5. Warware Rikici",
+      "description": "A cikin yanayi mai wuya na samun rikici dangane da sayayyarka:",
+      "points": [
+        "Da fatan za a fara tuntuɓar mai sayarwa ko mai ba da sabis kai tsaye don neman mafita.",
+        "Ga ma’amalolin blockchain, dandamalinmu ba shi da ikon juyar da ma’amala, amma muna ƙoƙarin sasanta bangarorin don warware duk wata matsala."
+      ]
+    }
+  }
+}

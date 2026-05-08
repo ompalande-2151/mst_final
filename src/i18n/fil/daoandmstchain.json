@@ -1,0 +1,103 @@
+{
+  "heroSection": {
+    "title": "Pamamahalang DAO sa MST Chain",
+    "subtitle": "Ang MST Blockchain Grant Program para sa mga Web3 Engineer"
+  },
+
+  "autonomousSection": {
+    "titleTop": "Desentralisadong Awtonomong",
+    "titleBottom": "Organisasyon",
+
+    "cardOneText": "Ang DAO ay isang organisasyong pinamumunuan ng komunidad na walang sentral na awtoridad.",
+    "cardTwoText": "Ang mga desisyon ay ginagawa ng mga may hawak ng token sa pamamagitan ng on-chain voting.",
+    "cardThreeText": "Ang mga patakaran ay isinusulat sa mga smart contract.",
+    "cardFourText": "Ang mga desisyon ay ginagawa ng mga may hawak ng token sa pamamagitan ng on-chain voting."
+  },
+
+  "governanceSection": {
+    "centerTitleLine1": "Pamamahalang Nakapaloob sa",
+    "centerTitleLine2": "Blockchain",
+
+    "topText": "Pinahihintulutan ng DAO ng MST Chain ang komunidad na hubugin ang hinaharap ng network.",
+    "bottomText": "Bawat desisyon — mula sa mga teknikal na upgrade hanggang sa pagbabago ng mga gantimpala — ay binoboto.",
+    "leftText": "Lahat ng boto ay itinatala on-chain para sa ganap na transparency.",
+    "rightText": "Maaaring magsumite ng mga panukala ang mga validator, developer, at may hawak ng token."
+  },
+
+  "daoWorksSection": {
+    "titleTop": "Paano Gumagana ang DAO sa",
+    "titleBottom": "MST Chain",
+    "steps": [
+      {
+        "number": 1,
+        "title": "Paglikha ng Panukala",
+        "description": "Isang miyembro ang nagsusumite ng ideya para sa pagbabago."
+      },
+      {
+        "number": 2,
+        "title": "Pagsusuri ng Komunidad",
+        "description": "Ang panukala ay bukas na tinatalakay."
+      },
+      {
+        "number": 3,
+        "title": "Panahon ng Pagboto",
+        "description": "Ang mga may hawak ng token ay bumoboto ayon sa laki ng kanilang stake."
+      },
+      {
+        "number": 4,
+        "title": "Resulta at Pagpapatupad",
+        "description": "Kapag naaprubahan, awtomatikong ipinatutupad ng mga smart contract ang mga pagbabago."
+      }
+    ]
+  },
+
+  "decentralizationSection": {
+    "titleTop": "Ang Desentralisasyon",
+    "titleBottom": "ay Mahalaga",
+
+    "cardOneTitle": "Transparency",
+    "cardOneDescription": "Bawat desisyon ay pampubliko.",
+
+    "cardTwoTitle": "Pagiging Makatarungan",
+    "cardTwoDescription": "Walang iisang entidad ang kumokontrol sa network.",
+
+    "cardThreeTitle": "Boses ng Komunidad",
+    "cardThreeDescription": "Ang mga may hawak ng token ang nagtatakda ng hinaharap.",
+
+    "cardFourTitle": "Kakayahang Magbago",
+    "cardFourDescription": "Sabay na umuunlad ang MST Chain kasama ang komunidad."
+  },
+
+  "decidedSection": {
+    "titleTop": "Ano ang Maaaring Pagpasyahan",
+    "titleBottom": "sa Pamamagitan ng MST DAO?",
+
+    "items": [
+      { "num": "01", "text": "Pag-aayos ng mga gantimpala sa block." },
+      {
+        "num": "02",
+        "text": "Pagbabago ng mga kinakailangan para sa validator."
+      },
+      {
+        "num": "03",
+        "text": "Pag-apruba ng mga bagong dApp para sa pondo ng ecosystem."
+      },
+      { "num": "04", "text": "Pagpapasya sa mga istruktura ng bayarin." },
+      { "num": "05", "text": "Pagmumungkahi ng mga upgrade sa protocol." }
+    ]
+  },
+
+  "voteSection": {
+    "titleTop": "Iyong Boto,",
+    "titleBottom": "Iyong Boses",
+
+    "steps": [
+      "Maghawak ng MST tokens.",
+      "Ikonekta ang iyong wallet sa DAO portal.",
+      "Tingnan ang mga aktibong panukala.",
+      "Ibigay ang iyong boto."
+    ],
+
+    "buttonText": "Sumali sa MST DAO"
+  }
+}

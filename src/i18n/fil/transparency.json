@@ -1,0 +1,146 @@
+{
+  "heroSection": {
+    "titleLine1": "Transparency na Maaari Mong",
+    "titleLine2": "I-verify — Live sa MST Chain",
+    "description": "Bawat coin, bawat wallet, bawat burn — madaling ma-verify on-chain sa real time."
+  },
+
+  "coinSupplySection": {
+    "tag": "Pangkalahatang-ideya ng Coin Supply",
+    "titleLine1": "Pagbuo ng Tiwala sa Pamamagitan ng",
+    "titleLine2": "Transparent na Coin",
+    "titleLine3": "Supply",
+    "liveStats": "Live Stats (Animated Counters):",
+    "desc1": "Nagbibigay ang MST Blockchain ng detalyadong breakdown ng pamamahagi ng coin sa rewards, operasyon, at reserves.",
+    "desc2": "Ang lahat ng data ay maaaring i-verify sa MST Chain Explorer.",
+    "card1Title": "Kabuuang Supply matapos ang pinakahuling burn",
+    "card1Value": "8,401,387,459 MSTC",
+    "card2Title": "Pinakahuling Burn",
+    "card2Value": "41,996,612,502 MSTC (Disyembre 31, 2024)",
+    "card3Title": "Burn Address",
+    "card3ValueLine1": "0x0000000000000000000000000000000000000000",
+    "card3ValueLine2": "(hindi maa-access na address)",
+    "button": "Tingnan sa MST Explorer"
+  },
+
+  "walletSection": {
+    "tag": "Mga Opisyal na Wallet",
+    "titleLine1": "Bawat Pangunahing Wallet –",
+    "titleLine2": "Pampubliko at Nasusubaybayan",
+    "masterWalletTitle": "Master Wallet",
+    "masterAddressLabel": "Master Address",
+    "otherWalletsTitle": "Iba Pang Mga Wallet:",
+    "rewardWalletLabel": "Reward Wallet Address",
+    "operationalAdminLabel": "Operational Admin Wallet"
+  },
+
+  "validatorSection": {
+    "tag": "Transparency ng Validator Node",
+    "titleLine1": "Validator Node",
+    "titleLine2": "Transparency",
+    "descLine1": "Bawat Validator Node ay may sariling contract address na tumatanggap ng araw-araw na validation rewards.",
+    "descLine2": "Maaaring i-withdraw ng mga fractional owner ang kanilang bahagi sa pamamagitan ng pagkonekta ng kanilang wallet sa mstvalidator.com.",
+    "liveNodeTableTitle": "Live Node Status Table:",
+    "tableHeaders": {
+      "node": "Node",
+      "address": "Address",
+      "status": "Status",
+      "maintainedBy": "Pinamamahalaan ng",
+      "explorer": "Tingnan sa Explorer"
+    },
+    "tableData": [
+      {
+        "node": "Validator Node 1",
+        "address": "0x1525bdb784a08fa6937def482f7bc749f87390a9",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      },
+      {
+        "node": "Validator Node 2",
+        "address": "0x51615468bde1591f9e2f5f3a88904845a272bcf4",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      },
+      {
+        "node": "Validator Node 3",
+        "address": "0xa86714aff5810415911ad13001f6f10c0532ae34",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      },
+      {
+        "node": "Validator Node 4",
+        "address": "0xe9cce27e1a7505c0575415dc6bf9633e77eb1da5",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      },
+      {
+        "node": "Validator Node 5",
+        "address": "0x3a167ac1ca60e61d6c8845674a1b5aae84cbb3a8",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      },
+      {
+        "node": "Validator Node 6",
+        "address": "0xad8f3b1a6129f2d907c118e0ca9c8e7ab2d37ac3",
+        "status": "Aktibo",
+        "maintainedBy": "MST Blockchain",
+        "explorer": "Tingnan"
+      }
+    ]
+  },
+
+  "burnEventsSection": {
+    "tag": "Mga Burn Event",
+    "titleLine1": "Nakadokumentong",
+    "titleLine2": "Mga Coin Burn",
+    "desc1": "Permanenteng inaalis ng MST Chain ang mga coin mula sa sirkulasyon sa pamamagitan ng burn events upang mapanatili ang isang malusog na ekonomiya.",
+    "desc2Part1": "Ang pinakahuling burn noong",
+    "desc2Date": "Disyembre 31, 2024",
+    "desc2Part2": "ay nag-alis ng",
+    "desc2Amount": "41,598,612,502 MSTC",
+    "burnAddressLabel": "Burn Address:"
+  },
+
+  "complianceSection": {
+    "tag": "Compliance at Audits",
+    "titleLine1": "Chain Audit ng",
+    "desc1": "Ang MST Chain ay sumailalim sa mga independent audit para sa seguridad ng kontrata at katatagan ng network.",
+    "desc2": "Ang mga patakaran sa KYC at operasyon ay hayagang inilalathala.",
+    "buttonDownload": "I-download ang Audit Report",
+    "buttonKyc": "Tingnan ang KYC Policy"
+  },
+
+  "verifySection": {
+    "tag": "Live Data at Scanner Link",
+    "titleLine1": "I-verify ang Lahat",
+    "titleLine2": "Nang Sarili Mo",
+    "desc1": "Hinihikayat namin ang bawat miyembro ng komunidad na independiyenteng i-verify ang coin supply, balanse ng wallet, at mga transaksyon.",
+    "button": "Buksan ang MST Chain Explorer"
+  },
+
+  "validatorPricingSection": {
+    "tag": "Transparent na Pagpepresyo ng Node",
+    "titleLine1": "Presyo ng Validator Node",
+    "titleLine2": "Transparency",
+    "descriptionLine1": "Ang MST Blockchain ay sumusunod sa isang malinaw at paunang itinakdang modelo ng pagpepresyo ng validator node.",
+    "descriptionLine2": "Bawat validator node ay binubuo ng 70,000 na bahagi at tumataas ang presyo habang ginagamit ang mga ito.",
+    "features": [
+      "Nakapirmi at madaling hulaan na istruktura ng presyo",
+      "Awtomatikong pagtaas ng presyo batay sa paggamit",
+      "Walang manu-manong manipulasyon ng presyo",
+      "Ganap na nasusuri at transparent na sistema"
+    ],
+    "pricingTable": {
+      "headers": {
+        "node": "Node",
+        "startPrice": "Panimulang Presyo",
+        "endPrice": "Huling Presyo"
+      }
+    }
+  }
+}

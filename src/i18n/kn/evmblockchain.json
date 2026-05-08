@@ -1,0 +1,156 @@
+  {
+  "evm": {
+  "heroSection": {
+  "titleLine1": "ಸಾಲಿಡಿಟಿ ಪವರ್ ಮಾಡುವ ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳು",
+  "titleLine2": "MST ಸರಪಳಿಯಲ್ಲಿ",
+  "descriptionLine1": "ವಿಕೇಂದ್ರೀಕೃತವನ್ನು ತರುವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ",
+  "descriptionLine2": "ಅನ್ವಯಿಕೆಗಳಿಗೆ ಜೀವ ತುಂಬುತ್ತದೆ."
+  }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+      "titleLine1": "ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳ",
+      "titleLine2": "ಭಾಷೆ",
+      "card1": {
+        "text": "Solidity Ethereum-ಅನುಕೂಲ ಬ್ಲಾಕ್‌ಚೇನ್‌ಗಳಲ್ಲಿ — MST ಚೈನ್ ಸೇರಿ — ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳನ್ನು ರಚಿಸಲು ಅತಿ ಹೆಚ್ಚು ಬಳಸುವ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದೆ.",
+        "highlight": "ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳು",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+      "card2": {
+        "text": "ಇದು JavaScript, Python ಮತ್ತು C++ ನಿಂದ ಪ್ರೇರಿತವಾದ ಉನ್ನತ ಮಟ್ಟದ, ಆಬ್ಜೆಕ್ಟ್-ಒರಿಯೆಂಟೆಡ್ ಭಾಷೆಯಾಗಿದೆ.",
+        "highlight": "ಉನ್ನತ ಮಟ್ಟದ, ಆಬ್ಜೆಕ್ಟ್-ಒರಿಯೆಂಟೆಡ್ ಭಾಷೆ",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+      "card3": {
+        "text": "Solidity ಕೋಡ್ ಅನ್ನು EVM ಬೈಟ್‌ಕೋಡ್ ಆಗಿ ಕಂಪೈಲ್ ಮಾಡಲಾಗುತ್ತದೆ, ಇದು ಬ್ಲಾಕ್‌ಚೇನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ.",
+        "highlight": "EVM ಬೈಟ್‌ಕೋಡ್",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "ಪರಿಚಿತ, ಹೊಂದಿಕೊಳ್ಳುವ ಮತ್ತು",
+      "titleLine2": "ಡೆವಲಪರ್-ಸ್ನೇಹಿ",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-ಹೊಂದಿಕೊಳ್ಳುವ",
+          "description": "Ethereum ಗಾಗಿ ಬರೆಯಲಾದ ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳು ಯಾವುದೇ ಬದಲಾವಣೆ ಇಲ್ಲದೆ MST ಚೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "ದೊಡ್ಡ ಡೆವಲಪರ್ ಸಮುದಾಯ",
+          "description": "ಬೆಂಬಲ, ಉಪಕರಣಗಳು ಮತ್ತು ಓಪನ್‌ಸೋರ್ಸ್ ಕೋಡ್ ಅನ್ನು ಸುಲಭವಾಗಿ ಹುಡುಕಬಹುದು."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "ಸುರಕ್ಷಿತ ಮತ್ತು ಪರಿಶೀಲಿತ",
+          "description": "Ethereum, BNB ಚೈನ್ ಮತ್ತು Polygon ಮುಂತಾದ ಪ್ರಮುಖ ಬ್ಲಾಕ್‌ಚೇನ್‌ಗಳಿಂದ ಬಳಸಲ್ಪಡುತ್ತದೆ."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "ಸಮೃದ್ಧ ಲೈಬ್ರರಿಗಳು",
+          "description": "ಸುರಕ್ಷಿತ ಕಾಂಟ್ರಾಕ್ಟ್ ಟೆಂಪ್ಲೇಟ್‌ಗಳಿಗೆ OpenZeppelin ಮುಂತಾದ ಫ್ರೇಮ್‌ವರ್ಕ್‌ಗಳಿಗೆ ಪ್ರವೇಶ."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+    "titleLine1": "ನಾವು ಮರುಪರಿಭಾಷಿಸೋಣ",
+    "titleLine2": "ಭವಿಷ್ಯವನ್ನು",
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "ವಿಕೇಂದ್ರೀಕೃತ ಹಣಕಾಸು",
+        "title2": "(DeFi) ವೇದಿಕೆಗಳು",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "ಟೋಕನ್ ಮಾನದಂಡಗಳು (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO ಆಡಳಿತ ವ್ಯವಸ್ಥೆಗಳು",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT ಮಾರುಕಟ್ಟೆಗಳು",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "ಗೇಮಿಂಗ್ ಮತ್ತು ಮೆಟಾವರ್ಸ್",
+        "title2": "ಅನ್ವಯಗಳು",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+    "heading": "ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ",
+    "para": "ನೀವು ಪ್ರಾರಂಭಿಕರಾಗಿರಲಿ ಅಥವಾ ಅನುಭವ ಹೊಂದಿದ ಡೆವಲಪರ್ ಆಗಿರಲಿ, ಈ ಸಂಪನ್ಮೂಲಗಳು Solidity ಅನ್ನು ಆಳವಾಗಿ ಕಲಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತವೆ",
+    "cards": {
+      "card1": { 
+        "title": "ಅಧಿಕೃತ Solidity ಡಾಕ್ಸ್", 
+        "image": "/images/evm/journey-section-card-bg-1.png", 
+        "icon": "/images/evm/journey-section-card-icon-1.png", 
+        "link": "https://docs.soliditylang.org/en/v0.8.30/" 
+        },
+      "card2": { 
+        "title": "CryptoZombies", 
+        "image": "/images/evm/journey-section-card-bg-2.png", 
+        "icon": "/images/evm/journey-section-card-icon-2.png", 
+        "link": "https://cryptozombies.io/" 
+        },
+      "card3": { 
+        "title": "Solidity ಉದಾಹರಣೆಗಳೊಂದಿಗೆ", 
+        "image": "/images/evm/journey-section-card-bg-3.png", 
+        "icon": "/images/evm/journey-section-card-icon-3.png", 
+        "link": "https://solidity-by-example.org/" 
+        },
+      "card4": { 
+        "title": "Ethereum ಡೆವ್ ಡಾಕ್ಸ್", 
+        "image": "/images/evm/journey-section-card-bg-4.png", 
+        "icon": "/images/evm/journey-section-card-icon-4.png", 
+        "link": "https://ethereum.org/en/developers/docs/" 
+        },
+      "card5": { 
+        "title": "ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಉತ್ತಮ ಪದ್ಧತಿಗಳು", 
+        "image": "/images/evm/journey-section-card-bg-5.png", 
+        "icon": "/images/evm/journey-section-card-icon-5.png", 
+        "link": "https://consensys.github.io/smart-contract-best-practices/" 
+        }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "ನಿಮ್ಮ ಮೊದಲ ಸ್ಮಾರ್ಟ್ ಕಾಂಟ್ರಾಕ್ಟ್ ಅನ್ನು",
+    "titleLine2": "ನಿಯೋಜಿಸಿ",
+    "descriptionLine1": "MST ಚೈನ್ Solidity ಅನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಬೆಂಬಲಿಸುತ್ತದೆ. ನೀವು ಕಾಂಟ್ರಾಕ್ಟ್‌ಗಳನ್ನು ನೇರವಾಗಿ ನಿಯೋಜಿಸಬಹುದು",
+    "descriptionLine2Prefix": "ಈ ಉಪಕರಣಗಳನ್ನು ಬಳಸಿಕೊಂಡು",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "ಅಥವಾ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ಇವೆಲ್ಲವೂ ಸಂಪರ್ಕಗೊಂಡಿವೆ",
+    "descriptionLine4": "MST ಯ RPC ಎಂಡ್‌ಪಾಯಿಂಟ್‌ಗೆ.",
+    "ctaButton": "MST ಚೈನ್‌ನಲ್ಲಿ ನಿರ್ಮಾಣ ಪ್ರಾರಂಭಿಸಿ"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity cung cấp sức mạnh cho Hợp đồng Thông minh",
+      "titleLine2": "trên MST Chain",
+      "descriptionLine1": "Ngôn ngữ lập trình mang các ứng dụng",
+      "descriptionLine2": "phi tập trung vào cuộc sống."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Ngôn ngữ của",
+      "titleLine2": "Hợp đồng Thông minh",
+
+      "card1": {
+        "text": "Solidity là ngôn ngữ lập trình được sử dụng rộng rãi nhất để tạo hợp đồng thông minh trên các blockchain tương thích với Ethereum — bao gồm cả MST Chain.",
+        "highlight": "hợp đồng thông minh trên",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Đây là một ngôn ngữ cấp cao, hướng đối tượng, lấy cảm hứng từ JavaScript, Python và C++.",
+        "highlight": "ngôn ngữ cấp cao, hướng đối tượng",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Mã Solidity được biên dịch thành bytecode EVM, chạy trực tiếp trên blockchain.",
+        "highlight": "bytecode EVM",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Quen thuộc, Tương thích và",
+      "titleLine2": "Thân thiện với Nhà phát triển",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "Tương thích EVM",
+          "description": "Các hợp đồng viết cho Ethereum có thể hoạt động trên MST Chain mà không cần thay đổi."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Cộng đồng Nhà phát triển Lớn",
+          "description": "Dễ dàng tìm kiếm hỗ trợ, công cụ và mã nguồn mở."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "An toàn & Đã được chứng minh",
+          "description": "Được sử dụng bởi các blockchain hàng đầu như Ethereum, BNB Chain và Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Thư viện Phong phú",
+          "description": "Truy cập các framework như OpenZeppelin để sử dụng mẫu hợp đồng an toàn."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Hãy cùng Định hình lại",
+    "titleLine2": "Tương lai",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Tài chính Phi tập trung",
+        "title2": "(DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Tiêu chuẩn Token (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Hệ thống quản trị DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Chợ giao dịch NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Ứng dụng Gaming &",
+        "title2": "Metaverse",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Bắt đầu Hành trình Hợp đồng Thông minh của Bạn",
+    "para": "Dù bạn là người mới hay nhà phát triển giàu kinh nghiệm, những tài nguyên này sẽ giúp bạn làm chủ Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Tài liệu Chính thức của Solidity",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity qua Ví dụ",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Tài liệu Phát triển Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Thực tiễn Tốt nhất cho Hợp đồng Thông minh",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Triển khai Hợp đồng",
+    "titleLine2": "Thông minh Đầu tiên của Bạn",
+
+    "descriptionLine1": "MST Chain hỗ trợ đầy đủ Solidity. Bạn có thể triển khai hợp đồng trực tiếp",
+    "descriptionLine2Prefix": "bằng cách sử dụng các công cụ như",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "hoặc",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— tất cả đều được kết nối với",
+    "descriptionLine4": "RPC endpoint của MST.",
+
+    "ctaButton": "Bắt đầu Xây dựng trên MST Chain"
+  }
+}

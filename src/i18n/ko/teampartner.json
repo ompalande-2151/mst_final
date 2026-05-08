@@ -1,0 +1,59 @@
+{
+  "hero": {
+    "title": "팀 & 파트너",
+    "description1": "우리 팀과 파트너십은 혁신을 주도하고 사용자에게 탁월한 가치를 제공하는 데 헌신한 숙련된 블록체인 기술 전문가와 산업 베테랑들로 구성되어 있습니다.",
+    "description2": "금융, 부동산, 공급망 관리 전반의 선도 기업들과 핵심 파트너십을 구축하여, MST 블록체인이 실제 문제를 효과적으로 해결하고 다양한 산업의 요구에 맞춰 확장할 수 있도록 하고 있습니다."
+  },
+
+  "founder": {
+    "name": "창립 멤버:"
+  },
+
+  "founders": [
+    {
+      "name": "Mahendra Dhomase",
+      "role": "설립자 & CEO",
+      "description": "건설, 기술, 블록체인 분야에서 20년 이상의 경험을 가진 기업가로서, 산업 전반의 성장과 혁신을 이끄는 데 전념하고 있습니다. Shiv Chidambar Construction 설립부터 MST 블록체인(차세대 게이밍) 공동 설립에 이르기까지, 혁신을 통해 실제 세계의 과제를 해결하는 솔루션 제공에 집중하고 있습니다."
+    },
+    {
+      "name": "Pramod Borate",
+      "role": "공동 설립자 및 이사",
+      "description": "시장 개발, 전략 마케팅, 리더십 분야에서 24년의 경험을 바탕으로 건설, 기술, 협동 은행, 블록체인 게이밍 등 다양한 분야에서 성장을 이끌어 왔습니다. 마케팅 전략 자문부터 협동조합 리딩, 블록체인 기반 게이밍 회사 공동 설립까지, 혁신적인 리더십과 솔루션으로 산업을 변화시키는 데 주력하고 있습니다."
+    }
+  ],
+
+  "teamExpertise": {
+    "title": "팀 전문성",
+    "members": [
+      {
+        "name": "Raj Kapoor",
+        "role": "설립자, India Blockchain Alliance\n의장, Global Alliance for Artificial Intelligence",
+        "description": "Raj는 세계에서 가장 존경받는 블록체인 자문가 중 한 명입니다. TEDx 연사로 4회 초청되었으며, 인도 정부의 전자 공증(E-Notary) 서비스 구현을 총괄하는 Nappbooks Ltd의 최고 이사회 자문위원이기도 합니다. 또한 Economic Times, Moneycontrol, Mint, NDTV Business Standard 등 주요 매체에 정기적으로 기고하고 있습니다."
+      },
+      {
+        "name": "Kamlesh Nagaware",
+        "role": "인도의 유명 블록체인 인플루언서,\nTEDx 연사, Apiary 멘토",
+        "description": "Kamlesh는 인도에서 잘 알려진 블록체인 전문가이자 멘토입니다. 인도 정부의 다양한 블록체인 이니셔티브에 참여하고 있으며, 인도 하이퍼레저(Hyperledger) 공동 의장을 맡고 있습니다. 블록체인 주제로 한 그의 TEDx 강연은 업계에서 큰 인기를 얻고 있습니다."
+      },
+      {
+        "name": "Anil Mundhe",
+        "role": "SP Jain, 뭄바이 박사 과정 연구원 & Brickschain CEO",
+        "description": "Anil은 뛰어난 기술적 지식과 비즈니스 감각을 겸비하고 있습니다. 블록체인 아키텍처에 대한 깊은 이해를 바탕으로 다양한 산업에 블록체인을 구현해 왔으며, 인도 내 블록체인 기반 부동산 거래에 대한 특허 출원도 보유하고 있습니다."
+      }
+    ]
+  },
+
+  "legalAdvisors": {
+    "title": "법률 자문:",
+    "advisor": {
+      "name": "Adv. Ishita Sharma",
+      "designation": "설립자 - Fathom Legal, 기업 전문 변호사, NLU, 하버드 대학교",
+      "description": "Ishita는 혁신과 성장 중심의 사고를 지닌 법률 기업가입니다. 그녀의 로펌인 Fathom Legal Advocates & Corporate Consultants는 여러 기업 자문 및 컴플라이언스 분야에서 선구적인 역할을 하고 있습니다."
+    }
+  },
+
+  "partnerSection": {
+    "bankingSolutionProvidersTitle": "은행 솔루션 제공업체:",
+    "technologyPartnersTitle": "기술 파트너:"
+  }
+}

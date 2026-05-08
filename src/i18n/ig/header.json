@@ -1,0 +1,74 @@
+{
+  "menu": {
+    "learn": "Mụta",
+    "build": "Wuo",
+    "community": "Obodo",
+    "portal": "Portal"
+  },
+
+  "learnMenu": {
+    "title1": "Blockchain",
+    "title2": "Ngwọta",
+
+    "links1": {
+      "blockValidation": "Usoro Nkwenye Block",
+      "dao": "DAO & MST Chain",
+      "fractionalNode": "Fractional Validator Enweghị Koodu",
+      "solidity": "Solidity : Asụsụ Mmemme EVM",
+      "transparency": "Nghọta Doro Anya"
+    },
+
+    "links2": {
+      "retail": "Ahịa, Azụmahịa & Supply Chain",
+      "nft": "NFT, Nkà & Omenala",
+      "defi": "Ego A Kewapụtara (DeFi)",
+      "enterprise": "Ngwa Ndị Ahịa Maka Ụlọ Ọrụ",
+      "institution": "Ụlọ Ọrụ & Ahịa Isi Obodo"
+    }
+  },
+
+  "buildMenu": {
+    "title1": "Akụrụngwa Developers",
+    "title2": "Nkwado & Mmemme",
+
+    "links1": {
+      "docs": "Akwụkwọ Ntuziaka",
+      "faucet": "Testnet & Faucet",
+      "explorer": "MST Explorer"
+    },
+
+    "links2": {
+      "grant": "Mmemme Grant",
+      "forum": "Forum Nkwado Developers",
+      "personalSupport": "Nkwado Developers Nkeonwe"
+    }
+  },
+
+  "communityMenu": {
+    "title1": "Obodo & Ntinye Aka",
+    "title2": "Akụkọ & Ohere",
+
+    "links1": {
+      "hub": "Ogige Obodo",
+      "ambassador": "Mmemme Ambassador",
+      "teamPartners": "Ndị Otu & Ndị Mmekọrịta"
+    },
+
+    "links2": {
+      "about": "Banyere",
+      "research": "Mmemme Nnyocha",
+      "blogs": "Blọọgụ"
+    }
+  },
+
+  "highlights": {
+    "heading": "Ihe Pụtara Iche",
+    "latestTweet": "Tweet Ọhụrụ"
+  },
+
+  "language": {
+    "label": "Asụsụ",
+    "en": "Bekee",
+    "hi": "Hindi"
+  }
+}

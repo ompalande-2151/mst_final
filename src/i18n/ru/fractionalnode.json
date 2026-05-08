@@ -1,0 +1,117 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Владейте частью блокчейна MST",
+      "descriptionLines1": "Начните получать вознаграждения валидатора, владея долей",
+      "descriptionLines2": "ноды — без оборудования и без необходимости программирования.",
+      "cta": "Купить сейчас"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "От регистрации до",
+      "titleLines2": "вознаграждений за минуты",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Создайте аккаунт",
+          "description": "Зарегистрируйтесь на нашем портале и пройдите KYC-верификацию.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Совершите платеж",
+          "description": "Оплатите безопасно в удобной для вас валюте.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Владейте своей долей",
+          "description": "После подтверждения вы получаете владение в блокчейне и вознаграждения валидатора.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Почему дробные",
+      "titleLines2": "валидаторы?",
+
+      "features": [
+        {
+          "text": "Без дорогостоящего оборудования и требований круглосуточной работы.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Начните с малого — купите всего 1 долю.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Полное владение в блокчейне с прозрачным распределением вознаграждений.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Получайте долю из 200 наград MST за каждый подтверждённый блок.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+      "mobileFeatures": [
+        {
+          "text": "Полное владение в блокчейне с прозрачным распределением вознаграждений.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Начните с малого — купите всего 1 долю.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Полное владение в блокчейне с прозрачным распределением вознаграждений.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Получайте долю из 200 наград MST за каждый подтверждённый блок.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Блокчейн-награды",
+      "titleLine2": "без технических барьеров",
+      "point1": {
+        "text": "Без командной строки и сложной настройки программного обеспечения."
+      },
+      "point2": {
+        "text": "Управляйте своими долями и вознаграждениями через",
+        "highlight": "простой веб-интерфейс."
+      },
+      "point3": {
+        "text": "Мгновенно отслеживайте производительность валидатора, награды и историю выплат."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Зафиксируйте свою долю",
+      "titleLine2": "уже сегодня",
+      "descriptionLine1": "Доли валидаторских нод ограничены. После распродажи",
+      "descriptionLine2": "вознаграждения распределяются между держателями и навсегда фиксируются в блокчейне.",
+      "buttonText": "Купить сейчас"
+    }
+  }
+}

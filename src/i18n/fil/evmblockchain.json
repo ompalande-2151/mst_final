@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Pinapagana ng Solidity ang mga Smart Contract",
+      "titleLine2": "sa MST Chain",
+      "descriptionLine1": "Ang programming language na nagbibigay-buhay sa mga",
+      "descriptionLine2": "desentralisadong aplikasyon."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Ang Wika ng mga Smart",
+      "titleLine2": "Contract",
+
+      "card1": {
+        "text": "Ang Solidity ang pinakaginagamit na programming language para sa paglikha ng mga smart contract sa mga Ethereum-compatible blockchain — kabilang ang MST Chain.",
+        "highlight": "mga smart contract sa",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Isa itong high-level at object-oriented na wika na hango sa JavaScript, Python, at C++.",
+        "highlight": "high-level, object-oriented na wika",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Ang Solidity code ay kino-compile bilang EVM bytecode na tumatakbo sa blockchain.",
+        "highlight": "EVM bytecode",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Pamilyar, Compatible, at",
+      "titleLine2": "Developer-Friendly",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-Compatible",
+          "description": "Ang mga contract na isinulat para sa Ethereum ay gumagana sa MST Chain nang walang pagbabago."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Malaking Developer Community",
+          "description": "Mas madaling makahanap ng suporta, mga tool, at open-source na code."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Ligtas at Subok na",
+          "description": "Ginagamit ng mga nangungunang blockchain tulad ng Ethereum, BNB Chain, at Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Mayamang Mga Library",
+          "description": "May access sa mga framework tulad ng OpenZeppelin para sa ligtas na mga template ng contract."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Muli Nating Hubugin",
+    "titleLine2": "ang Hinaharap",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Desentralisadong Pananalapi",
+        "title2": "(DeFi) na mga platform",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Mga token standard (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Mga sistema ng pamamahalang DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Mga NFT marketplace",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Gaming at metaverse",
+        "title2": "na mga aplikasyon",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Simulan ang Iyong Smart Contract Journey",
+    "para": "Baguhan ka man o bihasang developer, tutulungan ka ng mga resource na ito na mahasa ang iyong kaalaman sa Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Opisyal na Dokumentasyon ng Solidity",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum Dev Docs",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Pinakamahuhusay na Kasanayan sa Smart Contract",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "I-deploy ang Iyong Unang Smart",
+    "titleLine2": "Contract",
+
+    "descriptionLine1": "Ganap na sinusuportahan ng MST Chain ang Solidity. Maaari kang mag-deploy ng mga contract nang direkta",
+    "descriptionLine2Prefix": "gamit ang mga tool tulad ng",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "o",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— lahat ay konektado sa",
+    "descriptionLine4": "RPC endpoint ng MST.",
+
+    "ctaButton": "Simulan ang Pagbuo sa MST Chain"
+  }
+}

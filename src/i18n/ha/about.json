@@ -1,0 +1,102 @@
+{
+  "aboutMst": {
+    "topSection": {
+      "title": "Gina Amincewa",
+      "descriptionLines": [
+        "An gina MST Blockchain ne ta ƙungiyar masu hangen nesa da masu ƙirƙira",
+        "waɗanda suka yi imani sosai da ikon sauya duniya na tsarin rarrabawa.",
+        "Tare da jajircewa ga gaskiya da tsaro, muna aiki tare da al'umma ta duniya",
+        "ta masu tabbatarwa, masu haɓakawa, da masu amfani da intanet don sake fasalin duniyar dijital.",
+        "Tsarinmu na rarrabawa yana gayyatar kowa ya shiga, yana ba da damar SARAL da tsaro",
+        "don ƙirƙirar darajar gaske da gina makoma bisa haɗin kai da amincewa."
+      ],
+      "footerLine1": "Ku kasance tare da mu yayin da muke jagorantar tafiya zuwa duniyar dijital",
+      "footerLine2": "mai adalci."
+    },
+
+    "foundersSection": {
+      "title": "Masu Kafa na MST Blockchain",
+      "subtitle": "\"Masu hangen nesa a gaba — Ku haɗu da Masu Kafarmu\"",
+      "founders": [
+        { "name": "Mahendra Dhomase", "role": "Mai Kafa & Shugaba (CEO)" },
+        { "name": "Pramod Borate", "role": "Mai Haɗin Gwiwa & Darakta" }
+      ]
+    },
+
+    "beliefsSection": {
+      "title": "Imaninmu",
+      "cards": [
+        {
+          "title": "Ƙarfafa Makoma Mai Adalci",
+          "description": "Mun yi imani cewa kowa ya cancanci samun dama ga tsarin dijital mai adalci da rarrabawa."
+        },
+        {
+          "title": "Al'umma Ita Ce Ginshiƙinmu",
+          "description": "Muna gina tsarin da ke haɓaka ta hanyar tallafa wa masu haɓakawa, abokan hulɗa, da masu amfani."
+        },
+        {
+          "title": "Canza Duniya Ta Blockchain",
+          "description": "Mun sadaukar da kanmu don hanzarta karɓar fasahar blockchain da samar da fa'idodi na gaske."
+        },
+        {
+          "title": "Haɓaka Tsaro da Rarrabawa",
+          "description": "Muna gina tsare-tsare da ke ƙarfafa tsaro da rarrabawa ga al'umma ta duniya."
+        }
+      ]
+    },
+
+    "knowledgeHubSection": {
+      "title": "Cibiyar Ilimi",
+      "subtitle": "Barka da zuwa Cibiyar Ilimi ta MST Blockchain, inda kirkira ke haɗuwa da fahimta.",
+      "description": "Samu bidiyoyi da aka zaɓa, koyarwa masu cikakken bayani, da tambayoyi & amsoshi na musamman.",
+
+      "videos": [
+        {
+          "id": 1,
+          "title": "MST Blockchain: Sanarwa Mai Muhimmanci",
+          "yt": "https://www.youtube.com/embed/JrWHiRf90Zc?si=B1aE2_OKNYjQj-2M"
+        },
+        {
+          "id": 2,
+          "title": "MST Blockchain: Ƙara MSTC Network & Haɗa Wallet",
+          "yt": "https://www.youtube.com/embed/igJcRHLTZXc?si=QSUOfdR4_iSO0mrA"
+        },
+        {
+          "id": 3,
+          "title": "MST Blockchain Rajista & Tsarin KYC",
+          "yt": "https://www.youtube.com/embed/aRnbBRBDl78?si=XXKsqMI2Y23NQl-H"
+        },
+        {
+          "id": 4,
+          "title": "Tsarin Kasuwanci na 2025: Dabarun Ci gaba da Kirkire-kirkire",
+          "yt": "https://www.youtube.com/embed/1umfsXmFtBU?si=Vvtf3fcrfQ_bbN4J"
+        },
+        {
+          "id": 5,
+          "title": "MST Blockchain – Hanyar Haɗa Wallet ɗinka",
+          "yt": "https://www.youtube.com/embed/G63gm5OtxoA?si=JLjNM9Zx3yYBzYAa"
+        },
+        {
+          "id": 6,
+          "title": "MST Blockchain – Hanyar Siyan MST Fraction",
+          "yt": "https://www.youtube.com/embed/rg4vYMuipjI?si=NMXQbcbM4P0-2P-c"
+        },
+        {
+          "id": 7,
+          "title": "MST Blockchain – Tsarin Tabbatar da KYC",
+          "yt": "https://www.youtube.com/embed/xVVJ1w39zBc?si=TePdx3_-wJEcQqKO"
+        },
+        {
+          "id": 8,
+          "title": "Taron Farko na MASTERSTROKE TECHNOSOFT",
+          "yt": "https://www.youtube.com/embed/EQf2njqQoOw?si=t8qk6tEY-MsKVSJ3"
+        }
+      ]
+    },
+
+    "communityEngagementSection": {
+      "title": "Hulɗar Al'umma",
+      "subtitle": "Ku kasance da alaƙa da al'ummarmu mai ƙarfi ta WhatsApp group da channel."
+    }
+  }
+}

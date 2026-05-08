@@ -1,0 +1,165 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity ބޭނުންކޮށް ހަދާ ސްމާޓް ކޮންޓްރެކްޓްތައް",
+      "titleLine2": "MST ޗޭންގައި",
+      "descriptionLine1": "ޑިސެންޓްރަލައިޒްޑް",
+      "descriptionLine2": "އެޕްލިކޭޝަންތަކަށް ހަޔާތް ދޭ ޕްރޮގްރާމިންގް ލޭންގުއޭޖް"
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "ސްމާޓް",
+      "titleLine2": "ކޮންޓްރެކްޓްތަކުގެ ލޭންގުއޭޖް",
+
+      "card1": {
+        "text": "Solidity އަކީ Ethereum އާ އެއްގޮތް ބްލޮކްޗެއިންތަކުގައި — MST ޗޭން ހިމެނޭ — ސްމާޓް ކޮންޓްރެކްޓްތައް ހަދާނެ އެންމެ ގިނައިން ބޭނުންކުރާ ޕްރޮގްރާމިންގް ލޭންގުއޭޖެއް.",
+        "highlight": "ސްމާޓް ކޮންޓްރެކްޓްތަކަށް",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "މިއީ JavaScript، Python، އަދި C++ އިން އިލްހާމް ލިބިފައިވާ ހައި-ލެވެލް، އޮބްޖެކްޓް-އޮރިއެންޓެޑް ޕްރޮގްރާމިންގް ލޭންގުއޭޖެއް.",
+        "highlight": "ހައި-ލެވެލް، އޮބްޖެކްޓް-އޮރިއެންޓެޑް ލޭންގުއޭޖް",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Solidity ކޯޑް EVM ބައިޓްކޯޑަށް ކޮމްޕައިލްކޮށް، ބްލޮކްޗެއިންގައި ރަނގަޅަށް ރަންކުރެވޭ.",
+        "highlight": "EVM ބައިޓްކޯޑް",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "މަޢުރޫފު، ކޮމްޕެޓިބަލް،",
+      "titleLine2": "ޑިވެލޮޕަރުންނަށް ފަސޭހަ",
+
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "EVM-ކޮމްޕެޓިބަލް",
+          "description": "Ethereum އަށް ލިޔެފައިވާ ކޮންޓްރެކްޓްތައް ބަދަލެއް ނުކޮށް MST ޗޭންގައި ރަންކުރެވޭ."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "ބޮޑު ޑިވެލޮޕަރ ކޮމިއުނިޓީ",
+          "description": "ސަޕޯޓް، ޓޫލްތައް، އަދި އޮޕަން-ސޯސް ކޯޑް ހޯދުން ފަސޭހަ."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "ސެކިއުރް އަދި ހުވަނދުވެފައިވާ",
+          "description": "Ethereum، BNB Chain، Polygon ފަދަ ބޮޑު ބްލޮކްޗެއިންތަކުގައި ބޭނުންކުރެވޭ."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "ރިޗް ލައިބްރަރީތައް",
+          "description": "ސެކިއުރް ކޮންޓްރެކްޓް ޓެމްޕްލޭޓްތަކަށް OpenZeppelin ފަދަ ފްރޭމްވޯރކްތައް ލިބޭ."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+    "titleLine1": "ހަމަޖެހިފައި ބަދަލުކުރަން",
+    "titleLine2": "މުސްތަޤުބަލު",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "ޑިސެންޓްރަލައިޒްޑް ފައިނޭންސް",
+        "title2": "(DeFi) ޕްލެޓްފޯމްތައް",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "ޓޯކަން ސްޓެންޑަރޑްތައް (ERC-20،",
+        "title2": "ERC-721، ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "DAO ގަވަރނަންސް ސިސްޓަމްތައް",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "NFT މާކެޓްޕްލޭސްތައް",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "ގޭމިންގް އަދި މެޓަވާސް",
+        "title2": "އެޕްލިކޭޝަންތައް",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+    "heading": "ތިބާގެ ސްމާޓް ކޮންޓްރެކްޓް ދަތުރު ފައްޓާ",
+    "para": "ތިބާ ބެގިނަރެއް ނަމަވެސް، ނުވަތަ ތަޖުރިބާވެރި ޑިވެލޮޕަރެއް ނަމަވެސް، މި ރިސޯސްތައް Solidity ދަސްކުރުމަށް އެހީކުރާނެ.",
+
+    "cards": {
+      "card1": {
+        "title": "Solidity ރަސްމީ ޑޮކްސް",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity by Example",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Ethereum ޑިވެލޮޕަރ ޑޮކްސް",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "ސްމާޓް ކޮންޓްރެކްޓް ބެސްޓް ޕްރެކްޓިސްތައް",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "ތިބާގެ ފުރަތަމަ ސްމާޓް",
+    "titleLine2": "ކޮންޓްރެކްޓް ޑިޕްލޯއިކުރޭ",
+
+    "descriptionLine1": "MST ޗޭން Solidity އަށް ފުރިހަމަ ސަޕޯޓް ދޭ.",
+    "descriptionLine2Prefix": "މިފަދަ ޓޫލްތައް ބޭނުންކޮށް",
+    "toolHighlight1": "Remix IDE، Hardhat،",
+    "descriptionLine2Middle": "ނުވަތަ",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— ހުރިހާއެއް ގުޅިފައިވާ",
+    "descriptionLine4": "MST RPC އެންޑްޕޮއިންޓަށް.",
+
+    "ctaButton": "MST ޗޭންގައި ބިލްޑިންގް ފައްޓާ"
+  }
+}

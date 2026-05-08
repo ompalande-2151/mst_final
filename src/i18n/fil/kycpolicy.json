@@ -1,0 +1,104 @@
+{
+  "pageTitle": "PATAKARAN SA KNOW YOUR CUSTOMER (KYC)",
+  "subtitle": "Alinsunod sa circular na may petsang Nobyembre 06, 2024 (Amendment) ng Reserve Bank of India.",
+
+  "section1": {
+    "title": "1. Panimula",
+    "text": "Ang Patakaran sa KYC na ito ay binuo ng MST upang ilahad ang mga pamamaraan at prinsipyo na namamahala sa pagkilala at beripikasyon ng customer alinsunod sa mga kinakailangang regulasyon na itinakda ng Reserve Bank of India (RBI), Securities and Exchange Board of India (SEBI), at iba pang kaugnay na awtoridad. Ang pangunahing layunin ng patakarang ito ay bawasan ang mga panganib na kaugnay ng money laundering, pagpopondo ng terorismo, at iba pang ilegal na aktibidad."
+  },
+
+  "section2": {
+    "title": "2. Proseso ng Pagkilala sa Customer",
+    "cdd": "2.1. Customer Due Diligence (CDD): Mahigpit na isasagawa ang pagkilala sa customer, kabilang ang beripikasyon ng personal na detalye, tirahan, at iba pang kaugnay na impormasyon. Para sa mga indibidwal, maaaring tanggapin ang Aadhaar card, PAN card, pasaporte, voter ID, o iba pang dokumentong inisyu ng pamahalaan. Ang mga non-individual na customer ay kinakailangang magsumite ng mga dokumento ng incorporation, partnership deed, o mga dokumentong may kaugnayan sa negosyo.",
+    "edd": "2.2. Enhanced Due Diligence (EDD): Ang mga protocol ng EDD ay ipatutupad para sa mga high-risk na customer, transaksyon, o ugnayang pangnegosyo, na maaaring mangailangan ng karagdagang impormasyon at tuloy-tuloy na pagsubaybay. Maaaring tukuyin ng MST paminsan-minsan, alinsunod sa mga rekomendasyon ng pamahalaan, kung sino ang ikokonsiderang “High Risk Customers”. Maaaring humiling ng pinalakas na due diligence para sa mga High-Risk Customer o iba pang kategorya ng customer na itinuturing na angkop ng MST.",
+    "monitoring": "2.3. Patuloy na Pagsubaybay: Isasagawa ang tuloy-tuloy na pagmamanman ng mga transaksyon ng customer upang matukoy ang kahina-hinalang aktibidad, mapatunayan ang katumpakan ng datos, at pana-panahong muling suriin ang risk profile ng customer."
+  },
+
+  "section3": {
+    "title": "3. Customer Due Diligence sa Antas ng UCIC",
+    "p1": "Isasagawa ng institusyon ang Customer Due Diligence sa antas ng Unique Customer Identification Code (UCIC), na tinitiyak na ang bawat customer ay may natatanging identifier sa mga talaan ng institusyon. Kung ang isang umiiral na KYC-compliant na customer ay nais magbukas ng karagdagang account o gumamit ng bagong produkto o serbisyo, hindi na kakailanganin ang panibagong CDD, basta’t ang mga KYC record ng customer ay napapanahon at sumusunod sa mga regulasyon.",
+    "p2": "Gayunpaman, magsasagawa ang institusyon ng risk assessment sa oras ng onboarding para sa bagong account o serbisyo. Kung may malaking pagbabago sa profile ng customer, pinansyal na pag-uugali, o risk categorization, maaaring humiling ang institusyon ng karagdagang KYC dokumento o magsagawa ng Enhanced Due Diligence (EDD). Titiyakin ng institusyon na ang lahat ng talaang may kaugnayan sa UCIC ay napapanahon at regular na sinusuri.",
+    "p3": "Kung ang KYC record ng umiiral na customer ay hindi kumpleto, luma, o naka-flag para sa pagsusuri, kakailanganin ng customer na i-update ang kanilang impormasyon bago pahintulutang magbukas ng bagong account o gumamit ng karagdagang serbisyo.",
+    "p4": "Magpapatupad ang institusyon ng mga internal control at teknolohikal na hakbang upang masubaybayan at ipatupad ang UCIC-based KYC compliance, na tinitiyak na walang dobleng CDD na isinasagawa para sa parehong customer."
+  },
+
+  "section4": {
+    "title": "4. Pag-uulat at Pagpapanatili ng Talaan",
+    "point1": "4.1. Pag-uulat ng Kahina-hinalang Transaksyon: Mahigpit na nakatuon ang MST sa maagap na pag-uulat ng mga kahina-hinalang transaksyon sa mga kaukulang awtoridad alinsunod sa mga alituntunin ng Financial Intelligence Unit (FIU-IND).",
+    "point2": "4.2. Pagpapanatili ng Talaan: Pananatiliin ng kumpanya ang mga tala ng pagkilala sa customer at datos ng transaksyon sa loob ng hindi bababa sa limang taon matapos ang pagtatapos ng ugnayan sa customer."
+  },
+
+  "section5": {
+    "title": "5. Pagpapanatili ng KYC Records at Pagsunod sa CKYCR",
+    "intro": "Titiyakin ng MST na ang lahat ng KYC record ay tumpak na pinananatili at ina-update alinsunod sa mga regulasyon. Alinsunod sa mga itinakdang alituntunin:",
+    "point1": "5.1. Titiyakin ng MST na ang KYC data ng lahat ng indibidwal at legal entity (LE) na customer ay ina-upload o ina-update sa Central KYC Registry (CKYCR) alinsunod sa mga regulasyon.",
+    "point2": "5.2. Bilang bahagi ng pana-panahong KYC update, ia-update ng MST ang KYC details ng mga account na binuksan bago ang itinakdang deadline ng regulasyon.",
+    "point3": "5.3. Susunod ang MST sa lahat ng mandatoryong timeline at format ng pagsusumite ng datos upang maiwasan ang non-compliance.",
+    "point4": "5.4. Aabisuhan ang mga customer tungkol sa pangangailangan ng pana-panahong KYC update at tutulungan sila ng MST sa pagkolekta ng kinakailangang dokumento."
+  },
+
+  "section6": {
+    "title": "6. Pagsasanay at Kamalayan",
+    "point1": "6.1. Pagsasanay ng Empleyado: Titiyakin naming ang mga empleyado ay tumatanggap ng sapat na pagsasanay tungkol sa mga patakaran at pamamaraan ng KYC.",
+    "point2": "6.2. Kamalayan ng Customer: Edukasyon ang ibibigay sa mga customer tungkol sa KYC, kahalagahan nito, at kanilang papel sa pagsunod."
+  },
+
+  "section7": {
+    "title": "7. Teknolohiya at Automation",
+    "description": "Ginagamit ng MST ang teknolohiya at automation upang mapahusay ang pagkilala at beripikasyon ng customer, risk assessment, at awtomatikong pagsubaybay ng transaksyon."
+  },
+
+  "section8": {
+    "title": "8. Hindi Pagsunod at Mga Parusa",
+    "description": "Ang hindi pagsunod sa Patakaran sa KYC at kaugnay na regulasyon ay maaaring magresulta sa mga parusa, legal na aksyon, at posibleng pagtatapos ng ugnayang pangnegosyo."
+  },
+
+  "section9": {
+    "title": "9. KYC Requirement para sa Dayuhang Mamamayan",
+    "description": "Alinsunod sa batas ng India, ang platform ay bukas lamang sa mga mamamayan ng India. Ang mga dayuhang naninirahan sa India ay sasailalim sa espesyal na proseso ng KYC at maaaring hingan ng karagdagang dokumento tulad ng patunay ng tirahan at kita."
+  },
+
+  "section10": {
+    "title": "10. Paghihigpit sa mga Blacklisted na Bansa",
+    "description": "Ang mga residente mula sa mga bansang nasa blacklist ng Financial Action Task Force (FATF) ay hindi pinapayagang magbukas ng account hanggang sa maalis ang kanilang bansa sa blacklist."
+  },
+
+  "section11": {
+    "title": "11. Pag-uuri ng Panganib ng mga Customer",
+    "para1": "Iuuri ng MST ang mga customer bilang mababa, katamtaman, o mataas na panganib batay sa kasaysayan ng transaksyon, lokasyon, aktibidad sa negosyo, at pinagmulan ng pondo.",
+    "para2": "Kasama sa high-risk customer ang mga may komplikadong ownership structure, madalas na international transaction, at mga Politically Exposed Persons (PEPs).",
+    "para3": "Ang mga high-risk account ay sasailalim sa Enhanced Due Diligence at mas madalas na pagmamanman.",
+    "para4": "Titiyakin ng MST na ang risk categorization ay dynamic at naaayon sa mga bagong alituntunin ng regulator."
+  },
+
+  "section12": {
+    "title": "12. Pagsunod para sa Politically Exposed Persons (PEP)",
+    "description": "Ang mga PEP ay sasailalim sa masusing due diligence at patuloy na pagmamanman upang maiwasan ang maling paggamit ng sistemang pinansyal."
+  },
+
+  "section13": {
+    "title": "13. Third-Party Verification at Digital KYC",
+    "description": "Gagamit ang MST ng digital verification tulad ng biometric authentication, video KYC, at document verification sa tulong ng awtorisadong third-party provider."
+  },
+
+  "section14": {
+    "title": "14. Pagkilala sa Beneficial Ownership",
+    "description": "Para sa mga corporate at non-individual customer, kikilalanin at ibe-verify ng MST ang mga beneficial owner na may 25% o higit pang pagmamay-ari."
+  },
+
+  "section15": {
+    "title": "15. Pagsubaybay ng Transaksyon at Red Flag Indicators",
+    "description": "Ang lahat ng transaksyon ay susubaybayan sa real-time at pana-panahon upang matukoy ang kahina-hinalang aktibidad at maiulat ito sa FIU-IND kung kinakailangan."
+  },
+
+  "section16": {
+    "title": "16. Pagsusuri ng Patakaran at Pana-panahong Pag-update ng KYC",
+    "para1": "Ang Patakaran sa KYC ay regular na susuriin at ia-update alinsunod sa nagbabagong regulasyon at risk factor.",
+    "para2": "Ang anumang pagbabago sa patakarang ito ay ipapaalam sa mga empleyado at customer."
+  },
+
+  "section17": {
+    "title": "17. Konklusyon",
+    "description": "Ang MST ay naninindigan sa pagpapatupad ng matibay na proseso ng KYC upang matiyak ang integridad ng operasyon at ganap na pagsunod sa mga batas at regulasyon ng India."
+  }
+}

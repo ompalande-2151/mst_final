@@ -1,0 +1,203 @@
+{
+  "common": {
+    "mstDeveloperAdvantages1": "MST ಡೆವಲಪರ್",
+    "mstDeveloperAdvantages2": "ಲಾಭಗಳು",
+    "keyApplicationsPlugAndPlay": "ಪ್ರಮುಖ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಮತ್ತು ಪ್ಲಗ್-ಅಂಡ್-ಪ್ಲೇ ಪರಿಹಾರಗಳು",
+    "next": "ಮುಂದೆ",
+    "previous": "ಹಿಂದೆ"
+  },
+  "pages": {
+    "retail-commerce-and-supply-chain": {
+      "hero": {
+        "title": "ರಿಟೇಲ್, ಕಾಮರ್ಸ್ ಮತ್ತು ಸರಬರಾಜು ಸರಪಳಿ",
+        "description": "MST Blockchain ಪಾರದರ್ಶಕತೆ, ನಂಬಿಕೆ ಮತ್ತು ವೇಗವನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವ ಮೂಲಕ ರಿಟೇಲ್, ಕಾಮರ್ಸ್ ಮತ್ತು ಸರಬರಾಜು ಸರಪಳಿಗಳನ್ನು ಪರಿವರ್ತಿಸುತ್ತದೆ. ಸರಕು ಸಾಗಣೆ ಟ್ರ್ಯಾಕಿಂಗ್‌ನಿಂದ ಪಾವತಿಗಳು ಮತ್ತು ನಿಷ್ಠಾ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸುವವರೆಗೆ, ವ್ಯವಹಾರಗಳು ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಆಧುನಿಕಗೊಳಿಸಿ ಗ್ರಾಹಕರನ್ನು ಸಂತೋಷಪಡಿಸಬಹುದು."
+      },
+      "developerAdvantages": [
+        {
+          "title": "SARAL",
+          "text": "SARAL ಅಂಗಡಿಗಳು, ಗೋದಾಮುಗಳು ಮತ್ತು ಪಾವತಿಗಳಲ್ಲಿ ಸುರಕ್ಷಿತ ಕೀ ನಿರ್ವಹಣೆಗೆ."
+        },
+        {
+          "title": "WASMify",
+          "text": "WASMify ಆಫ್-ಚೇನ್, ಸಾಧನದಲ್ಲೇ ಪ್ರಕ್ರಿಯೆಗೆ—ರಿಯಲ್-ಟೈಮ್ ಇನ್‌ವೆಂಟರಿ ಅಪ್ಡೇಟ್‌ಗಳು ಮತ್ತು ಪಾವತಿ ಪರಿಶೀಲನೆ."
+        },
+        {
+          "text": "ಸರಬರಾಜು ಸರಪಳಿ ಟ್ರ್ಯಾಕಿಂಗ್, ಆರ್ಡರ್ ಪರಿಶೀಲನೆ ಮತ್ತು ವಹಿವಾಟು ವ್ಯವಸ್ಥೆಗಳ ಏಕೀಕರಣಕ್ಕಾಗಿ ಪ್ಲಗ್-ಅಂಡ್-ಪ್ಲೇ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು."
+        }
+      ],
+      "features": [
+        {
+          "text": "ಪಾವತಿ ಪರಿಹಾರಗಳು: ತಕ್ಷಣದ, ಪರಿಶೀಲಿಸಬಹುದಾದ ಮತ್ತು ಕಡಿಮೆ ವೆಚ್ಚದ ವಹಿವಾಟುಗಳು."
+        },
+        {
+          "text": "ದಾಖಲೆ ನಿರ್ವಹಣೆ: ಇನ್ವಾಯ್ಸ್‌ಗಳು, ಸರಕು ಸಾಗಣೆ ದಾಖಲೆಗಳು ಮತ್ತು ಪ್ರಮಾಣಪತ್ರಗಳು ಅಚಲವಾಗಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ."
+        },
+        {
+          "text": "ಉತ್ಪನ್ನ ಮೂಲಸ್ಥಾನ: ಮೂಲವನ್ನು ಪ್ರಮಾಣೀಕರಿಸಿ ಮತ್ತು ಜೀವನಚಕ್ರವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ."
+        },
+        {
+          "text": "ನಿಷ್ಠಾ ಮತ್ತು ಬಹುಮಾನ ಕಾರ್ಯಕ್ರಮಗಳು: ಗ್ರಾಹಕರಿಗಾಗಿ ಬ್ಲಾಕ್‌ಚೇನ್ ಆಧಾರಿತ ಬಹುಮಾನಗಳು."
+        }
+      ]
+   },
+
+  "nfts-art-and-culture": {
+    "hero": {
+      "title": "NFTಗಳು, ಕಲೆ ಮತ್ತು ಸಂಸ್ಕೃತಿ",
+      "description": "MST ಸೃಜನಶೀಲರು ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಸಂಸ್ಥೆಗಳಿಗೆ ಡಿಜಿಟಲ್ ಆಸ್ತಿಗಳನ್ನು ಟೋಕನೈಸ್ ಮಾಡಲು, ಪ್ರಮಾಣೀಕರಿಸಲು ಮತ್ತು ಹಣೀಕರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ, ಜೊತೆಗೆ ಮೂಲಸ್ಥಾನ ಮತ್ತು ಪ್ರಾಮಾಣಿಕತೆಯನ್ನು ಉಳಿಸುತ್ತದೆ."
+    },
+    "developerAdvantages": [
+      {
+        "text": "ಪ್ಲಗ್-ಅಂಡ್-ಪ್ಲೇ NFT ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಗ್ಯಾಲರಿ ನಿರ್ಮಾಣವನ್ನು ವೇಗಗೊಳಿಸುತ್ತವೆ."
+      },
+      {
+        "text": "ಕನಿಷ್ಠ ಸೆಟ್‌ಅಪ್‌ನೊಂದಿಗೆ ಹರಾಜುಗಳು, ಸಂಗ್ರಹಿಸಬಹುದಾದ ವಸ್ತುಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಗ್ಯಾಲರಿಗಳನ್ನು ಸುಲಭವಾಗಿ ಏಕೀಕರಿಸಿ."
+      },
+      {
+        "text": "ಲವಚಿಕ ಆರ್ಕಿಟೆಕ್ಚರ್ ಆಫ್-ಚೇನ್ ಮತ್ತು ಆನ್-ಚೇನ್ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ನಿರ್ವಿಘ್ನವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಅನುಮತಿಸುತ್ತದೆ."
+      }
+    ],
+    "features": [
+      {
+        "text": "NFTಗಳ ಮಿಂಟಿಂಗ್, ಟ್ರೇಡಿಂಗ್ ಮತ್ತು ಭಾಗಶಃ ಸ್ವಾಮ್ಯ."
+      },
+      {
+        "text": "ಕಾರ್ಯಕ್ರಮ ಟಿಕೆಟ್‌ಗಳು ಮತ್ತು ಸಂಗ್ರಹಿಸಬಹುದಾದ ವಸ್ತುಗಳು."
+      },
+      {
+        "text": "ಭದ್ರ ಮೂಲಸ್ಥಾನದೊಂದಿಗೆ ಡಿಜಿಟಲ್ ಮ್ಯೂಸಿಯಂಗಳು ಮತ್ತು ಕಲಾ ಗ್ಯಾಲರಿಗಳು."
+      },
+      {
+        "text": "ಸೃಜನಶೀಲರು ಮತ್ತು ಪ್ರೇಕ್ಷಕರ ನಡುವಿನ ಆಟೀಕರಣಗೊಂಡ ಸಂವಹನಗಳು."
+      }
+    ]
+  },
+
+  "decentralized-finance": {
+    "hero": {
+      "title": "ವಿಕೇಂದ್ರೀಕೃತ ಹಣಕಾಸು (DeFi)",
+      "description": "MST ಡೆವಲಪರ್‌ಗಳಿಗೆ ಸಾಲ ನೀಡುವುದು, ಸಾಲ ಪಡೆಯುವುದು, ಟೋಕನೈಸ್ ಮಾಡಿದ ಆಸ್ತಿಗಳು ಮತ್ತು ವಿಕೇಂದ್ರೀಕೃತ ವಿನಿಮಯಗಳನ್ನು ಒಳಗೊಂಡ ಲವಚಿಕ, ಪಾರದರ್ಶಕ ಮತ್ತು ಭದ್ರ ಹಣಕಾಸು ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    "developerAdvantages": [
+      {
+        "text": "ಪೂರ್ವ-ಸಂರಚಿಸಲಾದ ಹಣಕಾಸು ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಅಭಿವೃದ್ಧಿ ಸಮಯವನ್ನು ಕಡಿಮೆ ಮಾಡುತ್ತವೆ."
+      },
+      {
+        "text": "ಮಾಡ್ಯೂಲರ್ ವ್ಯವಸ್ಥೆಗಳು ಕಸ್ಟಮ್ ಸಾಲ, ಸ್ಟೇಕಿಂಗ್ ಅಥವಾ ಟೋಕನ್ ವಿನಿಮಯ ಪರಿಹಾರಗಳನ್ನು ಅನುಮತಿಸುತ್ತವೆ."
+      },
+      {
+        "text": "ಕಾರ್ಯಕ್ಷಮತೆ, ವಿಸ್ತರಣಾಶೀಲತೆ ಮತ್ತು ಭದ್ರ ವಹಿವಾಟುಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಆಪ್ಟಿಮೈಸ್ ಮಾಡಲಾಗಿದೆ."
+      },
+      {
+        "text": "DeFi ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಬೆಂಬಲಿಸಲು ವಿಶೇಷ ವಾಲೆಟ್."
+      }
+    ],
+    "features": [
+      {
+        "text": "ಸಾಲ ನೀಡುವ ಮತ್ತು ಸಾಲ ಪಡೆಯುವ ವೇದಿಕೆಗಳು."
+      },
+      {
+        "text": "ಆಸ್ತಿ ಟೋಕನೈಸೇಶನ್ ಮತ್ತು ಭಾಗಶಃ ಸ್ವಾಮ್ಯ."
+      },
+      {
+        "text": "ವಿಕೇಂದ್ರೀಕೃತ ವಿನಿಮಯಗಳು (DEX) ಮತ್ತು ಸ್ಟೇಬಲ್‌ಕಾಯಿನ್ ವೇದಿಕೆಗಳು."
+      },
+      {
+        "text": "ಪಾವತಿ ಗೇಟ್‌ವೇಗಳು ಮತ್ತು ಮೈಕ್ರೋಫೈನಾನ್ಸ್ ಪರಿಹಾರಗಳು."
+      }
+    ]
+  },
+
+  "enterprise-consumer-apps": {
+    "hero": {
+      "title": "ಎಂಟರ್‌ಪ್ರೈಸ್ ಗ್ರಾಹಕ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು",
+      "description": "MST Blockchain ಗ್ರಾಹಕ ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆ, ದಾಖಲೆ ನಿರ್ವಹಣೆ ಮತ್ತು ಡಿಜಿಟಲ್ ಗುರುತು ಪರಿಹಾರಗಳಿಗಾಗಿ ಭದ್ರ, ವಿಸ್ತರಣಾಶೀಲ ಮತ್ತು ಬಳಕೆದಾರ ಸ್ನೇಹಿ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ರಚಿಸಲು ಎಂಟರ್‌ಪ್ರೈಸ್‌ಗಳಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+    },
+    "developerAdvantages": [
+      {
+        "text": "ಗುರುತು ಪರಿಶೀಲನೆ, ದಾಖಲೆ ವರ್ಕ್‌ಫ್ಲೋಗಳು ಮತ್ತು ನಿಷ್ಠಾ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಸಿದ್ಧ ಬಳಕೆಯ ಮಾಡ್ಯೂಲ್‌ಗಳು."
+      },
+      {
+        "text": "ಮಾಡ್ಯೂಲರ್ ಮತ್ತು ವಿಸ್ತರಣಾಶೀಲ ಆರ್ಕಿಟೆಕ್ಚರ್ ಎಂಟರ್‌ಪ್ರೈಸ್ ಮತ್ತು ಗ್ರಾಹಕ ಅಗತ್ಯಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ."
+      },
+      {
+        "text": "ಡೆವಲಪರ್‌ಗಳು ಮೂಲಸೌಕರ್ಯಕ್ಕಿಂತ ಹೊಸತನದ ಮೇಲೆ ಗಮನ ಕೇಂದ್ರೀಕರಿಸಬಹುದು."
+      }
+    ],
+    "features": [
+      {
+        "text": "ಭದ್ರ ಮೆಸೇಜಿಂಗ್ ಮತ್ತು ಸಹಯೋಗ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು."
+      },
+      {
+        "text": "ದಾಖಲೆ ಪರಿಶೀಲನೆ ಮತ್ತು ನೋಟರೈಜೇಶನ್."
+      },
+      {
+        "text": "ಡಿಜಿಟಲ್ ಗುರುತು ಮತ್ತು KYC ಪರಿಹಾರಗಳು."
+      },
+      {
+        "text": "ಬ್ಲಾಕ್‌ಚೇನ್ ಪಾವತಿಗಳೊಂದಿಗೆ ಏಕೀಕೃತ ಗ್ರಾಹಕ ನಿಷ್ಠಾ ಕಾರ್ಯಕ್ರಮಗಳು."
+      }
+    ]
+  },
+  
+  "institution-and-capital-markets": {
+    "hero": {
+      "title": "ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಬಂಡವಾಳ ಮಾರುಕಟ್ಟೆಗಳು",
+      "description": "MST Blockchain ಪಾರದರ್ಶಕ, ಭದ್ರ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ವಹಿವಾಟು, ಸೆಟ್ಲ್‌ಮೆಂಟ್ ಮತ್ತು ಆಸ್ತಿ ನಿರ್ವಹಣೆಗೆ ಉಪಕರಣಗಳನ್ನು ಒದಗಿಸುವ ಮೂಲಕ ಹಣಕಾಸು ಸಂಸ್ಥೆಗಳನ್ನು ಆಧುನಿಕಗೊಳಿಸುತ್ತದೆ."
+    },
+    "developerAdvantages": [
+      {
+        "text": "ಪ್ಲಗ್-ಅಂಡ್-ಪ್ಲೇ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ವಹಿವಾಟು, ವರದಿ ಮತ್ತು ಸೆಟ್ಲ್‌ಮೆಂಟ್ ಪರಿಹಾರಗಳ ಅಭಿವೃದ್ಧಿಯನ್ನು ವೇಗಗೊಳಿಸುತ್ತವೆ."
+      },
+      {
+        "text": "ಮಾಡ್ಯೂಲರ್ ಮತ್ತು ವಿಸ್ತರಣಾಶೀಲ ಆರ್ಕಿಟೆಕ್ಚರ್ ಎಂಟರ್‌ಪ್ರೈಸ್ ಮತ್ತು ಗ್ರಾಹಕ ಅಗತ್ಯಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ."
+      },
+      {
+        "text": "ಭದ್ರ ಮತ್ತು ವಿಸ್ತರಣಾಶೀಲ ಆರ್ಕಿಟೆಕ್ಚರ್ ಸಂಸ್ಥಾತ್ಮಕ ಮಟ್ಟದ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ."
+      }
+    ],
+    "features": [
+      {
+        "text": "ಟೋಕನೈಸ್ ಮಾಡಿದ ಭದ್ರತೆಗಳು ಮತ್ತು ಡಿಜಿಟಲ್ ಆಸ್ತಿಗಳು."
+      },
+      {
+        "text": "ಸೀಮಾಪಾರ ಪಾವತಿಗಳು ಮತ್ತು ಸೆಟ್ಲ್‌ಮೆಂಟ್ ವ್ಯವಸ್ಥೆಗಳು."
+      },
+      {
+        "text": "ಅನುಸರಣೆ, ವರದಿ ಮತ್ತು ದಾಖಲೆ ನಿರ್ವಹಣೆ."
+      },
+      {
+        "text": "ಭಾಗಶಃ ಸ್ವಾಮ್ಯ ಮತ್ತು ಹೂಡಿಕೆ ವೇದಿಕೆಗಳು."
+      }
+    ]
+  },
+
+   "meta": {
+      "retail-commerce-and-supply-chain": {
+        "title": "Blockchain for Retail Commerce & Supply Chain | MST Blockchain Solutions",
+        "description": "Transform retail and supply chain operations with MST Blockchain—ensuring transparent tracking, genuine product verification, and logistics automation on Layer 1.",
+        "keywords": "retail blockchain, supply chain management, MST Blockchain, product authenticity, logistics automation, Layer 1 platform"
+      },
+      "nfts-art-and-culture": {
+        "title": "NFTs, Art & Culture | MST Blockchain Solutions",
+        "description": "Empower artists and collectors with secure NFT minting, provenance, and cultural preservation using MST Blockchain’s Layer 1 infrastructure.",
+        "keywords": "NFTs, blockchain art, culture, MST Blockchain, NFT minting, provenance, digital assets, Layer 1 platform"
+      },
+      "decentralized-finance": {
+        "title": "Decentralized Finance (DeFi) | MST Blockchain Solutions",
+        "description": "Harness DeFi innovation with MST Blockchain: fast, secure, and transparent Layer 1 ecosystem for finance, lending, and asset management.",
+        "keywords": "DeFi, MST Blockchain, decentralized finance, Layer 1 platform, lending, asset management, secure blockchain"
+      },
+      "enterprise-consumer-apps": {
+        "title": "Enterprise and Consumer Apps | MST Blockchain Solutions",
+        "description": "Enable secure, scalable enterprise consumer apps and marketplaces with MST Blockchain on Layer 1 technology.",
+        "keywords": "enterprise blockchain, consumer apps, MST Blockchain, Layer 1 India, secure marketplaces, business apps"
+      },
+      "institution-and-capital-markets": {
+        "title": "Institution & Capital Markets | MST Blockchain Solutions",
+        "description": "Modernize capital markets and institution-grade asset flows using MST Blockchain’s secure, transparent Layer 1 platform for rapid settlement and compliance.",
+        "keywords": "capital markets blockchain, institutional blockchain, MST Blockchain, asset flows, compliance, rapid settlement, Layer 1"
+      }
+    }
+  }
+}

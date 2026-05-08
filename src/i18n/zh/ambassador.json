@@ -1,0 +1,84 @@
+{
+  "heroSection": {
+    "titleLine1": "成为 MST 在",
+    "titleLine2": "你世界中的声音",
+    "paragraph": "MST 社区汇聚了开发者、企业家、研究人员以及普通用户，他们相信构建一个去中心化、真正可用于现实世界的区块链。无论你是来实验、启动项目，还是单纯学习——你都能在这里找到属于自己的位置。"
+  },
+
+  "ambassadorSection": {
+    "cards": {
+      "card1": {
+        "title": "城市大使",
+        "subtitle": "引领你的城市迈向区块链的未来。",
+        "description": "举办聚会、工作坊和活动，向本地开发者、企业和爱好者介绍 MST。",
+        "highlightTitle": "你将获得：",
+        "highlightText": "城市大使官方认可、活动支持、与全球领导者建立联系，以及优先获取 MST 更新。",
+        "buttonText": "申请成为城市大使",
+        "image": "/images/ambassador/ca1.png",
+        "link": "https://docs.google.com/forms/d/1OnMvGNK1MQXwiQ6n9AAKnXHhheMq0H2-m8PY7QIBseM/edit"
+      },
+
+      "card2": {
+        "title": "校园大使",
+        "subtitle": "将 MST 带入你的大学。",
+        "description": "成立学生社团、举办黑客松，并教你的同学如何在 MST 测试网上进行开发。",
+        "highlightTitle": "你将获得：",
+        "highlightText": "官方证书、导师指导机会、获得资助的渠道，以及专属学习课程。",
+        "buttonText": "申请成为校园大使",
+        "image": "/images/ambassador/ca2.png",
+        "link": "https://docs.google.com/forms/d/1lMPDx9aOaDHz-zjLDtYklhniW39rQOC_-yUctleFSK8/edit"
+      },
+
+      "card3": {
+        "title": "行业大使",
+        "subtitle": "将 MST 引入你的行业。",
+        "description": "建立行业社群、举办黑客松，并向同行展示如何在 MST 测试网上构建应用。",
+        "highlightTitle": "你将获得：",
+        "highlightText": "官方证书、导师指导机会、获得资助的渠道，以及专属学习课程。",
+        "buttonText": "申请成为行业大使",
+        "image": "/images/ambassador/ca3.png",
+        "link": "https://docs.google.com/forms/d/1Pk4DKeQyNnFCSNiVD5FM6h8j-HIog9NnPiAzTfVEV50/edit"
+      }
+    }
+  },
+
+  "whyJoinSection": {
+    "title": "为什么加入",
+    "cards": {
+      "card1": {
+        "text": "成为社区中备受认可的领导者。",
+        "img": "/images/ambassador/card-img-1.png"
+      },
+      "card2": {
+        "text": "获得资助、资源和导师指导。",
+        "img": "/images/ambassador/card-img-2.png"
+      },
+      "card3": {
+        "text": "与全球的建设者和创新者建立联系。",
+        "img": "/images/ambassador/card-img-3.png"
+      },
+      "card4": {
+        "text": "共同塑造区块链在现实世界中的未来应用。",
+        "img": "/images/ambassador/card-img-4.png"
+      }
+    }
+  },
+
+  "howItWorksSection": {
+    "title": "运作方式",
+    "steps": {
+      "step1": {
+        "title": "通过 MST 社区中心提交你的申请。"
+      },
+      "step2": {
+        "title": "选择你的方向：城市、校园或行业。"
+      },
+      "step3": {
+        "title": "通过专属培训和资源完成入驻。"
+      },
+      "step4": {
+        "title": "开始引领、构建并创造影响力。"
+      }
+    }
+  }
+}

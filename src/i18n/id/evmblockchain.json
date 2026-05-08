@@ -1,0 +1,166 @@
+{
+  "evm": {
+    "heroSection": {
+      "titleLine1": "Solidity Menggerakkan Smart Contract",
+      "titleLine2": "di MST Chain",
+      "descriptionLine1": "Bahasa pemrograman yang menghidupkan aplikasi",
+      "descriptionLine2": "terdesentralisasi."
+    }
+  },
+
+  "evmblockchain": {
+    "smartContractsSection": {
+      "backgroundImage": "/images/evm/familiar-section-bg.png",
+
+      "titleLine1": "Bahasa untuk Smart",
+      "titleLine2": "Contract",
+
+      "card1": {
+        "text": "Solidity adalah bahasa pemrograman yang paling banyak digunakan untuk membuat smart contract pada blockchain yang kompatibel dengan Ethereum — termasuk MST Chain.",
+        "highlight": "smart contract di",
+        "bgImg": "/images/evm/smart-contract-card-img-1.png"
+      },
+
+      "card2": {
+        "text": "Ini adalah bahasa tingkat tinggi berorientasi objek yang terinspirasi dari JavaScript, Python, dan C++.",
+        "highlight": "bahasa tingkat tinggi berorientasi objek",
+        "bgImg": "/images/evm/smart-contract-card-img-2.png"
+      },
+
+      "card3": {
+        "text": "Kode Solidity dikompilasi menjadi bytecode EVM yang dijalankan di blockchain.",
+        "highlight": "bytecode EVM",
+        "bgImg": "/images/evm/smart-contract-card-img-3.png"
+      }
+    }
+  },
+
+  "participate": {
+    "familiarSection": {
+      "backgroundGif": "/images/participate/participate-section-bg-gif.gif",
+      "titleLine1": "Familiar, Kompatibel, dan",
+      "titleLine2": "Ramah bagi Developer",
+      "cards": {
+        "card1": {
+          "icon": "/images/participate/evm-compatible-img.png",
+          "title": "Kompatibel dengan EVM",
+          "description": "Kontrak yang ditulis untuk Ethereum dapat berjalan di MST Chain tanpa perubahan."
+        },
+        "card2": {
+          "icon": "/images/participate/large-developer-img.png",
+          "title": "Komunitas Developer Besar",
+          "description": "Lebih mudah menemukan dukungan, alat, dan kode open-source."
+        },
+        "card3": {
+          "icon": "/images/participate/secure-and-proven-img.png",
+          "title": "Aman & Teruji",
+          "description": "Digunakan oleh blockchain terkemuka seperti Ethereum, BNB Chain, dan Polygon."
+        },
+        "card4": {
+          "icon": "/images/participate/rich-libraries-img.png",
+          "title": "Library yang Kaya",
+          "description": "Akses framework seperti OpenZeppelin untuk template kontrak yang aman."
+        }
+      }
+    }
+  },
+
+  "redefineSection": {
+    "backgroundImage": "/images/evm/redefine-section-bg.png",
+
+    "titleLine1": "Mari Mendefinisikan Ulang",
+    "titleLine2": "Masa Depan",
+
+    "cards": {
+      "card1": {
+        "bgImg": "/images/evm/redefine-card-bg-1.png",
+        "icon": "/images/evm/redefine-card-icon-1.png",
+        "title1": "Platform Keuangan Terdesentralisasi",
+        "title2": "(DeFi)",
+        "align": "left"
+      },
+      "card2": {
+        "bgImg": "/images/evm/redefine-card-bg-2.png",
+        "icon": "/images/evm/redefine-card-icon-2.png",
+        "title1": "Standar token (ERC-20,",
+        "title2": "ERC-721, ERC-1155)",
+        "align": "right"
+      },
+      "card3": {
+        "bgImg": "/images/evm/redefine-card-bg-3.png",
+        "icon": "/images/evm/redefine-card-icon-3.png",
+        "title": "Sistem tata kelola DAO",
+        "align": "left"
+      },
+      "card4": {
+        "bgImg": "/images/evm/redefine-card-bg-4.png",
+        "icon": "/images/evm/redefine-card-icon-4.png",
+        "title": "Marketplace NFT",
+        "align": "center"
+      },
+      "card5": {
+        "bgImg": "/images/evm/redefine-card-bg-5.png",
+        "icon": "/images/evm/redefine-card-icon-5.png",
+        "title1": "Aplikasi gaming &",
+        "title2": "metaverse",
+        "align": "right"
+      }
+    }
+  },
+
+  "journeySection": {
+    "backgroundImage": "/images/evm/journey-section-bg.png",
+
+    "heading": "Mulai Perjalanan Smart Contract Anda",
+    "para": "Baik Anda pemula maupun developer berpengalaman, sumber daya ini akan membantu Anda menguasai Solidity",
+
+    "cards": {
+      "card1": {
+        "title": "Dokumentasi Resmi Solidity",
+        "image": "/images/evm/journey-section-card-bg-1.png",
+        "icon": "/images/evm/journey-section-card-icon-1.png",
+        "link": "https://docs.soliditylang.org/en/v0.8.30/"
+      },
+      "card2": {
+        "title": "CryptoZombies",
+        "image": "/images/evm/journey-section-card-bg-2.png",
+        "icon": "/images/evm/journey-section-card-icon-2.png",
+        "link": "https://cryptozombies.io/"
+      },
+      "card3": {
+        "title": "Solidity dengan Contoh",
+        "image": "/images/evm/journey-section-card-bg-3.png",
+        "icon": "/images/evm/journey-section-card-icon-3.png",
+        "link": "https://solidity-by-example.org/"
+      },
+      "card4": {
+        "title": "Dokumentasi Developer Ethereum",
+        "image": "/images/evm/journey-section-card-bg-4.png",
+        "icon": "/images/evm/journey-section-card-icon-4.png",
+        "link": "https://ethereum.org/en/developers/docs/"
+      },
+      "card5": {
+        "title": "Praktik Terbaik Smart Contract",
+        "image": "/images/evm/journey-section-card-bg-5.png",
+        "icon": "/images/evm/journey-section-card-icon-5.png",
+        "link": "https://consensys.github.io/smart-contract-best-practices/"
+      }
+    }
+  },
+
+  "deploySection": {
+    "backgroundImage": "/images/evm/deploy-section-bg.png",
+    "titleLine1": "Deploy Smart Contract",
+    "titleLine2": "Pertama Anda",
+
+    "descriptionLine1": "MST Chain sepenuhnya mendukung Solidity. Anda dapat melakukan deploy kontrak secara langsung",
+    "descriptionLine2Prefix": "menggunakan alat seperti",
+    "toolHighlight1": "Remix IDE, Hardhat,",
+    "descriptionLine2Middle": "atau",
+    "toolHighlight2": "Truffle",
+    "descriptionLine3Prefix": "— semuanya terhubung ke",
+    "descriptionLine4": "endpoint RPC MST.",
+
+    "ctaButton": "Mulai Membangun di MST Chain"
+  }
+}

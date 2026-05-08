@@ -1,0 +1,179 @@
+{
+  "pageTitle": "MANUFAR HANA HALASTA KUDIN HARAM",
+
+  "intro1": "An ƙirƙiri wannan manufa ne bisa la’akari da dokokin Hana Halasta Kuɗin Haram (AML) da Hana Tallafin Ta’addanci (CFT) kamar yadda aka gyara—wajiban masu shiga tsakani a ƙarƙashin Dokar Hana Halasta Kuɗi, 2002 (‘Dokar‘) da ƙa’idojin da aka tsara a ƙarƙashinta bayan yin gyare-gyare da suka dace a cikin tsohuwar Manufar AML ta Kamfanin.",
+
+  "intro2": "Manufar Kamfanin ita ce hana da kuma dakatar da duk wani aiki na halasta kuɗin haram ko tallafawa ta’addanci. Halasta Kuɗin Haram (ML) yawanci ana fahimtar sa a matsayin ayyukan da aka tsara don ɓoye ko canza asalin kuɗaɗen da aka samu ta hanyar laifi domin su bayyana kamar halal.",
+
+  "section1": {
+    "title": "1. Matakan da MST ta Dauka",
+    "description": "Babban manufar Manufar AML ita ce kafa tsari da MST za ta shiga cikin yaƙin duniya da halasta kuɗin haram tare da bin dukkan ƙa’idojin doka da ake buƙata lokaci zuwa lokaci, domin tabbatar da cewa ba a amfani da MST a matsayin hanyar halasta kuɗin haram ba."
+  },
+
+  "section2": {
+    "title": "2. Iyaka:",
+    "description": "Wannan Manufar AML ta shimfiɗa ƙa’idojin bin doka kuma tana aiki ga dukkan ayyukan MST."
+  },
+
+  "section3": {
+    "title": "3. Manufofin Manufa:",
+    "points": [
+      "Kafa tsari na aiwatar da hanyoyin AML da kulawa a ayyukan kasuwanci na MST.",
+      "Kafa hanyoyin gano da bayar da rahoton ayyukan da ake zargi.",
+      "Bin dukkan dokoki da ƙa’idojin hukuma.",
+      "Tabbatar da cewa ma’aikata sun samu isasshen horo kan KYC/AML.",
+      "Taimaka wa hukumomin tsaro wajen bincike da bin diddigin masu halasta kuɗin haram."
+    ]
+  },
+
+  "section4": {
+    "title": "4. Babban Jami'i – Nadi da Ayyuka:",
+    "description": "Jami’in Bin Doka zai kasance cibiyar tuntuba wajen sauƙaƙa bayar da rahoton ma’amaloli masu shakku da kuma taka muhimmiyar rawa wajen gano da tantance ma’amaloli masu yiwuwar zama na shakku. Ayyukan Babban Jami’i sun haɗa da sa ido kan bin ka’idojin AML, kula da rikodin AML, sadarwa, da horar da ma’aikata. Zai kuma tabbatar da aika rahotanni zuwa FIU-IND da kuma fitar da umarni da shawarwari idan ya cancanta."
+  },
+
+  "section5": {
+    "title": "5. Tantancewar Abokin Ciniki (Customer Due Diligence):",
+    "para1": "A lokacin buɗe asusu, kamfani zai tabbatar da asalin abokin ciniki da adireshinsa ta bin ƙa’idojin KYC.",
+    "para2": "Za a gudanar da KYC bisa manufofin da aka kafa tare da ƙarin kulawa ga abokan ciniki masu haɗari.",
+    "para3": "Asusu ba zai buɗu ba sai an kammala takardu da tabbatarwa daga asali.",
+    "additionalTitle": "Bugu da ƙari, za a bi waɗannan ƙa’idoji:",
+    "norms": [
+      "Ba za a buɗe asusu da sunan bogi ko ba tare da bayyana mai shi ba.",
+      "Rarrabe abokan ciniki zuwa matakan haɗari.",
+      "Bin Dokar Hana Halasta Kuɗi, 2002.",
+      "Ba a yarda da ma’amalolin kuɗi ta tsabar kuɗi ba.",
+      "Za a adana bayanan KYC na tsawon shekaru goma bayan rufe asusu."
+    ],
+    "cscList": [
+      "Abokan ciniki marasa zama a ƙasa",
+      "Masu arziki sosai",
+      "Kungiyoyin jin kai da Trusts",
+      "Mutanen da ke da mukaman siyasa (PEP)",
+      "Kasashe masu haɗari"
+    ],
+    "conclusion": "Kamfanin zai yi amfani da nasa hukunci wajen rarrabe abokan ciniki."
+  },
+
+  "section6": {
+    "title": "6. Sa Ido da Rahoton Ma’amaloli",
+    "intro": "MST za ta yi amfani da kayan nazarin blockchain don gano ma’amaloli masu shakku:",
+    "list": [
+      "Mu’amala da walat ɗin da ke da alaƙa da dark web",
+      "Mu’amaloli masu yawa daga yankuna masu haɗari",
+      "Amfani da mixers ko tumblers"
+    ],
+    "note": "Za a kai rahoton ma’amaloli masu shakku zuwa FIU-IND nan take."
+  },
+
+  "section7": {
+    "title": "7. Haramcin Mu’amala da Masu Ba da Sabis Ba Tare da Rijista ba",
+    "content": "MST ba za ta yi mu’amala da masu ba da sabis na crypto da ba su da rajista ba."
+  },
+
+  "section8": {
+    "title": "8. Ƙuntatawa ga Abokan Ciniki Masu Haɗari",
+    "intro": "MST na da ikon ƙin karɓa ko takaita ma’amala:",
+    "list": [
+      "Idan abokin ciniki yana ƙarƙashin takunkumi",
+      "Idan ana amfani da walat ɗin ɓoye",
+      "Idan asalin kuɗi bai bayyana ba",
+      "Idan an riga an ba da rahoton STR"
+    ]
+  },
+
+  "section9": {
+    "title": "9. Haramcin Tsabar Kuɗi da Biyan Na Uku",
+    "content": "MST ta haramta karɓar tsabar kuɗi. Duk biyan kuɗi dole ne ta hanyar banki."
+  },
+
+  "section10": {
+    "title": "10. Riƙe Bayanai na Ma’amalolin Blockchain",
+    "intro": "MST za ta adana bayanai na tsawon shekaru goma:",
+    "list": [
+      "Adireshin walat",
+      "Hash na ma’amala",
+      "Bayanan IP",
+      "Sadarwar KYC"
+    ],
+    "note": "Za a bayar da bayanai ga hukumomi idan an buƙata."
+  },
+
+  "section11": {
+    "title": "11. Bin Dokokin Takunkumi",
+    "description": "MST za ta bi dukkan takunkumin UNSC, FATF, RBI, da Ma’aikatar Kuɗi.",
+    "list": [
+      "Kasashen FATF blacklist",
+      "Kasashen da ke ƙarƙashin takunkumi",
+      "Kasashen da ba sa bin AML/KYC"
+    ]
+  },
+
+  "section12": {
+    "title": "12. Rahoto ga FIU-IND",
+    "intro": "MST za ta kai rahotanni masu zuwa:",
+    "list": [
+      "Ma’amaloli masu shakku",
+      "Ma’amalolin tsabar kuɗi sama da INR 10 lakh",
+      "Biyan kuɗi na ƙetare sama da INR 5 lakh"
+    ],
+    "note": "Za a sanar da FIU-IND da RBI nan take idan an gano laifi."
+  },
+
+  "section13": {
+    "title": "13. Rashin Bin Doka da Hukunci",
+    "description": "Duk wanda ya karya manufofin AML zai fuskanci dakatarwa da rahoto ga hukumomi."
+  },
+
+  "section14": {
+    "title": "14. Adana Bayanai",
+    "intro": "Babban Jami’i zai tabbatar da adana bayanai kamar yadda doka ta tanada."
+  },
+
+  "section15": {
+    "title": "15. Riƙe Bayanai",
+    "description": "Za a riƙe bayanan abokan ciniki na tsawon shekaru biyar bayan dakatar da mu’amala."
+  },
+
+  "section16": {
+    "title": "16. Sa Ido kan Asusu",
+    "intro": "Za a ɗauki waɗannan a matsayin alamar haɗari:",
+    "list": [
+      "Wahala wajen tantance asali",
+      "Asalin kuɗi ba a sani ba",
+      "Canjin kasuwanci ba tare da dalili ba"
+    ],
+    "note1": "Wannan jerin misali ne kawai.",
+    "note2": "Za a bincika duk wani alamar haɗari."
+  },
+
+  "section17": {
+    "title": "17. Binciken Ciki",
+    "description": "Binciken ciki zai tabbatar da bin manufofin AML."
+  },
+
+  "section18": {
+    "title": "18. Daukar Ma’aikata / Horo / Ilmantar da Masu Zuba Jari",
+    "para1": "Horo na iya kasancewa ta littattafai, bidiyo, da taruka.",
+    "para2": "Za a sanar da abokan ciniki game da bukatun AML."
+  },
+
+  "section19": {
+    "title": "19. Sa Ido kan Halayen Ma’aikata",
+    "description": "Asusun ma’aikata za su bi dokokin AML iri ɗaya."
+  },
+
+  "section20": {
+    "title": "20. Rahoton Sirri na Rashin Bin AML",
+    "description": "Rahotanni za su kasance na sirri ba tare da tsangwama ba."
+  },
+
+  "section21": {
+    "title": "21. Bita",
+    "description": "Kamfani zai duba wannan manufa lokaci zuwa lokaci."
+  },
+
+  "section22": {
+    "title": "22. Sadarwa",
+    "description": "Za a sanar da duk ma’aikata da masu ruwa da tsaki game da wannan manufa."
+  }
+}

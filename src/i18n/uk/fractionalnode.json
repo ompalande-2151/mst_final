@@ -1,0 +1,118 @@
+{
+  "fractionalNode": {
+    "hero": {
+      "title": "Володійте часткою MST Blockchain",
+      "descriptionLines1": "Почніть отримувати винагороди валідатора, володіючи часткою",
+      "descriptionLines2": "вузла — без обладнання та без програмування.",
+      "cta": "Купити зараз"
+    },
+
+    "rewardsSection": {
+      "titleLines1": "Від реєстрації до",
+      "titleLines2": "винагород за лічені хвилини",
+
+      "steps": [
+        {
+          "id": "1",
+          "title": "Створіть обліковий запис",
+          "description": "Зареєструйтеся на нашому порталі та пройдіть перевірку KYC.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-1.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-1.png"
+        },
+        {
+          "id": "2",
+          "title": "Здійсніть платіж",
+          "description": "Безпечно сплатіть у зручній для вас валюті.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-2.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-2.png"
+        },
+        {
+          "id": "3",
+          "title": "Володійте своєю часткою",
+          "description": "Після підтвердження отримайте ончейн-володіння та винагороди валідатора.",
+          "image": "/images/fractionalNode/rewards-section-card-bg-3.png",
+          "icon": "/images/fractionalNode/rewards-section-card-icon-3.png"
+        }
+      ]
+    },
+
+    "whyFractionalSection": {
+      "titleLines1": "Чому дробові",
+      "titleLines2": "валідатори?",
+
+      "features": [
+        {
+          "text": "Без дорогого обладнання та вимог до безперервної роботи 24/7.",
+          "position": "top-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Починайте з малого — придбайте лише 1 частку.",
+          "position": "top-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Повністю ончейн-володіння з прозорим розподілом винагород.",
+          "position": "bottom-left",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Отримуйте частку з 200 блокових винагород MST за кожен підтверджений блок.",
+          "position": "bottom-right",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "right"
+        }
+      ],
+
+      "mobileFeatures": [
+        {
+          "text": "Повністю ончейн-володіння з прозорим розподілом винагород.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-1.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Починайте з малого — придбайте лише 1 частку.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-2.png)",
+          "posi": "left"
+        },
+        {
+          "text": "Повністю ончейн-володіння з прозорим розподілом винагород.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-3.png)",
+          "posi": "right"
+        },
+        {
+          "text": "Отримуйте частку з 200 блокових винагород MST за кожен підтверджений блок.",
+          "img": "url(/images/fractionalNode/why-fractional-card-number-4.png)",
+          "posi": "right"
+        }
+      ]
+    },
+
+    "technicalBarriersSection": {
+      "backgroundImage": "/images/fractionalNode/technical-barrier-bg.png",
+      "titleLine1": "Блокчейн-винагороди",
+      "titleLine2": "без технічних бар’єрів",
+      "point1": {
+        "text": "Без командного рядка та складного налаштування програмного забезпечення."
+      },
+      "point2": {
+        "text": "Керуйте своїми частками та винагородами через",
+        "highlight": "просту вебпанель керування."
+      },
+      "point3": {
+        "text": "Миттєво відстежуйте продуктивність валідатора, винагороди та історію виплат."
+      }
+    },
+
+    "secureFractionSection": {
+      "titleLine1": "Забезпечте свою частку",
+      "titleLine2": "вже сьогодні",
+      "descriptionLine1": "Частки валідаторських вузлів обмежені. Після розпродажу винагороди",
+      "descriptionLine2": "розподіляються між власниками — назавжди зафіксовано в блокчейні.",
+      "buttonText": "Купити зараз"
+    }
+  }
+}
